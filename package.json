@@ -17,6 +17,6 @@
     "i18n": "node tools/i18n-sync.mjs"
   },
   "dependencies": {
-    "markdown-it": "15.0.3"
+    "markdown-it": "15.2.2"
   }
 }

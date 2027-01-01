@@ -1,0 +1,282 @@
+{
+  "platforms": {
+    "smhub": {
+      "name": "SMHUB",
+      "note": "参考网关。HomeSM 是它上面的一个应用。",
+      "steps": [
+        "启动你的 SMHUB。",
+        "在它的页面上打开“应用”，安装 HomeSM。",
+        "打开 {address}，设置你的家。"
+      ],
+      "different": "HomeSM 在端口 {port} 上提供服务，与网关自己的页面并存，并随网关一同启动。如果网关上正在运行 zeesm 或 Zigbee2MQTT，请先在“应用”里将其关闭：HomeSM 使用同一个 Zigbee 无线电。"
+    },
+    "linux-x86-64": {
+      "name": "Linux, x86-64",
+      "note": "一个压缩包，没有依赖。",
+      "steps": [
+        "把压缩包解压到 /opt。",
+        "添加系统用户 homesm。",
+        "复制两个 systemd 单元并启动它们。",
+        "打开 {address}。"
+      ],
+      "different": "无线电程序都在压缩包里。没有 systemd 的话，任何服务管理器都能启动 HomeSM。如果只是想试用，解压压缩包并双击 homesm 即可。"
+    },
+    "windows-x64": {
+      "name": "Windows, x64",
+      "note": "解压即可运行：只有一个程序，无需安装程序。",
+      "steps": [
+        "解压 zip 文件。",
+        "双击 homesm.exe。",
+        "浏览器会打开 {address}。"
+      ],
+      "different": "起初，HomeSM 只在这台 PC 上响应。用 {command} 启动它，家里的手机和平板也就能打开它了。它没有自己的窗口：图标会出现在时钟旁边，通过图标的菜单可以打开或关闭 HomeSM。首次启动时，它会询问是否随 Windows 一起启动，这样 PC 重启后，你的家就能再次使用。只有在你登录 Windows 期间，它才会运行。没有安装程序，也没有服务。你的家保存在程序旁边的 data 文件夹中，模块运行时不受内存限制。Thread，以及通过蓝牙配置 Matter 设备，需要 Linux。"
+    },
+    "docker-x86-64": {
+      "name": "Docker",
+      "note": "一个适用于 x86-64 和 64 位 ARM 的精简镜像，随每个版本发布在 GitHub 上。",
+      "steps": [
+        "首个版本发布后，从 GitHub 的镜像仓库拉取镜像。",
+        "运行它，并为你家的数据挂载一个卷。",
+        "打开 {address}。"
+      ],
+      "different": "镜像里只有 HomeSM，别无他物，连 shell 都没有，并以普通用户身份运行。在这里也是从应用里更新 HomeSM：新版本和你的家一起保存在卷中。在发布的端口后面，HomeSM 听不到那些自行广播的设备；在 Linux 上，使用主机网络即可解决。"
+    },
+    "linux-arm64": {
+      "name": "Linux, ARM 64 位",
+      "note": "一个适用于 64 位 ARM（例如 Raspberry Pi 3、4 或 5）的压缩包，含无线电程序。"
+    },
+    "linux-armv7": {
+      "name": "Linux, ARM 32 位",
+      "note": "一个适用于 32 位 ARM（例如较早的 Raspberry Pi）的压缩包，含无线电程序。"
+    },
+    "riscv-generic": {
+      "name": "Linux，RISC-V",
+      "note": "一个压缩包，适用于 64 位 RISC-V 板卡，例如 Milk-V Duo S，含无线电程序。"
+    },
+    "macos": {
+      "name": "macOS",
+      "note": "适用于搭载 Apple 芯片和 Intel 处理器的 Mac 的版本。无线电程序尚未提供，以后会有。",
+      "steps": [
+        "解压压缩包。",
+        "按照 README 的说明，在终端中允许该程序一次，然后启动 homesm。",
+        "浏览器会打开 {address}。"
+      ],
+      "different": "Mac 版本目前还没有 Zigbee、Z-Wave、Matter、Thread、Tailscale 和 WireGuard；你网络中的设备可以使用。第一次运行时，macOS 会请你允许该程序。你的家保存在程序旁边的 data 文件夹中，一个备份文件就能把它搬到任何其他机器上。"
+    },
+    "android-hub": {
+      "name": "Android 手机或平板",
+      "note": "HomeSM Server 应用把一台 Android 手机或平板变成你家的网关，旧设备也可以，Android 8 起。它使用网络中的无线电，例如 SLZB；无法使用 USB 适配器和蓝牙。"
+    },
+    "wall-panel": {
+      "name": "把 Android 平板用作墙面面板",
+      "note": "在平板的浏览器中，加上 ?panel。无需安装。",
+      "steps": [
+        "在平板上登录。",
+        "打开“设置 › 这个浏览器 › 墙面面板”，然后点按“设为墙面面板”。",
+        "或者打开你家的地址，并在末尾加上 ?panel。"
+      ],
+      "different": "面板显示主屏幕的一页，按钮更大，没有菜单。它会保持屏幕常亮，夜间调暗。要退出，长按角落里的锁两秒钟。"
+    }
+  },
+  "boards": {
+    "smhub-nano": { "note": "内置一个无线电。芯片和系统与 SMHUB Essentials 相同。" },
+    "smhub-essentials": { "note": "内置 Zigbee 和 Thread 无线电，另有一个 Z-Wave 插槽。" },
+    "milk-v-duo-s": {
+      "note": "芯片与 SMHUB 相同。"
+    },
+    "luckfox-pico-ultra": {
+      "note": "一块采用 32 位 ARM 处理器的小板子。"
+    },
+    "laptop": {
+      "name": "笔记本电脑",
+      "note": "Linux 或 Windows，64 位。一台在家里一直开着的。"
+    },
+    "pc": {
+      "name": "PC",
+      "note": "Linux 或 Windows，64 位。一台在家里一直开着的台式机。"
+    },
+    "mini-pc": {
+      "name": "迷你主机",
+      "note": "Linux 或 Windows，64 位。小巧安静，适合一直开着。"
+    },
+    "single-board": {
+      "name": "单板计算机"
+    },
+    "android-tablet": {
+      "name": "Android 手机或平板",
+      "note": "HomeSM 本身运行在 Android 手机或平板上，旧设备也可以。"
+    },
+    "macbook": {
+      "note": "搭载 Apple 芯片的 macOS。"
+    }
+  },
+  "footprint": {
+    "core": { "label": "核心" },
+    "zigbee": { "label": "Zigbee" },
+    "matter": { "label": "Matter" },
+    "zwave": { "label": "Z-Wave" },
+    "thread": { "label": "Thread" },
+    "tailscale": { "label": "Tailscale" },
+    "phones": { "label": "手机" },
+    "all": { "label": "以上全部" },
+    "values": {
+      "memory": "约 {mb} MB"
+    }
+  },
+  "remote-access": {
+    "tailscale": {
+      "title": "Tailscale",
+      "what": "在设置中打开它，然后在你的 tailnet 中批准这台网关。",
+      "how": "HomeSM 有自己的 Tailscale 客户端，所以网关上不运行 Tailscale 应用。在 SMHUB 上，它大约占用 {own} 内存，而 Tailscale 自己的应用大约占用 {app}{note}。它为 Tailscale 的控制服务器和 Headscale 而设计，并已用 Headscale 测试过。对于运行 Tailscale 1.106 或更新版本的设备，它使用 Tailscale 自己的后量子握手。"
+    },
+    "remote-link": {
+      "title": "Remote Link",
+      "what": "除了需要你自己设置的工具，还有另一种选择：我们正在开发的一键连接。它让你从世界任何地方访问你的家，并具备后量子安全性。现在已可供测试。",
+      "how": "按下“连接这个家”，确认你的电子邮箱，你的家就会有自己的地址。网关向中继服务器建立出站隧道，中继只转发流量，无法读取内容。路由器上无需任何设置。这些连接在经典密钥交换之外还使用后量子密钥交换。"
+    },
+    "wireguard": {
+      "title": "WireGuard",
+      "what": "把 HomeSM 连接到你自己的 WireGuard 服务器，就能从连在上面的每台设备打开你的家。",
+      "how": "HomeSM 主动连接你的服务器并保持隧道畅通，所以不用在路由器上开放任何端口。隧道在 HomeSM 内部运行，与机器上已有的任何 VPN 并存，并默认为它生成一个预共享密钥。"
+    },
+    "ddns": {
+      "title": "动态 DNS",
+      "what": "用你自己的域名访问你的家，需要在路由器上开放一个端口。",
+      "how": "即使网络运营商分配给你家的地址变了，你的家也始终保持同一个域名：可使用 DuckDNS、Cloudflare、deSEC、No-IP、Dynu 或其他服务。用这种方式时，HomeSM 不会加密自己的页面，所以请在它前面放一个带证书的反向代理，或改用其他方式。"
+    },
+    "own-vpn": {
+      "title": "你自己的 VPN",
+      "what": "已经在用 VPN？HomeSM 可以在它后面工作。",
+      "how": "HomeSM 在你的家庭网络上提供服务，所以任何能连到你网络的 VPN 都能连到 HomeSM。"
+    }
+  },
+  "networks": {
+    "zigbee": {
+      "name": "Zigbee",
+      "gets": "灯、插座、传感器、按钮、窗帘、温控器和散热器阀门、门锁、风扇和警报器，来自众多厂商。",
+      "needs": "一个采用 Texas Instruments 或 Silicon Labs 芯片的 Zigbee 无线电：SMHUB 里的那个、一个 USB 适配器，或一个网络协调器，例如 SLZB。",
+      "several": "最多 {networks} 个 Zigbee 网络并行，每个无线电一个，总共最多 {devices} 台设备。"
+    },
+    "zwave": {
+      "name": "Z-Wave",
+      "gets": "插座、开关、调光器、窗帘、温控器、门锁、传感器和遥控器，扫二维码即可添加。",
+      "needs": "一个 USB Z-Wave 控制器，或由 SLZB 通过网络提供的控制器。",
+      "several": "每个控制器一个 Z-Wave 网络，可多个并行。"
+    },
+    "matter": {
+      "name": "Matter",
+      "gets": "通过 Wi-Fi、以太网和 Thread 连接的带 Matter 标志的设备，以及从其他 Matter 应用凭配对码共享过来的设备。你的设备也可以凭配对码共享给它们。",
+      "needs": "Wi-Fi 和以太网设备什么都不需要。在 Linux 上配置新设备需要蓝牙适配器，Thread 设备需要 Thread 无线电。",
+      "several": "多个 Matter 网络，各有自己的密钥。"
+    },
+    "thread": {
+      "name": "Thread",
+      "gets": "HomeSM 就是你的 Thread 边界路由器，所以 Thread 上的 Matter 设备都能加入你的家。",
+      "needs": "一个 Thread 无线电：SMHUB 里的那个、提供 Thread 无线电的 SLZB，或一个 USB 适配器。Thread 需要 Linux。",
+      "several": "最多 {networks} 个 Thread 网络，每个无线电一个。"
+    },
+    "bluetooth": {
+      "name": "蓝牙",
+      "gets": "会广播的传感器和标签，例如 Xiaomi、Govee、Ruuvi 和 SwitchBot 的产品：温度计、门窗、人体和漏水传感器、按钮，以及能告诉你谁在附近的标签。",
+      "needs": "Linux 上的蓝牙适配器，或网络中的蓝牙代理。SMHUB 自带蓝牙。"
+    },
+    "wifi": {
+      "name": "Wi-Fi 设备",
+      "gets": "你 Wi-Fi 上的 Shelly、WLED、ESPHome、Tasmota、TP-Link Kasa 和 Tapo、电视、音箱和摄像头。",
+      "needs": "什么都不需要。它们只要在同一个网络中即可。"
+    },
+    "ethernet": {
+      "name": "以太网设备",
+      "gets": "Hue Bridge、路由器、UniFi 控制台、NAS 和 UPS、打印机以及其他有线连接的设备。",
+      "needs": "什么都不需要。它们只要在同一个网络中即可。"
+    },
+    "mqtt": {
+      "name": "MQTT",
+      "gets": "HomeSM 自己的 MQTT 代理，以及其他程序通过 MQTT 发布的设备，例如 Zigbee2MQTT 桥接。",
+      "needs": "无需额外配置。可以用 HomeSM 自己的代理，也可以用你已有的代理。"
+    },
+    "infrared": {
+      "name": "红外",
+      "gets": "学习你遥控器的按键，并从应用和规则中发送。有 Broadlink 的话，433 和 315 MHz 的无线遥控器也可以。",
+      "needs": "SMHUB Essentials 或 Premium 的红外，或网络中的 Broadlink 万能遥控器。"
+    }
+  },
+  "integrations": {
+    "zigbee": { "summary": "来自众多厂商的 Zigbee 灯、插座、传感器、按钮、窗帘、温控器、门锁、风扇和警报器。" },
+    "zwave": { "summary": "Z-Wave 插座、开关、调光器、窗帘、温控器、门锁、传感器和遥控器，支持 SmartStart。" },
+    "matter": { "summary": "通过 Wi-Fi、以太网和 Thread 连接的 Matter 设备。" },
+    "thread": { "summary": "每个无线电上都有一个 Thread 边界路由器，供 Thread 上的 Matter 设备使用。" },
+    "bluetooth": { "summary": "会广播的蓝牙传感器、信标和标签，例如 Xiaomi、Govee、Ruuvi 和 SwitchBot 的产品，由网关或蓝牙代理接收。" },
+    "mqttsm": { "summary": "HomeSM 自己的 MQTT 代理，设备、桥接和其他系统在这里汇合。" },
+    "mqtt": { "summary": "Zigbee2MQTT、Z-Wave JS UI、OpenMQTTGateway、ebusd 和其他程序通过 MQTT 发布的设备。" },
+    "described": { "summary": "简单的 HTTP、MQTT 和 Modbus TCP 设备，用一个文件描述，无需代码。" },
+    "hub": { "summary": "SMHUB 自带的灯环、蜂鸣器和按钮，Essentials 和 Premium 上的红外，以及装有调制解调器时的短信。" },
+    "smlight": { "summary": "SLZB 协调器和 SMHUB：它们的状态、无线电和固件。" },
+    "wled": { "summary": "运行 WLED 的灯和 LED 灯带。" },
+    "shelly": { "summary": "各代 Shelly 设备，通过它们的本地接口连接。" },
+    "esphome": { "summary": "搭载 ESPHome 固件的设备，无论是否加密。" },
+    "tasmota": { "summary": "搭载 Tasmota 固件的插座、开关、灯、电能表和传感器。" },
+    "hue": { "summary": "通过最多 8 个 Hue Bridge 连接的 Philips Hue 灯、传感器和开关。" },
+    "tplink": { "summary": "你自己网络中的 TP-Link Kasa 和 Tapo 插座、开关、灯泡和灯带。" },
+    "broadlink": { "summary": "Broadlink 万能遥控器：学习并发送红外和无线按键。" },
+    "camera": { "summary": "Reolink 和 ONVIF 摄像头，以及任何能通过地址访问的摄像头：移动、人形和门铃按下可用于你的规则，通知中附带静态图片。没有实时画面，也不录像。" },
+    "fritz": { "summary": "作为路由器的 FRITZ!Box，以及它的 FRITZ!SmartHome 设备。" },
+    "unifi": { "summary": "UniFi Network 和 Protect：接入点、PoE 端口、在家状态、摄像头和传感器。" },
+    "servers": { "summary": "Synology NAS、通过 Network UPS Tools 连接的 UPS，以及 AdGuard Home。" },
+    "nettools": { "summary": "检测机器是否响应、网络唤醒（Wake on LAN），以及网速测试。" },
+    "printer": { "summary": "网络打印机：正在做什么、墨水和碳粉，以及已打印的页数。" },
+    "phones": { "summary": "在 Linux 和 SMHUB 上，根据你 Wi-Fi 上的手机判断谁在家。" },
+    "upnp": { "summary": "Sonos、UPnP 和 DLNA 播放器、Denon 和 Marantz 功放，NAS、Plex 或 Jellyfin 上的音乐，以及支持 UPnP 的路由器。" },
+    "cast": { "summary": "Chromecast、Google 和 Nest 音箱及显示屏，以及音箱组。" },
+    "tv": { "summary": "LG webOS、Samsung Tizen，以及 Android TV 和 Google TV 设备。" },
+    "spotify": { "summary": "一个 Spotify 账号在其 Spotify Connect 设备上播放的内容。" },
+    "p1": {
+      "summary": "经 P1 端口读取的智能电表（通过 USB 线、网络桥接器或 HomeWizard P1 读表器），以及接在它们后面的燃气表和水表。"
+    },
+    "solar": {
+      "summary": "你网络中的光伏逆变器、混合逆变器和家用电池：通过 SunSpec 接入的 SMA、SolarEdge、KOSTAL 等，Fronius、Tesla Powerwall 2 和 Powerwall+、Huawei 和 Sungrow。"
+    },
+    "charging": { "summary": "支持 OCPP 1.6J 的壁挂充电桩，以及充电管理器 evcc。" },
+    "cars": { "summary": "Tesla、Volvo、Škoda、BMW 和 MINI 的汽车，通过各厂商的服务连接。" },
+    "influxdb": { "summary": "把你家的读数和统计数据复制到你自己的 InfluxDB 中，支持版本 1、2 和 3。" },
+    "online": { "summary": "天气、降雨雷达、太阳能预报、碳排放强度、电价、电台、来自某个网址的数值、语音，以及 AI 模型 Claude 和 Gemini。" },
+    "calsync": {
+      "summary": "与任何 CalDAV 服务器（例如 Nextcloud 或 iCloud）双向同步的日历，以及通过共享链接读取的日历。"
+    },
+    "messages": { "summary": "发送消息到 Telegram、Slack、Teams、Element、电子邮件、ntfy、Pushover，或某个网址，例如 Discord 或 Gotify 的网址。" },
+    "alexa": { "summary": "Echo 音箱和显示屏：播报、免打扰，以及正在播放的内容。" },
+    "tuya": { "summary": "Smart Life 和 Tuya Smart 应用中的设备。" },
+    "smartthings": { "summary": "一个 SmartThings 家中的设备。" },
+    "homeconnect": { "summary": "Home Connect 应用中的家电，来自 Bosch、Siemens、Neff 等品牌。" },
+    "thinq": { "summary": "由 LG ThinQ 应用连接的 LG 家电。" },
+    "ring": { "summary": "Ring 门铃、摄像头和 Ring Alarm。" },
+    "roborock": { "summary": "Roborock 扫地机器人、它们的房间和拖地功能。" },
+    "commands": { "summary": "把机器上的程序用作命令、传感器和开关。" },
+    "homes": { "summary": "把你其他家中选定的设备实时显示在这个家里。" },
+    "tailscale": { "summary": "通过 Tailscale 或 Headscale，把网关接入你的 tailnet。" },
+    "wireguard": {
+      "summary": "把 HomeSM 连接到你自己的 WireGuard 服务器，让连在上面的设备从任何地方都能打开你的家。"
+    },
+    "ddns": {
+      "summary": "让你自己的域名始终指向你的家：DuckDNS、Cloudflare、deSEC、No-IP、Dynu 等。"
+    }
+  },
+  "catalogue": {
+    "kinds": {
+      "device_descriptions": "设备描述",
+      "recipe": "配方"
+    },
+    "levels": {
+      "official": "官方 · 由 HomeSM 制作和维护",
+      "community": "社区 · 作者 {author}"
+    }
+  },
+  "footnotes": {
+    "memory": "于 {date} 在 {machine}（{board}）上测量，环境是一个有 {devices} 台设备的测试家庭：{product} {version} 中核心、手机程序以及 Zigbee、Z-Wave、Matter 和 Thread 程序的常驻内存为 {all}。只用 Zigbee 时为 {zigbee}。供你出门在外时访问家的 Tailscale 程序会再增加 {outside}。",
+    "fresh": "没有设备的新家占用 {fresh}。程序只在你开启后才会加载。",
+    "sizes": "下载大小是 Linux 压缩包的大小。磁盘空间是根据程序文件大小估算的，并非实测。",
+    "context": "一款广泛使用的开源家居自动化系统公布的 Raspberry Pi 或虚拟机最低要求：{gb}。查阅于 {date}。",
+    "tailscale": "于 {date} 在 {machine} 上测量：HomeSM 的 Tailscale 程序和 Tailscale 自己应用的常驻内存。"
+  },
+  "appLanguages": { "line": "应用本身支持超过 {count} 种语言。" }
+}

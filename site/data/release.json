@@ -1,0 +1,49 @@
+{
+  "kind": "channel",
+  "channel": "stable",
+  "version": "1.0.0",
+  "build": "f9e86fa",
+  "made": 1798584692,
+  "released": null,
+  "issued": null,
+  "notes": "/releases/1.0.0/",
+  "files": [
+    {
+      "platform": "x86_64-linux-musl",
+      "name": "homesm-1.0.0-linux-x86_64.tar.gz",
+      "url": null,
+      "sha512": null,
+      "size": 50282677
+    },
+    {
+      "platform": "aarch64-linux-musl",
+      "name": "homesm-1.0.0-linux-aarch64.tar.gz",
+      "url": null,
+      "sha512": null,
+      "size": 46971296
+    },
+    {
+      "platform": "armv7-linux-musl",
+      "name": "homesm-1.0.0-linux-armv7.tar.gz",
+      "url": null,
+      "sha512": null,
+      "size": 49429460
+    },
+    {
+      "platform": "x86_64-windows",
+      "name": "homesm-1.0.0-windows-x86_64.zip",
+      "url": null,
+      "sha512": null,
+      "size": 47234620
+    },
+    {
+      "platform": "riscv64-linux-musl",
+      "name": "homesm_1.0.0-1_riscv64.ipk",
+      "url": null,
+      "sha512": null,
+      "size": 49702526
+    }
+  ],
+  "source": "The files HomeSM was built into on 29 December 2026, from commit f9e86fa, whose version number was still 0.1.0; nothing is published, so no file has an address or a published checksum",
+  "asOf": "2026-12-29"
+}

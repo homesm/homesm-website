@@ -1,0 +1,132 @@
+{
+  "site": {
+    "skip": "Preskoči na vsebino",
+    "title": "{page} · {product}",
+    "meaning": "Ime {product} pomeni {name}."
+  },
+  "nav": {
+    "label": "Glavni meni",
+    "menu": "Meni",
+    "home": "Domača stran",
+    "features": "Funkcije",
+    "download": "Prenos",
+    "marketplace": "Tržnica",
+    "demo": "Živi demo",
+    "docs": "Dokumentacija",
+    "github": "HomeSM na GitHubu",
+    "close": "Zapri meni"
+  },
+  "language": {
+    "menu": "Jezik",
+    "offer": "Ta stran je na voljo tudi v slovenščini.",
+    "offerLink": "Beri v slovenščini",
+    "dismiss": "Ne, hvala"
+  },
+  "theme": {
+    "dark": "Temna tema"
+  },
+  "depth": {
+    "simple": "Preprosto",
+    "technical": "Tehnično",
+    "show": "Prikaz:"
+  },
+  "status": {
+    "available": "Na voljo",
+    "ready": "Pripravljeno",
+    "testing": "Zdaj za testiranje",
+    "soon": "Kmalu",
+    "planned": "Načrtovano"
+  },
+  "stage": {
+    "production": "Produkcija",
+    "candidate": "Kandidat za izdajo",
+    "dev": "Razvojna različica"
+  },
+  "release": {
+    "ready": "HomeSM se odpre javnosti s prvo izdajo. Oznaka Pripravljeno označuje, kar je za to izdajo že narejeno."
+  },
+  "cta": {
+    "tour": "Oglej si predstavitev",
+    "demo": "Preizkusi živi demo",
+    "download": "Prenesi",
+    "docs": "Beri dokumentacijo"
+  },
+  "close": {
+    "eyebrow": "Začni",
+    "title": "Manj strojne opreme. Več doma.",
+    "lead": {
+      "soon": "Oglej si predstavitev aplikacije že zdaj. Živi demo in prenos se odpreta s prvo javno izdajo.",
+      "demo": "Že zdaj se v živem demu sprehodi po domu. Prenos se odpre s prvo javno izdajo.",
+      "release": "Oglej si predstavitev aplikacije ali namesti HomeSM na računalnik, ki ga že imaš.",
+      "both": "V živem demu se sprehodi po domu ali namesti HomeSM na računalnik, ki ga že imaš."
+    },
+    "story": "Zgodba o HomeSM"
+  },
+  "hood": {
+    "label": "Pod pokrovom"
+  },
+  "copy": {
+    "copy": "Kopiraj",
+    "copied": "Kopirano",
+    "failed": "Ni kopirano"
+  },
+  "figure": {
+    "note": "Opomba {mark}",
+    "about": "približno {value}",
+    "under": "manj kot {value}",
+    "plus": "{value}+"
+  },
+  "footer": {
+    "tagline": "Varčna avtomatizacija doma, ki jo ustvarja HomeSM.",
+    "product": "Izdelek",
+    "explore": "Razišči",
+    "project": "Projekt",
+    "features": "Funkcije",
+    "download": "Prenos",
+    "install": "Navodila za namestitev",
+    "releases": "Opombe ob izdaji",
+    "demo": "Živi demo",
+    "marketplace": "Tržnica",
+    "docs": "Dokumentacija",
+    "remoteLink": "Remote Link",
+    "about": "O nas",
+    "github": "GitHub",
+    "provided": "{product} je neodvisen projekt odprte kode.",
+    "trademarks": "Imena izdelkov so blagovne znamke njihovih lastnikov. HomeSM ni povezan z njimi in ga ne podpirajo."
+  },
+  "art": {
+    "memory": {
+      "label": "Pomnilnik programov HomeSM drug ob drugem: skupaj približno {total} MB.",
+      "added": "Naložijo se le, ko jih vklopiš",
+      "running": "z delujočimi ključnimi programi",
+      "mb": "{mb} MB"
+    },
+    "compare": {
+      "label": "HomeSM z delujočimi ključnimi programi porabi približno {ours} MB. Razširjen odprt sistem za avtomatizacijo doma zahteva napravo z {gb} GB ali več.",
+      "theirs": "Naprava, ki jo zahteva razširjen odprt sistem za avtomatizacijo doma",
+      "theirsValue": "{gb} GB ali več"
+    },
+    "homes": {
+      "label": "Ena aplikacija doseže dva doma in večstanovanjsko stavbo. V prvem domu delujeta drug ob drugem dve omrežji Zigbee in omrežje Z-Wave.",
+      "app": "Ena aplikacija",
+      "home": "Dom",
+      "second": "Drugi dom",
+      "building": "Večstanovanjska stavba"
+    },
+    "arch": {
+      "label": "Kako je zgrajen HomeSM: jedro hrani model, pravila in pravice. Z njim se pogovarjajo spletna aplikacija, API in webhooki. Vsaka družina naprav je svoj modul, z jedrom povezan prek JSON-RPC na lokalni vtičnici, in modul, ki se sesuje, se sam znova zažene.",
+      "ui": "Spletna aplikacija",
+      "uiNote": "na vsakem zaslonu",
+      "api": "API",
+      "webhooks": "vsaka storitev lahko zažene pravilo",
+      "core": "Jedro",
+      "model": "Model",
+      "rules": "Pravila",
+      "permissions": "Pravice",
+      "contract": "JSON-RPC na lokalni vtičnici",
+      "restarting": "ponovni zagon",
+      "more": "Več modulov",
+      "restart": "Ob sesutju se znova zažene ta del, nikoli ves dom."
+    }
+  }
+}

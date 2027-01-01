@@ -1,0 +1,213 @@
+{
+  "style": ".banner-demo, .tour { display: none !important; }",
+  "styleNote": "banner hidden: the demo's banner (\"Demo: a simulated home...\") and its panel \"Look around\" are hidden by an added style rule",
+  "shots": [
+    {
+      "id": "home",
+      "kind": "desktop",
+      "route": "/",
+      "steps": [
+        {
+          "click": "role=button[name=\"Not now\"]",
+          "scheme": "light",
+          "ifThere": true
+        },
+        {
+          "click": "role=button[name=\"Living room: Off\"]",
+          "scheme": "dark",
+          "ifThere": true
+        },
+        {
+          "waitMs": 1500
+        }
+      ],
+      "wait": "text=\"Front door\"",
+      "from": "the demo's family home with the home screen of tools/shots/stage-home.mjs, its clock on Saturday 12 June 2027: 15:30 in light, 21:50 in dark",
+      "note": "The home screen over a photo of a lake: the plan of the ground floor, a map with everyone on it, the cameras in the garden and at the front door, the warmth, a lamp and the home battery"
+    },
+    {
+      "id": "home-garden",
+      "kind": "desktop",
+      "route": "/page/garden",
+      "steps": [
+        {
+          "click": "role=button[name=\"Living room: Off\"]",
+          "scheme": "dark",
+          "ifThere": true
+        },
+        {
+          "click": "role=button[name=\"Children's lamp: Off\"]",
+          "scheme": "dark",
+          "ifThere": true
+        },
+        {
+          "waitMs": 1500
+        }
+      ],
+      "wait": ".picture-value",
+      "from": "the demo's family home with the home screen of tools/shots/stage-home.mjs, its clock on Saturday 12 June 2027: 15:30 in light, 21:50 in dark",
+      "note": "The page Garden: a photo of the house and its garden with the lamps, the awning, the speaker, the watering, the temperature and a button for the evening where they are"
+    },
+    {
+      "id": "home-look",
+      "kind": "desktop",
+      "route": "/",
+      "as": "Mia",
+      "steps": [
+        {
+          "click": "role=button[name=\"Not now\"]",
+          "scheme": "light",
+          "ifThere": true
+        },
+        {
+          "waitMs": 1500
+        }
+      ],
+      "wait": "text=\"Night light\"",
+      "from": "the demo's family home with the home screen of tools/shots/stage-home.mjs, its clock on Saturday 12 June 2027: 15:30 in light, 21:50 in dark",
+      "note": "The home screen as Mia has it: violet, over a child's drawing of a dinosaur, with the chores, what is next, her room and her lamps"
+    },
+    {
+      "id": "phone-look",
+      "kind": "phone",
+      "route": "/",
+      "as": "Mia",
+      "steps": [
+        {
+          "click": "role=button[name=\"Not now\"]",
+          "scheme": "light",
+          "ifThere": true
+        },
+        {
+          "waitMs": 1500
+        }
+      ],
+      "wait": "text=\"Chores\"",
+      "from": "the demo's family home with the home screen of tools/shots/stage-home.mjs, its clock on Saturday 12 June 2027: 15:30 in light, 21:50 in dark",
+      "note": "The home screen as Mia has it, on a phone: violet, over a child's drawing of a dinosaur"
+    },
+    {
+      "id": "room",
+      "kind": "desktop",
+      "route": "/room/{place:Living room}",
+      "steps": [
+        {
+          "waitMs": 1500
+        }
+      ],
+      "wait": "text=Lights follow the sun's colour",
+      "from": "the demo's family home with the home screen of tools/shots/stage-home.mjs, its clock on Saturday 12 June 2027: 15:30 in light, 21:50 in dark",
+      "note": "The living room: moods, lighting by the sun and the sensors, its lamps, the thermostat, the speaker and the TV",
+      "quality": 76
+    },
+    {
+      "id": "phone-home",
+      "kind": "phone",
+      "route": "/",
+      "steps": [
+        {
+          "click": "role=button[name=\"Not now\"]",
+          "scheme": "light",
+          "ifThere": true
+        },
+        {
+          "click": "role=button[name=\"Living room: Off\"]",
+          "scheme": "dark",
+          "ifThere": true
+        },
+        {
+          "click": "role=button[name=\"Play\"]",
+          "ifThere": true
+        },
+        {
+          "waitMs": 1500
+        }
+      ],
+      "wait": "text=\"Front door lock\"",
+      "from": "the demo's family home with the home screen of tools/shots/stage-home.mjs, its clock on Saturday 12 June 2027: 15:30 in light, 21:50 in dark",
+      "note": "The home screen on a phone: who is home, the camera at the front door, a lamp, the lock and the music"
+    },
+    {
+      "id": "phone-room",
+      "kind": "phone",
+      "route": "/room/{place:Living room}",
+      "steps": [
+        {
+          "waitMs": 1500
+        }
+      ],
+      "wait": "text=Lights follow the sun's colour",
+      "from": "the demo's family home with the home screen of tools/shots/stage-home.mjs, its clock on Saturday 12 June 2027: 15:30 in light, 21:50 in dark",
+      "note": "The living room on a phone"
+    },
+    {
+      "id": "panel",
+      "kind": "tablet",
+      "route": "/?panel",
+      "steps": [
+        {
+          "click": "role=button[name=\"Not now\"]",
+          "ifThere": true
+        },
+        {
+          "waitMs": 1500
+        }
+      ],
+      "wait": "text=\"Good night\"",
+      "from": "the demo's family home with the home screen of tools/shots/stage-home.mjs, its clock at 15:30 on Saturday 12 June 2027",
+      "note": "The wall panel on a tablet: the time, the weather, the plan, what is next today and a few lamps, no menus, the lock in the corner"
+    },
+    {
+      "id": "panel-idle",
+      "kind": "tablet",
+      "route": "/?panel",
+      "steps": [
+        {
+          "passMs": 125000
+        },
+        {
+          "waitMs": 2500
+        }
+      ],
+      "from": "the demo's family home with the home screen of tools/shots/stage-home.mjs, its clock at 15:30 on Saturday 12 June 2027",
+      "note": "The wall panel after two minutes untouched, by day: one of the home's photos, with the time and the date over it",
+      "quality": 62
+    },
+    {
+      "id": "editor-home",
+      "kind": "desktop",
+      "route": "/",
+      "steps": [
+        {
+          "click": "role=button[name=\"Not now\"]",
+          "scheme": "light",
+          "ifThere": true
+        },
+        {
+          "wait": "text=\"Front door\""
+        },
+        {
+          "click": "role=button[name=\"Edit\"]"
+        },
+        {
+          "waitMs": 800
+        },
+        {
+          "click": "role=button[name=\"Add a card\"]"
+        },
+        {
+          "wait": ".gallery-types"
+        },
+        {
+          "scrollTo": ".gallery-types > :nth-last-child(10)"
+        },
+        {
+          "waitMs": 800
+        }
+      ],
+      "wait": "text=\"A picture with controls\"",
+      "from": "the demo's family home with the home screen of tools/shots/stage-home.mjs, its clock on Saturday 12 June 2027: 15:30 in light, 21:50 in dark",
+      "note": "The home screen in edit mode, and Add a card open at Every kind of card: what is next, a camera, a floor of the plan, a map, a picture with controls, a web page and cards made by others"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "title": "Download",
+    "description": "Wo HomeSM läuft, was du herunterlädst, welche Hardware es braucht und wie du einen Download prüfst."
+  },
+  "hero": {
+    "eyebrow": "Download",
+    "title": "Läuft auf dem, was du schon hast",
+    "lead": "Ein Archiv enthält ganz HomeSM: das Programm, seine Funkprogramme und die Web-App, ohne weitere Software zum Installieren. Installiere es auf einem Hub oder einem Computer, den du schon hast, und öffne dein Zuhause im Browser. Du brauchst kein Konto. Auf dem Mac kommen die Funkprogramme noch.",
+    "version": "Version {version}",
+    "released": "Veröffentlicht am {date}",
+    "notes": "Versionshinweise",
+    "notYet": "Die erste öffentliche Version wird vorbereitet. Die [Installationsanleitung](install) zeigt, wie sie installiert wird."
+  },
+  "platforms": {
+    "eyebrow": "Plattformen",
+    "title": "Wähle deine Plattform",
+    "lead": "Wähle eine, um zu sehen, was du herunterlädst, die Schritte und was dort anders ist.",
+    "elsewhere": "Am Handy? Öffne dein Zuhause im Browser des Handys. HomeSM selbst läuft auf jeder Plattform, die hier mit {ready} markiert ist, auch auf einem alten Android-Handy.",
+    "label": "Plattformen",
+    "yours": "Dein System",
+    "get": "Was du herunterlädst",
+    "file": "Datei",
+    "size": "Größe",
+    "checksum": "Prüfsumme",
+    "download": "Herunterladen",
+    "github": "Von {github} herunterladen",
+    "sizes": "Größen der am {date} gebauten Dateien; die veröffentlichten Dateien können abweichen.",
+    "steps": "Schritte",
+    "different": "Was hier anders ist",
+    "guide": "Alle Befehle in der Installationsanleitung",
+    "docs": "Mehr unter „HomeSM betreiben“",
+    "image": "Ein minimales Image für x86-64 und ARM 64-Bit, mit jeder Version in der öffentlichen Registry von GitHub.",
+    "imageLink": "Befehl ansehen",
+    "nothing": "Nichts herunterzuladen. Das Wandpanel ist die Web-App, geöffnet im Browser des Tablets.",
+    "later": "Weitere Plattformen"
+  },
+  "docker": {
+    "eyebrow": "Container",
+    "title": "In Docker betreiben",
+    "lead": "Ein minimales Image: HomeSM und seine Web-App, sonst nichts, nicht einmal eine Shell. Es läuft als normaler Benutzer und bewahrt dein Zuhause in einem Volume auf.",
+    "registry": "Jede Version veröffentlicht das Image in der öffentlichen Registry von GitHub, von der ersten an. Zum Herunterladen brauchst du kein Konto.",
+    "label": "Der Docker-Befehl",
+    "image": "{image} ist das neueste stabile Image. Dein Zuhause liegt im Volume {volume}, das den Container überdauert.",
+    "network": "Hinter einem veröffentlichten Port hört HomeSM keine Geräte, die sich selbst ankündigen. Auf einem Linux-Rechner löst {host} statt {port} das.",
+    "more": "HomeSM in Docker betreiben"
+  },
+  "hardware": {
+    "eyebrow": "Hardware",
+    "title": "Die Rechner, auf denen es läuft",
+    "lead": "Ein kleiner Hub, ein Computer oder ein altes Handy, das du schon hast, genügt.",
+    "caption": "Die Rechner, auf denen HomeSM läuft",
+    "machine": "Rechner",
+    "chip": "Chip",
+    "memory": "Speicher",
+    "none": "Keine Angabe",
+    "radios": "Was ein Funkmodul braucht",
+    "radiosLead": "HomeSM erreicht Geräte über ein Funkmodul: eines im Hub, einen USB-Stick oder einen Koordinator in deinem Netzwerk. Unter Android ist es immer das in deinem Netzwerk. Geräte im WLAN und am Ethernet brauchen nichts weiter.",
+    "linux": "Thread und das Einrichten von Matter-Geräten über Bluetooth brauchen Linux."
+  },
+  "box": {
+    "eyebrow": "Lieferumfang",
+    "title": "Was dabei ist",
+    "lead": "Ein Archiv enthält alles. Kein Konto und keine Cloud.",
+    "core": {
+      "title": "Der Kern",
+      "text": "Ein Programm hält dein Zuhause: Geräte, Räume, Regeln, Personen und ihre Rechte, Verlauf und Sicherungen."
+    },
+    "app": {
+      "title": "Die Web-App",
+      "text": "Die App für jeden Bildschirm, ausgeliefert vom Kern. Öffne sie im Browser deines Handys, Tablets oder Computers."
+    },
+    "radios": {
+      "title": "Die Funkprogramme",
+      "text": "Zigbee, Z-Wave, Matter und Thread, und Tailscale und WireGuard, um dein Zuhause von unterwegs zu erreichen. Jedes läuft als eigenes Programm, und eines, das stoppt, wird wieder gestartet. Der Mac-Build hat sie noch nicht."
+    },
+    "account": {
+      "title": "Kein Konto",
+      "text": "Du richtest dein Zuhause auf deinem eigenen Rechner ein. Die erste Person, die du anlegst, ist sein Administrator."
+    },
+    "cloud": {
+      "title": "Keine Cloud",
+      "text": "Dein Zuhause läuft auf deinem Rechner und funktioniert auch ohne Internet weiter."
+    },
+    "updates": {
+      "title": "Updates",
+      "text": "HomeSM sagt dir, wenn es eine neue Version gibt: was neu ist, wie viel heruntergeladen wird und wie lange es ungefähr dauert. Nichts wird installiert, bevor du auf „Aktualisieren“ drückst. Dann sichert HomeSM dein Zuhause, installiert die Version und startet neu. Unter Android wird die neue App heruntergeladen, und Android fragt dich vor dem Installieren."
+    }
+  },
+  "verify": {
+    "eyebrow": "Prüfsummen",
+    "title": "Prüfe deinen Download",
+    "lead": "Jede Version führt die Prüfsumme jeder ihrer Dateien in {sums}, neben den Dateien. Führe im Ordner deines Downloads aus:",
+    "label": "Prüfsummen prüfen",
+    "ok": "Es schreibt {ok} neben jede Datei, die übereinstimmt.",
+    "windows": "Unter Windows zeigt PowerShell die Prüfsumme einer Datei. Vergleiche sie mit der Zeile der Datei in {sums}.",
+    "windowsLabel": "Die Prüfsumme einer Datei unter Windows",
+    "origin": "GitHub hält auch fest, wo jede Datei gebaut wurde. Mit dem eigenen Kommandozeilenwerkzeug von GitHub kannst du prüfen, dass eine Datei aus dem Quellcode von HomeSM entstanden ist, durch seinen Release-Workflow:",
+    "originLabel": "Prüfen, wo eine Datei gebaut wurde",
+    "updates": "Wenn HomeSM ein Update selbst installiert, brauchst du nichts davon: Es holt die Datei nur aus seinem eigenen Repository auf GitHub, prüft ihre SHA-512-Prüfsumme und installiert nichts, was nicht übereinstimmt."
+  },
+  "needs": {
+    "eyebrow": "Voraussetzungen",
+    "title": "Speicher und Platz, die es braucht",
+    "lead": "Ein ganzes Zuhause braucht unter {memory} Arbeitsspeicher, und ein Programm, das du nicht nutzt, wird nicht geladen. Ein weit verbreitetes offenes Hausautomationssystem verlangt einen Rechner mit {gb} oder mehr{note}.",
+    "memory": "Der Arbeitsspeicher eines ganzen Zuhauses, wenn alle Funkprogramme laufen",
+    "disk": "Der Platz auf der Festplatte, mit allen Funkprogrammen",
+    "download": "Der Download, Funkprogramme eingeschlossen"
+  }
+}

@@ -1,0 +1,296 @@
+/* The live demo (/demo/). The hero: its text centred over the frame. */
+
+.demo-hero .hero-text {
+  text-align: center;
+}
+
+.demo-hero .hero-text > * {
+  margin-inline: auto;
+}
+
+.demo-hero .eyebrow {
+  justify-content: center;
+}
+
+/* Room under the frame, and a glow that reaches below the hero, so the
+   frame's shadow and its light fade out instead of ending in a line. */
+.demo-hero {
+  padding-block-end: clamp(3rem, 8vw, 6rem);
+}
+
+.demo-hero::after {
+  inset-block-end: -6rem;
+}
+
+@media (min-width: 64rem) {
+  .demo-hero .hero-text,
+  .demo-hero .hero-visual {
+    grid-column: 1 / -1;
+  }
+
+  .demo-hero.hero-split::after {
+    background: radial-gradient(60rem 36rem at 50% 64%, light-dark(var(--glow-faint), var(--glow-soft)), transparent 70%);
+  }
+}
+
+.demo-stage {
+  max-inline-size: 68rem;
+  margin-inline: auto;
+}
+
+/* The control: under the picture, over it from 48rem. */
+.demo-screen {
+  position: relative;
+}
+
+.demo-launch {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-3);
+  padding: var(--space-5);
+  border-block-start: 1px solid var(--line);
+  color: var(--ink-2);
+  text-align: center;
+}
+
+.demo-launch p {
+  max-inline-size: 28rem;
+  margin: 0;
+}
+
+/* Over the picture, the picture is dimmed and blurred under the notice,
+   so the notice reads as one and the app's cards do not show through. */
+@media (min-width: 48rem) {
+  .demo-screen::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: color-mix(in srgb, var(--bg) 42%, transparent);
+    -webkit-backdrop-filter: blur(3px) saturate(0.7);
+    backdrop-filter: blur(3px) saturate(0.7);
+  }
+
+  .demo-launch {
+    z-index: 2;
+    position: absolute;
+    inset: 12% 0 auto;
+    inline-size: fit-content;
+    max-inline-size: calc(100% - 4rem);
+    margin-inline: auto;
+    padding: var(--space-6) var(--space-7);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-4);
+    background: color-mix(in srgb, var(--surface) 86%, transparent);
+    box-shadow: var(--shadow-3);
+    backdrop-filter: blur(14px);
+  }
+}
+
+/* The launch area's three parts, of which one shows: the button, this
+   week's password, and why there is none just now (demo.js). */
+.demo-launch {
+  scroll-margin-block-start: calc(var(--header-height) + var(--space-4));
+}
+
+@media (min-width: 48rem) {
+  .demo-launch[data-demo-door] {
+    inline-size: 36rem;
+  }
+}
+
+:is(.demo-ask, .demo-step, .demo-failed):not([hidden]) {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-4);
+  inline-size: 100%;
+}
+
+.demo-needs {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+/* Focused by the script when the press took its button away; no control. */
+.demo-step:focus {
+  outline: none;
+}
+
+.demo-launch .demo-step-title {
+  color: var(--ink);
+  font-size: var(--fs-card);
+  font-weight: 650;
+  line-height: 1.3;
+}
+
+/* The password in a field of its own, Copy under it, or beside it where the
+   line is wide enough for both. While the browser works, a line fills in its
+   place, and the rest keeps its room, so nothing moves. */
+.demo-step {
+  container-type: inline-size;
+}
+
+.demo-step p {
+  max-inline-size: none;
+}
+
+.demo-word {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  box-sizing: border-box;
+  inline-size: 100%;
+  min-block-size: 7.5rem;
+  padding: var(--space-4) var(--space-5);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-3);
+  background: var(--sunken);
+}
+
+.demo-word output {
+  color: var(--ink);
+  font: 600 min(1.5rem, 7.2cqi) / 1.3 var(--font-mono);
+  white-space: nowrap;
+  -webkit-user-select: all;
+  user-select: all;
+}
+
+.demo-word .copy-button {
+  margin-inline: 0;
+}
+
+@container (min-width: 28rem) {
+  .demo-word {
+    flex-direction: row;
+    justify-content: space-between;
+    min-block-size: 5rem;
+  }
+
+  [data-demo-working] .demo-word {
+    justify-content: center;
+  }
+}
+
+.demo-word progress {
+  display: none;
+  appearance: none;
+  inline-size: min(12rem, 100%);
+  block-size: 4px;
+  overflow: hidden;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: var(--line);
+}
+
+.demo-word progress::-webkit-progress-bar {
+  background: var(--line);
+}
+
+.demo-word progress::-webkit-progress-value {
+  background: var(--accent);
+  transition: inline-size var(--duration-1) var(--ease);
+}
+
+.demo-word progress::-moz-progress-bar {
+  background: var(--accent);
+}
+
+[data-demo-working] .demo-word progress {
+  display: block;
+}
+
+[data-demo-working] .demo-word :is(output, button) {
+  display: none;
+}
+
+[data-demo-working] .demo-then {
+  visibility: hidden;
+}
+
+.demo-failed [aria-disabled="true"] {
+  opacity: 0.6;
+  cursor: default;
+}
+
+/* Things to try: a screenshot in a well. */
+.demo-try {
+  overflow: hidden;
+}
+
+.demo-try > .demo-shot {
+  display: flex;
+  justify-content: center;
+  inline-size: calc(100% + 3.5rem);
+  max-inline-size: none;
+  aspect-ratio: 16 / 10;
+  margin: -1.75rem -1.75rem var(--space-5);
+  padding: 1.25rem 1.25rem 0;
+  overflow: hidden;
+  border-block-end: 1px solid var(--line);
+  background: radial-gradient(24rem 12rem at 50% 0%, var(--glow-faint), transparent 70%), var(--sunken);
+}
+
+.demo-shot > * {
+  flex: none;
+  inline-size: 100%;
+  box-shadow: var(--shadow-2);
+}
+
+.demo-shot > .frame-phone {
+  inline-size: 12.5em;
+  font-size: 0.875rem;
+}
+
+.demo-starts {
+  margin-block-end: var(--space-2);
+  color: var(--ink-3);
+  font: var(--fs-mono-small) var(--font-mono);
+}
+
+.demo-starts span {
+  padding: 0.15em 0.6em;
+  border-radius: var(--radius-pill);
+  background: var(--sunken);
+  color: var(--ink);
+}
+
+/* What the demo is. */
+.demo-tries,
+.demo-facts {
+  padding: 0;
+  list-style: none;
+}
+
+.demo-facts,
+.demo-facts li {
+  display: grid;
+  gap: var(--space-6);
+}
+
+.demo-facts li {
+  grid-template-columns: auto 1fr;
+  gap: var(--space-5);
+}
+
+.demo-facts :is(.card-icon, p),
+.demo-out ul {
+  margin: 0;
+}
+
+.demo-facts p,
+.demo-out ul {
+  color: var(--ink-2);
+}
+
+.demo-out {
+  align-self: start;
+}
+
+.demo-out ul {
+  display: grid;
+  gap: var(--space-2);
+  margin-block-end: var(--space-5);
+  padding-inline-start: 1.1em;
+}

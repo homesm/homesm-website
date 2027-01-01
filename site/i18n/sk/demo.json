@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "title": "Živé demo",
+    "description": "Živé demo HomeSM: skutočná aplikácia s domovmi jednej rodiny. Každý návštevník si môže všetko preklikať. Bez účtu a nič z toho, čo zmeníte, sa neuloží.",
+    "descriptionSoon": "Živé demo HomeSM sa otvorí s prvým verejným vydaním. Dovtedy si môžete prezrieť jeho obrazovky."
+  },
+  "hero": {
+    "eyebrow": "Živé demo",
+    "title": "Poobzerajte sa po domovoch jednej rodiny",
+    "lead": "Skutočná aplikácia a v nej {homes} domovy jednej rodiny, {rooms} miestností, {devices} zariadení a celý rok histórie. Otvorte každú stránku, pozrite sa cez kamery, rozsvieťte svetlá, prečítajte si rodinný chat. O pár minút sa domov sám vráti do pôvodného stavu.",
+    "leadSoon": "Keď sa živé demo otvorí, nájdete v ňom skutočnú aplikáciu a {homes} domovy jednej rodiny: {rooms} miestností, {devices} zariadení a celý rok histórie."
+  },
+  "launch": {
+    "soon": "Živé demo sa otvorí s prvým verejným vydaním. Dovtedy ho obrazovku po obrazovke ukazuje [prehliadka nižšie](try).",
+    "open": "Otvoriť živé demo",
+    "why": "Otvára sa heslom na tento týždeň, ktoré dostanete tu.",
+    "script": "Živé demo potrebuje JavaScript. Zapnite ho v tomto prehliadači a potom stránku načítajte znova.",
+    "alt": "Domovská obrazovka dema: pôdorys prízemia, kamery pri vchodových dverách a v záhrade, počasie a kto je doma."
+  },
+  "password": {
+    "wait": "Moment, prosím",
+    "title": "Heslo na tento týždeň",
+    "use": "Demo si ho od vás vypýta na ďalšej stránke. Mení sa každý pondelok.",
+    "go": "Prejsť na demo",
+    "silent": "Demo teraz neodpovedá. Každú noc sa pripravuje nanovo, trvá to asi minútu.",
+    "busy": "Práve teraz o heslo žiada veľa ľudí. Chvíľu počkajte a potom to skúste znova.",
+    "again": "Skúsiť znova"
+  },
+  "try": {
+    "eyebrow": "Prehliadka",
+    "title": "Čo vyskúšať",
+    "leadSoon": "Malé úlohy na čas, keď sa demo otvorí, každá s obrazovkou, na ktorej začína, a s tým, čo tam nájdete.",
+    "leadOpen": "Malé úlohy, každá s obrazovkou, na ktorej začína, a s tým, čo tam nájdete. V samotnom deme vás prevedie aj tlačidlo {look}.",
+    "startsOn": "Začína na obrazovke {screen}",
+    "room": {
+      "title": "Rozsvieťte svetlo",
+      "body": "Otvorte miestnosť {room} a ťuknite na lampu alebo vyberte náladu, napríklad {mood}. Svetlo zareaguje hneď. O pár minút sa domov sám vráti do pôvodného stavu.",
+      "alt": "Obývačka v nálade Západ slnka: dve lampy svietiace v jej farbách, kúrenie, hudba a žalúzie."
+    },
+    "plan": {
+      "title": "Pozrite sa na dom zhora",
+      "body": "Každé podlažie aj záhrada sú nakreslené tak, ako naozaj vyzerajú. Ťuknutím na lampu v pôdoryse ju rozsvietite alebo zhasnete, podržaním ktoréhokoľvek zariadenia ho otvoríte.",
+      "alt": "Pôdorys prízemia s miestnosťami, nábytkom a zariadeniami a vedľa neho garáž."
+    },
+    "energy": {
+      "title": "Sledujte cestu energie",
+      "body": "Pozrite sa, ako počas dňa prichádzala energia zo slnka, z batérie a zo siete a kam putovala. {year} ukazuje predchádzajúce mesiace, {now} práve tento okamih.",
+      "alt": "Energia jedného dňa nakreslená ako prúdy: zo siete, zo slnka a z batérie do domu a ďalej do auta, tepelného čerpadla a ostatných zariadení."
+    },
+    "kids": {
+      "title": "Pozrite sa na deň ako dieťa",
+      "body": "Pod tromi bodkami vyberte {kids}: čo je teraz a čo bude ďalej, v obrázkoch, pre tých, čo ešte nečítajú. Tlačidlo {read} to prečíta nahlas.",
+      "alt": "Pohľad kalendára pre deti v telefóne: pozdrav, počasie s radou vziať si bundu a čo je teraz."
+    },
+    "chat": {
+      "title": "Prečítajte si rodinný chat",
+      "body": "V konverzácii {family} si rodina píše medzi sebou. V konverzácii {ask} odpovedá sám domov podľa toho, čo hlásia jeho zariadenia.",
+      "alt": "Rodinný chat v telefóne: Eva je späť z bazéna, Mia chce rezance a Leo spočítal dráhy."
+    },
+    "mia": {
+      "title": "Pozrite sa očami dieťaťa",
+      "body": "Stlačte {look} a pod nápisom {as} vyberte {mia}. Má deväť rokov: vidí svoje úlohy a hviezdy, svoju izbu a svoju lampu a žiadny zámok ani alarm ju neposlúchne.",
+      "alt": "Domovská obrazovka, ako ju vidí Mia: úlohy detí, čo bude ďalej, teplota v jej izbe a jej lampa."
+    },
+    "flow": {
+      "title": "Prečítajte si pravidlo ako obrázok",
+      "body": "Otvorte pravidlo {rule} a vyberte {flow}: keď sa skončí noc, rolety sa vytiahnu, v kuchyni sa rozsvieti a obývačka sa zohreje.",
+      "alt": "Pravidlo v zobrazení Schéma: keď sa domov ráno prebudí, tri vetvy vytiahnu rolety, rozsvietia v kuchyni a nastavia kúrenie."
+    },
+    "why": {
+      "title": "Opýtajte sa, prečo sa rozsvietilo svetlo",
+      "body": "Hodiny pri pravidle {rule} ukazujú každé jeho spustenie: čo ho vyvolalo, čo pravidlo overilo a ako odpovedala lampa.",
+      "alt": "Spustenia pravidla: niekto stlačil vypínač na chodbe, vonku bola tma a lampa na chodbe sa rozsvietila."
+    },
+    "homes": {
+      "title": "Navštívte ostatné domovy",
+      "body": "Z rodinného domu prejdite do domácnosti {flat}, do chaty pri jazere a do Evinho štúdia. Každé z týchto miest je samostatný domov a všetky nájdete v jednej aplikácii.",
+      "alt": "Domovy na jednej stránke, každý so svojimi sieťami a zariadeniami a s informáciou, že nič nevyžaduje pozornosť."
+    }
+  },
+  "about": {
+    "eyebrow": "O deme",
+    "title": "Čo je demo",
+    "lead": "Ten istý program, ktorý riadi domácnosť, spustený v režime dema, s domovmi jednej rodiny.",
+    "build": {
+      "title": "Skutočná najnovšia zostava",
+      "body": "V deme beží najnovšia zostava {product}. Čo vidíte, to program naozaj robí."
+    },
+    "alive": {
+      "title": "Domovy, ktoré stále bežia",
+      "body": "Kým sa pozeráte, zariadenia ďalej posielajú údaje a pravidlá ďalej bežia. Každú noc sa demo pripraví nanovo, takže rodina prežíva vždy dnešný deň."
+    },
+    "eyes": {
+      "title": "Iný človek, iný pohľad",
+      "body": "Prichádzate ako Eva, ktorá sa stará o všetky domovy. Môžete sa však pozerať aj ako Mia, ako stará mama Vera alebo ako Tom, ktorý každý štvrtok upratuje, a zistiť, čo kto z nich smie vidieť a robiť."
+    },
+    "switch": {
+      "title": "Čo môžete ovládať",
+      "body": "Svetlá, žalúzie, kúrenie, ventilátory, hudba, scény aj robotický vysávač vás poslúchajú. Zámky, alarm, nastavenia a správy oznámia, že sú v deme vypnuté."
+    },
+    "made": {
+      "title": "Vymyslená rodina",
+      "body": "Ľudia, ich domovy aj ich dni sú vymyslení a ich obrázky vznikli pomocou AI."
+    },
+    "out": {
+      "title": "Čo v ňom chýba",
+      "maps": "Mapy a dažďový radar: demo nedosiahne na nič mimo vlastného počítača.",
+      "market": "Inštalovanie čohokoľvek z trhoviska.",
+      "radios": "Skutočné rádiá: zariadenia patria k príbehu.",
+      "homes": "Prepojenia s domovmi na iných centrálach.",
+      "home": "Pre vlastné zariadenia potrebujete {product} doma: na malej centrále alebo na počítači, ktorý už máte.",
+      "download": "Spustite ho doma"
+    }
+  }
+}

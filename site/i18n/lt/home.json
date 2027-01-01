@@ -1,0 +1,774 @@
+{
+  "meta": {
+    "title": "{product} · Išmanieji namai, kuriais gali naudotis visi namiškiai",
+    "description": "{product} sujungia šviesą, jutiklius ir įrenginius vienoje paprastoje programėlėje. Veikia mažame valdiklyje arba kompiuteryje, kurį jau turi, nesustoja dingus internetui ir nuo pat pradžių kuriama dirbti su DI."
+  },
+  "hero": {
+    "eyebrow": "Išmanieji namai visiems",
+    "eyebrowTech": "Lengva namų automatika",
+    "title": "Išmanieji namai, kuriais gali naudotis visi namiškiai",
+    "titleTech": "Ištisi išmanieji namai – mažiau nei {memory}",
+    "lead": "{product} sujungia šviesą, jutiklius ir įrenginius vienoje paprastoje programėlėje. Veikia kompiuteryje, kurį jau turi, arba mažame valdiklyje ir nesustoja dingus internetui.",
+    "leadTech": "Pasilik savo dabartinį kompiuterį: serverio nereikia. {product} veikia be ekrano ir atsidaro bet kurioje naršyklėje, tame kompiuteryje arba Mac, Raspberry Pi, mažame valdiklyje ir net stalčiuje gulinčiame sename Android telefone. Parašyta Rust kalba, pasileidžia maždaug per sekundę, be debesijos ir be paskyros.",
+    "pause": "Pristabdyti animaciją",
+    "tags": {
+      "hub": "Valdiklis",
+      "car": "Atvažiuoja automobilis",
+      "garage": "Garažo vartai · atidaromi",
+      "porch": "Prieangio šviesa · įjungta",
+      "post": "Atėjo paštas",
+      "you": "Tu",
+      "door": "Lauko durys · atidarytos",
+      "hall": "Koridoriaus šviesa · įjungta",
+      "evening": "Vakaro scena",
+      "blinds": "Žaliuzės · uždaromos",
+      "heating": "Šildymas · {warm}",
+      "vacuum": "Siurblys · grįžta į stotelę",
+      "livingRoom": "Svetainė · {warm}",
+      "kitchen": "Virtuvė",
+      "hallRoom": "Koridorius",
+      "bedroom": "Miegamasis · {cool}",
+      "bathroom": "Vonios kambarys",
+      "garageRoom": "Garažas"
+    }
+  },
+  "film": {
+    "eyebrow": "Filmas",
+    "title": "Diena namuose su {product}",
+    "titleTech": "{product} tiems, kas ją kuria ir prižiūri",
+    "lead": "Trumpas filmas be garso: šeima, jos namai ir viena bendra programėlė.",
+    "leadTech": "Trumpas filmas be garso: tikra programėlė, jos skaičiai ir kaip ji sukurta.",
+    "alt": "Šviesus namas be priekinės sienos, kambariuose – šeima.",
+    "altTech": "Ištisi išmanieji namai – mažiau nei {memory}, greta – programėlės pradžios ekranas.",
+    "controls": {
+      "play": "Leisti filmą",
+      "pause": "Pristabdyti",
+      "replay": "Leisti dar kartą",
+      "time": "Filmo laikas"
+    },
+    "story": "Ką rodo filmas",
+    "family": [
+      "Namas susistato pats, pasirodo šeima; paeiliui atsiliepia lempos, sąrašai, kalendorius, pokalbiai, vaikai ir energija.",
+      "Nešiojamajame kompiuteryje įdiegiama trimis žingsniais, ir viskas veikia su tuo, ką jau turi.",
+      "Vienas palietimas telefone įjungia lempą, o taisyklei sukurti užtenka trijų.",
+      "Šeimos kalendorius, pirkinių sąrašas ir pokalbiai – tokie patys kiekviename ekrane.",
+      "Mios rodinys: jos diena, darbai ir žvaigždutės, jos lempa žvaigždė. Spynomis rūpinasi suaugusieji.",
+      "Sieninis ekranas rodo, kur nukeliavo dienos energija: iš saulės, elektros tinklo ir kaupiklio – į viryklę, šaldytuvą ir visa kita.",
+      "Įvairiausi įrenginiai, paskui ir kiti namai – viskas vienoje programėlėje.",
+      "DI asistentas patikrina šviesą ir, gavęs sutikimą, užrakina duris.",
+      "Ateina vakaras, namuose šviesu, debesijos nereikia, o postkvantinės saugumo priemonės jau įdiegtos."
+    ],
+    "tech": [
+      "Ištisi išmanieji namai – mažiau nei {memory}, atvirasis kodas, tavo namuose.",
+      "Kompiuteriai, sistemos ir procesoriai, kuriuose veikia.",
+      "Atmintis, programa po programos.",
+      "Kaip greitai pasileidžia ir atsako, ir kiek reikia atsisiųsti.",
+      "Programėlė kiekviename ekrane: pradžios ekranas, planas, sieninis ekranas.",
+      "Kur keliauja energija: srautas, galia dabar, metai pamėnesiui ir skaitikliai, kurių tik kartą paklausiama, kas jie.",
+      "Kalendorius ir sąrašai, kuriuos gali naudoti taisyklės.",
+      "Pokalbiai su šeima ir su namais.",
+      "Vaiko kalendorius.",
+      "Teisės pagal grupes.",
+      "Daug namų vienoje sistemoje.",
+      "Keli kiekvienos rūšies tinklai.",
+      "Viena taisyklė keturiais rodiniais.",
+      "Taisyklės bandymas prieš ją paleidžiant.",
+      "Ką padarė kiekvienas paleidimas.",
+      "Vienas branduolys ir moduliai aplink jį.",
+      "Įdiegtos postkvantinės saugumo priemonės: hibridinis apsikeitimas raktais savuose ryšiuose ir vienas jungiklis, kuris jo reikalauja jungiantis iš išorės.",
+      "Parašyta Rust kalba ir suskaičiuota.",
+      "Mažiau įrangos. Daugiau namų."
+    ]
+  },
+  "numbers": {
+    "title": "Kaip mažai reikia",
+    "simple": {
+      "title": "Paprasta visiems namiškiams",
+      "oneApp": { "title": "Viena programėlė viskam", "text": "Įvairių gamintojų šviestuvai, jutikliai ir įrenginiai vienoje vietoje." },
+      "noCode": { "title": "Taisyklės be kodo", "text": "Ką daro tavo namai, sudėliok iš kortelių, parašytų paprasta kalba." },
+      "anyScreen": { "title": "Bet kuriame ekrane", "text": "Telefone, planšetėje ant sienos ar kompiuteryje – tiesiog naršyklėje." },
+      "offline": { "title": "Veikia be interneto", "text": "Nutrūkus ryšiui namai veikia toliau." }
+    },
+    "memory": "Visų namų atmintis, kai įjungtos visos radijo ryšio programos",
+    "download": "Atsisiuntimo dydis su radijo ryšio programomis",
+    "latency": "Nuo jutiklio pranešimo iki taisyklės komandos",
+    "start": "Tiek trunka paleidimas",
+    "note": "Išmatuota {date}, plokštė – {machine} ({board}), bandomuosiuose namuose (įrenginių: {devices}). Tai branduolio, telefonų programos ir Zigbee, Z-Wave, Matter bei Thread programų užimama operatyvioji atmintis: {all}, {product} versija {version}. Vien su Zigbee – {zigbee}. Tailscale programa, skirta prisijungti iš kitur, prideda {outside}. Atsisiuntimo dydis yra Linux archyvo dydis. Laikas nuo pranešimo iki komandos yra {product} viduje išmatuota mediana. Paleidimo laikas yra branduolio: nuo paleidimo iki pirmojo atsakymo, kai jis paleidžiamas pakartotinai."
+  },
+  "hardware": {
+    "eyebrow": "Įranga",
+    "title": "Užtenka beveik nieko",
+    "lead": "Plokštės, kuriose veikia, ir nešiojamasis, stalinis ar mini kompiuteris, telefonas ar planšetė, kurią galbūt jau turi. Kiekvieno įrenginio procesorius ir atmintis nurodyti [atsisiuntimo puslapyje](download).",
+    "examples": "{first}, {second} ir kitos",
+    "pause": "Pristabdyti besisukančią plokščių eilę",
+    "simple": {
+      "title": "Užtenka mažos dėžutės",
+      "lead": "Padėk mažą valdiklį ant lentynos arba naudok kompiuterį, kurį jau turi.",
+      "hub": {
+        "title": "Mažas valdiklis",
+        "text": "SMHUB turi įmontuotą radijo ryšį šviestuvams ir jutikliams. Padėk ant lentynos ir palik įjungtą."
+      },
+      "pc": {
+        "title": "Kompiuteris, kurį jau turi",
+        "text": "Namus gali valdyti ir nuolat namuose įjungtas nešiojamasis ar stalinis kompiuteris su Linux, Windows arba macOS."
+      }
+    },
+    "built": "{product} parašyta Rust kalba. Štai jos versijos, kitos programinės įrangos diegti nereikia:",
+    "start": {
+      "title": "Greičiausias būdas pradėti",
+      "pause": "Pristabdyti abiejų būdų kaitą",
+      "pc": {
+        "tab": "Tavo dabartinis kompiuteris",
+        "title": "Paleisk savo dabartiniame kompiuteryje",
+        "get": "Atsisiųsk {product}, skirtą Windows, Linux arba macOS, ir išskleisk.",
+        "run": "Dukart spustelėk, ir tavo namai atsidarys naršyklėje.",
+        "radios": "Wi-Fi ir Ethernet įrenginiams nieko papildomo nereikia. Zigbee, Z-Wave ir Thread įrenginiams pridėk USB radijo adapterį.",
+        "note": "USB radijo adapteriai veikia Windows ir Linux sistemose, Mac dar ne. Thread ryšiui reikia Linux."
+      },
+      "smhub": {
+        "title": "Įsigyk SMHUB ir paleisk",
+        "radios": "Viskas visiems išmaniesiems namams vienoje mažoje dėžutėje: Zigbee, Thread, infraraudonieji spinduliai, Z-Wave ir net 4G.",
+        "note": "Infraraudonuosius spindulius ir vietą Z-Wave moduliui bei 4G modemui turi Essentials ir Premium. Nano turi vieną radijo adapterį, Zigbee arba Thread ryšiui.",
+        "models": "Peržiūrėti SMHUB modelius"
+      },
+      "on": "Įjunk savo SMHUB.",
+      "install": "Atidaryk {apps} ir įdiek {product}.",
+      "word": {
+        "apps": "Programos",
+        "install": "Įdiegti",
+        "start": "Paleisti"
+      },
+      "kind": "Išmanieji namai"
+    }
+  },
+  "footprint": {
+    "eyebrow": "Poreikiai",
+    "title": "Atmintis pabrango. {product} jos beveik nenaudoja.",
+    "lead": "{year} m. atminties kainos smarkiai pakilo{n1}, o plačiai naudojamai atvirai namų automatikos sistemai reikia kompiuterio, turinčio {gb} ar daugiau{n2}. {product} visus namus valdo naudodama mažiau nei {memory}{n3}, tad užtenka mažo arba seno kompiuterio.",
+    "prices": "{source}, pranešimas spaudai apie kompiuterių DRAM sutartines kainas, {date}.",
+    "timing": "Paleidimas: branduolys nuo paleidimo iki pirmojo atsakymo, kai paleidžiamas pakartotinai ir jo duomenys jau yra; pats pirmasis paleidimas trunka {first}. Procesorius: vien branduolys per {minutes} min. bandomuosiuose namuose (įrenginių: {devices}). Abu matavimai atlikti {date} su išleidimui parengta {product} versija {version}.",
+    "caption": "Išmatuota plokštėje {machine}{n4}",
+    "start": "Paleidimas, iki pirmojo atsakymo",
+    "startValue": "{seconds} s",
+    "cpu": "Kiek procesoriaus branduolys naudoja įprastuose namuose",
+    "cpuValue": "{percent} % vieno procesoriaus branduolio",
+    "installed": "Įdiegus, su visomis radijo ryšio programomis",
+    "installedValue": "~{mb} MB",
+    "download": "Atsisiuntimas, Linux archyvas",
+    "downloadValue": "~{mb} MB",
+    "simple": {
+      "eyebrow": "Tavo, tavo namuose",
+      "title": "Tavo namai lieka tavo",
+      "lead": "Viskas veikia tavo namuose, tavo valdiklyje arba kompiuteryje.",
+      "offline": {
+        "title": "Veikia ir dingus internetui",
+        "text": "Šviesa, šildymas ir tavo taisyklės veikia toliau ir be interneto."
+      },
+      "private": {
+        "title": "Tavo duomenys lieka namuose",
+        "text": "Kas vyksta namuose, saugoma tavo valdiklyje arba kompiuteryje."
+      },
+      "account": {
+        "title": "Paskyros nereikia",
+        "text": "Niekas negali visko išjungti iš šalies: nėra nei licencijos tikrinimo, nei paskyros."
+      },
+      "quick": {
+        "title": "Atsako iš karto",
+        "text": "Šviesa ir taisyklės sureaguoja iš karto, nes nereikia laukti kažkur toli esančio serverio."
+      }
+    }
+  },
+  "platforms": {
+    "eyebrow": "Platformos",
+    "title": "Veikia su tuo, ką jau turi",
+    "lead": "Kiekviena versija yra vienas archyvas, nieko daugiau diegti nereikia. Toliau – visos platformos su jų procesoriais ir versijomis; vienas atsarginės kopijos failas perkelia kambarius, taisykles, žmones ir istoriją iš vienos į kitą.",
+    "arch": "{arch}, versija {build}",
+    "noBuild": "{arch}, versijos dar nėra",
+    "simple": {
+      "title": "Naudokis kiekviename savo ekrane",
+      "lead": "Paleisk vieną kartą namuose, o tada atsidaryk savo namus telefone, planšetėje ant sienos ar bet kuriame kompiuteryje.",
+      "phone": {
+        "title": "Tavo telefonas",
+        "text": "Atsidaryk savo namus telefono naršyklėje. Nieko diegti nereikia."
+      },
+      "wall": {
+        "title": "Planšetė ant sienos",
+        "text": "Bet kuri planšetė tampa sieniniu ekranu visai šeimai. Nieko diegti nereikia."
+      },
+      "browser": {
+        "title": "Bet kuris namų kompiuteris",
+        "text": "Atsidaryk savo namus naršyklėje, bet kuriame namų kompiuteryje."
+      },
+      "move": {
+        "title": "Persikelk, kada nori",
+        "text": "Pradėk savo kompiuteryje, o vėliau persikelk į mažą valdiklį. Kambariai, taisyklės, žmonės ir istorija telpa viename atsarginės kopijos faile."
+      }
+    },
+    "yours": "Tavo sistema",
+    "more": "Pasirink savo platformą",
+    "releases": "Visos versijos GitHub platformoje"
+  },
+  "screens": {
+    "eyebrow": "Kasdien",
+    "title": "Patogu visiems namiškiams",
+    "lead": "Iš pradžių viskas paprasta. Visos parinktys atsiveria vienu jungikliu.",
+    "label": "HomeSM ekranai",
+    "tabs": {
+      "home": {
+        "tab": "Pradžia",
+        "title": "Visi tavo namai viename ekrane.",
+        "text": "Namų planas, kameros, šiluma ir kas kur yra – ant tavo pasirinktos nuotraukos.",
+        "alt": "Pradžios ekranas ant ežero nuotraukos: pirmo aukšto planas, žemėlapis su šeima, sodo ir lauko durų kameros, termostatas ir lempa."
+      },
+      "garden": {
+        "tab": "Ant nuotraukos",
+        "title": "Valdyk daiktus ten, kur jie yra.",
+        "text": "Nufotografuok kambarį ar sodą ir ant nuotraukos išdėstyk jo lempas, žaliuzes ir rodmenis.",
+        "alt": "Namo ir jo sodo nuotrauka su apvaliais mygtukais: lempos, markizė, garsiakalbis, laistymas ir lauko temperatūra."
+      },
+      "look": {
+        "tab": "Tavo stilius",
+        "title": "Kiekvienas susikuria savo.",
+        "text": "Kiekvienas pasirenka spalvas, ekrano fono paveikslėlį ir korteles.",
+        "alt": "Violetinis vaiko pradžios ekranas ant kreidelėmis nupiešto dinozauro: namų ruoša, kas toliau, miegamasis ir jo lempos."
+      },
+      "rule": {
+        "tab": "Taisyklė",
+        "title": "Taisyklės iš kortelių paprasta kalba.",
+        "text": "Kai kas nors įvyksta, tik jei tenkinama sąlyga, tada padaryk štai ką. Programuoti nereikia.",
+        "alt": "Taisyklė paprastame rodinyje: kai, tik jei, tada."
+      },
+      "flow": {
+        "tab": "Kaip eiga",
+        "title": "Ta pati taisyklė kaip eiga.",
+        "text": "Kiekvienas žingsnis ir kur jis veda, o greta – žingsniai, kuriuos gali pridėti.",
+        "alt": "Ta pati taisyklė kaip eiga, greta – žingsniai, kuriuos galima pridėti."
+      },
+      "history": {
+        "tab": "Istorija",
+        "title": "Kiekvienas įrenginys prisimena.",
+        "text": "Jo rodmenys dabar ir kaip jie keitėsi per pastarąją parą.",
+        "alt": "Klimato jutiklis su rodmenimis ir 24 valandų temperatūra."
+      },
+      "phone": {
+        "tab": "Telefone",
+        "title": "Pirmiausia sukurta telefonui.",
+        "text": "Tie patys namai kišenėje, bet kurioje naršyklėje.",
+        "alt": "Svetainė telefone: jos nuotaikos, šviesa ir įrenginiai."
+      }
+    },
+    "points": {
+      "builds": {
+        "title": "Pradžios ekranas susidėlioja pats",
+        "text": "Tavo namai pasirodo kambarys po kambario. Iš anksto nieko dėlioti nereikia."
+      },
+      "rules": {
+        "title": "Taisyklės iš kortelių paprasta kalba, be programavimo",
+        "text": "Pasirink „kai“, „tik jei“ ir „tada“. Išsaugant HomeSM patikrina taisyklę."
+      },
+      "people": {
+        "title": "Kiekvienam – savos teisės",
+        "text": "Svečiui – vienas kambarys. Vaikas durų atidaryti negali."
+      }
+    },
+    "pointsTech": {
+      "builds": {
+        "title": "Išdėstoma pagal kambarius ir įrenginius",
+        "text": "Pradžios ekranas kiekvieną kambarį išdėsto pagal jame esančius įrenginius. Kiekvienas žmogus turi savo išdėstymą telefonui, plačiam ekranui ir sieniniam ekranui."
+      },
+      "rules": {
+        "title": "Taisyklės tikrinamos išsaugant",
+        "text": "Taisyklė, kuri negali veikti, atmetama dar prieš paleidžiant ir įvardijama kiekviena problema. Ta pati taisyklė turi keturis rodinius: paprastą, išplėstinį, teksto ir eigos."
+      },
+      "people": {
+        "title": "Teisės kiekvienam žmogui, kiekviename kambaryje",
+        "text": "Svečiai, vaikai ir administratoriai turi savas teises, o prie kiekvieno pakeitimo įrašoma, kokia taisyklė, žmogus ar mygtukas jį lėmė."
+      }
+    },
+    "plan": {
+      "title": "Tavo namai iš viršaus",
+      "lead": "Kiekvieną aukštą nubraižyk vieną kartą. Nuo tada planas rodo namus tokius, kokie jie yra dabar.",
+      "label": "Paros metas plane",
+      "day": {
+        "tab": "Diena",
+        "text": "Dieną saulė šviečia pro langus, kurie į ją atsukti.",
+        "alt": "Namo planas dieną: greta namo atskiras garažas su automobiliu, virtuvė, svetainė ir koridorius, pro langus šviečia saulė, terasos durys atidarytos, visos lempos išjungtos, o pašto dėžutė prie gatvės atidaryta."
+      },
+      "night": {
+        "tab": "Naktis",
+        "text": "Naktį kiekviena įjungta lempa apšviečia grindis aplink save savo spalva.",
+        "alt": "Tas pats aukštas naktį: lempos šviečia šiltai balta, oranžine, violetine ir turkio spalva, svetainės roletai nuleisti, virtuvės langas atidarytas, garažo vartai uždaryti, pašto dėžutė uždaryta."
+      },
+      "points": {
+        "tap": {
+          "title": "Paliesk lempą, ir ji įsijungs",
+          "text": "Paliesk lempą plane, kad ją įjungtum arba išjungtum. Palaikyk bet kurį įrenginį ir pamatysi, ką jis praneša."
+        },
+        "state": {
+          "title": "Durys ir langai tokie, kokie yra",
+          "text": "Durys, langai, žaliuzės ir garažo vartai rodo tikrąją būseną: atidaryta ar uždaryta, kiek nuleista, užrakinta ar ne. Jutiklis pašto dėžutėje parodo, kada atėjo paštas."
+        },
+        "sun": {
+          "title": "Saulė ten, kur ji iš tikrųjų yra",
+          "text": "Nurodyk, kur šiaurė, ir saulė švies pro tuos langus, pro kuriuos turi, pagal namų vietą ir paros metą. Sutemus planas tamsėja, kad įjungtos lempos būtų geriau matomos."
+        }
+      },
+      "hood": {
+        "rooms": "Visi aukšto kambariai yra viename plane: matai juos visus iš karto ir bet kurį gali valdyti iš ten.",
+        "drawn": "Kiekviename ekrane ir kiekvienoje atsarginėje kopijoje planas tas pats.",
+        "place": "Kad padėtum įrenginį, nuvilk jį iš sąrašo įrenginių, kurių plane dar nėra. Kambariai, sienos, durys, langai, baldai ir užrašai braižomi tinklelyje.",
+        "network": "Įrenginio kortelė gali parodyti jo tinklą plane: linija eina nuo tinklo pradžios iki kiekvieno jo įrenginio, o jos spalva rodo signalą. Tai veikia su {zigbee}, {zwave}, {thread}, {bluetooth} ir {wifi}.",
+        "floors": "Nubraižyk tiek aukštų, kiek jų turi tavo namai, kiekvieną atskirame plane."
+      }
+    },
+    "wall": {
+      "title": "Bet kuri planšetė tampa sieniniu ekranu",
+      "lead": "Pakabink planšetę ant sienos, ir ji rodys vieną tavo pradžios ekrano puslapį ir nieko daugiau. Lankytojas gali įjungti ir išjungti šviesą, bet nustatymų nepasieks.",
+      "label": "Kur rodomas pradžios ekranas",
+      "app": {
+        "tab": "Programėlėje",
+        "text": "Programėlėje greta pradžios ekrano yra meniu, o kiekviena namų dalis pasiekiama vienu palietimu.",
+        "alt": "Pradžios ekranas naršyklėje: greta meniu, o ant ežero nuotraukos – planas, žemėlapis, kameros ir lempa."
+      },
+      "wall": {
+        "tab": "Ant sienos",
+        "text": "Ant sienos pradžios ekranas užima visą planšetę: savas išdėstymas, didesni mygtukai, meniu nėra. Išeiti galima per spyną kampe.",
+        "alt": "Sieninis ekranas planšetėje: laikas, orai, aukšto planas, kas šiandien toliau ir dvi lempos, jokio meniu, apatiniame kampe – spyna."
+      },
+      "idle": {
+        "caption": "Kai niekas neliečia",
+        "alt": "Sieninis ekranas, kai jo niekas neliečia: trobelės prie ežero nuotrauka, kampe – laikas ir data."
+      },
+      "how": "Kaip tuo naudotis",
+      "steps": {
+        "start": "Planšetėje prisijunk ir atidaryk {settings} › {browser} › {panel}. Pasirink, ką rodyti: {home} arba savo puslapį, ir paliesk {make}. Arba atidaryk savo namų adresą, kurio gale yra {code}.",
+        "startSimple": "Planšetėje prisijunk ir atidaryk {settings} › {browser} › {panel}. Pasirink, ką rodyti: {home} arba savo puslapį, ir paliesk {make}.",
+        "use": "Palietus pirmą kartą, vaizdas užpildo visą ekraną ir neleidžia jam išsijungti. Kortelės ir mygtukai didesni, meniu nėra. Dvi minutes nepalietus, dideliais skaitmenimis rodomi laikas ir data arba dieną – viena po kitos tavo namų nuotraukos. Nuo saulėlydžio iki saulėtekio ekranas pritemdytas, o palietus minutei pašviesėja.",
+        "leave": "Kad išeitum, dvi sekundes palaikyk spyną apatiniame kampe ir prisijunk. Arba įvesk PIN kodą, kurį šiam ekranui nustatė administratorius."
+      },
+      "hood": {
+        "address": "Atidaryk {home}, jei nori pradžios ekrano, arba {page}, jei nori savo puslapio. Tikslų adresą rasi nustatymuose.",
+        "home": "http://<machine>:{port}/?panel",
+        "page": "http://<machine>:{port}/?panel=<page>",
+        "known": "Administratorius gali padaryti jį valdikliui žinomu sieniniu ekranu, turinčiu pavadinimą, savo išdėstymą ir 4–8 skaitmenų PIN kodą. Jis gali prasidėti pradžios ekranu, puslapiu arba planu, o laikrodį galima išjungti.",
+        "layouts": "Pradžios ekrano rengyklėje kiekvienos rūšies ekranas gali turėti savo išdėstymą: {phone}, {wide} ir {panel}.",
+        "app": "Sieninis ekranas – ta pati žiniatinklio programėlė bet kurioje šiuolaikinėje naršyklėje. Atskiros programėlės diegti nereikia."
+      }
+    }
+  },
+  "family": {
+    "eyebrow": "Šeimos gyvenimas",
+    "title": "Šeimos diena vienoje programėlėje",
+    "lead": "Kalendorius, pirkinių sąrašas ir šeimos pokalbiai – greta šviesos ir šildymo. Kiekvienas mato tai, kas jam skirta.",
+    "leadTech": "Kalendoriai, sąrašai ir pokalbiai saugomi pačiuose namuose, tavo valdiklyje, ir juos gali naudoti taisyklės.",
+    "label": "Šeimos dienos ekranai",
+    "tabs": {
+      "calendar": {
+        "tab": "Kalendorius",
+        "text": "Šeimos savaitė: kiekvienas kalendorius savos spalvos, prie kiekvieno įvykio – jo žmogus.",
+        "alt": "Kalendoriaus savaitė: mokykla, odontologas, komandos susitikimas, fortepijonas, plaukimas ir futbolas, kiekvienas kalendorius savos spalvos, prie kiekvieno įvykio – jo žmogus."
+      },
+      "kids": {
+        "tab": "Vaikai",
+        "text": "Vaiko rodinys: diena kaip kelias, darbai ir žvaigždutės.",
+        "alt": "Mios dienos rodinys: kas vyksta dabar ir kas bus toliau, diena kaip kelias ir darbai su žvaigždutėmis."
+      },
+      "chat": {
+        "tab": "Pokalbiai",
+        "text": "Šeima kalbasi, o namai irgi gali atsakyti.",
+        "alt": "Šeimos pokalbis programėlėje su reakcijomis į žinutes."
+      },
+      "lists": {
+        "tab": "Sąrašai",
+        "text": "Vienas pirkinių sąrašas visiems, suskirstytas į skyrius.",
+        "alt": "Pirkinių sąrašas, suskirstytas į skyrius, pavyzdžiui, vaisiai ir daržovės, su kiekvieno pirkinio kiekiu."
+      }
+    },
+    "points": {
+      "calendar": {
+        "title": "Vienas kalendorius visai šeimai",
+        "text": "Visų įvykiai vienoje vietoje. Susiek kalendorius, kuriuos jau naudoji, ir iš anksto pamatyk, kada du įvykiai susikerta."
+      },
+      "kids": {
+        "title": "Vaikams sukurtas rodinys",
+        "text": "Dideli paveikslėliai ir mažai žodžių: kas vyksta dabar ir kas bus toliau, darbai su žvaigždutėmis ir kiek naktų liko miegoti iki gimtadienio."
+      },
+      "chat": {
+        "title": "Pokalbiai su šeima ir su namais",
+        "text": "Kalbėkis su visais namiškiais. Palinkėk namams labos nakties, ir jie padarys tai, ką jiems nustatei, ir atsakys."
+      },
+      "alarm": {
+        "title": "Žadintuvas, kuris žino tavo dieną",
+        "text": "Jei pirmasis įvykis anksti, pažadina anksčiau: telefone suskamba žadintuvas, o šviesa pamažu ryškėja."
+      }
+    },
+    "pointsTech": {
+      "calendar": {
+        "title": "Kalendoriai namuose, visada sutampa",
+        "text": "Diena, savaitė, mėnuo ir artimiausi įvykiai. Bet kuris CalDAV serveris abiem kryptimis, telefono kalendoriaus programėlė, kalendoriai iš bendrinamos nuorodos, šventinės dienos ir mokinių atostogos, pažymėti susikertantys įvykiai ir orai įvykio vietoje."
+      },
+      "kids": {
+        "title": "Vaikų rodinys",
+        "text": "Vaikui atsidaro iš karto, juo gali prasidėti ir sieninis ekranas: dabar ir toliau besipildančiame žiede, namų ruošos darbai iš sąrašų su žvaigždutėmis ir „Perskaityk man“ per namų garsiakalbį."
+      },
+      "chat": {
+        "title": "Pokalbiai, kuriuose gali atsakyti taisyklės",
+        "text": "Šeimos, grupių ir dviejų žmonių pokalbiai saugomi tavo valdiklyje. Taisyklė išgirsta namams skirtą žinutę ir į ją atsako, su mygtukais ir atsakymo laukimu."
+      },
+      "alarm": {
+        "title": "Žadintuvas su paruošta taisykle",
+        "text": "Įspėjimas su mygtukais „Atidėti“ ir „Išjungti“, anksčiau, kai įvykis ankstyvas, praleidžiamos šventinės dienos, o tylos valandos jo nesulaiko. „Pabusti kartu su namais“ pamažu didina šviesą, atidaro žaliuzes ir iš anksto pašildo."
+      }
+    }
+  },
+  "energy": {
+    "eyebrow": "Energija",
+    "title": "Pamatyk, kur keliauja energija",
+    "lead": "Elektra, dujos ir vanduo diena po dienos, kartu su saule ir kaupikliu, jei juos turi.",
+    "leadTech": "Kiekvieno skaitiklio tik kartą paklausiama, ką jis matuoja, o kiekvienos dienos suvestinė namuose saugoma visam laikui: pagal įrenginį, kambarį ir šaltinį, tavo tarifu.",
+    "alt": "Energijos puslapis: dienos energija iš elektros tinklo, saulės ir kaupiklio, tekanti į įrenginius.",
+    "points": {
+      "where": {
+        "title": "Kur ji nukeliavo",
+        "text": "Dienos vaizdas: iš elektros tinklo, saulės ir kaupiklio – į kambarius ir įrenginius."
+      },
+      "most": {
+        "title": "Kas suvartojo daugiausia",
+        "text": "Daugiausia suvartoję įrenginiai ir kambariai, kas nuolat veikia, ir pranešimas, jei kas nors liko įjungta."
+      },
+      "sun": {
+        "title": "Saulė ir kaupiklis",
+        "text": "Kiek energijos gauta nuo tavo stogo ir kiek kaupiklis pasiliko vakarui."
+      },
+      "hours": {
+        "title": "Geresnės valandos",
+        "text": "Vakaro planas pasako, kada geriausia įjungti skalbyklę, indaplovę ir džiovyklę."
+      }
+    },
+    "pointsTech": {
+      "where": {
+        "title": "Srautas ir sumos",
+        "text": "Apžvalga, elektra, kambariai, dujos, vanduo ir dabartis – pagal dieną, savaitę, mėnesį, metus ar atsiskaitymo laikotarpį, palyginti su praėjusiais metais, kartu su mažai taršios energijos dalimi elektros tinkle."
+      },
+      "most": {
+        "title": "Įspėjimai ir nuolatinis suvartojimas",
+        "text": "Paruošti įspėjimai, kiekvieną įjungi pagal poreikį: liko įjungta, skaitiklis tyli, gerokai daugiau nei įprastai, bėga vanduo, biudžetas, galios riba ir fazės. Nuolatinis suvartojimas nustatomas savaime."
+      },
+      "sun": {
+        "title": "Saulė, kaupikliai ir skaitikliai",
+        "text": "SMA, SolarEdge, KOSTAL ir kiti per SunSpec, Fronius, Tesla Powerwall 2 ir Powerwall+, Huawei ir Sungrow, OpenDTU, P1 išmanieji skaitikliai ir skaitikliai per Shelly, ESPHome, MQTT, Z-Wave ir Matter."
+      },
+      "hours": {
+        "title": "Tarifai ir planai",
+        "text": "Pastovus, pagal paros laiką arba kas ketvirtį valandos, su mokesčiais už galią; geriausios valandos buitinei technikai, tikslai ir biudžetai bei elektros medžioklė vaikams."
+      }
+    }
+  },
+  "editors": {
+    "eyebrow": "Rengyklės",
+    "title": "Susikurk pagal save",
+    "lead": "Kiekviena rengyklė rodo viską, ką gali pridėti, vienu palietimu.",
+    "label": "HomeSM rengyklės",
+    "home": {
+      "tab": "Pradžios ekranas",
+      "text": "Redaguojamas pradžios ekranas, atidaryta {add}.",
+      "alt": "Redaguojamas pradžios ekranas su atidaryta kortelių galerija: namų ruoša, lietaus radaras, namiškių žemėlapis, kas toliau, kameros vaizdas, plano aukštas, paveikslėlis su valdikliais, tinklalapis ir kitų sukurtos kortelės.",
+      "figure": "Kortelių rūšys, kurias gali pridėti",
+      "note": "Suskaičiuota {product} pirminiame kode {date}: galerijos kortelių rūšys, pokalbių kortelė, rodoma, kai pokalbiai įjungti, ir filtro kortelė, kurią prideda {more}.",
+      "points": {
+        "cards": {
+          "title": "Kortelė viskam",
+          "text": "Įrenginiai, kambariai, kameros, žemėlapis, aukšto planas, nuotrauka su valdikliais, prognozė, energija, sąrašai ir dar daugiau."
+        },
+        "pages": {
+          "title": "Tavo puslapiai ir mėgstamos kortelės",
+          "text": "Pridėk puslapį kiekvienai dienos daliai, o korteles, kurias nori matyti viršuje, pažymėk žvaigždute."
+        },
+        "own": {
+          "title": "Kiekvienas susidėlioja savaip",
+          "text": "Kiekvienas žmogus turi savo ekraną, išdėstytą atskirai telefonui, plačiam ekranui ir sieniniam ekranui."
+        }
+      }
+    },
+    "rules": {
+      "tab": "Taisyklės",
+      "text": "Taisyklė rodinyje {flow}, greta – visų rūšių žingsniai, kuriuos gali pridėti.",
+      "textSimple": "Taisyklė, nupiešta kaip jos žingsnių paveikslas, greta – visų rūšių žingsniai, kuriuos gali pridėti.",
+      "alt": "Taisyklė eigos rodinyje: saulei leidžiantis, jei kas nors namie, pritemdyti svetainės lempas, palaukti 10 minučių, tada uždaryti roletus ir pranešti visiems, kas namie. Kairėje išvardyti žingsniai, kuriuos galima pridėti.",
+      "figure": "Paleidiklių, sąlygų ir žingsnių rūšys",
+      "note": "Suskaičiuota {product} pirminiame kode {date}: viskas, ką siūlo pridėti taisyklių rengyklė, įskaitant sudėtingesnes rūšis.",
+      "points": {
+        "views": {
+          "title": "Keturi vienos taisyklės rodiniai",
+          "text": "Tą pačią taisyklę gali matyti keturiais rodiniais: {simple}, {advanced}, {text} ir {flow}."
+        },
+        "viewsSimple": {
+          "title": "Iš pradžių paprastai, daugiau – kai norėsi",
+          "text": "Pradėk nuo paprasto taisyklės rodinio. Kai norėsi, persijunk į išsamesnį arba į žingsnių paveikslą."
+        },
+        "blocks": {
+          "title": "Paruošti blokai",
+          "text": "Pradėk nuo paruoštos taisyklės, pavyzdžiui, kad šviesa įsijungtų pajutus judesį, ir užpildyk tuščias vietas."
+        },
+        "checked": {
+          "title": "Tikrinama kuriant",
+          "text": "HomeSM tikrina taisyklę, kol ją kuri, ir įvardija kiekvieną problemą dar prieš paleidžiant."
+        }
+      }
+    },
+    "plan": {
+      "tab": "Namų planas",
+      "text": "Planas palietus {edit}: braižymo įrankiai ir baldai, kuriuos gali išdėstyti.",
+      "alt": "Plano rengyklė: įrankiai kambariams, sienoms, durims, langams, baldams, užrašams ir užbrūkšniuotiems plotams braižyti, baldai, kuriuos galima išdėstyti, pavyzdžiui, lova, sofa, automobilis ir pašto dėžutė, namo pirmas aukštas ir įrenginiai, kurių plane dar nėra.",
+      "figure": "Baldų rūšys",
+      "note": "Suskaičiuota {product} pirminiame kode {date}: baldai, kuriuos siūlo plano rengyklė.",
+      "points": {
+        "draw": {
+          "title": "Braižyk centimetrų tikslumu",
+          "text": "Braižyk kambarius ir sienas centimetrų tinklelyje. Braižant matyti kiekvieno kambario plotas."
+        },
+        "drawSimple": {
+          "title": "Nubraižyk savo namus",
+          "text": "Nubraižyk kiekvieno aukšto kambarius, sienas, duris ir langus. Braižant matyti kiekvieno kambario dydis."
+        },
+        "follow": {
+          "title": "Durys ir langai, kurie juda kartu",
+          "text": "Susiek duris ar langą su jutikliu, o žaliuzes, roletus ar garažo vartus – su varikliu."
+        },
+        "followSimple": {
+          "title": "Durys ir langai tokie, kokie yra",
+          "text": "Susiek duris ar langą su jutikliu, o žaliuzes ar garažo vartus – su varikliu, ir planas rodys, ar jie atidaryti, ar uždaryti."
+        },
+        "drag": {
+          "title": "Nuvilk įrenginius į planą",
+          "text": "Įrenginiai, kurių plane dar nėra, laukia sąraše greta. Nuvilk kiekvieną ten, kur jis yra."
+        }
+      }
+    }
+  },
+  "unique": {
+    "eyebrow": "Daugiau nei įprasta",
+    "title": "Gali tai, ką kitur tenka apeiti",
+    "networks": {
+      "title": "Keli kiekvienos rūšies tinklai vienu metu",
+      "text": "Iki {networks} Zigbee tinklų, po vieną kiekvienam radijo adapteriui, iš viso iki {devices} įrenginių; iki {thread} Thread tinklų; vienas Z-Wave tinklas kiekvienam Z-Wave valdikliui, keli greta; keli Matter tinklai, kiekvienas su savo raktais."
+    },
+    "homes": {
+      "title": "Daug namų vienoje programėlėje",
+      "text": "Iki {homes} namų vienoje sistemoje, kiekvieni privatūs, pavyzdžiui, daugiabučio butai. Namus galima susieti su namais, veikiančiais kituose kompiuteriuose, iki {links} ryšių."
+    },
+    "diagram": "Viena programėlė pasiekia dvejus namus ir daugiabutį. Pirmuosiuose namuose greta veikia keli įrenginių tinklai.",
+    "pause": "Pristabdyti daugelio namų animaciją",
+    "drawing": {
+      "hub": "Valdiklis",
+      "title": "Visi namai",
+      "home": "Namai",
+      "cabin": "Vasarnamis",
+      "parents": "Tėvų butas",
+      "office": "Biuras",
+      "building": "Daugia\u00adbutis",
+      "buildingTag_one": "Daugiabutis, {count} butas",
+      "buildingTag_few": "Daugiabutis, {count} butai",
+      "buildingTag_many": "Daugiabutis, {count} buto",
+      "buildingTag_other": "Daugiabutis, {count} butų",
+      "evening": "Vakaro scena",
+      "heating": "Šildoma iki {temp}",
+      "lightsOn": "Šviesa įjungta",
+      "lightsOff": "Šviesa išjungta",
+      "flats_one": "{count} butas",
+      "flats_few": "{count} butai",
+      "flats_many": "{count} buto",
+      "flats_other": "{count} butų"
+    },
+    "simple": {
+      "title": "Auga kartu su tavo namais ir šeima",
+      "homes": {
+        "title": "Visi tavo namai vienoje programėlėje",
+        "text": "Tavo namas, tėvų butas ir vasarnamis, kiekvienas su savo valdikliu, greta vienoje programėlėje."
+      },
+      "devices": {
+        "title": "Vietos užteks visiems įrenginiams",
+        "text": "Namams augant pridėk lempų, jutiklių ir jungiklių. Tinka ir daugiabučiui, kiekvienas butas privatus."
+      },
+      "replay": {
+        "title": "Išbandyk taisyklę su vakarykšte diena",
+        "text": "Pamatyk, ką nauja taisyklė būtų padariusi vakar, dar prieš ją paleidžiant."
+      },
+      "explain": {
+        "title": "Paklausk, kodėl",
+        "text": "Paklausk bet kurios lempos, kodėl ji įsijungė, ir pamatysi, kokia taisyklė, žmogus ar mygtukas tai lėmė."
+      }
+    },
+    "replay": {
+      "title": "Patikrink taisyklę su vakarykšte diena",
+      "text": "Paleisk naują taisyklę su tuo, kas iš tikrųjų įvyko, ir pamatyk, ką ji būtų padariusi, dar prieš ja pasikliaujant."
+    },
+    "explain": {
+      "title": "Kiekvienas veiksmas paaiškintas",
+      "text": "Paklausk bet kurio įrenginio, kodėl pasikeitė jo būsena. HomeSM parodys, kokia taisyklė, žmogus ar mygtukas tai lėmė."
+    },
+    "linked": "Susiek namus, veikiančius kitame kompiuteryje, pavyzdžiui, tėvų butą. Matai ir valdai tai, kuo jie dalijasi, o jų įrenginiai gali dalyvauti tavo taisyklėse.",
+    "lan": "Per namų tinklą arba savo VPN",
+    "relay": "Per HomeSM Remote Link"
+  },
+  "ai": {
+    "eyebrow": "Pirmiausia DI",
+    "title": "Nuo pat pradžių sukurta dirbti su DI",
+    "lead": "{product} turi įtaisytą vietinį MCP serverį: DI asistentas tavo namų tinkle valdo namus įrankiais (iš viso {count}), turėdamas tavo teises ir nieko daugiau. Šiuo metu tai bandoma.",
+    "simple": {
+      "title": "Klausk savo namų savais žodžiais",
+      "lead": "Kalbėkis su DI asistentu apie savo namus kaip su žmogumi. Jis daro tik tai, ką gali daryti tu, ir prieš atrakindamas duris ar atidarydamas garažą paklausia. Šiuo metu tai bandoma.",
+      "words": {
+        "title": "Tik tai, ką gali tu",
+        "text": "Asistentas mato ir daro tik tai, ką gali tu, o jo prieigą gali bet kada atimti."
+      },
+      "ask": {
+        "title": "Pirma paklausia, tada atidaro",
+        "text": "Prieš atrakindamas duris, išjungdamas apsaugą ar atidarydamas garažą, jis pirmiausia paklausia tavęs."
+      },
+      "drafts": {
+        "title": "Idėjos laukia tavo „taip“",
+        "text": "Jis gali pasiūlyti naują taisyklę. Nieko nevyksta, kol jos nepatvirtini."
+      },
+      "step": {
+        "title": "Taisyklės, galinčios paklausti DI",
+        "text": "Vienas iš taisyklės žingsnių gali būti klausimas DI, naudojant tavo DI paskyrą."
+      }
+    },
+    "chat": {
+      "label": "Pokalbio su DI asistentu apie namus pavyzdys",
+      "head": "Pavyzdys su tavo DI asistentu",
+      "you": "Tu",
+      "assistant": "Asistentas",
+      "tools": "Panaudoti įrankiai",
+      "q1": "Ar apačioje dar kas nors įjungta?",
+      "a1": "Apačioje dar įjungti du dalykai: virtuvės šviesa ir televizorius. Išjungti?",
+      "q2": "Atidaryk garažą.",
+      "a2": "Garažui atidaryti reikia tavo patvirtinimo. HomeSM dabar tavęs klausia.",
+      "confirm": "Atidaryti garažo vartus?",
+      "yes": "Patvirtinti",
+      "no": "Atšaukti"
+    },
+    "words": {
+      "title": "Tavo teisės, įrašyta asistento vardu",
+      "text": "Asistentas veikia turėdamas jį prijungusio žmogaus teises, su nustatymuose sukurtu prieigos raktu. Viskas, ką jis daro to žmogaus vardu, įrašoma kaip asistento veiksmai, o jo prieigą galima bet kada atšaukti."
+    },
+    "ask": {
+      "title": "Spynos ir signalizacija laukia tavęs",
+      "text": "Komandos spynoms, signalizacijai, garažo ir kiemo vartams laukia žmogaus patvirtinimo. Asistentas, kuris negali paklausti, atmetamas."
+    },
+    "drafts": {
+      "title": "Juodraščiai laukia patvirtinimo",
+      "text": "Asistentas parengia taisyklės, rutinos ar scenos juodraštį. Juodraštis nieko nedaro, kol jo nepatvirtina žmogus."
+    },
+    "step": {
+      "title": "DI žingsnis taisyklėje",
+      "text": "Vienas taisyklės žingsnis užduoda klausimą DI modeliui, naudodamas tavo raktą."
+    },
+    "protocol": "MCP serveris yra vietinis: jis yra {product} dalis tavo kompiuteryje ir atsako DI asistentams tavo namų tinkle, kiekvienam su nustatymuose sukurtu prieigos raktu. Iš interneto jis nepasiekiamas. MCP yra atviras protokolas, kurį naudoja tokie DI asistentai kaip {claude}; čia jis veikia per {transport} adresu {endpoint}.",
+    "tools_one": "{count} įrankis:",
+    "tools_few": "{count} įrankiai:",
+    "tools_many": "{count} įrankio:",
+    "tools_other": "{count} įrankių:",
+    "typed": "Kiekvienas įrenginys aprašytas pagal galimybes ir rūšį, todėl modelis tavo namus supranta iš tipų, o ne vien iš pavadinimų.",
+    "contracts": "Kitos programos tuos pačius namus pasiekia per API, aprašytą [OpenAPI sutartyje](api). Išsamiau – [MCP sutartyje](mcp)."
+  },
+  "runs": {
+    "eyebrow": "2027 metų architektūra",
+    "title": "Veikia savarankiškai",
+    "lead": "Kiekviena HomeSM dalis pasileidžia iš naujo pati, o kiekvienas pakeitimas patikrinamas prieš jį įtraukiant.",
+    "simple": {
+      "eyebrow": "Be rūpesčių",
+      "title": "Pasirūpina savimi",
+      "lead": "Iš naujo paleidžia tai, kas sustojo, saugo tavo namus viename atsarginės kopijos faile ir pastebi klaidas, kol jos nepridarė bėdos.",
+      "restart": {
+        "title": "Jei kas sustoja, pasileidžia iš naujo",
+        "text": "Kiekviena dalis pasirūpina savimi. Jei viena sustoja, ji pati pasileidžia iš naujo, o visa kita namuose veikia toliau."
+      },
+      "checked": {
+        "title": "Klaidos pastebimos anksti",
+        "text": "Taisyklė, kuri negali veikti, atmetama dar prieš paleidžiant ir įvardijama kiekviena problema."
+      },
+      "backup": {
+        "title": "Viskas viename faile",
+        "text": "Kambariai, taisyklės, žmonės ir istorija viename atsarginės kopijos faile, kurį bet kada gali atkurti."
+      },
+      "updates": {
+        "title": "Dėl naujinių sprendi tu",
+        "text": "HomeSM praneša, kai yra nauja versija. Kai paspaudi „Atnaujinti“, ji pirmiausia padaro tavo namų atsarginę kopiją, o tada įdiegia naują versiją."
+      }
+    },
+    "restart": {
+      "title": "Sutrikus iš naujo paleidžiama viena dalis",
+      "text": "Kiekviena įrenginių šeima yra atskira programa. Jei viena sutrinka, iš naujo pasileidžia ta dalis, niekada ne visi namai."
+    },
+    "offline": {
+      "title": "Veikia ir atjungus internetą",
+      "text": "Viskas veikia tavo namuose. Niekas to neišjungs: nėra nei licencijos tikrinimo, nei paskyros."
+    },
+    "backup": {
+      "title": "Visų namų atsarginė kopija viename faile",
+      "text": "Įskaitant radijo tinklus. Atkurk ją tos pačios rūšies kompiuteryje su to paties tipo Zigbee radijo adapteriu, ir įrenginiai liks susieti. Remote Link, telefonus ir VPN reikės susieti iš naujo."
+    },
+    "updates": {
+      "title": "Be tavęs niekas neatnaujinama",
+      "text": "HomeSM pasako, kas naujo, kiek reikės atsisiųsti ir kiek maždaug tai užtruks. Kai paspaudi „Atnaujinti“, ji patikrina atsisiųstą failą, padaro namų atsarginę kopiją ir pasileidžia iš naujo su nauja versija."
+    },
+    "pq": {
+      "title": "Postkvantinės saugumo priemonės",
+      "text": "Pačios HomeSM ryšiuose kartu veikia klasikinis ir postkvantinis apsikeitimas raktais. Nustatymuose prie kiekvieno prisijungusio įrenginio matyti, ar jo ryšiai iš išorės buvo apsaugoti postkvantiniu būdu, o vienu jungikliu galima to reikalauti."
+    },
+    "aidev": {
+      "title": "Atvira kūrimui su DI",
+      "text": "Sutartys, dokumentai ir patikros rašomi ir žmonėms, ir DI programavimo įrankiams, kad su HomeSM galėtų kurti ir vieni, ir kiti."
+    },
+    "figures": {
+      "tests": "Automatiniai testai",
+      "contracts": "Automatiškai tikrinamos sutartys",
+      "apiPaths": "API keliai",
+      "crates": "Rust paketai"
+    },
+    "band": "Parašyta Rust kalba. Kiekvienas pakeitimas prieš jį įtraukiant turi išlaikyti testus ir atitikti sutartis.",
+    "open": "Branduolys, žiniatinklio programėlė ir modulių kūrimo rinkinys bus paskelbti kaip atvirasis kodas pagal {licence} licenciją kartu su pirmąja vieša versija.",
+    "openPublic": "Branduolys, žiniatinklio programėlė ir modulių kūrimo rinkinys yra atvirojo kodo, licencija – {licence}.",
+    "doc": "Skaityk, [kaip sukurta HomeSM](architecture).",
+    "note": "Suskaičiuota {product} pirminiame kode {date}: testų funkcijos jos Rust paketuose ({tests}), sutarčių lentelės eilutės, kurias patvirtina visa patikra, OpenAPI sutarties keliai ir darbo srities paketai."
+  },
+  "networks": {
+    "eyebrow": "Tinklai",
+    "title": "Kalba visomis tavo įrenginių kalbomis",
+    "count": "Daug įtaisytų integracijų",
+    "several": "Keli tinklai greta",
+    "simple": {
+      "count": "Palaikoma daug įrenginių šeimų ir paslaugų",
+      "title": "Veikia su įrenginiais, kuriuos turi",
+      "lead": "Įvairių gamintojų šviestuvai, jutikliai ir jungikliai kartu veikia vienoje programėlėje.",
+      "kinds": {
+        "lights": "Šviestuvai ir lizdai",
+        "heating": "Šildymas ir radiatorių termostatai",
+        "blinds": "Žaliuzės ir roletai",
+        "locks": "Durų spynos",
+        "sensors": "Durų, judesio ir nuotėkio jutikliai",
+        "buttons": "Mygtukai ir jungikliai",
+        "remotes": "Tavo nuotolinio valdymo pultai",
+        "media": "Televizoriai ir garsiakalbiai"
+      }
+    }
+  },
+  "remote": {
+    "eyebrow": "Iš bet kur",
+    "title": "Pasiek namus iš bet kur. Maršrutizatoriaus neliesk.",
+    "simple": {
+      "title": "Pasiek namus, kai esi kitur",
+      "lead": "Saugiai ir nieko nekeičiant maršrutizatoriuje.",
+      "own": {
+        "title": "Per privatų ryšį",
+        "text": "Prijunk telefoną prie namų per privatų tinklą, kurį vieną kartą nustatai programėlės nustatymuose."
+      },
+      "link": {
+        "title": "Remote Link",
+        "text": "Nieko nereikia nustatyti: vienas paspaudimas, ir savo namus gali atidaryti iš bet kurios pasaulio vietos, ryšiu su postkvantine apsauga. Dar prie to dirbame, bet išbandyti jau galima."
+      }
+    }
+  }
+}

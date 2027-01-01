@@ -1,0 +1,245 @@
+{
+  "meta": {
+    "title": "Tietoa",
+    "description": "HomeSM:n, riippumattoman avoimen lähdekoodin älykotiprojektin, tarina: miten se alkoi, kuka siitä tulee huolehtimaan, mitä se edustaa ja miten HomeSM Remote Link ja tämä sivusto käsittelevät tietojasi."
+  },
+  "hero": {
+    "eyebrow": "Tietoa",
+    "title": "Se alkoi yhdestä pienestä keskuksesta",
+    "lead": "{product} on lyhenne sanoista {name}. Se on riippumaton avoimen lähdekoodin älykotijärjestelmä, joka on kotikäytössä ilmainen."
+  },
+  "story": {
+    "eyebrow": "Tarinamme",
+    "title": "Näin {product} syntyi",
+    "hub": {
+      "title": "Yksi keskus, yksi vaatimaton suunnitelma",
+      "first": "Kaikki alkoi pienestä älykodin keskuksesta, SMHUB:sta, ja yksinkertaisesta toiveesta: ohjelmistosta, joka pystyisi pyörittämään sillä kotia omin voimin. Suunnitelma oli vaatimaton: kytkeä valoja, lukea antureita ja mahtua hyvin pienen kortin muistiin.",
+      "second": "Tuo viimeinen kohta muovasi kaikkea, mitä sen jälkeen tuli. Kun muistia on vähän, jokaista lisäystä miettii kahdesti, ja sen tekee kunnolla heti ensimmäisellä kerralla."
+    },
+    "appetite": {
+      "title": "Yksi asia johti toiseen",
+      "first": "Sitten valot toimivat, ja halusimme sääntöjä, jotka kertovat, miksi ne käynnistyivät. Säännöt toimivat, ja halusimme pohjapiirroksen, josta ne näkisi. Pohjapiirroksen jälkeen tulivat ostoslistat, sitten kalenteri, sillä kodinkin täytyy tietää, milloin koulu alkaa, chat perheelle, lapsille tehty näkymä ja sivu, joka näyttää, mihin energia menee.",
+      "second": "Kukaan ei ollut suunnitellut sitä kaikkea. Jokainen valmis asia näytti meille seuraavan, joka vielä puuttui."
+    },
+    "whole": {
+      "title": "Se kasvoi yli keskuksensa rajojen",
+      "first": "Eräänä päivänä se ei enää ollut yhden keskuksen ohjelmisto. Se toimi myös PC:llä, se puhui monien valmistajien laitteiden kanssa, ja siitä oli tullut kokonainen älykotijärjestelmä. Niinpä se sai oman nimen: {product}."
+    }
+  },
+  "join": {
+    "eyebrow": "Tule mukaan",
+    "title": "Ovi on auki",
+    "lead": "Kuka tahansa voi auttaa {product}:ää eteenpäin, mistä tahansa, niillä taidoilla, joita hänellä on. Ohjelmoija ei tarvitse olla.",
+    "build": {
+      "title": "Rakenna",
+      "body": "Kirjoita koodia, kuvaa laite, jota {product} ei vielä tunne, tai suunnittele piirilevy tai kotelo."
+    },
+    "shape": {
+      "title": "Muotoile",
+      "body": "Piirrä näkymä, yksinkertaista lause tai tee sovelluksesta selkeä omalla kielelläsi."
+    },
+    "try": {
+      "title": "Kokeile",
+      "body": "Käytä sitä kotonasi ja kerro meille, mikä meni pieleen ja mitä perheesi toivoisi."
+    },
+    "share": {
+      "title": "Jaa",
+      "body": "Kirjoita opas, auta naapuria ensimmäisen lampun kanssa tai tuo mukaan se, mitä tiedät energiasta, turvallisuudesta tai yhteisen projektin pyörittämisestä."
+    },
+    "state": "Haluaisitko auttaa, tai onko sinulla idea? Projekti elää GitHubissa, ja siellä voit kertoa siitä."
+  },
+  "values": {
+    "eyebrow": "Arvot",
+    "title": "Mitä se edustaa",
+    "lead": "{product} perustuu yhteen ajatukseen: iso koti pienellä jalanjäljellä. Kuusi asiaa tekee siitä totta.",
+    "lean": {
+      "title": "Toimii lähes tyhjällä",
+      "body": "Koko koti alle {memory} muistilla. Pieni keskus tai tietokone, joka sinulla jo on, riittää."
+    },
+    "own": {
+      "title": "Toimii sillä, mitä sinulla jo on",
+      "body": "Kannettava, PC, Raspberry Pi tai {smhub} sekä NAS-laite {docker}-tuella. Yksi varmuuskopiotiedosto siirtää kodin huoneet, säännöt ja historian laitteesta toiseen."
+    },
+    "friendly": {
+      "title": "Helppo jokaiselle kotona",
+      "body": "Oletuksena yksinkertainen, ja jokainen asetus on yhden kytkimen päässä. Kotinäkymä rakentuu itsestään, ja säännöt syntyvät selkokielisistä korteista."
+    },
+    "more": {
+      "title": "Tekee sen, minkä muut kiertävät",
+      "body": "Useita {zigbee}-, {zwave}- ja {thread}-verkkoja yhtä aikaa, monta kotia yhdessä sovelluksessa, säännöt testattuina eilistä vasten ja jokainen toiminto selitettynä."
+    },
+    "ai": {
+      "title": "Tehty tekoälylle alusta asti",
+      "body": "Jokaisella laitteella ja arvolla on tyyppi, joten tekoälymalli osaa lukea kotia. Avustajalla on sinun oikeutesi eikä yhtään enempää, ja lukot, hälytykset ja autotalli vaativat ensin vahvistuksesi. Itse projekti on avoin tekoälyavusteiselle kehitykselle."
+    },
+    "itself": {
+      "title": "Hoitaa itse itsensä",
+      "body": "Jokainen osa on oma ohjelmansa ja käynnistyy uudelleen yksinään. Se toimii, vaikka internet olisi irti, eikä mikään sammuta sitä: ei lisenssitarkistusta, ei tiliä. Se tarkistaa jokaisen säännön ennen kuin sääntö toimii ja tekee varmuuskopion ennen jokaista päivitystä."
+    }
+  },
+  "source": {
+    "eyebrow": "Koodi",
+    "title": "Avoin lähdekoodi",
+    "lead": "{product}:n ydin, verkkosovellus ja moduulipaketti julkaistaan avoimena lähdekoodina {licence}-lisenssillä.",
+    "leadPublic": "{product}:n ydin, verkkosovellus ja moduulipaketti ovat avointa lähdekoodia {licence}-lisenssillä.",
+    "code": {
+      "title": "Ydin, verkkosovellus ja moduulipaketti",
+      "soon": "Niiden repositoriot avautuvat ensimmäisen julkisen julkaisun myötä. Silloin voit lukea jokaisen rivin ja koota sen itse.",
+      "public": "Niiden repositoriot ovat julkisia: lue jokainen rivi ja kokoa se itse."
+    },
+    "market": {
+      "title": "Markkinapaikka",
+      "body": "Luettelo {product}:n sovelluksista, laitekuvauksista ja resepteistä julkisessa repositoriossa. Jakaminen lomakkeella avautuu markkinapaikan myötä.",
+      "link": "Markkinapaikka GitHubissa"
+    }
+  },
+  "association": {
+    "title": "Yhdistys",
+    "first": "Olemme perustamassa voittoa tavoittelematonta yhdistystä hallinnoimaan {product}-projektia ja muita vastaavia projekteja: {association} ({site}).",
+    "second": "Jokainen Remote Linkin tilaus auttaa projektia kasvamaan: se käytetään kokonaan, sataprosenttisesti, kehitystyöhön."
+  },
+  "remote": {
+    "eyebrow": "Etäyhteys",
+    "title": "Mikä {link} on",
+    "lead": "{product} pyörittää kotiasi ilman sitäkin, maksutta ja ilman tiliä. Remote Link on lisä niihin hetkiin, kun olet poissa kotoa.",
+    "first": "Se on yhden napsautuksen yhteys kotiisi mistä päin maailmaa tahansa. Painat ”Yhdistä tämä koti”, vahvistat sähköpostiosoitteesi, ja kotisi saa oman osoitteensa. Reitittimeen ei tarvitse asettaa mitään.",
+    "second": "Kotisi avaa yhteyden itse, ja välityspalvelin välittää sen eteenpäin pystymättä lukemaan sitä. Postkvanttinen avaintenvaihto toimii klassisen rinnalla. Kehitämme Remote Linkiä vielä, ja se on jo saatavilla testattavaksi.",
+    "more": "Näin Remote Link toimii",
+    "date": "{date} päivätty versio.",
+    "privacy": {
+      "title": "Tietosuoja",
+      "lead": "Yhdellä lauseella: kotisi pysyy kotona, ja me säilytämme vain sen, mitä sen yhdistäminen vaatii.",
+      "home": {
+        "title": "Mikä pysyy kotonasi",
+        "text": "Laitteesi, historiasi, sääntösi, kotisi ihmiset ja heidän salasanansa pysyvät omalla koneellasi. Mikään niistä ei päädy meille."
+      },
+      "keep": {
+        "title": "Mitä säilytämme",
+        "text": "Säilytämme sähköpostiosoitteesi ja jokaisesta yhdistämästäsi kodista sen nimen, koneen mallin, {product}-version, osoitteen, tilauksen ja sen, paljonko liikennettä se käytti kuukaudessa. Kun maksat, säilytämme myös laskutusosoitteesi maan."
+      },
+      "relay": {
+        "title": "Mitä välityspalvelin näkee",
+        "text": "Se näkee, mihin kotiin yhteyttä otetaan, paljonko dataa kulkee ja yhteyden ajan myös internetosoitteen, josta yhteys tulee. Sisältö on salattu koko matkan kotiisi asti. Välityspalvelin ei voi lukea eikä muuttaa sitä. Se säilyttää vain kaksi lukua: datan määrän ja yhteyksien määrän."
+      },
+      "helpers": {
+        "title": "Ketkä työskentelevät meille",
+        "text": "{aws} pyörittää tilipalvelua Saksassa ja lähettää kirjautumiskoodit; pyyntö voi kulkea jonkin sen toisessa maassa olevan toimipisteen kautta. {hetzner} pyörittää välityspalvelimia Saksassa. {stripe} ottaa maksut vastaan, joten korttitietosi eivät koskaan päädy meille."
+      },
+      "cookies": {
+        "title": "Evästeet",
+        "text": "Tilisivut asettavat vain ne evästeet, joita kirjautuminen ja maksaminen vaativat. Ketään ei seurata, tietoja ei myydä eikä mainoksia ole. Väärinkäytön varalta laskemme kirjautumisyrityksiä noin tunnin ajan tallentamatta internetosoitettasi."
+      },
+      "public": {
+        "title": "Mitä kuka tahansa voi nähdä",
+        "text": "Kotisi osoite verkossa on satunnainen nimi, ja sen varmenteen myöntää {letsencrypt}. Kuten jokainen verkon varmenne, se on julkisessa luettelossa. Luettelo näyttää osoitteen eikä mitään siitä, kuka siellä asuu."
+      },
+      "long": {
+        "title": "Kuinka kauan säilytämme tietoja",
+        "text": "Kunnes poistat tilisi: silloin sähköpostiosoitteesi ja kaikki kotisi poistuvat heti. Tekniset lokit poistuvat 30 päivän ja varmuuskopiot 35 päivän kuluttua. Merkintä siitä, mitä on tehty, säilyy ilman sähköpostiosoitettasi kaksi vuotta, ja poistetun kodin satunnainen nimi säilyy yhden vuoden. {stripe} säilyttää laskut niin kauan kuin laki vaatii. Jos kirjautumiskoodia ei voitu toimittaa sinulle tai merkitsit sen roskapostiksi, {aws} pitää sähköpostiosoitteesi luettelossaan osoitteista, joihin se ei enää kirjoita."
+      },
+      "rights": {
+        "title": "Oikeutesi",
+        "text": "Voit kysyä, mitä tietoja sinusta säilytetään, pyytää niiden oikaisemista tai poistamista, ottaa ne mukaasi tai vastustaa niiden käyttöä. Voit myös tehdä valituksen asuinmaasi tietosuojaviranomaiselle."
+      },
+      "who": {
+        "title": "Kuka on vastuussa",
+        "text": "Kunnes {product}-projektilla on oma oikeudellinen muoto, tarjoamme Remote Linkin kumppanimme kautta. Kumppani, {company}, vastaa näistä tiedoista. Postiosoite on {address}."
+      }
+    },
+    "terms": {
+      "title": "Käyttöehdot",
+      "lead": "Nämä ehdot koskevat vain Remote Linkiä. {product} itsessään kuuluu oman avoimen lähdekoodin lisenssinsä piiriin.",
+      "what": {
+        "title": "Mitä saat",
+        "text": "Kotisi saa oman osoitteensa, ja tavoitat sen mistä tahansa, kun kotisi on toiminnassa ja yhteydessä internetiin. Remote Link on nyt testattavana, joten se voi vielä muuttua, olla tauolla tai pettää."
+      },
+      "account": {
+        "title": "Tilisi",
+        "text": "Kirjaudut sisään sähköpostiosoitteellasi ja siihen lähetettävällä koodilla. Pidä siitä postilaatikosta huolta: se, joka voi lukea sitä, voi myös kirjautua sisään. Yhdistä vain koteja, jotka ovat omiasi tai joiden omistaja suostuu siihen, enintään 20."
+      },
+      "price": {
+        "title": "Mitä se maksaa",
+        "text": "Maksat jokaisesta kodista erikseen, kuukausittain tai vuosittain. [Hinta](price) on Remote Linkin sivulla, ja näet koko summan veroineen ennen kuin maksat. Tilaus uusiutuu itsestään, kunnes irtisanot sen."
+      },
+      "cancel": {
+        "title": "Irtisanominen",
+        "text": "Voit irtisanoa tilauksen tilisivuilla milloin tahansa. Remote Link toimii silloin maksamasi kauden loppuun, eikä mitään enää veloiteta. Jos poistat kodin tai tilin, tilaus päättyy heti, eikä loppukaudesta makseta hyvitystä, paitsi alla mainittujen 14 päivän aikana. Kotisi itse jatkaa toimintaansa kuten ennenkin."
+      },
+      "withdraw": {
+        "title": "Jos muutat mielesi",
+        "text": "Kuluttajat Euroopan unionissa voivat peruuttaa sopimuksen 14 päivän kuluessa tilauksen tekemisestä syytä ilmoittamatta, ja he saavat rahansa takaisin. Jos pyysit meitä aloittamaan heti, maksat vain peruuttamiseen mennessä kuluneista päivistä. Kirje alla olevaan osoitteeseen riittää."
+      },
+      "failed": {
+        "title": "Jos maksu epäonnistuu",
+        "text": "Maksua yritetään uudelleen, ja kotisi on tavoitettavissa vielä 14 päivää. Sen jälkeen etäyhteys on poikki, kunnes maksu onnistuu."
+      },
+      "fair": {
+        "title": "Kohtuullinen käyttö",
+        "text": "Jokaisella kodilla on 50 GB liikennettä kuukaudessa. Sen ylittyessä yhteys on hitaampi kuukauden loppuun, mutta sitä ei koskaan katkaista. Ethän hyökkää palvelua vastaan tai ylikuormita sitä, etkä käytä sitä mihinkään lainvastaiseen."
+      },
+      "promise": {
+        "title": "Mitä emme voi luvata",
+        "text": "Remote Link voi katketa. Älä luota pelkästään siihen hälytyksissä, lääkinnällisissä tarpeissa tai missään, missä joku voisi loukkaantua. Vastaamme täysimääräisesti vahingosta, jonka aiheutamme tahallamme tai törkeällä huolimattomuudella, sekä aina, kun laki niin sanoo. Muuten emme lain sallimissa rajoissa vastaa lievästä huolimattomuudesta, välillisestä vahingosta emmekä saamatta jääneestä voitosta."
+      },
+      "changes": {
+        "title": "Jos nämä ehdot muuttuvat",
+        "text": "Voimassa olevat ehdot ovat aina täällä. Ennen kuin ehtojen tai hinnan muutos koskee tilaustasi, kerromme siitä ajoissa, jotta ehdit irtisanoa tilauksen. Jo maksamasi kausi pysyy ennallaan."
+      },
+      "law": {
+        "title": "Suojasi",
+        "text": "Asuinmaasi lait, jotka suojaavat kuluttajia, pätevät aina."
+      },
+      "who": {
+        "title": "Kuka palvelun tarjoaa",
+        "text": "Kunnes {product}-projektilla on oma oikeudellinen muoto, tarjoamme Remote Linkin kumppanimme kautta. Teet tämän sopimuksen kumppanin kanssa: {company}, {address}."
+      }
+    }
+  },
+  "website": {
+    "eyebrow": "Tämä sivusto",
+    "title": "Se ei kerää sinusta mitään",
+    "lead": "Ei tiliä, ei evästeitä, ei lomakkeita, ei kävijöiden laskemista, eikä mitään ladata muilta sivustoilta, ellet itse pyydä sitä.",
+    "visit": {
+      "title": "Mitä tapahtuu, kun käyt täällä",
+      "choices": {
+        "title": "Valintasi pysyvät sinulla",
+        "text": "Oma selaimesi muistaa, mitä valitset täällä, kuten vaalean tai tumman teeman tai kielen. Sitä ei koskaan lähetetä meille."
+      },
+      "language": {
+        "title": "Selaimesi kieli",
+        "text": "Sivut avautuvat kielellä, jota selaimesi pyytää, tai englanniksi, jos meillä ei ole sitä kieltä. Tämä ratkaistaan selaimessasi: emme kerää emmekä tallenna tätä tietoa."
+      },
+      "host": {
+        "title": "Sivujen toimittaminen",
+        "text": "Sivut toimittaa {aws}, joka tarvitsee internetosoitteesi vastatakseen sinulle, kuten jokainen sivusto. Emme pidä lokia käynneistä."
+      },
+      "demo": {
+        "title": "Live-demo",
+        "text": "Selaimesi ei pyydä mitään, ennen kuin painat painiketta, josta saat tämän viikon salasanan. Vasta sitten se hakee salasanan demon palvelimelta, joka tarvitsee internetosoitteesi vastatakseen sinulle, kuten jokainen sivusto. Sivu ei tallenna salasanaa mihinkään."
+      },
+      "city": {
+        "title": "Kaupunkisi demossa",
+        "text": "Demo sijoittuu Lontooseen, kunnes valitset oman kaupunkisi sen ensimmäisellä sivulla. Demon palvelin etsii sen luettelostaan eikä tallenna sitä. Selaimesi muistaa valitsemasi kaupungin."
+      },
+      "app": {
+        "title": "{product} itse",
+        "text": "Ilman Remote Linkiä {product} ei lähetä meille mitään. Sen päivitykset ja markkinapaikan luettelo ovat tiedostoja, jotka se hakee palvelusta {github}, ja tämä palvelu näkee internetosoitteen, josta pyyntö tulee. Tiliä ei tarvita, eikä mikään pyynnössä nimeä sinua tai kotiasi."
+      }
+    },
+    "terms": {
+      "title": "Tämän sivuston käyttöehdot",
+      "use": {
+        "title": "Käytä vapaasti",
+        "text": "Lue, linkitä, lainaa ja jaa."
+      },
+      "care": {
+        "title": "Huolella kirjoitettu",
+        "text": "Huolehdimme siitä, että sivut pitävät paikkansa, mutta niissä voi olla virheitä, ja {product} on voinut edetä sen jälkeen, kun sivu kirjoitettiin."
+      },
+      "others": {
+        "title": "Nimet ja linkit",
+        "text": "Tuotenimet kuuluvat omistajilleen. Linkit vievät muiden sivustoille, ja niillä on omat sääntönsä."
+      }
+    }
+  }
+}

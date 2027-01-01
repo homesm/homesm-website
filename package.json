@@ -1,0 +1,22 @@
+{
+  "name": "homesm-website",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The static site of home-sm.com",
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "dev": "node tools/build.mjs --pseudo && node tools/serve.mjs",
+    "serve": "node tools/serve.mjs",
+    "check": "sh tools/check.sh",
+    "check:texts": "node tools/check-texts.mjs",
+    "i18n": "node tools/i18n-sync.mjs"
+  },
+  "dependencies": {
+    "markdown-it": "15.0.3"
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "site": {
+    "skip": "Gå til innholdet",
+    "title": "{page} · {product}",
+    "meaning": "{product} står for {name}."
+  },
+  "nav": {
+    "label": "Hovedmeny",
+    "menu": "Meny",
+    "home": "Forside",
+    "features": "Funksjoner",
+    "download": "Last ned",
+    "marketplace": "Markedsplass",
+    "demo": "Live-demo",
+    "docs": "Dokumentasjon",
+    "github": "HomeSM på GitHub",
+    "close": "Lukk menyen"
+  },
+  "language": {
+    "menu": "Språk",
+    "offer": "Denne siden finnes også på norsk.",
+    "offerLink": "Les den på norsk",
+    "dismiss": "Nei takk"
+  },
+  "theme": {
+    "dark": "Mørkt tema"
+  },
+  "depth": {
+    "simple": "Enkel",
+    "technical": "Teknisk",
+    "show": "Vis:"
+  },
+  "status": {
+    "available": "Tilgjengelig",
+    "ready": "Klar",
+    "testing": "Kan testes nå",
+    "soon": "Kommer snart",
+    "planned": "Planlagt"
+  },
+  "stage": {
+    "production": "Produksjonsklar",
+    "candidate": "Utgivelseskandidat",
+    "dev": "Utviklingsversjon"
+  },
+  "release": {
+    "ready": "HomeSM åpnes for alle med den første utgivelsen. Klar viser det som er bygget for den."
+  },
+  "cta": {
+    "tour": "Ta omvisningen",
+    "demo": "Prøv live-demoen",
+    "download": "Last ned",
+    "docs": "Les dokumentasjonen"
+  },
+  "close": {
+    "eyebrow": "Kom i gang",
+    "title": "Mindre maskinvare. Mer hjem.",
+    "lead": {
+      "soon": "Ta en omvisning i appen nå. Live-demoen og nedlastingen åpner med den første offentlige utgivelsen.",
+      "demo": "Klikk deg gjennom et hjem i live-demoen nå. Nedlastingen åpner med den første offentlige utgivelsen.",
+      "release": "Ta en omvisning i appen, eller installer HomeSM på en datamaskin du allerede har.",
+      "both": "Klikk deg gjennom et hjem i live-demoen, eller installer HomeSM på en datamaskin du allerede har."
+    },
+    "story": "Historien bak HomeSM"
+  },
+  "hood": {
+    "label": "Under panseret"
+  },
+  "copy": {
+    "copy": "Kopier",
+    "copied": "Kopiert",
+    "failed": "Ikke kopiert"
+  },
+  "figure": {
+    "note": "Merknad {mark}",
+    "about": "omtrent {value}",
+    "under": "under {value}",
+    "plus": "{value}+"
+  },
+  "footer": {
+    "tagline": "Lett hjemmeautomasjon, laget av HomeSM.",
+    "product": "Produkt",
+    "explore": "Utforsk",
+    "project": "Prosjekt",
+    "features": "Funksjoner",
+    "download": "Last ned",
+    "install": "Installasjonsveiledning",
+    "releases": "Versjonsmerknader",
+    "demo": "Live-demo",
+    "marketplace": "Markedsplass",
+    "docs": "Dokumentasjon",
+    "remoteLink": "Remote Link",
+    "about": "Om oss",
+    "github": "GitHub",
+    "provided": "{product} er et uavhengig prosjekt med åpen kildekode.",
+    "trademarks": "Produktnavn er varemerker som tilhører sine eiere. HomeSM er ikke tilknyttet eller godkjent av dem."
+  },
+  "art": {
+    "memory": {
+      "label": "Minnet til programmene i HomeSM, side om side: omtrent {total} MB til sammen.",
+      "added": "Lastes bare inn når du slår dem på",
+      "running": "med de viktigste programmene i gang",
+      "mb": "{mb} MB"
+    },
+    "compare": {
+      "label": "HomeSM bruker omtrent {ours} MB med de viktigste programmene i gang. Et mye brukt åpent system for hjemmeautomasjon krever en maskin med {gb} GB eller mer.",
+      "theirs": "Maskinen et mye brukt åpent system for hjemmeautomasjon krever",
+      "theirsValue": "{gb} GB eller mer"
+    },
+    "homes": {
+      "label": "Én app når to hjem og en boligblokk. I det første hjemmet går to Zigbee-nettverk og et Z-Wave-nettverk side om side.",
+      "app": "Én app",
+      "home": "Hjem",
+      "second": "Hjem nummer to",
+      "building": "Boligblokk"
+    },
+    "arch": {
+      "label": "Slik er HomeSM bygget: kjernen har modellen, reglene og tilgangene. Webappen, API-et og webhooks snakker med den. Hver enhetsfamilie er en egen modul, koblet til kjernen med JSON-RPC over en lokal socket, og en modul som krasjer, startes på nytt av seg selv.",
+      "ui": "Webapp",
+      "uiNote": "på alle skjermer",
+      "api": "API",
+      "webhooks": "alle tjenester kan starte en regel",
+      "core": "Kjerne",
+      "model": "Modell",
+      "rules": "Regler",
+      "permissions": "Tilganger",
+      "contract": "JSON-RPC over en lokal socket",
+      "restarting": "starter på nytt",
+      "more": "Flere moduler",
+      "restart": "Et krasj starter den delen på nytt, aldri hele hjemmet."
+    }
+  }
+}

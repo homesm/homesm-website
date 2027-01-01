@@ -1,0 +1,245 @@
+{
+  "meta": {
+    "title": "Om",
+    "description": "Historien bag HomeSM, et uafhængigt open source-projekt til det smarte hjem: hvordan det begyndte, hvem der skal tage sig af det, hvad det står for, og hvordan HomeSM Remote Link og dette websted behandler dine data."
+  },
+  "hero": {
+    "eyebrow": "Om",
+    "title": "Det begyndte med én lille hub",
+    "lead": "{product} står for {name}. Det er et uafhængigt open source-system til det smarte hjem, gratis at bruge derhjemme."
+  },
+  "story": {
+    "eyebrow": "Vores historie",
+    "title": "Sådan blev {product} til",
+    "hub": {
+      "title": "Én hub, én beskeden plan",
+      "first": "Det startede med en lille hub til det smarte hjem, SMHUB, og et enkelt ønske: software, der selv kunne styre et hjem på den. Planen var beskeden: tænde lyset, aflæse sensorerne og være i hukommelsen på et meget lille kort.",
+      "second": "Netop det sidste formede alt, hvad der kom efter. Når hukommelsen er knap, tænker man sig om to gange, hver gang man tilføjer noget, og gør det ordentligt første gang."
+    },
+    "appetite": {
+      "title": "Det ene førte til det andet",
+      "first": "Så virkede lyset, og vi ville have regler, der siger, hvorfor de kørte. Reglerne virkede, og vi ville have en plantegning at se dem på. Efter planen kom indkøbslister, så en kalender, for et hjem skal også vide, hvornår skolen begynder, en chat til familien, en visning lavet til børn, og en side, der viser, hvor energien bliver af.",
+      "second": "Ingen havde planlagt alt det. Hver ting, der virkede, viste os den næste, vi manglede."
+    },
+    "whole": {
+      "title": "Det voksede fra sin hub",
+      "first": "En dag var det ikke længere software til én hub. Det kørte også på en pc, det talte med enheder fra mange producenter, og det var blevet et helt system til det smarte hjem. Så det fik sit eget navn: {product}."
+    }
+  },
+  "join": {
+    "eyebrow": "Vær med",
+    "title": "Døren er åben",
+    "lead": "Alle kan hjælpe {product} videre, uanset hvor de er, og med det, de kan. Du behøver ikke at være programmør.",
+    "build": {
+      "title": "Byg",
+      "body": "Skriv kode, beskriv en enhed, som {product} ikke kender endnu, eller design et printkort eller et kabinet."
+    },
+    "shape": {
+      "title": "Form",
+      "body": "Tegn en skærm, gør en sætning enklere, eller gør appen klar og tydelig på dit eget sprog."
+    },
+    "try": {
+      "title": "Prøv",
+      "body": "Brug det derhjemme, og fortæl os, hvad der gik galt, og hvad din familie gerne ville have."
+    },
+    "share": {
+      "title": "Del",
+      "body": "Skriv en vejledning, hjælp en nabo med den første lampe, eller bidrag med det, du ved om energi, sikkerhed eller at drive et projekt sammen."
+    },
+    "state": "Vil du hjælpe, eller har du en idé? Projektet bor på GitHub, og det er stedet at sige det."
+  },
+  "values": {
+    "eyebrow": "Værdier",
+    "title": "Det står det for",
+    "lead": "Én idé bærer {product}: et stort hjem på et lille fodaftryk. Seks ting gør den virkelig.",
+    "lean": {
+      "title": "Kører på næsten ingenting",
+      "body": "Et helt hjem på under {memory} hukommelse. En lille hub eller en computer, du allerede har, er nok."
+    },
+    "own": {
+      "title": "Kører på det, du allerede ejer",
+      "body": "En bærbar, en pc, en Raspberry Pi eller en {smhub}, og en NAS med {docker}. Én sikkerhedskopi tager hjemmets rum, regler og historik med fra den ene til den næste."
+    },
+    "friendly": {
+      "title": "Venligt for alle derhjemme",
+      "body": "Enkelt som standard, hver mulighed én kontakt væk. Startskærmen bygger sig selv, og regler laves af kort i et almindeligt sprog."
+    },
+    "more": {
+      "title": "Klarer det, andre går udenom",
+      "body": "Flere {zigbee}-, {zwave}- og {thread}-netværk på én gang, mange hjem i én app, regler testet mod i går, og hver handling forklaret."
+    },
+    "ai": {
+      "title": "Bygget til AI fra starten",
+      "body": "Hver enhed og hver værdi har en type, så en AI-model kan læse hjemmet. En assistent har dine rettigheder og intet mere, og låse, alarmer og garagen kræver først din bekræftelse. Selve projektet er åbent for udvikling med AI."
+    },
+    "itself": {
+      "title": "Passer sig selv",
+      "body": "Hver del er sit eget program og genstarter af sig selv. Det virker uden internet, og intet slukker det: intet licenstjek, ingen konto. Det tjekker hver regel, før den kører, og tager en sikkerhedskopi før hver opdatering."
+    }
+  },
+  "source": {
+    "eyebrow": "Koden",
+    "title": "Open source",
+    "lead": "Kernen, webappen og modulsættet i {product} bliver open source under licensen {licence}.",
+    "leadPublic": "Kernen, webappen og modulsættet i {product} er open source under licensen {licence}.",
+    "code": {
+      "title": "Kernen, webappen og modulsættet",
+      "soon": "Deres repositorier åbner med den første offentlige udgivelse. Så kan du læse hver linje og bygge det selv.",
+      "public": "Deres repositorier er offentlige: læs hver linje, og byg det selv."
+    },
+    "market": {
+      "title": "Markedspladsen",
+      "body": "Listen over apps, enhedsbeskrivelser og opskrifter til {product} i et offentligt repository. Deling med en formular åbner sammen med markedspladsen.",
+      "link": "Markedspladsen på GitHub"
+    }
+  },
+  "association": {
+    "title": "Foreningen",
+    "first": "Vi er ved at stifte en almennyttig forening, der skal forvalte {product} og lignende projekter: {association} ({site}).",
+    "second": "Hvert abonnement på Remote Link hjælper projektet med at vokse: det hele, hundrede procent, går til udviklingen."
+  },
+  "remote": {
+    "eyebrow": "Fjernadgang",
+    "title": "Hvad {link} er",
+    "lead": "{product} styrer dit hjem uden Remote Link, gratis og uden konto. Remote Link er noget ekstra til den tid, hvor du er væk.",
+    "first": "Det er en forbindelse til dit hjem med ét klik, uanset hvor i verden du er. Du trykker på ”Forbind dette hjem”, bekræfter din e-mail, og så får dit hjem sin egen adresse. Der er intet at indstille på routeren.",
+    "second": "Dit hjem åbner selv forbindelsen, og et relæ sender den videre uden at kunne læse den. Postkvante-nøgleudveksling arbejder ved siden af den klassiske. Vi arbejder stadig på Remote Link, og det kan allerede testes.",
+    "more": "Sådan virker Remote Link",
+    "date": "Version af {date}.",
+    "privacy": {
+      "title": "Privatliv",
+      "lead": "I én sætning: dit hjem bliver hjemme, og vi gemmer kun det, der skal til for at forbinde det.",
+      "home": {
+        "title": "Hvad der bliver i dit hjem",
+        "text": "Dine enheder, din historik, dine regler, personerne i dit hjem og deres adgangskoder bliver på din egen maskine. Intet af det når os."
+      },
+      "keep": {
+        "title": "Hvad vi gemmer",
+        "text": "Din e-mailadresse og for hvert hjem, du tilknytter, dets navn, modellen på dets maskine, dets version af {product}, dets adresse, dets abonnement og hvor meget trafik det har brugt på en måned. Når du betaler, også landet i din faktureringsadresse."
+      },
+      "relay": {
+        "title": "Hvad relæet ser",
+        "text": "Hvilket hjem der bliver spurgt efter, hvor mange data der passerer, og, så længe en forbindelse varer, den internetadresse, den kommer fra. Indholdet er krypteret hele vejen til dit hjem. Relæet kan ikke læse det eller ændre det. Det gemmer kun to tal: mængden af data og antallet af forbindelser."
+      },
+      "helpers": {
+        "title": "Hvem der arbejder for os",
+        "text": "{aws} driver kontotjenesten i Tyskland og sender loginkoderne; en forespørgsel kan gå gennem en af virksomhedens lokationer i et andet land. {hetzner} driver relæerne i Tyskland. {stripe} tager imod betalingerne, så dine kortoplysninger når aldrig os."
+      },
+      "cookies": {
+        "title": "Cookies",
+        "text": "Kontosiderne sætter kun de cookies, der er nødvendige for at logge ind og betale. Ingen bliver sporet, ingen data bliver solgt, og der er ingen reklamer. Mod misbrug tæller vi loginforsøg i cirka en time uden at gemme din internetadresse."
+      },
+      "public": {
+        "title": "Hvad alle kan se",
+        "text": "Dit hjems adresse er et tilfældigt navn med et certifikat fra {letsencrypt}. Som alle certifikater på nettet står det på en offentlig liste. Listen viser adressen og intet om, hvem der bor der."
+      },
+      "long": {
+        "title": "Hvor længe vi gemmer det",
+        "text": "Indtil du sletter din konto: det fjerner din e-mailadresse og dine hjem med det samme. Tekniske logfiler forsvinder efter 30 dage og sikkerhedskopier efter 35. En optegnelse over, hvad der er gjort, uden din e-mailadresse, bliver i to år, og det tilfældige navn på et fjernet hjem i ét år. {stripe} gemmer fakturaer, så længe loven kræver det. Hvis en loginkode ikke kunne leveres til dig, eller hvis du markerede den som spam, beholder {aws} din e-mailadresse på listen over adresser, der ikke længere skrives til."
+      },
+      "rights": {
+        "title": "Dine rettigheder",
+        "text": "Du kan spørge, hvad der er gemt om dig, få det rettet eller slettet, tage det med dig eller gøre indsigelse mod, at det bruges. Du kan også klage til databeskyttelsesmyndigheden i det land, hvor du bor."
+      },
+      "who": {
+        "title": "Hvem der er ansvarlig",
+        "text": "Indtil projektet {product} har sin egen juridiske form, tilbyder vi Remote Link gennem vores partner. Partneren, {company}, er ansvarlig for disse data. Post når frem på denne adresse: {address}."
+      }
+    },
+    "terms": {
+      "title": "Vilkår for brug",
+      "lead": "Disse vilkår gælder kun for Remote Link. For {product} selv gælder dets egen open source-licens.",
+      "what": {
+        "title": "Hvad du får",
+        "text": "Dit hjem får sin egen adresse, og du når det hvorfra som helst, så længe dit hjem kører og er online. Remote Link er der for at blive testet nu, så det kan stadig ændre sig, holde pause eller fejle."
+      },
+      "account": {
+        "title": "Din konto",
+        "text": "Du logger ind med din e-mailadresse og en kode, der sendes til den. Pas godt på den indbakke: den, der kan læse den, kan logge ind. Tilknyt kun hjem, der er dine, eller hvis ejer er indforstået, højst 20."
+      },
+      "price": {
+        "title": "Hvad det koster",
+        "text": "Du betaler for hvert hjem, pr. måned eller pr. år. [Prisen](price) står på siden om Remote Link, og du ser det fulde beløb inklusive afgifter, før du betaler. Et abonnement fornyes af sig selv, indtil du opsiger det."
+      },
+      "cancel": {
+        "title": "Opsigelse",
+        "text": "Du kan når som helst opsige abonnementet på kontosiderne. Remote Link virker så indtil slutningen af den periode, du har betalt for, og der trækkes ikke mere. Hvis du fjerner hjemmet eller sletter kontoen, slutter det med det samme, og resten af perioden refunderes ikke, undtagen inden for de 14 dage, der er nævnt nedenfor. Selve hjemmet fortsætter som før."
+      },
+      "withdraw": {
+        "title": "Hvis du fortryder",
+        "text": "Forbrugere i Den Europæiske Union kan fortryde inden for 14 dage efter, at de har tegnet abonnementet, uden at give en grund, og få deres penge tilbage. Hvis du bad os om at begynde med det samme, betaler du kun for dagene indtil da. Et brev til adressen nedenfor er nok."
+      },
+      "failed": {
+        "title": "Hvis en betaling mislykkes",
+        "text": "Den forsøges igen, og dit hjem kan stadig nås i 14 dage. Derefter stopper adgangen udefra, indtil en betaling går igennem."
+      },
+      "fair": {
+        "title": "Rimelig brug",
+        "text": "Hvert hjem har 50 GB trafik om måneden. Derover er forbindelsen langsommere, indtil måneden slutter, og den bliver aldrig afbrudt. Vi beder dig om ikke at angribe eller overbelaste tjenesten og om ikke at bruge den til noget, der er imod loven."
+      },
+      "promise": {
+        "title": "Hvad vi ikke kan love",
+        "text": "Remote Link kan blive afbrudt. Stol ikke på det alene, når det gælder alarmer, medicinske behov eller noget, hvor nogen kan komme til skade. Vi hæfter fuldt ud for skader, vi forvolder med vilje eller ved grov uagtsomhed, og overalt, hvor loven siger det. Ellers hæfter vi, så vidt loven tillader det, ikke for simpel uagtsomhed, indirekte tab eller tabt fortjeneste."
+      },
+      "changes": {
+        "title": "Hvis disse vilkår ændres",
+        "text": "De gældende vilkår står altid her. Før en ændring af vilkårene eller prisen får virkning for dit abonnement, siger vi det til dig i så god tid, at du kan nå at opsige det. En periode, du har betalt for, bliver, som den var."
+      },
+      "law": {
+        "title": "Din beskyttelse",
+        "text": "De love, der beskytter forbrugere i det land, hvor du bor, gælder altid."
+      },
+      "who": {
+        "title": "Hvem der leverer det",
+        "text": "Indtil projektet {product} har sin egen juridiske form, tilbyder vi Remote Link gennem vores partner. Du indgår denne aftale med partneren: {company}, {address}."
+      }
+    }
+  },
+  "website": {
+    "eyebrow": "Dette websted",
+    "title": "Det indsamler intet om dig",
+    "lead": "Ingen konto, ingen cookies, ingen formularer, ingen optælling af besøgende, og intet hentes fra andre websteder, medmindre du beder om det.",
+    "visit": {
+      "title": "Hvad der sker, når du besøger det",
+      "choices": {
+        "title": "Dine valg bliver hos dig",
+        "text": "Det, du vælger her, for eksempel lyst eller mørkt eller et sprog, huskes af din egen browser. Det bliver aldrig sendt til os."
+      },
+      "language": {
+        "title": "Din browsers sprog",
+        "text": "Siderne åbner på det sprog, din browser beder om, eller på engelsk, hvis vi ikke har det. Det afgøres i din browser: Vi hverken indsamler eller gemmer oplysningen."
+      },
+      "host": {
+        "title": "Levering af siderne",
+        "text": "Siderne kommer fra {aws}, som har brug for din internetadresse for at kunne svare dig, ligesom alle websteder. Vi fører ingen log over besøg."
+      },
+      "demo": {
+        "title": "Live-demoen",
+        "text": "Før du trykker på knappen til ugens adgangskode, bliver der ikke sendt nogen forespørgsel. Derefter henter din browser koden fra demoens server, som har brug for din internetadresse for at kunne svare dig, ligesom alle websteder. Siden gemmer ikke adgangskoden nogen steder."
+      },
+      "city": {
+        "title": "Din by i demoen",
+        "text": "Demoen foregår i London, indtil du vælger din egen by på dens første side. Demoens server slår den op på sin liste og gemmer den ikke. Din browser husker den by, du vælger."
+      },
+      "app": {
+        "title": "{product} selv",
+        "text": "Uden Remote Link sender {product} os intet. Opdateringerne og markedspladsens liste er filer, som det henter fra {github}, der ser den internetadresse, som forespørgslen kommer fra. Der kræves ingen konto, og intet i forespørgslen nævner dig eller dit hjem."
+      }
+    },
+    "terms": {
+      "title": "Vilkår for brug af dette websted",
+      "use": {
+        "title": "Brug det frit",
+        "text": "Læs det, link til det, citér det og del det."
+      },
+      "care": {
+        "title": "Skrevet med omhu",
+        "text": "Vi holder siderne korrekte, men der kan være fejl, og {product} kan have udviklet sig, siden en side blev skrevet."
+      },
+      "others": {
+        "title": "Navne og links",
+        "text": "Produktnavne tilhører deres ejere. Links fører til andres websteder, som har deres egne regler."
+      }
+    }
+  }
+}

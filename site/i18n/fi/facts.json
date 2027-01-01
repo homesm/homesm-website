@@ -1,0 +1,390 @@
+{
+  "platforms": {
+    "smhub": {
+      "name": "SMHUB",
+      "note": "Referenssikeskus. HomeSM on siinä sovelluksena.",
+      "steps": [
+        "Käynnistä SMHUB:si.",
+        "Avaa sen sivulta Sovellukset ja asenna HomeSM.",
+        "Avaa {address} ja ota kotisi käyttöön."
+      ],
+      "different": "HomeSM vastaa portissa {port} keskuksen omien sivujen rinnalla ja käynnistyy keskuksen mukana. Jos keskuksessa on käynnissä zeesm tai Zigbee2MQTT, sammuta se ensin Sovellukset-sivulla: HomeSM käyttää samaa Zigbee-radiota."
+    },
+    "linux-x86-64": {
+      "name": "Linux, x86-64",
+      "note": "Yksi arkisto, ei riippuvuuksia.",
+      "steps": [
+        "Pura arkisto hakemistoon /opt.",
+        "Lisää järjestelmäkäyttäjä homesm.",
+        "Kopioi kaksi systemd-yksikköä ja käynnistä ne.",
+        "Avaa {address}."
+      ],
+      "different": "Radio-ohjelmat ovat arkistossa. Ilman systemd:tä mikä tahansa palvelunhallinta voi käynnistää HomeSM:n. Jos haluat vain kokeilla, pura arkisto ja kaksoisnapsauta tiedostoa homesm."
+    },
+    "windows-x64": {
+      "name": "Windows, x64",
+      "note": "Pura ja käynnistä: yksi ohjelma, asennusohjelmaa ei tarvita.",
+      "steps": [
+        "Pura zip-tiedosto.",
+        "Kaksoisnapsauta tiedostoa homesm.exe.",
+        "Selaimesi avaa osoitteen {address}."
+      ],
+      "different": "Aluksi HomeSM vastaa vain tällä PC:llä. Käynnistä se komennolla {command}, niin myös kodin puhelimet ja tabletit voivat avata sen. Sillä ei ole omaa ikkunaa: sen kuvake näkyy kellon vieressä, ja kuvakkeen valikosta voit avata tai sulkea HomeSM:n. Ensimmäisellä käynnistyskerralla se kysyy, käynnistyykö se Windowsin mukana, jotta kotisi on taas käytettävissä, kun PC on käynnistynyt uudelleen. Se toimii vain, kun olet kirjautuneena Windowsiin. Asennusohjelmaa tai palvelua ei ole. Kotisi säilytetään ohjelman vieressä olevassa data-kansiossa, ja moduulit toimivat ilman muistirajoja. Thread ja Matter-laitteiden käyttöönotto Bluetoothin kautta vaativat Linuxin."
+    },
+    "docker-x86-64": {
+      "name": "Docker",
+      "note": "Minimaalinen image x86-64:lle ja 64-bittiselle ARMille. Se julkaistaan GitHubissa jokaisen julkaisun myötä.",
+      "steps": [
+        "Hae image GitHubin rekisteristä, kun ensimmäinen julkaisu on ilmestynyt.",
+        "Käynnistä se volyymin kanssa kotisi tietoja varten.",
+        "Avaa {address}."
+      ],
+      "different": "Image sisältää HomeSM:n eikä mitään muuta, ei edes komentotulkkia, ja toimii tavallisena käyttäjänä. Täälläkin päivität HomeSM:n sovelluksesta: uusi versio säilytetään volyymissa kotisi tietojen kanssa. Julkaistun portin takana HomeSM ei kuule laitteita, jotka ilmoittavat itsestään; Linuxissa host-verkko ratkaisee asian."
+    },
+    "linux-arm64": {
+      "name": "Linux, ARM 64-bit",
+      "note": "Yksi arkisto 64-bittiselle ARMille, kuten Raspberry Pi 3:lle, 4:lle tai 5:lle, radio-ohjelmineen."
+    },
+    "linux-armv7": {
+      "name": "Linux, ARM 32-bit",
+      "note": "Yksi arkisto 32-bittiselle ARMille, kuten vanhemmalle Raspberry Pille, radio-ohjelmineen."
+    },
+    "riscv-generic": {
+      "name": "Linux, RISC-V",
+      "note": "Yksi arkisto 64-bittisille RISC-V-korteille, kuten Milk-V Duo S:lle, radio-ohjelmineen."
+    },
+    "macos": {
+      "name": "macOS",
+      "note": "Versio Maceille, joissa on Apple silicon tai Intel-suoritin. Radio-ohjelmat ovat vielä tulossa.",
+      "steps": [
+        "Pura arkisto.",
+        "Salli ohjelma kerran Päätteessä sen README-tiedoston ohjeen mukaan ja käynnistä homesm.",
+        "Selaimesi avaa osoitteen {address}."
+      ],
+      "different": "Mac-versiossa ei vielä ole Zigbeetä, Z-Wavea, Matteria, Threadia, Tailscalea eikä WireGuardia; verkossasi olevat laitteet toimivat. macOS pyytää sinua ensimmäisellä kerralla sallimaan ohjelman. Kotisi säilytetään ohjelman vieressä olevassa data-kansiossa, ja yksi varmuuskopiotiedosto siirtää sen mille tahansa muulle koneelle."
+    },
+    "android-hub": {
+      "name": "Android-puhelin tai -tabletti",
+      "note": "HomeSM Server -sovellus tekee Android-puhelimesta tai -tabletista, myös vanhasta, Android 8:sta alkaen, kotisi keskuksen. Sen radiot ovat verkossa, kuten SLZB; USB-tikkuja ja Bluetoothia se ei tavoita."
+    },
+    "wall-panel": {
+      "name": "Android-tabletti seinäpaneelina",
+      "note": "Tabletin selaimessa, osoitteen perässä ?panel. Ei mitään asennettavaa.",
+      "steps": [
+        "Kirjaudu sisään tabletilla.",
+        "Avaa ”Asetukset › Tämä selain › Seinäpaneeli” ja napauta ”Tee tästä seinäpaneeli”.",
+        "Tai avaa kotisi osoite niin, että sen lopussa on ?panel."
+      ],
+      "different": "Paneeli näyttää yhden kotinäkymän sivun suuremmilla painikkeilla ja ilman valikoita. Se pitää näytön päällä ja himmentää sen yöllä. Poistu pitämällä kulman lukkoa painettuna kaksi sekuntia."
+    }
+  },
+  "boards": {
+    "smhub-nano": {
+      "note": "Yksi sisäänrakennettu radio. Sama piiri ja järjestelmä kuin SMHUB Essentialsissa."
+    },
+    "smhub-essentials": {
+      "note": "Sisäänrakennetut Zigbee- ja Thread-radiot sekä paikka Z-Wavelle."
+    },
+    "milk-v-duo-s": {
+      "note": "Sama piiri kuin SMHUB:ssa."
+    },
+    "luckfox-pico-ultra": {
+      "note": "Pieni kortti, jossa on 32-bittinen ARM-suoritin."
+    },
+    "laptop": {
+      "name": "Kannettava",
+      "note": "Linux tai Windows, 64-bittinen. Sellainen, joka on aina päällä kotona."
+    },
+    "pc": {
+      "name": "PC",
+      "note": "Linux tai Windows, 64-bittinen. Pöytäkone, joka on aina päällä kotona."
+    },
+    "mini-pc": {
+      "name": "Minitietokone",
+      "note": "Linux tai Windows, 64-bittinen. Pieni ja hiljainen, tehty olemaan aina päällä."
+    },
+    "single-board": {
+      "name": "Yhden piirilevyn tietokone"
+    },
+    "android-tablet": {
+      "name": "Android-puhelin tai -tabletti",
+      "note": "HomeSM itse Android-puhelimessa tai -tabletissa, myös vanhassa."
+    },
+    "macbook": {
+      "note": "macOS Apple siliconilla."
+    }
+  },
+  "footprint": {
+    "core": {
+      "label": "Ydin"
+    },
+    "zigbee": {
+      "label": "Zigbee"
+    },
+    "matter": {
+      "label": "Matter"
+    },
+    "zwave": {
+      "label": "Z-Wave"
+    },
+    "thread": {
+      "label": "Thread"
+    },
+    "tailscale": {
+      "label": "Tailscale"
+    },
+    "phones": {
+      "label": "Puhelimet"
+    },
+    "all": {
+      "label": "Kaikki yllä olevat"
+    },
+    "values": {
+      "memory": "~{mb} MB"
+    }
+  },
+  "remote-access": {
+    "tailscale": {
+      "title": "Tailscale",
+      "what": "Ota se käyttöön kohdassa Asetukset ja hyväksy sitten keskus tailnetissäsi.",
+      "how": "HomeSM:llä on oma Tailscale-asiakkaansa, joten keskuksessa ei toimi Tailscale-sovellusta. SMHUB:ssa se vie noin {own} muistia, kun Tailscalen oma sovellus vie noin {app}{note}. Se on tehty Tailscalen ohjauspalvelimelle ja Headscalelle, ja se on testattu Headscalella. Laitteiden kanssa, joissa on Tailscale 1.106 tai uudempi, se käyttää Tailscalen omaa postkvanttista kättelyä."
+    },
+    "remote-link": {
+      "title": "Remote Link",
+      "what": "Vaihtoehto työkaluille, jotka määrität itse: yhden napsautuksen yhteys, jota vielä kehitämme. Sillä tavoitat kotisi mistä päin maailmaa tahansa, postkvanttisesti suojattuna. Se on jo saatavilla testattavaksi.",
+      "how": "Paina ”Yhdistä tämä koti”, vahvista sähköpostiosoitteesi, niin kotisi saa oman osoitteensa. Keskus avaa lähteviä tunneleita välityspalvelimelle, joka välittää liikenteen eikä voi lukea sitä. Reitittimeen ei tarvitse asettaa mitään. Yhteydet käyttävät postkvanttista avaintenvaihtoa klassisen rinnalla."
+    },
+    "wireguard": {
+      "title": "WireGuard",
+      "what": "Yhdistä HomeSM omaan WireGuard-palvelimeesi ja avaa kotisi jokaisesta siihen liitetystä laitteesta.",
+      "how": "HomeSM ottaa yhteyden palvelimeesi ja pitää tunnelin auki, joten reitittimeesi ei tarvitse avata mitään. Tunneli toimii HomeSM:n sisällä minkä tahansa koneella jo olevan VPN:n rinnalla, ja sille luodaan oletuksena esijaettu avain."
+    },
+    "ddns": {
+      "title": "Dynaaminen DNS",
+      "what": "Tavoita kotisi omalla nimellä, kun reitittimessäsi on avattu portti.",
+      "how": "Kotisi pitää saman nimen, vaikka internetpalveluntarjoajan antama osoite vaihtuu: DuckDNS, Cloudflare, deSEC, No-IP, Dynu tai jokin muu palvelu. Tällä tavalla HomeSM ei salaa sivuaan, joten aseta sen eteen käänteinen välityspalvelin, jolla on varmenne, tai käytä jotakin muista tavoista."
+    },
+    "own-vpn": {
+      "title": "Oma VPN",
+      "what": "Onko sinulla jo VPN? HomeSM toimii sen takana.",
+      "how": "HomeSM vastaa kotiverkossasi, joten mikä tahansa VPN, joka tavoittaa verkkosi, tavoittaa myös HomeSM:n."
+    }
+  },
+  "networks": {
+    "zigbee": {
+      "name": "Zigbee",
+      "gets": "Valot, pistorasiat, anturit, painikkeet, verhot, termostaatit ja patteriventtiilit, lukot, tuulettimet ja sireenit monilta valmistajilta.",
+      "needs": "Zigbee-radio, jossa on Texas Instrumentsin tai Silicon Labsin piiri: SMHUB:n oma, USB-tikku tai verkkokoordinaattori, kuten SLZB.",
+      "several": "Jopa {networks} Zigbee-verkkoa rinnakkain, yksi kutakin radiota kohden, yhteensä jopa {devices} laitetta."
+    },
+    "zwave": {
+      "name": "Z-Wave",
+      "gets": "Pistorasiat, kytkimet, himmentimet, verhot, termostaatit, lukot, anturit ja kaukosäätimet, jotka lisätään QR-koodilla.",
+      "needs": "USB-liitäntäinen Z-Wave-ohjain tai sellainen, jonka SLZB tarjoaa verkon kautta.",
+      "several": "Yksi Z-Wave-verkko kutakin ohjainta kohden, useita rinnakkain."
+    },
+    "matter": {
+      "name": "Matter",
+      "gets": "Matter-logolla merkityt laitteet Wi-Fin, Ethernetin ja Threadin kautta sekä muista Matter-sovelluksista asetuskoodilla jaetut laitteet. Koodilla voit jakaa myös omasi niille.",
+      "needs": "Wi-Fi- ja Ethernet-laitteet eivät tarvitse mitään. Uusien laitteiden käyttöönottoon Bluetooth-sovitin Linuxissa ja Thread-laitteille Thread-radio.",
+      "several": "Useita Matter-verkkoja, kullakin omat avaimensa."
+    },
+    "thread": {
+      "name": "Thread",
+      "gets": "HomeSM on Thread-reunareitittimesi, joten Threadia käyttävät Matter-laitteet liittyvät kotiisi.",
+      "needs": "Thread-radio: SMHUB:n oma, SLZB, joka tarjoaa sellaisen, tai USB-tikku. Thread vaatii Linuxin.",
+      "several": "Jopa {networks} Thread-verkkoa, yksi kutakin radiota kohden."
+    },
+    "bluetooth": {
+      "name": "Bluetooth",
+      "gets": "Lähettävät anturit ja tunnisteet, kuten Xiaomin, Goveen, Ruuvin ja SwitchBotin: lämpömittarit, ovi-, liike- ja vuotoanturit, painikkeet sekä tunnisteet, jotka kertovat, kuka on lähellä.",
+      "needs": "Bluetooth-sovitin Linuxissa tai Bluetooth-välittimet verkossa. SMHUB:ssa on oma."
+    },
+    "wifi": {
+      "name": "Wi-Fi-laitteet",
+      "gets": "Shelly, WLED, ESPHome, Tasmota, TP-Link Kasa ja Tapo, televisiot, kaiuttimet ja kamerat Wi-Fi-verkossasi.",
+      "needs": "Ei mitään. Niiden tarvitsee vain olla samassa verkossa."
+    },
+    "ethernet": {
+      "name": "Ethernet-laitteet",
+      "gets": "Hue Bridget, reitittimet, UniFi-konsolit, NAS- ja UPS-laitteet, tulostimet ja muut kaapelilla liitetyt laitteet.",
+      "needs": "Ei mitään. Niiden tarvitsee vain olla samassa verkossa."
+    },
+    "mqtt": {
+      "name": "MQTT",
+      "gets": "HomeSM:n oma MQTT-välittäjä sekä laitteet, jotka muut ohjelmat ilmoittavat MQTT:n kautta, kuten Zigbee2MQTT-sillat.",
+      "needs": "Ei mitään lisää. Käytä HomeSM:n omaa välittäjää tai sellaista, joka sinulla jo on käytössä."
+    },
+    "infrared": {
+      "name": "Infrapuna",
+      "gets": "Opeta kaukosäätimiesi painikkeet ja lähetä niitä sovelluksesta ja säännöistä. Broadlinkilla myös 433 ja 315 MHz:n radiokaukosäätimet.",
+      "needs": "SMHUB Essentialsin tai Premiumin infrapuna tai verkossa oleva Broadlink-yleiskaukosäädin."
+    }
+  },
+  "integrations": {
+    "zigbee": {
+      "summary": "Zigbee-valot, -pistorasiat, -anturit, -painikkeet, -verhot, -termostaatit, -lukot, -tuulettimet ja -sireenit monilta valmistajilta."
+    },
+    "zwave": {
+      "summary": "Z-Wave-pistorasiat, -kytkimet, -himmentimet, -verhot, -termostaatit, -lukot, -anturit ja -kaukosäätimet, SmartStart-tuella."
+    },
+    "matter": {
+      "summary": "Matter-laitteet Wi-Fin, Ethernetin ja Threadin kautta."
+    },
+    "thread": {
+      "summary": "Thread-reunareititin jokaisessa radiossa Threadia käyttäville Matter-laitteille."
+    },
+    "bluetooth": {
+      "summary": "Lähettävät Bluetooth-anturit, -majakat ja -tunnisteet, kuten Xiaomin, Goveen, Ruuvin ja SwitchBotin, jotka keskus tai Bluetooth-välittimet kuulevat."
+    },
+    "mqttsm": {
+      "summary": "HomeSM:n oma MQTT-välittäjä, jossa laitteet, sillat ja muut järjestelmät kohtaavat."
+    },
+    "mqtt": {
+      "summary": "Laitteet, jotka Zigbee2MQTT, Z-Wave JS UI, OpenMQTTGateway, ebusd ja muut ohjelmat ilmoittavat MQTT:n kautta."
+    },
+    "described": {
+      "summary": "Yksinkertaiset HTTP-, MQTT- ja Modbus TCP -laitteet tiedostossa kuvattuina, ilman koodia."
+    },
+    "hub": {
+      "summary": "SMHUB:n oma valorengas, summeri ja painikkeet, infrapuna Essentialsissa ja Premiumissa sekä tekstiviestit, jos siihen on asennettu modeemi."
+    },
+    "smlight": {
+      "summary": "SLZB-koordinaattorit ja SMHUBit: niiden tila, radiot ja laiteohjelmistot."
+    },
+    "wled": {
+      "summary": "WLEDiä käyttävät valot ja LED-nauhat."
+    },
+    "shelly": {
+      "summary": "Kaikkien sukupolvien Shelly-laitteet niiden paikallisten rajapintojen kautta."
+    },
+    "esphome": {
+      "summary": "ESPHome-laiteohjelmistoa käyttävät laitteet, salattuina tai ilman salausta."
+    },
+    "tasmota": {
+      "summary": "Tasmota-laiteohjelmistoa käyttävät pistorasiat, kytkimet, valot, energiamittarit ja anturit."
+    },
+    "hue": {
+      "summary": "Philips Hue -valot, -anturit ja -kytkimet enintään 8 Hue Bridgen kautta."
+    },
+    "tplink": {
+      "summary": "TP-Link Kasa- ja Tapo-pistorasiat, -kytkimet, -lamput ja -nauhat omassa verkossasi."
+    },
+    "broadlink": {
+      "summary": "Broadlink-yleiskaukosäätimet: opeta ja lähetä infrapuna- ja radiopainikkeita."
+    },
+    "camera": {
+      "summary": "Reolink- ja ONVIF-kamerat sekä mikä tahansa kamera osoitteensa kautta: liike, ihmiset ja ovikellon painallukset säännöillesi sekä pysäytyskuvat ilmoituksissa. Ei suoraa kuvaa eikä tallennusta."
+    },
+    "fritz": {
+      "summary": "FRITZ!Box reitittimenä ja sen FRITZ!SmartHome-laitteet."
+    },
+    "unifi": {
+      "summary": "UniFi Network ja Protect: tukiasemat, PoE-portit, läsnäolo, kamerat ja anturit."
+    },
+    "servers": {
+      "summary": "Synology NAS, UPS Network UPS Toolsin kautta sekä AdGuard Home."
+    },
+    "nettools": {
+      "summary": "Vastaako kone, Wake on LAN ja internetin nopeustesti."
+    },
+    "printer": {
+      "summary": "Verkkotulostimet: mitä ne tekevät, muste ja väriaine sekä tulostetut sivut."
+    },
+    "phones": {
+      "summary": "Kuka on kotona, Wi-Fi-verkkosi puhelimien perusteella, Linuxissa ja SMHUB:ssa."
+    },
+    "upnp": {
+      "summary": "Sonos-, UPnP- ja DLNA-soittimet, Denon- ja Marantz-vahvistimet, NAS-laitteen, Plexin tai Jellyfinin musiikki sekä UPnP-reitittimet."
+    },
+    "cast": {
+      "summary": "Chromecastit, Google- ja Nest-kaiuttimet ja -näytöt sekä kaiutinryhmät."
+    },
+    "tv": {
+      "summary": "LG webOS, Samsung Tizen sekä Android TV- ja Google TV -laitteet."
+    },
+    "spotify": {
+      "summary": "Mitä Spotify-tili soittaa Spotify Connect -laitteillaan."
+    },
+    "p1": {
+      "summary": "Älymittarit luettuina P1-porttinsa kautta USB-kaapelilla, verkkosillalla tai HomeWizard P1 -mittarilla, niihin liitetyt kaasu- ja vesimittarit mukaan lukien."
+    },
+    "solar": {
+      "summary": "Aurinkosähköinvertterit, hybridi-invertterit ja kotiakut kotiverkossasi: SMA, SolarEdge, KOSTAL ja muut SunSpecin kautta, Fronius, Tesla Powerwall 2 ja Powerwall+, Huawei ja Sungrow."
+    },
+    "charging": {
+      "summary": "OCPP 1.6J:tä tukevat latausasemat ja latauksenhallinta evcc."
+    },
+    "cars": {
+      "summary": "Teslan, Volvon, Škodan, BMW:n ja MINIn autot valmistajien palvelujen kautta."
+    },
+    "influxdb": {
+      "summary": "Kopioi kotisi lukemat ja tilastot omaan InfluxDB-tietokantaasi, versioon 1, 2 tai 3."
+    },
+    "online": {
+      "summary": "Sää, sadetutka, aurinkoennuste, sähkön hiili-intensiteetti, sähkön hinnat, radioasemat, arvo verkko-osoitteesta, puheääni sekä tekoälymallit Claude ja Gemini."
+    },
+    "calsync": {
+      "summary": "Kalenterit synkronoituina kumpaankin suuntaan minkä tahansa CalDAV-palvelimen, kuten Nextcloudin tai iCloudin, kanssa sekä kalenterit luettuina niiden jakolinkistä."
+    },
+    "messages": {
+      "summary": "Viestit Telegramiin, Slackiin, Teamsiin, Elementiin, sähköpostiin, ntfy:hyn, Pushoveriin tai verkko-osoitteeseen, kuten Discordin tai Gotifyn osoitteeseen."
+    },
+    "alexa": {
+      "summary": "Echo-kaiuttimet ja -näytöt: kuulutukset, älä häiritse -tila ja mitä ne soittavat."
+    },
+    "tuya": {
+      "summary": "Smart Life- ja Tuya Smart -sovellusten laitteet."
+    },
+    "smartthings": {
+      "summary": "SmartThings-kodin laitteet."
+    },
+    "homeconnect": {
+      "summary": "Home Connect -sovelluksen kodinkoneet Boschilta, Siemensiltä, Neffiltä ja muilta."
+    },
+    "thinq": {
+      "summary": "LG:n kodinkoneet, jotka LG ThinQ -sovellus yhdistää."
+    },
+    "ring": {
+      "summary": "Ring-ovikellot, -kamerat ja Ring Alarm."
+    },
+    "roborock": {
+      "summary": "Roborock-robotti-imurit, niiden huoneet ja moppaus."
+    },
+    "commands": {
+      "summary": "Koneen ohjelmat komentoina, antureina ja kytkiminä."
+    },
+    "homes": {
+      "summary": "Valitut laitteet muista kodeistasi, reaaliajassa tässä kodissa."
+    },
+    "tailscale": {
+      "summary": "Liittää keskuksen tailnetiisi Tailscalella tai Headscalella."
+    },
+    "wireguard": {
+      "summary": "Yhdistää HomeSM:n omaan WireGuard-palvelimeesi, jolloin siihen liitetyt laitteet avaavat kotisi mistä tahansa."
+    },
+    "ddns": {
+      "summary": "Pitää oman nimesi osoittamassa kotiisi: DuckDNS, Cloudflare, deSEC, No-IP, Dynu ja muut."
+    }
+  },
+  "catalogue": {
+    "kinds": {
+      "device_descriptions": "Laitekuvaus",
+      "recipe": "Resepti"
+    },
+    "levels": {
+      "official": "Virallinen · HomeSM:n tekemä ja ylläpitämä",
+      "community": "Yhteisö · tekijä: {author}"
+    }
+  },
+  "footnotes": {
+    "memory": "Mitattu {date} laitteella {machine} ({board}) testikodissa, jossa on {devices} laitetta: ytimen, puhelinohjelman sekä Zigbee-, Z-Wave-, Matter- ja Thread-ohjelmien muistinkäyttö (resident), {all}, versiossa {product} {version}. Pelkällä Zigbeellä se on {zigbee}. Tailscale-ohjelma, jolla tavoitat kotisi muualta, lisää siihen {outside}.",
+    "fresh": "Uusi koti ilman laitteita vie {fresh}. Ohjelma ladataan vasta, kun otat sen käyttöön.",
+    "sizes": "Lataus on Linux-arkiston koko. Levytila on arvio ohjelman tiedostojen koosta, ei mittaus.",
+    "context": "Erään laajalti käytetyn avoimen kodin automaatiojärjestelmän julkaistu vähimmäisvaatimus Raspberry Pille tai virtuaalikoneelle: {gb}. Luettu {date}.",
+    "tailscale": "Mitattu {date} laitteella {machine}: HomeSM:n Tailscale-ohjelman ja Tailscalen oman sovelluksen muistinkäyttö (resident)."
+  },
+  "appLanguages": {
+    "line": "Sovellus itse puhuu yli {count} kieltä."
+  }
+}

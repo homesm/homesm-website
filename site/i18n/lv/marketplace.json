@@ -1,0 +1,146 @@
+{
+  "meta": {
+    "title": "Integrācijas un katalogs",
+    "description": "Kā HomeSM savieno tavas ierīces ar iebūvētajām integrācijām, kas ir katalogs, kā no tā kaut ko uzstādīt un kā dalīties ar to, ko izveidoji."
+  },
+  "hero": {
+    "eyebrow": "Katalogs",
+    "title": "Iebūvēts un atvērts visiem.",
+    "lead": "Integrācijas savieno tavas ierīces un pakalpojumus. Tās ir daļa no HomeSM, tāpēc nekas nav jāmeklē un nekas nav jāuzstāda. Katalogs ir atvērts visiem: dalies ar to, ko izveidoji, un lieto to, ko izveidoja citi."
+  },
+  "parts": {
+    "eyebrow": "Divas daļas",
+    "title": "Iebūvēts vai no kataloga.",
+    "questions": {
+      "what": "Kas tas ir",
+      "who": "Kas to veido",
+      "run": "Kā tas darbojas",
+      "get": "Kā to dabūt",
+      "update": "Kā to atjaunina"
+    },
+    "builtin": {
+      "title": "Iebūvētās integrācijas",
+      "what": "HomeSM daļa, kas sarunājas ar viena veida ierīcēm vai pakalpojumu: ar bezvadu standartu, piemēram, Bluetooth, ar viena ražotāja lampām vai ar tiešsaistes kalendāru.",
+      "who": "HomeSM projekts. Tās ir katrā versijā.",
+      "run": "Katra ir atsevišķa maza programma un darbojas tikai tad, kad tā ir ieslēgta. Ja kāda pārstāj darboties, tavi noteikumi un lietotne darbojas tālāk.",
+      "get": "Tās jau ir uz vietas. Izvēlies ierīci, ko pievienot, un HomeSM ieslēdz vajadzīgo.",
+      "update": "Kopā ar HomeSM."
+    },
+    "market": {
+      "title": "Katalogs",
+      "what": "Noderīgas lietas, kas radītas citiem: lietotne, ierīces apraksts vai gatavs noteikums.",
+      "who": "Ikviens. Pie katra vienuma rakstīts, kas to izveidoja un vai tas nāk no HomeSM vai no kopienas.",
+      "run": "Aprakstu vai recepti HomeSM izlasa un darbu paveic pats. Lietotne no kataloga ir programma, kas darbojas līdzās HomeSM.",
+      "get": "Lietotnē atver „{path}”, izvēlies vienumu un nospied „{install}”.",
+      "update": "Lietotne piedāvā jauno versiju, un izlem tu."
+    }
+  },
+  "builtin": {
+    "eyebrow": "Iebūvēts",
+    "title": "Viens standarts, daudzi ražotāji.",
+    "lead": "Ierīcei, kas lieto kopīgu standartu, piemēram, Matter, Zigbee, {zwave} vai MQTT, sava integrācija nav vajadzīga, lai kas to būtu ražojis. Ierīcēm un pakalpojumiem, kas runā savā valodā, integrācija ir šeit.",
+    "groups": {
+      "standards": "Standarti",
+      "home": "Mājās",
+      "media": "Mūzika un TV",
+      "energy": "Enerģija",
+      "network": "Tavs tīkls",
+      "services": "Pakalpojumi"
+    },
+    "kinds": {
+      "lights": "Lampas un LED lentes",
+      "plugs": "Rozetes un slēdži",
+      "sensors": "Sensori",
+      "cameras": "Kameras",
+      "infrared": "Infrasarkanās pultis",
+      "speakers": "Skaļruņi",
+      "tvs": "Televizori",
+      "music": "Mūzikas kolekcijas",
+      "solar": "Saules invertori",
+      "batteries": "Mājas akumulatori",
+      "meters": "Viedie skaitītāji",
+      "chargers": "Elektroauto lādētāji",
+      "routers": "Maršrutētāji",
+      "servers": "Mājas serveri",
+      "printers": "Printeri",
+      "vpn": "VPN",
+      "presence": "Tālruņi Wi-Fi tīklā",
+      "calendars": "Kalendāri",
+      "weather": "Laikapstākļi",
+      "prices": "Elektrības cenas",
+      "messages": "Ziņas",
+      "radio": "Radiostacijas"
+    },
+    "more": "[Dokumentācijā](docs) ir nosaukti ražotāji un modeļi un aprakstīts, kā katru pievienot.",
+    "later": "Vēl dažas ir gatavas un kļūs pieejamas vēlāk: dažām vajag reģistrāciju pie ražotāja, dažām – tā noteikumu pārbaudi."
+  },
+  "market": {
+    "eyebrow": "No kataloga",
+    "title": "Iemāci savām mājām ko jaunu.",
+    "lead": "Apraksti un receptes ir informācija, ko HomeSM izlasa. Lietotne no kataloga ir cita cilvēka programma: uzstādi to tikai tad, ja uzticies tās autoram.",
+    "descriptions": {
+      "title": "Ierīču apraksti",
+      "text": "Tie pievieno ierīci, ko HomeSM vēl nepazīst. Aprakstā ir teikts, kā mājas tīklā ierīci nolasīt un vadīt.",
+      "example": "Piemēram: elektrības skaitītājs sadales skapī."
+    },
+    "recipes": {
+      "title": "Receptes",
+      "text": "Recepte ir noteikums ar tukšām vietām. Ieraksti tajās savas lampas, sensorus un laikus, un tā darbojas tavās mājās.",
+      "example": "Piemēram: gaisma, kad kāds kustas."
+    },
+    "code": {
+      "title": "Lietotnes",
+      "text": "Citu rakstītas programmas, kas pievieno ierīces tavām mājām. Lietotne tavā datorā vai centrālē var darīt visu, ko var HomeSM, un HomeSM tev to pasaka pirms uzstādīšanas. Lietotnes darbojas 64 bitu Linux sistēmā, piemēram, SMHUB centrālē vai Raspberry Pi datorā."
+    }
+  },
+  "how": {
+    "eyebrow": "Kā tas darbojas",
+    "title": "No vienām mājām uz visām.",
+    "lead": "Katalogs ir publisks saraksts vietnē GitHub. Tajā nav maksājumu, un, lai no tā kaut ko uzstādītu, konts nav vajadzīgs.",
+    "make": {
+      "title": "Izveide",
+      "text": "Apraksti ierīci vai saliec noteikumu lietotnē un izmēģini to mājās."
+    },
+    "share": {
+      "title": "Kopīgošana",
+      "text": "Nospied „{share}”. Lietotne to pārbauda un vietnē GitHub atver veidlapu, kas jau ir aizpildīta. Atzīmē izvēles rūtiņu un nosūti veidlapu."
+    },
+    "review": {
+      "title": "Pārbaude",
+      "text": "Izlemj automātiska pārbaude. Ja kaut kas nav kārtībā, tā zem tavas veidlapas uzraksta, kas jāizlabo."
+    },
+    "publish": {
+      "title": "Publicēšana",
+      "text": "Tas parādās katalogā ar tavu vārdu."
+    },
+    "install": {
+      "title": "Uzstādīšana",
+      "text": "Mājokļa administrators to izvēlas lietotnē. Mājas failu pārbauda vēlreiz un pievieno."
+    },
+    "repo": "Kataloga repozitorijs",
+    "hood": "Tavas mājas ielādē vienuma failu no katalogā norādītās adreses, nelasa vairāk par tur nosaukto lielumu un neko no tā neizmanto, ja SHA-256 un garums nesakrīt ar katalogā norādītajiem. Arhīvu tās lasa atmiņā un nekad neizpako. Aprakstu pārbauda aprakstīto ierīču modulis, un tas noraida protokolus, ko nelieto, piemēram, Zigbee vai Matter. Recepte iziet to pašu pārbaudi, ko katrs noteikums. Mājas pieraksta katru uzstādīto failu, tāpēc atjaunināšana vai noņemšana skar tikai tos, un tas, ko mainīji tu, paliek tavs.",
+    "formats": "Kā vienumu uzraksta: [kataloga formāts](marketplace) un [ierīču apraksti](descriptions)."
+  },
+  "own": {
+    "eyebrow": "Izveido savu",
+    "title": "Pievieno to, kā trūkst.",
+    "lead": "Ceļš ir katram: no īsa faila aizpildīšanas līdz programmas rakstīšanai.",
+    "describe": {
+      "title": "Apraksti ierīci",
+      "text": "Bez programmēšanas. Ierīcei tavā tīklā, kas lieto HTTP, MQTT vai Modbus. Ar aprakstu vari dalīties katalogā."
+    },
+    "program": {
+      "title": "Pievieno savu programmu",
+      "text": "Jebkurā programmēšanas valodā. Tā piesaka savas ierīces ar MQTT, un lietotnē tās parādās tāpat kā visas citas."
+    },
+    "module": {
+      "title": "Uzraksti integrāciju",
+      "text": "Jaunai ierīču saimei, ar mūsu moduļu komplektu. Lieto to savās mājās vai kopīgo katalogā kā lietotni."
+    },
+    "api": {
+      "title": "Lieto API",
+      "text": "Tavs skripts vai rīks nolasa un vada mājas tikai ar tām tiesībām, ko tu tam dod."
+    },
+    "guide": "Visi ceļi soli pa solim"
+  }
+}

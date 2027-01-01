@@ -1,0 +1,371 @@
+{
+  "source": "Written by export-web.mjs of homesm-social (source/film); not edited here.",
+  "films": {
+    "family": {
+      "script": "film/family.js",
+      "sheet": "film/family.css",
+      "words": {
+        "en": "film/words/family.en.js",
+        "ar": "film/words/family.ar.js",
+        "bg": "film/words/family.bg.js",
+        "cs": "film/words/family.cs.js",
+        "da": "film/words/family.da.js",
+        "de": "film/words/family.de.js",
+        "el": "film/words/family.el.js",
+        "et": "film/words/family.et.js",
+        "es": "film/words/family.es.js",
+        "fi": "film/words/family.fi.js",
+        "fr": "film/words/family.fr.js",
+        "he": "film/words/family.he.js",
+        "hr": "film/words/family.hr.js",
+        "hu": "film/words/family.hu.js",
+        "it": "film/words/family.it.js",
+        "ja": "film/words/family.ja.js",
+        "ko": "film/words/family.ko.js",
+        "lv": "film/words/family.lv.js",
+        "lt": "film/words/family.lt.js",
+        "nb": "film/words/family.nb.js",
+        "nl": "film/words/family.nl.js",
+        "pl": "film/words/family.pl.js",
+        "pt": "film/words/family.pt.js",
+        "ro": "film/words/family.ro.js",
+        "sk": "film/words/family.sk.js",
+        "sl": "film/words/family.sl.js",
+        "sr-Latn": "film/words/family.sr-Latn.js",
+        "sv": "film/words/family.sv.js",
+        "th": "film/words/family.th.js",
+        "tr": "film/words/family.tr.js",
+        "uk": "film/words/family.uk.js",
+        "zh-Hans": "film/words/family.zh-Hans.js"
+      },
+      "stills": {
+        "en": {
+          "wide": "film/stills/family-wide.en.webp",
+          "tall": "film/stills/family-tall.en.webp"
+        },
+        "ar": {
+          "wide": "film/stills/family-wide.ar.webp",
+          "tall": "film/stills/family-tall.ar.webp"
+        },
+        "bg": {
+          "wide": "film/stills/family-wide.bg.webp",
+          "tall": "film/stills/family-tall.bg.webp"
+        },
+        "cs": {
+          "wide": "film/stills/family-wide.cs.webp",
+          "tall": "film/stills/family-tall.cs.webp"
+        },
+        "da": {
+          "wide": "film/stills/family-wide.da.webp",
+          "tall": "film/stills/family-tall.da.webp"
+        },
+        "de": {
+          "wide": "film/stills/family-wide.de.webp",
+          "tall": "film/stills/family-tall.de.webp"
+        },
+        "el": {
+          "wide": "film/stills/family-wide.el.webp",
+          "tall": "film/stills/family-tall.el.webp"
+        },
+        "et": {
+          "wide": "film/stills/family-wide.et.webp",
+          "tall": "film/stills/family-tall.et.webp"
+        },
+        "es": {
+          "wide": "film/stills/family-wide.es.webp",
+          "tall": "film/stills/family-tall.es.webp"
+        },
+        "fi": {
+          "wide": "film/stills/family-wide.fi.webp",
+          "tall": "film/stills/family-tall.fi.webp"
+        },
+        "fr": {
+          "wide": "film/stills/family-wide.fr.webp",
+          "tall": "film/stills/family-tall.fr.webp"
+        },
+        "he": {
+          "wide": "film/stills/family-wide.he.webp",
+          "tall": "film/stills/family-tall.he.webp"
+        },
+        "hr": {
+          "wide": "film/stills/family-wide.hr.webp",
+          "tall": "film/stills/family-tall.hr.webp"
+        },
+        "hu": {
+          "wide": "film/stills/family-wide.hu.webp",
+          "tall": "film/stills/family-tall.hu.webp"
+        },
+        "it": {
+          "wide": "film/stills/family-wide.it.webp",
+          "tall": "film/stills/family-tall.it.webp"
+        },
+        "ja": {
+          "wide": "film/stills/family-wide.ja.webp",
+          "tall": "film/stills/family-tall.ja.webp"
+        },
+        "ko": {
+          "wide": "film/stills/family-wide.ko.webp",
+          "tall": "film/stills/family-tall.ko.webp"
+        },
+        "lv": {
+          "wide": "film/stills/family-wide.lv.webp",
+          "tall": "film/stills/family-tall.lv.webp"
+        },
+        "lt": {
+          "wide": "film/stills/family-wide.lt.webp",
+          "tall": "film/stills/family-tall.lt.webp"
+        },
+        "nb": {
+          "wide": "film/stills/family-wide.nb.webp",
+          "tall": "film/stills/family-tall.nb.webp"
+        },
+        "nl": {
+          "wide": "film/stills/family-wide.nl.webp",
+          "tall": "film/stills/family-tall.nl.webp"
+        },
+        "pl": {
+          "wide": "film/stills/family-wide.pl.webp",
+          "tall": "film/stills/family-tall.pl.webp"
+        },
+        "pt": {
+          "wide": "film/stills/family-wide.pt.webp",
+          "tall": "film/stills/family-tall.pt.webp"
+        },
+        "ro": {
+          "wide": "film/stills/family-wide.ro.webp",
+          "tall": "film/stills/family-tall.ro.webp"
+        },
+        "sk": {
+          "wide": "film/stills/family-wide.sk.webp",
+          "tall": "film/stills/family-tall.sk.webp"
+        },
+        "sl": {
+          "wide": "film/stills/family-wide.sl.webp",
+          "tall": "film/stills/family-tall.sl.webp"
+        },
+        "sr-Latn": {
+          "wide": "film/stills/family-wide.sr-Latn.webp",
+          "tall": "film/stills/family-tall.sr-Latn.webp"
+        },
+        "sv": {
+          "wide": "film/stills/family-wide.sv.webp",
+          "tall": "film/stills/family-tall.sv.webp"
+        },
+        "th": {
+          "wide": "film/stills/family-wide.th.webp",
+          "tall": "film/stills/family-tall.th.webp"
+        },
+        "tr": {
+          "wide": "film/stills/family-wide.tr.webp",
+          "tall": "film/stills/family-tall.tr.webp"
+        },
+        "uk": {
+          "wide": "film/stills/family-wide.uk.webp",
+          "tall": "film/stills/family-tall.uk.webp"
+        },
+        "zh-Hans": {
+          "wide": "film/stills/family-wide.zh-Hans.webp",
+          "tall": "film/stills/family-tall.zh-Hans.webp"
+        }
+      },
+      "pictures": []
+    },
+    "tech": {
+      "script": "film/tech.js",
+      "sheet": "film/tech.css",
+      "words": {
+        "en": "film/words/tech.en.js",
+        "ar": "film/words/tech.ar.js",
+        "bg": "film/words/tech.bg.js",
+        "cs": "film/words/tech.cs.js",
+        "da": "film/words/tech.da.js",
+        "de": "film/words/tech.de.js",
+        "el": "film/words/tech.el.js",
+        "et": "film/words/tech.et.js",
+        "es": "film/words/tech.es.js",
+        "fi": "film/words/tech.fi.js",
+        "fr": "film/words/tech.fr.js",
+        "he": "film/words/tech.he.js",
+        "hr": "film/words/tech.hr.js",
+        "hu": "film/words/tech.hu.js",
+        "it": "film/words/tech.it.js",
+        "ja": "film/words/tech.ja.js",
+        "ko": "film/words/tech.ko.js",
+        "lv": "film/words/tech.lv.js",
+        "lt": "film/words/tech.lt.js",
+        "nb": "film/words/tech.nb.js",
+        "nl": "film/words/tech.nl.js",
+        "pl": "film/words/tech.pl.js",
+        "pt": "film/words/tech.pt.js",
+        "ro": "film/words/tech.ro.js",
+        "sk": "film/words/tech.sk.js",
+        "sl": "film/words/tech.sl.js",
+        "sr-Latn": "film/words/tech.sr-Latn.js",
+        "sv": "film/words/tech.sv.js",
+        "th": "film/words/tech.th.js",
+        "tr": "film/words/tech.tr.js",
+        "uk": "film/words/tech.uk.js",
+        "zh-Hans": "film/words/tech.zh-Hans.js"
+      },
+      "stills": {
+        "en": {
+          "wide": "film/stills/tech-wide.en.webp",
+          "tall": "film/stills/tech-tall.en.webp"
+        },
+        "ar": {
+          "wide": "film/stills/tech-wide.ar.webp",
+          "tall": "film/stills/tech-tall.ar.webp"
+        },
+        "bg": {
+          "wide": "film/stills/tech-wide.bg.webp",
+          "tall": "film/stills/tech-tall.bg.webp"
+        },
+        "cs": {
+          "wide": "film/stills/tech-wide.cs.webp",
+          "tall": "film/stills/tech-tall.cs.webp"
+        },
+        "da": {
+          "wide": "film/stills/tech-wide.da.webp",
+          "tall": "film/stills/tech-tall.da.webp"
+        },
+        "de": {
+          "wide": "film/stills/tech-wide.de.webp",
+          "tall": "film/stills/tech-tall.de.webp"
+        },
+        "el": {
+          "wide": "film/stills/tech-wide.el.webp",
+          "tall": "film/stills/tech-tall.el.webp"
+        },
+        "et": {
+          "wide": "film/stills/tech-wide.et.webp",
+          "tall": "film/stills/tech-tall.et.webp"
+        },
+        "es": {
+          "wide": "film/stills/tech-wide.es.webp",
+          "tall": "film/stills/tech-tall.es.webp"
+        },
+        "fi": {
+          "wide": "film/stills/tech-wide.fi.webp",
+          "tall": "film/stills/tech-tall.fi.webp"
+        },
+        "fr": {
+          "wide": "film/stills/tech-wide.fr.webp",
+          "tall": "film/stills/tech-tall.fr.webp"
+        },
+        "he": {
+          "wide": "film/stills/tech-wide.he.webp",
+          "tall": "film/stills/tech-tall.he.webp"
+        },
+        "hr": {
+          "wide": "film/stills/tech-wide.hr.webp",
+          "tall": "film/stills/tech-tall.hr.webp"
+        },
+        "hu": {
+          "wide": "film/stills/tech-wide.hu.webp",
+          "tall": "film/stills/tech-tall.hu.webp"
+        },
+        "it": {
+          "wide": "film/stills/tech-wide.it.webp",
+          "tall": "film/stills/tech-tall.it.webp"
+        },
+        "ja": {
+          "wide": "film/stills/tech-wide.ja.webp",
+          "tall": "film/stills/tech-tall.ja.webp"
+        },
+        "ko": {
+          "wide": "film/stills/tech-wide.ko.webp",
+          "tall": "film/stills/tech-tall.ko.webp"
+        },
+        "lv": {
+          "wide": "film/stills/tech-wide.lv.webp",
+          "tall": "film/stills/tech-tall.lv.webp"
+        },
+        "lt": {
+          "wide": "film/stills/tech-wide.lt.webp",
+          "tall": "film/stills/tech-tall.lt.webp"
+        },
+        "nb": {
+          "wide": "film/stills/tech-wide.nb.webp",
+          "tall": "film/stills/tech-tall.nb.webp"
+        },
+        "nl": {
+          "wide": "film/stills/tech-wide.nl.webp",
+          "tall": "film/stills/tech-tall.nl.webp"
+        },
+        "pl": {
+          "wide": "film/stills/tech-wide.pl.webp",
+          "tall": "film/stills/tech-tall.pl.webp"
+        },
+        "pt": {
+          "wide": "film/stills/tech-wide.pt.webp",
+          "tall": "film/stills/tech-tall.pt.webp"
+        },
+        "ro": {
+          "wide": "film/stills/tech-wide.ro.webp",
+          "tall": "film/stills/tech-tall.ro.webp"
+        },
+        "sk": {
+          "wide": "film/stills/tech-wide.sk.webp",
+          "tall": "film/stills/tech-tall.sk.webp"
+        },
+        "sl": {
+          "wide": "film/stills/tech-wide.sl.webp",
+          "tall": "film/stills/tech-tall.sl.webp"
+        },
+        "sr-Latn": {
+          "wide": "film/stills/tech-wide.sr-Latn.webp",
+          "tall": "film/stills/tech-tall.sr-Latn.webp"
+        },
+        "sv": {
+          "wide": "film/stills/tech-wide.sv.webp",
+          "tall": "film/stills/tech-tall.sv.webp"
+        },
+        "th": {
+          "wide": "film/stills/tech-wide.th.webp",
+          "tall": "film/stills/tech-tall.th.webp"
+        },
+        "tr": {
+          "wide": "film/stills/tech-wide.tr.webp",
+          "tall": "film/stills/tech-tall.tr.webp"
+        },
+        "uk": {
+          "wide": "film/stills/tech-wide.uk.webp",
+          "tall": "film/stills/tech-tall.uk.webp"
+        },
+        "zh-Hans": {
+          "wide": "film/stills/tech-wide.zh-Hans.webp",
+          "tall": "film/stills/tech-tall.zh-Hans.webp"
+        }
+      },
+      "pictures": [
+        "film/shots/home2-dark-2880.webp",
+        "img/shots/plan-night-dark-2880.webp",
+        "film/shots/panel2-dark-2560.webp",
+        "film/shots/calendar-dark-2880.webp",
+        "film/shots/lists-dark-2880.webp",
+        "film/shots/kids-dark-2880.webp",
+        "film/shots/kids-2-dark-2880.webp",
+        "film/shots/kids-3-dark-2880.webp",
+        "film/shots/groups-dark-2880.webp",
+        "film/shots/groups-rights-dark-2880.webp",
+        "film/shots/homes-dark-2880.webp",
+        "film/shots/homes-switcher-dark-2880.webp",
+        "film/shots/energy-flow-dark-2880.webp",
+        "film/shots/energy-now-dark-2880.webp",
+        "film/shots/energy-year-dark-2880.webp",
+        "film/shots/energy-roles-dark-2880.webp",
+        "img/shots/rule-dark-2880.webp",
+        "img/shots/rule-flow-dark-2880.webp",
+        "img/shots/editor-rule-dark-2880.webp",
+        "img/shots/runs-dark-2880.webp",
+        "film/shots/phone-home2-dark-780.webp",
+        "img/shots/phone-plan-dark-780.webp",
+        "img/shots/phone-room-dark-780.webp",
+        "film/shots/phone-calendar-dark-780.webp",
+        "img/shots/phone-lists-dark-780.webp",
+        "film/shots/phone-chat-dark-780.webp",
+        "film/shots/phone-chat-ai-dark-780.webp"
+      ]
+    }
+  }
+}

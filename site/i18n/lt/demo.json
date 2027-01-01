@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "title": "Demonstracija",
+    "description": "HomeSM demonstracija: tikra programėlė su vienos šeimos namais, kurią gali išnaršyti kiekvienas. Be paskyros, o tavo pakeitimai neišsaugomi.",
+    "descriptionSoon": "HomeSM demonstracija atsivers kartu su pirmąja vieša versija. Iki tol – jos ekranų apžvalga."
+  },
+  "hero": {
+    "eyebrow": "Demonstracija",
+    "title": "Apsidairyk vienos šeimos namuose",
+    "lead": "Tikra programėlė ir viena šeima: {homes} namai, {rooms} kambariai, {devices} įrenginiai ir metų istorija. Atverk visus puslapius, pažiūrėk pro kameras, įjunk šviesą, paskaityk šeimos pokalbius. Po kelių minučių namai patys grįžta į pradinę būseną.",
+    "leadSoon": "Kai demonstracija atsivers, joje veiks tikra programėlė su vienos šeimos namais: {homes} namai, {rooms} kambariai, {devices} įrenginiai ir metų istorija."
+  },
+  "launch": {
+    "soon": "Demonstracija atsivers kartu su pirmąja vieša versija. Iki tol [apžvalga žemiau](try) rodo ją ekranas po ekrano.",
+    "open": "Atidaryti demonstraciją",
+    "why": "Jai reikia šios savaitės slaptažodžio, kurį gausi čia.",
+    "script": "Demonstracijai reikia JavaScript. Įjunk jį šioje naršyklėje ir įkelk puslapį iš naujo.",
+    "alt": "Demonstracijos pradžios ekranas: pirmo aukšto planas, kameros prie lauko durų ir sode, orai ir kas namie."
+  },
+  "password": {
+    "wait": "Luktelėk akimirką",
+    "title": "Šios savaitės slaptažodis",
+    "use": "Demonstracija jo paprašys kitame puslapyje. Jis keičiasi kiekvieną pirmadienį.",
+    "go": "Eiti į demonstraciją",
+    "silent": "Demonstracija dabar neatsako. Kiekvieną naktį ji kuriama iš naujo, tai trunka apie minutę.",
+    "busy": "Dabar prašo daug žmonių. Truputį palauk ir bandyk dar kartą.",
+    "again": "Bandyti dar kartą"
+  },
+  "try": {
+    "eyebrow": "Apžvalga",
+    "title": "Ką išbandyti",
+    "leadSoon": "Mažos užduotys tam laikui, kai demonstracija atsivers: prie kiekvienos parašyta, kuriame ekrane ji prasideda ir ką ten rasi.",
+    "leadOpen": "Mažos užduotys: prie kiekvienos parašyta, kuriame ekrane ji prasideda ir ką ten rasi. Pačioje demonstracijoje viską aprodo ir mygtukas {look}.",
+    "startsOn": "Pradžia ekrane {screen}",
+    "room": {
+      "title": "Įjunk šviesą",
+      "body": "Atidaryk kambarį {room} ir paliesk lempą arba pasirink nuotaiką, pavyzdžiui, {mood}. Šviesa atsako iškart. Po kelių minučių namai patys grįžta į pradinę būseną.",
+      "alt": "Svetainė su saulėlydžio nuotaika: jos spalvomis šviečia dvi lempos, matyti šildymas, muzika ir žaliuzės."
+    },
+    "plan": {
+      "title": "Pažvelk į namus iš viršaus",
+      "body": "Visi aukštai ir sodas nupiešti tokie, kokie yra. Paliesk lempą plane, kad ją įjungtum ar išjungtum, arba palaikyk bet kurį įrenginį, kad jį atidarytum.",
+      "alt": "Pirmo aukšto planas su kambariais, baldais ir įrenginiais, o šalia – garažas."
+    },
+    "energy": {
+      "title": "Pasek energijos kelią",
+      "body": "Pažiūrėk, kiek dienos energijos atėjo iš saulės, kaupiklio ir elektros tinklo ir kur ji nukeliavo. {year} rodo ankstesnius mėnesius, {now} – šią akimirką.",
+      "alt": "Dienos energija, nupiešta srautais: iš elektros tinklo, saulės ir kaupiklio į namus, o iš jų – į automobilį, šilumos siurblį ir kitus įrenginius."
+    },
+    "kids": {
+      "title": "Pamatyk dieną taip, kaip ją mato vaikas",
+      "body": "Paliesk tris taškelius ir pasirink {kids}: kas vyksta dabar ir kas bus toliau, paveikslėliais, tiems, kas dar neskaito. {read} viską perskaito balsu.",
+      "alt": "Kalendoriaus rodinys vaikams telefone: pasisveikinimas, orai su patarimu pasiimti striukę ir tai, kas vyksta dabar."
+    },
+    "chat": {
+      "title": "Paskaityk šeimos pokalbį",
+      "body": "Pokalbyje {family} jie rašo vieni kitiems. Pokalbyje {ask} atsako patys namai – pagal tai, ką praneša jų įrenginiai.",
+      "alt": "Šeimos pokalbis telefone: Eva grįžo iš baseino, Mia nori makaronų, o Leo suskaičiavo takelius."
+    },
+    "mia": {
+      "title": "Pažvelk vaiko akimis",
+      "body": "Paspausk {look} ir ties {as} pasirink {mia}. Jai devyneri: ji mato savo namų ruošos darbus ir žvaigždutes, savo kambarį ir savo lempą, o spynos ir signalizacija jos neklauso.",
+      "alt": "Pradžios ekranas, kokį jį mato Mia: vaikų namų ruošos darbai, kas bus toliau, jos kambario šiluma ir jos lempa."
+    },
+    "flow": {
+      "title": "Perskaityk taisyklę kaip paveikslėlį",
+      "body": "Atidaryk taisyklę {rule} ir pasirink {flow}: kai naktis baigiasi, pakyla roletai, virtuvėje įsijungia šviesa, o svetainėje pasidaro šilta.",
+      "alt": "Taisyklė eigos rodinyje: kai namai ryte pabunda, trys šakos pakelia roletus, įjungia šviesą virtuvėje ir nustato šildymą."
+    },
+    "why": {
+      "title": "Paklausk, kodėl įsijungė šviesa",
+      "body": "Laikrodis prie taisyklės {rule} rodo kiekvieną jos paleidimą: kas ją paleido, ką ji patikrino ir kaip atsakė lempa.",
+      "alt": "Taisyklės paleidimai: paspaustas koridoriaus jungiklis, lauke buvo tamsu, ir koridoriaus lempa įsijungė."
+    },
+    "homes": {
+      "title": "Aplankyk kitus namus",
+      "body": "Iš šeimos namo užsuk į namus {flat}, į namelį prie ežero ir į Evos studiją. Kiekvieni namai atskiri, o visi kartu – vienoje programėlėje.",
+      "alt": "Visi namai viename puslapyje: kiekvienų tinklai, įrenginiai ir žinia, kad niekam nereikia dėmesio."
+    }
+  },
+  "about": {
+    "eyebrow": "Apie demonstraciją",
+    "title": "Kas yra ši demonstracija",
+    "lead": "Ta pati programa, kuri valdo namus, tik paleista demonstraciniu režimu ir su vienos šeimos namais.",
+    "build": {
+      "title": "Tikra naujausia versija",
+      "body": "Demonstracijoje veikia naujausia {product} versija. Ką matai, tą programa ir daro."
+    },
+    "alive": {
+      "title": "Namai, kurie nesustoja",
+      "body": "Kol dairaisi, įrenginiai toliau siunčia duomenis, o taisyklės toliau veikia. Kiekvieną naktį demonstracija kuriama iš naujo, todėl šeimos diena visada šiandieninė."
+    },
+    "eyes": {
+      "title": "Kitas žmogus, kitas vaizdas",
+      "body": "Ateini kaip Eva, kuri rūpinasi visais namais. Gali pažiūrėti ir kaip Mia, kaip močiutė Vera ar kaip Tom, kuris tvarko ketvirtadieniais, ir pamatyti, ką kiekvienas jų gali matyti ir daryti."
+    },
+    "switch": {
+      "title": "Ką gali valdyti",
+      "body": "Šviesa, žaliuzės, šildymas, ventiliatoriai, muzika, scenos ir dulkių siurblys robotas tavęs klauso. Spynos, signalizacija, nustatymai ir žinutės praneša, kad demonstracijoje jie išjungti."
+    },
+    "made": {
+      "title": "Išgalvota šeima",
+      "body": "Žmonės, jų namai ir jų dienos išgalvoti, o jų nuotraukos sukurtos su DI."
+    },
+    "out": {
+      "title": "Ko joje nėra",
+      "maps": "Žemėlapių ir lietaus radaro: demonstracija nepasiekia nieko už savo kompiuterio ribų.",
+      "market": "Diegimo iš prekyvietės.",
+      "radios": "Tikro radijo ryšio: įrenginiai yra istorijos dalis.",
+      "homes": "Ryšių su namais kituose valdikliuose.",
+      "home": "Tavo įrenginiams reikia {product} tavo namuose: mažame valdiklyje arba kompiuteryje, kurį jau turi.",
+      "download": "Paleisti savo namuose"
+    }
+  }
+}

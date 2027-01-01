@@ -1,0 +1,132 @@
+{
+  "site": {
+    "skip": "Pređi na sadržaj",
+    "title": "{page} · {product}",
+    "meaning": "{product} je skraćenica za {name}."
+  },
+  "nav": {
+    "label": "Glavni meni",
+    "menu": "Meni",
+    "home": "Početna",
+    "features": "Mogućnosti",
+    "download": "Preuzimanje",
+    "marketplace": "Prodavnica",
+    "demo": "Demo uživo",
+    "docs": "Dokumentacija",
+    "github": "HomeSM na GitHubu",
+    "close": "Zatvori meni"
+  },
+  "language": {
+    "menu": "Jezik",
+    "offer": "Ova stranica je dostupna i na srpskom.",
+    "offerLink": "Čitajte je na srpskom",
+    "dismiss": "Ne, hvala"
+  },
+  "theme": {
+    "dark": "Tamna tema"
+  },
+  "depth": {
+    "simple": "Jednostavno",
+    "technical": "Tehnički",
+    "show": "Prikaz:"
+  },
+  "status": {
+    "available": "Dostupno",
+    "ready": "Spremno",
+    "testing": "Sada za testiranje",
+    "soon": "Uskoro",
+    "planned": "U planu"
+  },
+  "stage": {
+    "production": "Produkcija",
+    "candidate": "Kandidat za izdanje",
+    "dev": "Razvojna verzija"
+  },
+  "release": {
+    "ready": "HomeSM postaje javno dostupan sa svojim prvim izdanjem. Oznaka Spremno označava ono što je za njega već napravljeno."
+  },
+  "cta": {
+    "tour": "Pogledajte obilazak",
+    "demo": "Isprobajte demo uživo",
+    "download": "Preuzmite",
+    "docs": "Pročitajte dokumentaciju"
+  },
+  "close": {
+    "eyebrow": "Počnite",
+    "title": "Manje hardvera. Više doma.",
+    "lead": {
+      "soon": "Pogledajte obilazak aplikacije već sada. Demo uživo i preuzimanje otvaraju se sa prvim javnim izdanjem.",
+      "demo": "Prođite kroz dom u demou uživo već sada. Preuzimanje se otvara sa prvim javnim izdanjem.",
+      "release": "Pogledajte obilazak aplikacije ili instalirajte HomeSM na računar koji već imate.",
+      "both": "Prođite kroz dom u demou uživo ili instalirajte HomeSM na računar koji već imate."
+    },
+    "story": "Priča o sistemu HomeSM"
+  },
+  "hood": {
+    "label": "Ispod haube"
+  },
+  "copy": {
+    "copy": "Kopiraj",
+    "copied": "Kopirano",
+    "failed": "Nije kopirano"
+  },
+  "figure": {
+    "note": "Napomena {mark}",
+    "about": "oko {value}",
+    "under": "manje od {value}",
+    "plus": "{value}+"
+  },
+  "footer": {
+    "tagline": "Štedljiva automatizacija doma koju pravi HomeSM.",
+    "product": "Proizvod",
+    "explore": "Istražite",
+    "project": "Projekat",
+    "features": "Mogućnosti",
+    "download": "Preuzimanje",
+    "install": "Uputstvo za instalaciju",
+    "releases": "Beleške o izdanjima",
+    "demo": "Demo uživo",
+    "marketplace": "Prodavnica",
+    "docs": "Dokumentacija",
+    "remoteLink": "Remote Link",
+    "about": "O nama",
+    "github": "GitHub",
+    "provided": "{product} je nezavisan projekat otvorenog koda.",
+    "trademarks": "Nazivi proizvoda su žigovi njihovih vlasnika. HomeSM nije povezan sa njima niti ga oni podržavaju."
+  },
+  "art": {
+    "memory": {
+      "label": "Programi sistema HomeSM jedan pored drugog i njihova memorija: ukupno oko {total} MB.",
+      "added": "Učitavaju se samo kada ih uključite",
+      "running": "sa pokrenutim ključnim programima",
+      "mb": "{mb} MB"
+    },
+    "compare": {
+      "label": "HomeSM sa pokrenutim ključnim programima koristi oko {ours} MB. Jedan široko korišćen otvoreni sistem za automatizaciju doma traži mašinu sa {gb} GB ili više.",
+      "theirs": "Mašina koju traži jedan široko korišćen otvoreni sistem za automatizaciju doma",
+      "theirsValue": "{gb} GB ili više"
+    },
+    "homes": {
+      "label": "Jedna aplikacija dopire do dva doma i jedne stambene zgrade. U prvom domu rade dve Zigbee mreže i jedna Z-Wave mreža jedna pored druge.",
+      "app": "Jedna aplikacija",
+      "home": "Dom",
+      "second": "Drugi dom",
+      "building": "Stambena zgrada"
+    },
+    "arch": {
+      "label": "Kako je HomeSM napravljen: jezgro čuva model, pravila i dozvole. Veb-aplikacija, API i webhookovi razgovaraju sa njim. Svaka porodica uređaja je zaseban modul, povezan sa jezgrom preko JSON-RPC-a na lokalnom soketu, a modul koji se sruši sam se ponovo pokreće.",
+      "ui": "Veb-aplikacija",
+      "uiNote": "na svakom ekranu",
+      "api": "API",
+      "webhooks": "svaki servis može da pokrene pravilo",
+      "core": "Jezgro",
+      "model": "Model",
+      "rules": "Pravila",
+      "permissions": "Dozvole",
+      "contract": "JSON-RPC preko lokalnog soketa",
+      "restarting": "ponovno pokretanje",
+      "more": "Još modula",
+      "restart": "Pad ponovo pokreće taj deo, nikada ceo dom."
+    }
+  }
+}

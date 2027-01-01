@@ -1,0 +1,160 @@
+# Publishes the site after every merge to main whose check has passed, once a
+# day, because the documents it renders are those of the homesm repository, and
+# by hand ("Run workflow"). It is off until the repository's variable DEPLOY_ON
+# is "true"; what else it needs is in docs/deploy.md, "The deploy on GitHub".
+#
+# Two jobs. The first one runs the packages of npm and holds no right beyond
+# reading; the second one may write to the website's host, installs nothing
+# and takes the finished files. The tip of main is what goes up, whichever
+# merge started the run, so a run that ends late never brings back older pages.
+name: deploy
+
+on:
+  workflow_run:
+    workflows: [check]
+    types: [completed]
+    branches: [main]
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+# One after the other; of those that wait only the newest is kept.
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  build:
+    name: build and check
+    # A pull request's check never leads here, whatever its branch is called.
+    if: ${{ vars.DEPLOY_ON == 'true' && github.ref == 'refs/heads/main' && (github.event_name != 'workflow_run' || (github.event.workflow_run.event == 'push' && github.event.workflow_run.conclusion == 'success')) }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    outputs:
+      commit: ${{ steps.commit.outputs.commit }}
+    steps:
+      - name: Check out main
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          path: homesm-website
+          persist-credentials: false
+
+      - name: Check out HomeSM beside it, for its documents
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: ${{ github.repository_owner }}/homesm
+          path: homesm
+          persist-credentials: false
+
+      - name: Install Node.js 24
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 24
+
+      - name: Say what is published
+        id: commit
+        run: |
+          commit=$(git -C homesm-website rev-parse HEAD)
+          echo "commit=$commit" >> "$GITHUB_OUTPUT"
+          echo "The website at $commit with the documents of homesm at $(git -C homesm rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Build and check
+        working-directory: homesm-website
+        run: sh tools/check.sh
+
+      - name: Hand the site to the job that publishes
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: site
+          path: homesm-website/dist
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 7
+
+  publish:
+    name: publish
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      # For a token of the cloud that lasts for this job alone.
+      id-token: write
+    steps:
+      - name: Check out the commit that was built, for its program and its headers
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ needs.build.outputs.commit }}
+          persist-credentials: false
+
+      - name: Install Node.js 24
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 24
+
+      - name: Fetch the site
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: site
+          path: site
+
+      - name: Upload it
+        env:
+          ROLE: ${{ vars.DEPLOY_ROLE }}
+          AWS_REGION: ${{ vars.DEPLOY_REGION }}
+          BUCKET: ${{ vars.DEPLOY_BUCKET }}
+          DISTRIBUTION: ${{ vars.DEPLOY_DISTRIBUTION }}
+        run: |
+          for name in ROLE AWS_REGION BUCKET DISTRIBUTION; do
+            if [ -z "${!name}" ]; then
+              echo "::error::The repository lacks a variable (DEPLOY_...): $name is empty."
+              exit 1
+            fi
+          done
+          curl --fail --silent --show-error --header "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" \
+            "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=sts.amazonaws.com" | jq -r .value > "$RUNNER_TEMP/identity"
+          session=$(aws sts assume-role-with-web-identity --role-arn "$ROLE" --role-session-name "website-$GITHUB_RUN_ID" \
+            --web-identity-token "file://$RUNNER_TEMP/identity" --duration-seconds 3600 --query Credentials --output json)
+          rm -f "$RUNNER_TEMP/identity"
+          AWS_ACCESS_KEY_ID=$(jq -r .AccessKeyId <<< "$session")
+          AWS_SECRET_ACCESS_KEY=$(jq -r .SecretAccessKey <<< "$session")
+          AWS_SESSION_TOKEN=$(jq -r .SessionToken <<< "$session")
+          for value in "$AWS_ACCESS_KEY_ID" "$AWS_SECRET_ACCESS_KEY" "$AWS_SESSION_TOKEN"; do echo "::add-mask::$value"; done
+          export AWS_ACCESS_KEY_ID AWS_SECRET_ACCESS_KEY AWS_SESSION_TOKEN
+          node tools/publish.mjs --site site --headers headers.json --bucket "$BUCKET" --distribution "$DISTRIBUTION"
+
+      # Until launch the site can ask for a shared password; the page
+      # /signed-in/ is never behind it (edge.json).
+      - name: Read it as a visitor reads it
+        env:
+          ADDRESS: ${{ vars.DEPLOY_ADDRESS }}
+        run: |
+          if [[ "$ADDRESS" != https://* ]]; then
+            echo "::error::The repository's variable DEPLOY_ADDRESS is not the https address of the site."
+            exit 1
+          fi
+          for page in signed-in/ ""; do
+            for try in $(seq 1 20); do
+              status=$(curl --silent --max-time 20 --output served --write-out '%{http_code}' "${ADDRESS%/}/$page" || true)
+              if [ "$status" = 200 ] && cmp --silent served "site/${page}index.html"; then
+                echo "/$page is served as it was built"
+                continue 2
+              fi
+              if [ -z "$page" ] && [ "$status" = 401 ]; then
+                echo "The site still asks for its shared password: the first page was not read."
+                continue 2
+              fi
+              [ "$try" = 20 ] || sleep 15
+            done
+            echo "::error::${ADDRESS%/}/$page is not served as it was built (the last answer was $status)."
+            exit 1
+          done

@@ -1,0 +1,132 @@
+{
+  "site": {
+    "skip": "Hoppa till innehållet",
+    "title": "{page} · {product}",
+    "meaning": "{product} står för {name}."
+  },
+  "nav": {
+    "label": "Huvudmeny",
+    "menu": "Meny",
+    "home": "Startsida",
+    "features": "Funktioner",
+    "download": "Ladda ner",
+    "marketplace": "Marknadsplats",
+    "demo": "Livedemo",
+    "docs": "Dokumentation",
+    "github": "HomeSM på GitHub",
+    "close": "Stäng menyn"
+  },
+  "language": {
+    "menu": "Språk",
+    "offer": "Den här sidan finns också på svenska.",
+    "offerLink": "Läs den på svenska",
+    "dismiss": "Nej tack"
+  },
+  "theme": {
+    "dark": "Mörkt tema"
+  },
+  "depth": {
+    "simple": "Enkel",
+    "technical": "Teknisk",
+    "show": "Visa:"
+  },
+  "status": {
+    "available": "Tillgänglig",
+    "ready": "Klar",
+    "testing": "Kan testas nu",
+    "soon": "Kommer snart",
+    "planned": "Planerad"
+  },
+  "stage": {
+    "production": "Produktionsklar",
+    "candidate": "Releasekandidat",
+    "dev": "Utvecklingsversion"
+  },
+  "release": {
+    "ready": "HomeSM öppnar för allmänheten med sin första version. Klar markerar det som är byggt för den."
+  },
+  "cta": {
+    "tour": "Ta rundturen",
+    "demo": "Prova livedemon",
+    "download": "Ladda ner",
+    "docs": "Läs dokumentationen"
+  },
+  "close": {
+    "eyebrow": "Kom igång",
+    "title": "Mindre hårdvara. Mer hem.",
+    "lead": {
+      "soon": "Ta en rundtur i appen nu. Livedemon och nedladdningen öppnar med den första offentliga versionen.",
+      "demo": "Klicka dig igenom ett hem i livedemon nu. Nedladdningen öppnar med den första offentliga versionen.",
+      "release": "Ta en rundtur i appen, eller installera HomeSM på en dator du redan har.",
+      "both": "Klicka dig igenom ett hem i livedemon, eller installera HomeSM på en dator du redan har."
+    },
+    "story": "Historien bakom HomeSM"
+  },
+  "hood": {
+    "label": "Under huven"
+  },
+  "copy": {
+    "copy": "Kopiera",
+    "copied": "Kopierat",
+    "failed": "Inte kopierat"
+  },
+  "figure": {
+    "note": "Not {mark}",
+    "about": "cirka {value}",
+    "under": "under {value}",
+    "plus": "{value}+"
+  },
+  "footer": {
+    "tagline": "Resurssnål hemautomation, gjord av HomeSM.",
+    "product": "Produkt",
+    "explore": "Utforska",
+    "project": "Projekt",
+    "features": "Funktioner",
+    "download": "Ladda ner",
+    "install": "Installationsguide",
+    "releases": "Versionsinformation",
+    "demo": "Livedemo",
+    "marketplace": "Marknadsplats",
+    "docs": "Dokumentation",
+    "remoteLink": "Remote Link",
+    "about": "Om oss",
+    "github": "GitHub",
+    "provided": "{product} är ett oberoende projekt med öppen källkod.",
+    "trademarks": "Produktnamn är varumärken som tillhör sina ägare. HomeSM är inte anslutet till eller godkänt av dem."
+  },
+  "art": {
+    "memory": {
+      "label": "Minnet för HomeSM:s program, sida vid sida: cirka {total} MB totalt.",
+      "added": "Laddas bara när du slår på dem",
+      "running": "med sina viktigaste program igång",
+      "mb": "{mb} MB"
+    },
+    "compare": {
+      "label": "HomeSM använder cirka {ours} MB med sina viktigaste program igång. Ett välanvänt öppet hemautomationssystem kräver en maskin med {gb} GB eller mer.",
+      "theirs": "Maskinen som ett välanvänt öppet hemautomationssystem kräver",
+      "theirsValue": "{gb} GB eller mer"
+    },
+    "homes": {
+      "label": "En app når två hem och ett flerbostadshus. I det första hemmet körs två Zigbee-nätverk och ett Z-Wave-nätverk sida vid sida.",
+      "app": "En app",
+      "home": "Hem",
+      "second": "Andra hemmet",
+      "building": "Flerbostadshus"
+    },
+    "arch": {
+      "label": "Så är HomeSM byggt: kärnan håller modellen, reglerna och behörigheterna. Webbappen, API:t och webhooks pratar med den. Varje enhetsfamilj är en egen modul, kopplad till kärnan med JSON-RPC över en lokal socket, och en modul som kraschar startas om av sig själv.",
+      "ui": "Webbapp",
+      "uiNote": "på varje skärm",
+      "api": "API",
+      "webhooks": "alla tjänster kan starta en regel",
+      "core": "Kärna",
+      "model": "Modell",
+      "rules": "Regler",
+      "permissions": "Behörigheter",
+      "contract": "JSON-RPC över en lokal socket",
+      "restarting": "startar om",
+      "more": "Fler moduler",
+      "restart": "En krasch startar om den delen, aldrig hemmet."
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "about": [
+    "What the edge in front of this site does with a request, besides sending the headers of headers.json.",
+    "The preview gate is one shared name and password that the edge asks for until launch. It is a setting of the environment (preview_gate); the site itself asks for nothing.",
+    "'previewGate.outside' lists what the gate never asks for: a request whose path is exactly 'path', or starts with 'prefix'. While the gate is on, every other path is behind it.",
+    "A page outside the gate loads only files outside the gate, so it works for a person who has no password. The build keeps to it and the check proves it."
+  ],
+  "previewGate": {
+    "outside": [
+      { "path": "/robots.txt" },
+      { "prefix": "/signed-in/" }
+    ]
+  }
+}

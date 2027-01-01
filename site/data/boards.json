@@ -1,0 +1,158 @@
+[
+  {
+    "id": "laptop",
+    "name": null,
+    "maker": null,
+    "makerUrl": null,
+    "soc": null,
+    "arch": "x86_64",
+    "memoryMb": null,
+    "status": "available",
+    "illustration": "laptop"
+  },
+  {
+    "id": "smhub-nano",
+    "name": "SMHUB Nano",
+    "short": "SMHUB",
+    "railAfter": "pc",
+    "maker": "SMLIGHT",
+    "makerUrl": "https://smlight.tech/products/smhub-nano-mg24",
+    "soc": "SG2000",
+    "arch": "riscv64",
+    "memoryMb": 512,
+    "status": "available",
+    "illustration": "smhub-nano",
+    "link": "https://smlight.tech/products/smhub"
+  },
+  {
+    "id": "milk-v-duo-s",
+    "name": "Milk-V Duo S",
+    "maker": "Milk-V",
+    "makerUrl": "https://milkv.io/duo-s",
+    "soc": "SG2000",
+    "arch": "riscv64",
+    "memoryMb": 512,
+    "status": "available",
+    "illustration": "duo-s",
+    "on": [
+      "rail"
+    ]
+  },
+  {
+    "id": "smhub-essentials",
+    "name": "SMHUB Essentials / Premium",
+    "short": "SMHUB Ess/Prem",
+    "maker": "SMLIGHT",
+    "makerUrl": "https://smlight.tech/products/smhub",
+    "soc": "SG2000",
+    "arch": "riscv64",
+    "memoryMb": 512,
+    "status": "available",
+    "illustration": "smhub",
+    "on": [
+      "download"
+    ]
+  },
+  {
+    "id": "smhub-nanomr",
+    "name": "SMHUB NanoMR",
+    "maker": "SMLIGHT",
+    "makerUrl": "https://smlight.tech/products/smhub-nanomr",
+    "soc": "SG2000",
+    "arch": "riscv64",
+    "memoryMb": 512,
+    "status": "available",
+    "illustration": "smhub-nanomr",
+    "on": [
+      "start"
+    ]
+  },
+  {
+    "id": "raspberry-pi",
+    "name": "Raspberry Pi",
+    "maker": "Raspberry Pi",
+    "makerUrl": "https://www.raspberrypi.com/",
+    "soc": null,
+    "arch": "aarch64",
+    "memoryMb": null,
+    "platform": "linux-arm64",
+    "illustration": "raspberry-pi",
+    "on": [
+      "rail"
+    ]
+  },
+  {
+    "id": "luckfox-pico-ultra",
+    "name": "Luckfox Pico Ultra",
+    "maker": "Luckfox",
+    "makerUrl": "https://wiki.luckfox.com/Luckfox-Pico-Ultra/",
+    "soc": "RV1106G3",
+    "arch": "armv7",
+    "memoryMb": 256,
+    "status": "available",
+    "illustration": "pico-ultra"
+  },
+  {
+    "id": "pc",
+    "name": null,
+    "maker": null,
+    "makerUrl": null,
+    "soc": null,
+    "arch": "x86_64",
+    "memoryMb": null,
+    "status": "available",
+    "illustration": "desktop"
+  },
+  {
+    "id": "mini-pc",
+    "name": null,
+    "railAfter": "laptop",
+    "maker": null,
+    "makerUrl": null,
+    "soc": null,
+    "arch": "x86_64",
+    "memoryMb": null,
+    "status": "available",
+    "illustration": "mini-pc"
+  },
+  {
+    "id": "single-board",
+    "name": null,
+    "examples": [
+      "Orange Pi",
+      "NanoPi"
+    ],
+    "maker": null,
+    "makerUrl": null,
+    "soc": null,
+    "arch": "aarch64",
+    "memoryMb": null,
+    "platform": "linux-arm64",
+    "illustration": "sbc",
+    "on": [
+      "rail"
+    ]
+  },
+  {
+    "id": "android-tablet",
+    "name": null,
+    "maker": null,
+    "makerUrl": null,
+    "soc": null,
+    "arch": "aarch64",
+    "memoryMb": null,
+    "status": "available",
+    "illustration": "android-tablet"
+  },
+  {
+    "id": "macbook",
+    "name": "MacBook",
+    "maker": null,
+    "makerUrl": null,
+    "soc": null,
+    "arch": "aarch64",
+    "memoryMb": null,
+    "status": "available",
+    "illustration": "macbook"
+  }
+]

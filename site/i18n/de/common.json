@@ -1,0 +1,132 @@
+{
+  "site": {
+    "skip": "Zum Inhalt springen",
+    "title": "{page} · {product}",
+    "meaning": "{product} steht für {name}."
+  },
+  "nav": {
+    "label": "Hauptmenü",
+    "menu": "Menü",
+    "home": "Startseite",
+    "features": "Funktionen",
+    "download": "Download",
+    "marketplace": "Marktplatz",
+    "demo": "Live-Demo",
+    "docs": "Doku",
+    "github": "HomeSM auf GitHub",
+    "close": "Menü schließen"
+  },
+  "language": {
+    "menu": "Sprache",
+    "offer": "Diese Seite gibt es auch auf Deutsch.",
+    "offerLink": "Auf Deutsch lesen",
+    "dismiss": "Nein, danke"
+  },
+  "theme": {
+    "dark": "Dunkles Design"
+  },
+  "depth": {
+    "simple": "Einfach",
+    "technical": "Technisch",
+    "show": "Ansicht:"
+  },
+  "status": {
+    "available": "Verfügbar",
+    "ready": "Bereit",
+    "testing": "Jetzt zum Testen",
+    "soon": "Bald",
+    "planned": "Geplant"
+  },
+  "stage": {
+    "production": "Produktionsreif",
+    "candidate": "Release Candidate",
+    "dev": "Dev-Build"
+  },
+  "release": {
+    "ready": "HomeSM wird mit seiner ersten Version öffentlich. Bereit heißt: dafür schon gebaut."
+  },
+  "cta": {
+    "tour": "Zur Tour",
+    "demo": "Live-Demo ausprobieren",
+    "download": "Herunterladen",
+    "docs": "Doku lesen"
+  },
+  "close": {
+    "eyebrow": "Loslegen",
+    "title": "Weniger Hardware. Mehr Zuhause.",
+    "lead": {
+      "soon": "Mach jetzt die Tour durch die App. Live-Demo und Download öffnen mit der ersten öffentlichen Version.",
+      "demo": "Klick dich jetzt in der Live-Demo durch ein Zuhause. Der Download öffnet mit der ersten öffentlichen Version.",
+      "release": "Mach die Tour durch die App, oder installiere HomeSM auf einem Computer, den du schon hast.",
+      "both": "Klick dich in der Live-Demo durch ein Zuhause, oder installiere HomeSM auf einem Computer, den du schon hast."
+    },
+    "story": "Die Geschichte hinter HomeSM"
+  },
+  "hood": {
+    "label": "Unter der Haube"
+  },
+  "copy": {
+    "copy": "Kopieren",
+    "copied": "Kopiert",
+    "failed": "Nicht kopiert"
+  },
+  "figure": {
+    "note": "Anmerkung {mark}",
+    "about": "etwa {value}",
+    "under": "unter {value}",
+    "plus": "{value}+"
+  },
+  "footer": {
+    "tagline": "Schlanke Hausautomation, gemacht von HomeSM.",
+    "product": "Produkt",
+    "explore": "Entdecken",
+    "project": "Projekt",
+    "features": "Funktionen",
+    "download": "Download",
+    "install": "Installationsanleitung",
+    "releases": "Versionshinweise",
+    "demo": "Live-Demo",
+    "marketplace": "Marktplatz",
+    "docs": "Doku",
+    "remoteLink": "Remote Link",
+    "about": "Über uns",
+    "github": "GitHub",
+    "provided": "{product} ist ein unabhängiges Open-Source-Projekt.",
+    "trademarks": "Produktnamen sind Marken ihrer Inhaber. HomeSM ist nicht mit ihnen verbunden und wird nicht von ihnen unterstützt."
+  },
+  "art": {
+    "memory": {
+      "label": "Der Arbeitsspeicher der Programme von HomeSM, nebeneinander: zusammen etwa {total} MB.",
+      "added": "Nur geladen, wenn du sie einschaltest",
+      "running": "mit den wichtigsten Programmen",
+      "mb": "{mb} MB"
+    },
+    "compare": {
+      "label": "HomeSM nutzt mit seinen wichtigsten Programmen etwa {ours} MB. Ein weit verbreitetes offenes Hausautomationssystem verlangt einen Rechner mit {gb} GB oder mehr.",
+      "theirs": "Der Rechner, den ein weit verbreitetes offenes Hausautomationssystem verlangt",
+      "theirsValue": "{gb} GB oder mehr"
+    },
+    "homes": {
+      "label": "Eine App erreicht zwei Häuser und ein Mehrfamilienhaus. Im ersten Haus laufen zwei Zigbee-Netze und ein Z-Wave-Netz nebeneinander.",
+      "app": "Eine App",
+      "home": "Zuhause",
+      "second": "Zweites Zuhause",
+      "building": "Mehrfamilienhaus"
+    },
+    "arch": {
+      "label": "So ist HomeSM gebaut: Der Kern enthält das Modell, die Regeln und die Rechte. Die Web-App, die API und Webhooks sprechen mit ihm. Jede Gerätefamilie ist ein eigenes Modul, mit dem Kern über JSON-RPC auf einem lokalen Socket verbunden, und ein abgestürztes Modul wird von selbst neu gestartet.",
+      "ui": "Web-App",
+      "uiNote": "auf jedem Bildschirm",
+      "api": "API",
+      "webhooks": "jeder Dienst kann eine Regel starten",
+      "core": "Kern",
+      "model": "Modell",
+      "rules": "Regeln",
+      "permissions": "Rechte",
+      "contract": "JSON-RPC über einen lokalen Socket",
+      "restarting": "startet neu",
+      "more": "Weitere Module",
+      "restart": "Ein Absturz startet diesen Teil neu, nie das ganze Zuhause."
+    }
+  }
+}

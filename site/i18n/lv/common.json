@@ -1,0 +1,132 @@
+{
+  "site": {
+    "skip": "Pāriet uz saturu",
+    "title": "{page} · {product}",
+    "meaning": "{product} nozīmē {name}."
+  },
+  "nav": {
+    "label": "Galvenā izvēlne",
+    "menu": "Izvēlne",
+    "home": "Sākums",
+    "features": "Iespējas",
+    "download": "Lejupielāde",
+    "marketplace": "Katalogs",
+    "demo": "Tiešsaistes demo",
+    "docs": "Dokumentācija",
+    "github": "HomeSM vietnē GitHub",
+    "close": "Aizvērt izvēlni"
+  },
+  "language": {
+    "menu": "Valoda",
+    "offer": "Šī lapa ir arī latviešu valodā.",
+    "offerLink": "Lasīt latviski",
+    "dismiss": "Nē, paldies"
+  },
+  "theme": {
+    "dark": "Tumšais izskats"
+  },
+  "depth": {
+    "simple": "Vienkārši",
+    "technical": "Tehniski",
+    "show": "Rādīt:"
+  },
+  "status": {
+    "available": "Pieejams",
+    "ready": "Gatavs",
+    "testing": "Jau var izmēģināt",
+    "soon": "Drīzumā",
+    "planned": "Plānots"
+  },
+  "stage": {
+    "production": "Stabilā versija",
+    "candidate": "Laidiena kandidāts",
+    "dev": "Izstrādes versija"
+  },
+  "release": {
+    "ready": "HomeSM būs pieejams visiem līdz ar pirmo publisko versiju. Ar vārdu „Gatavs” atzīmēts tas, kas tai jau ir uzbūvēts."
+  },
+  "cta": {
+    "tour": "Sākt ekskursiju",
+    "demo": "Izmēģināt tiešsaistes demo",
+    "download": "Lejupielādēt",
+    "docs": "Lasīt dokumentāciju"
+  },
+  "close": {
+    "eyebrow": "Sāc šeit",
+    "title": "Mazāk aparatūras. Vairāk māju sajūtas.",
+    "lead": {
+      "soon": "Jau tagad dodies ekskursijā pa lietotni. Tiešsaistes demo un lejupielāde būs pieejami līdz ar pirmo publisko versiju.",
+      "demo": "Jau tagad izstaigā mājas tiešsaistes demo. Lejupielāde būs pieejama līdz ar pirmo publisko versiju.",
+      "release": "Dodies ekskursijā pa lietotni vai uzstādi HomeSM datorā, kas tev jau ir.",
+      "both": "Izstaigā mājas tiešsaistes demo vai uzstādi HomeSM datorā, kas tev jau ir."
+    },
+    "story": "HomeSM stāsts"
+  },
+  "hood": {
+    "label": "Zem pārsega"
+  },
+  "copy": {
+    "copy": "Kopēt",
+    "copied": "Nokopēts",
+    "failed": "Neizdevās nokopēt"
+  },
+  "figure": {
+    "note": "{mark}. piezīme",
+    "about": "aptuveni {value}",
+    "under": "mazāk nekā {value}",
+    "plus": "{value}+"
+  },
+  "footer": {
+    "tagline": "Viegla mājas automatizācija, ko veido HomeSM.",
+    "product": "Produkts",
+    "explore": "Iepazīsti",
+    "project": "Projekts",
+    "features": "Iespējas",
+    "download": "Lejupielāde",
+    "install": "Uzstādīšanas pamācība",
+    "releases": "Versiju jaunumi",
+    "demo": "Tiešsaistes demo",
+    "marketplace": "Katalogs",
+    "docs": "Dokumentācija",
+    "remoteLink": "Remote Link",
+    "about": "Par mums",
+    "github": "GitHub",
+    "provided": "{product} ir neatkarīgs atvērtā koda projekts.",
+    "trademarks": "Produktu nosaukumi ir to īpašnieku preču zīmes. HomeSM nav ar šiem īpašniekiem saistīts, un viņi to neatbalsta."
+  },
+  "art": {
+    "memory": {
+      "label": "HomeSM programmu atmiņa līdzās: kopā aptuveni {total} MB.",
+      "added": "Ielādējas tikai tad, kad tās ieslēdz",
+      "running": "ar ieslēgtām galvenajām programmām",
+      "mb": "{mb} MB"
+    },
+    "compare": {
+      "label": "HomeSM ar ieslēgtām galvenajām programmām aizņem aptuveni {ours} MB. Plaši lietotai atvērtai mājas automatizācijas sistēmai vajag datoru ar {gb} GB vai vairāk.",
+      "theirs": "Dators, kādu prasa plaši lietota atvērta mājas automatizācijas sistēma",
+      "theirsValue": "{gb} GB vai vairāk"
+    },
+    "homes": {
+      "label": "Viena lietotne sasniedz divus mājokļus un daudzdzīvokļu ēku. Pirmajā mājoklī līdzās darbojas divi Zigbee tīkli un viens Z-Wave tīkls.",
+      "app": "Viena lietotne",
+      "home": "Mājas",
+      "second": "Otras mājas",
+      "building": "Daudz\u00addzīvokļu ēka"
+    },
+    "arch": {
+      "label": "Kā uzbūvēts HomeSM: kodols glabā modeli, noteikumus un tiesības. Ar to sazinās tīmekļa lietotne, API un tīmekļa āķi. Katra ierīču saime ir atsevišķs modulis, kas ar kodolu savienots ar JSON-RPC caur lokālu ligzdu, un modulis, kas avarē, tiek palaists no jauna atsevišķi.",
+      "ui": "Tīmekļa lietotne",
+      "uiNote": "uz katra ekrāna",
+      "api": "API",
+      "webhooks": "jebkurš pakalpojums var palaist noteikumu",
+      "core": "Kodols",
+      "model": "Modelis",
+      "rules": "Noteikumi",
+      "permissions": "Tiesības",
+      "contract": "JSON-RPC caur lokālu ligzdu",
+      "restarting": "startē no jauna",
+      "more": "Citi moduļi",
+      "restart": "Pēc avārijas no jauna startē tikai šī daļa, nekad visas mājas."
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "title": "İndir",
+    "description": "HomeSM nerede çalışır, ne indirirsiniz, hangi donanıma ihtiyaç duyar ve bir indirmeyi nasıl denetlersiniz."
+  },
+  "hero": {
+    "eyebrow": "İndir",
+    "title": "Zaten sahip olduklarınızda çalışır",
+    "lead": "Tek bir arşiv HomeSM'in tamamını içerir: Program, radyo programları ve web uygulaması; kurulacak başka bir yazılım yok. Onu bir hub'a ya da zaten sahip olduğunuz bir bilgisayara koyun ve evinizi tarayıcıda açın. Hesaba ihtiyacınız yok. Mac'te radyo programları henüz yok, daha sonra gelecek.",
+    "version": "Sürüm {version}",
+    "released": "Yayımlanma: {date}",
+    "notes": "Sürüm notları",
+    "notYet": "İlk herkese açık sürüm hazırlanıyor. [Kurulum kılavuzu](install), nasıl kurulacağını gösteriyor."
+  },
+  "platforms": {
+    "eyebrow": "Platformlar",
+    "title": "Platformunuzu seçin",
+    "lead": "Ne indireceğinizi, adımları ve orada neyin farklı olduğunu görmek için birini seçin.",
+    "elsewhere": "Telefonda mısınız? Evinizi telefonun tarayıcısında açın. HomeSM'in kendisi, eski bir Android telefon dahil, burada {ready} olarak işaretlenen her platformda çalışır.",
+    "label": "Platformlar",
+    "yours": "Sisteminiz",
+    "get": "Ne indirirsiniz",
+    "file": "Dosya",
+    "size": "Boyut",
+    "checksum": "Sağlama toplamı",
+    "download": "İndir",
+    "github": "{github} üzerinden indir",
+    "sizes": "{date} tarihinde derlenen dosyaların boyutları; yayımlanan dosyalar farklı olabilir.",
+    "steps": "Adımlar",
+    "different": "Burada farklı olan",
+    "guide": "Kurulum kılavuzundaki tüm komutlar",
+    "docs": "Daha fazlası: HomeSM'i çalıştırma",
+    "image": "x86-64 ve 64 bit ARM için minimal bir imaj, her sürümle birlikte GitHub'ın herkese açık kayıt deposunda.",
+    "imageLink": "Komutu görün",
+    "nothing": "İndirilecek bir şey yok. Duvar paneli, tabletin tarayıcısında açılan web uygulamasıdır.",
+    "later": "Diğer platformlar"
+  },
+  "docker": {
+    "eyebrow": "Konteynerler",
+    "title": "Docker'da çalıştırın",
+    "lead": "Minimal bir imaj: HomeSM ve web uygulaması, başka hiçbir şey yok, bir kabuk bile. Sıradan bir kullanıcı olarak çalışır ve evinizi bir birimde tutar.",
+    "registry": "İlkinden başlayarak her sürüm, imajı GitHub'ın herkese açık kayıt deposunda yayımlar. İndirmek için hesaba ihtiyacınız yok.",
+    "label": "Docker komutu",
+    "image": "{image}, en yeni kararlı imajdır. Eviniz, konteynerden uzun yaşayan {volume} biriminde tutulur.",
+    "network": "Yayımlanan bir bağlantı noktasının arkasında HomeSM, kendini duyuran cihazları duymaz. Bir Linux makinesinde {port} yerine {host} kullanmak bunu çözer.",
+    "more": "HomeSM'i Docker'da çalıştırmak"
+  },
+  "hardware": {
+    "eyebrow": "Donanım",
+    "title": "Çalıştığı makineler",
+    "lead": "Küçük bir hub, bir bilgisayar ya da zaten sahip olduğunuz eski bir telefon yeterlidir.",
+    "caption": "HomeSM'in çalıştığı makineler",
+    "machine": "Makine",
+    "chip": "Yonga",
+    "memory": "Bellek",
+    "none": "Belirtilmemiş",
+    "radios": "Bir radyo için gerekenler",
+    "radiosLead": "HomeSM cihazlara bir radyo üzerinden ulaşır: Hub'a yerleşik olan, bir USB çubuk ya da ağınızdaki bir koordinatör. Android'de bu her zaman ağınızdakidir. Wi-Fi ve Ethernet'teki cihazlar için ek bir şey gerekmez.",
+    "linux": "Thread ve Matter cihazlarının Bluetooth üzerinden kurulumu Linux gerektirir."
+  },
+  "box": {
+    "eyebrow": "Kutunun içinde",
+    "title": "Kutuda neler var",
+    "lead": "Hepsi tek bir arşivde. Hesap yok, bulut yok.",
+    "core": {
+      "title": "Çekirdek",
+      "text": "Tek bir program evinizi tutar: Cihazlar, odalar, kurallar, kişiler ve hakları, geçmiş ve yedekler."
+    },
+    "app": {
+      "title": "Web uygulaması",
+      "text": "Çekirdeğin sunduğu, her ekran için uygulama. Onu telefonunuzun, tabletinizin ya da bilgisayarınızın tarayıcısında açın."
+    },
+    "radios": {
+      "title": "Radyo programları",
+      "text": "Zigbee, Z-Wave, Matter ve Thread; evinize uzaktan ulaşmak için de Tailscale ve WireGuard. Her biri kendi programı olarak çalışır ve duran bir program yeniden başlatılır. Mac derlemesinde bunlar henüz yok."
+    },
+    "account": {
+      "title": "Hesap yok",
+      "text": "Evinizi kendi makinenizde kurarsınız. Oluşturduğunuz ilk kişi, evin yöneticisi olur."
+    },
+    "cloud": {
+      "title": "Bulut yok",
+      "text": "Eviniz kendi makinenizde çalışır ve internet bağlantısı kesikken de çalışmaya devam eder."
+    },
+    "updates": {
+      "title": "Güncellemeler",
+      "text": "HomeSM yeni bir sürüm olduğunu size bildirir: ne yenilik var, ne kadar indirilecek ve aşağı yukarı ne kadar sürecek. Siz “Update” düğmesine basana kadar hiçbir şey kurulmaz. Bastığınızda HomeSM evinizin bir yedeğini alır, sürümü kurar ve yeniden başlar. Android'de yeni uygulama indirilir ve Android kurmadan önce size sorar."
+    }
+  },
+  "verify": {
+    "eyebrow": "Sağlama toplamları",
+    "title": "İndirdiğinizi denetleyin",
+    "lead": "Her sürüm, dosyalarının her birinin sağlama toplamını dosyaların yanındaki {sums} içinde listeler. İndirdiğiniz klasörde şunu çalıştırın:",
+    "label": "Sağlama toplamlarını denetleyin",
+    "ok": "Eşleşen her dosyanın yanına {ok} yazar.",
+    "windows": "Windows'ta PowerShell bir dosyanın sağlama toplamını gösterir. Onu {sums} içindeki dosyanın satırıyla karşılaştırın.",
+    "windowsLabel": "Windows'ta bir dosyanın sağlama toplamı",
+    "origin": "GitHub, her dosyanın nerede derlendiğini de kaydeder. GitHub'ın kendi komut satırı aracıyla, bir dosyanın HomeSM'in kaynak kodundan, onun sürüm iş akışıyla yapıldığını denetleyebilirsiniz:",
+    "originLabel": "Bir dosyanın nerede derlendiğini denetleyin",
+    "updates": "HomeSM bir güncellemeyi kendisi kurarken bunların hiçbiri gerekmez: Dosyayı yalnızca GitHub'daki kendi deposundan alır, SHA-512 sağlama toplamını denetler ve eşleşmeyen hiçbir şeyi kurmaz."
+  },
+  "needs": {
+    "eyebrow": "Gereksinimler",
+    "title": "Gereken bellek ve alan",
+    "lead": "Bütün bir ev {memory} altında bellek kullanır ve kullanmadığınız bir program yüklenmez. Yaygın kullanılan açık bir ev otomasyon sistemi ise {gb} veya daha fazla belleği olan bir makine ister{note}.",
+    "memory": "Tüm radyo programları açıkken bütün bir evin belleği",
+    "disk": "Tüm radyo programlarıyla birlikte diskteki alan",
+    "download": "İndirme, radyo programları dahil"
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "site": {
+    "skip": "Pular para o conteúdo",
+    "title": "{page} · {product}",
+    "meaning": "{product} significa {name}."
+  },
+  "nav": {
+    "label": "Principal",
+    "menu": "Menu",
+    "home": "Início",
+    "features": "Recursos",
+    "download": "Download",
+    "marketplace": "Marketplace",
+    "demo": "Demo ao vivo",
+    "docs": "Documentação",
+    "github": "HomeSM no GitHub",
+    "close": "Fechar o menu"
+  },
+  "language": {
+    "menu": "Idioma",
+    "offer": "Esta página também está em português.",
+    "offerLink": "Ler em português",
+    "dismiss": "Não, obrigado"
+  },
+  "theme": {
+    "dark": "Tema escuro"
+  },
+  "depth": {
+    "simple": "Simples",
+    "technical": "Técnico",
+    "show": "Mostrar:"
+  },
+  "status": {
+    "available": "Disponível",
+    "ready": "Pronto",
+    "testing": "Para testar agora",
+    "soon": "Em breve",
+    "planned": "Planejado"
+  },
+  "stage": {
+    "production": "Produção",
+    "candidate": "Versão candidata",
+    "dev": "Versão de dev"
+  },
+  "release": {
+    "ready": "O HomeSM abre ao público com a sua primeira versão. Pronto marca o que já está construído para ela."
+  },
+  "cta": {
+    "tour": "Fazer o tour",
+    "demo": "Experimentar a demo ao vivo",
+    "download": "Download",
+    "docs": "Ler a documentação"
+  },
+  "close": {
+    "eyebrow": "Comece agora",
+    "title": "Menos hardware. Mais casa.",
+    "lead": {
+      "soon": "Faça agora o tour do app. A demo ao vivo e o download abrem com a primeira versão pública.",
+      "demo": "Navegue agora por uma casa na demo ao vivo. O download abre com a primeira versão pública.",
+      "release": "Faça o tour do app ou instale o HomeSM em um computador que você já tem.",
+      "both": "Navegue por uma casa na demo ao vivo ou instale o HomeSM em um computador que você já tem."
+    },
+    "story": "A história do HomeSM"
+  },
+  "hood": {
+    "label": "Por dentro"
+  },
+  "copy": {
+    "copy": "Copiar",
+    "copied": "Copiado",
+    "failed": "Não copiado"
+  },
+  "figure": {
+    "note": "Nota {mark}",
+    "about": "cerca de {value}",
+    "under": "menos de {value}",
+    "plus": "{value}+"
+  },
+  "footer": {
+    "tagline": "Automação residencial leve, feita pelo HomeSM.",
+    "product": "Produto",
+    "explore": "Explorar",
+    "project": "Projeto",
+    "features": "Recursos",
+    "download": "Download",
+    "install": "Guia de instalação",
+    "releases": "Notas de versão",
+    "demo": "Demo ao vivo",
+    "marketplace": "Marketplace",
+    "docs": "Documentação",
+    "remoteLink": "Remote Link",
+    "about": "Sobre",
+    "github": "GitHub",
+    "provided": "O {product} é um projeto independente de código aberto.",
+    "trademarks": "Os nomes de produtos são marcas registradas de seus donos. O HomeSM não é afiliado a eles nem endossado por eles."
+  },
+  "art": {
+    "memory": {
+      "label": "A memória dos programas do HomeSM, lado a lado: cerca de {total} MB no total.",
+      "added": "Carregados só quando você os ativa",
+      "running": "com seus programas principais rodando",
+      "mb": "{mb} MB"
+    },
+    "compare": {
+      "label": "O HomeSM, com seus programas principais rodando, usa cerca de {ours} MB. Um sistema aberto de automação residencial muito usado pede uma máquina com {gb} GB ou mais.",
+      "theirs": "A máquina que um sistema aberto de automação residencial muito usado pede",
+      "theirsValue": "{gb} GB ou mais"
+    },
+    "homes": {
+      "label": "Um só app alcança duas casas e um prédio de apartamentos. Na primeira casa, duas redes Zigbee e uma rede Z-Wave funcionam lado a lado.",
+      "app": "Um só app",
+      "home": "Casa",
+      "second": "Segunda casa",
+      "building": "Prédio de apartamentos"
+    },
+    "arch": {
+      "label": "Como o HomeSM é construído: o núcleo guarda o modelo, as regras e as permissões. O app web, a API e os webhooks conversam com ele. Cada família de dispositivos é um módulo próprio, ligado ao núcleo por JSON-RPC em um socket local, e um módulo que trava é reiniciado sozinho.",
+      "ui": "App web",
+      "uiNote": "em todas as telas",
+      "api": "API",
+      "webhooks": "qualquer serviço pode iniciar uma regra",
+      "core": "Núcleo",
+      "model": "Modelo",
+      "rules": "Regras",
+      "permissions": "Permissões",
+      "contract": "JSON-RPC em um socket local",
+      "restarting": "reiniciando",
+      "more": "Mais módulos",
+      "restart": "Uma falha reinicia aquela parte, nunca a casa."
+    }
+  }
+}

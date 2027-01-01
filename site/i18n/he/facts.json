@@ -1,0 +1,390 @@
+{
+  "platforms": {
+    "smhub": {
+      "name": "SMHUB",
+      "note": "רכזת הייחוס. HomeSM הוא אפליקציה עליה.",
+      "steps": [
+        "הפעילו את ה-SMHUB שלכם.",
+        "בדף שלו, פתחו את ״אפליקציות״ והתקינו את HomeSM.",
+        "פתחו את {address} והגדירו את הבית שלכם."
+      ],
+      "different": "HomeSM עונה בפורט {port}, לצד הדפים של הרכזת עצמה, ועולה יחד עם הרכזת. אם zeesm או Zigbee2MQTT פועל על הרכזת, כבו אותו קודם ב״אפליקציות״: HomeSM משתמש באותו רדיו Zigbee."
+    },
+    "linux-x86-64": {
+      "name": "Linux, x86-64",
+      "note": "ארכיון אחד, בלי תלויות.",
+      "steps": [
+        "פרסו את הארכיון אל /opt.",
+        "הוסיפו את משתמש המערכת homesm.",
+        "העתיקו את שתי יחידות ה-systemd והפעילו אותן.",
+        "פתחו את {address}."
+      ],
+      "different": "תוכנות הרדיו נמצאות בארכיון. בלי systemd, כל מנהל שירותים יכול להפעיל את HomeSM. רק כדי לנסות, פרסו את הארכיון ולחצו פעמיים על homesm."
+    },
+    "windows-x64": {
+      "name": "Windows, x64",
+      "note": "פורסים ומריצים: תוכנה אחת, בלי צורך במתקין.",
+      "steps": [
+        "פרסו את קובץ ה-zip.",
+        "לחצו פעמיים על homesm.exe.",
+        "הדפדפן שלכם פותח את {address}."
+      ],
+      "different": "בהתחלה HomeSM עונה רק במחשב הזה. הפעילו אותו עם {command}, וגם טלפונים וטאבלטים בבית יוכלו לפתוח אותו. אין לו חלון משלו: הסמל שלו מופיע ליד השעון, עם תפריט לפתיחת HomeSM או לסגירתו. בהפעלה הראשונה הוא שואל אם להתחיל יחד עם Windows, כדי שהבית שלכם יהיה שוב זמין אחרי שהמחשב מופעל מחדש. הוא רץ רק כל עוד אתם מחוברים ל-Windows. אין מתקין ואין שירות. הבית שלכם נשמר בתיקיית הנתונים שליד התוכנה, והמודולים רצים בלי מגבלות זיכרון. Thread, והגדרה של מכשירי Matter דרך Bluetooth, דורשים Linux."
+    },
+    "docker-x86-64": {
+      "name": "Docker",
+      "note": "אימג׳ מינימלי ל-x86-64 ול-ARM של 64 ביט, שמתפרסם ב-GitHub עם כל גרסה.",
+      "steps": [
+        "משכו את האימג׳ מהמאגר של GitHub אחרי שהגרסה הראשונה תצא.",
+        "הריצו אותו עם volume לנתוני הבית שלכם.",
+        "פתחו את {address}."
+      ],
+      "different": "האימג׳ מכיל את HomeSM ותו לא, אפילו לא shell, ורץ כמשתמש רגיל. גם כאן מעדכנים את HomeSM מהאפליקציה: הגרסה החדשה נשמרת ב-volume, יחד עם הבית שלכם. מאחורי פורט שפורסם, HomeSM לא שומע מכשירים שמכריזים על עצמם; ב-Linux, רשת host פותרת את זה."
+    },
+    "linux-arm64": {
+      "name": "Linux, ARM של 64 ביט",
+      "note": "ארכיון אחד ל-ARM של 64 ביט, כמו Raspberry Pi 3, 4 או 5, עם תוכנות הרדיו."
+    },
+    "linux-armv7": {
+      "name": "Linux, ARM של 32 ביט",
+      "note": "ארכיון אחד ל-ARM של 32 ביט, כמו Raspberry Pi ישן יותר, עם תוכנות הרדיו."
+    },
+    "riscv-generic": {
+      "name": "Linux, RISC-V",
+      "note": "ארכיון אחד ללוחות RISC-V של 64 ביט, כמו Milk-V Duo S, עם תוכנות הרדיו."
+    },
+    "macos": {
+      "name": "macOS",
+      "note": "גרסה למחשבי Mac עם Apple silicon ועם מעבדי Intel. תוכנות הרדיו עוד בדרך.",
+      "steps": [
+        "פרסו את הארכיון.",
+        "אשרו את התוכנה פעם אחת במסוף (Terminal), כפי שכתוב בקובץ ה-README שלה, והפעילו את homesm.",
+        "הדפדפן שלכם פותח את {address}."
+      ],
+      "different": "בגרסת ה-Mac עדיין אין Zigbee, Z-Wave, Matter, Thread, Tailscale או WireGuard; מכשירים ברשת שלכם עובדים. macOS מבקש מכם לאשר את התוכנה בפעם הראשונה. הבית שלכם נשמר בתיקיית הנתונים שליד התוכנה, וקובץ גיבוי אחד מעביר אותו לכל מחשב אחר."
+    },
+    "android-hub": {
+      "name": "טלפון או טאבלט Android",
+      "note": "האפליקציה HomeSM Server הופכת טלפון או טאבלט Android לרכזת של הבית שלכם, גם מכשיר ישן, החל מ-Android 8. הרדיו שלה נמצא ברשת, כמו SLZB; למקלוני USB ול-Bluetooth היא לא מגיעה."
+    },
+    "wall-panel": {
+      "name": "טאבלט Android כפאנל קיר",
+      "note": "בדפדפן של הטאבלט, עם ?panel. אין מה להתקין.",
+      "steps": [
+        "התחברו בטאבלט.",
+        "פתחו את Settings › This browser › Wall panel והקישו על Make this a wall panel.",
+        "או פתחו את כתובת הבית שלכם עם ?panel בסופה."
+      ],
+      "different": "הפאנל מציג דף אחד של מסך הבית, עם כפתורים גדולים יותר ובלי תפריטים. הוא משאיר את המסך דולק ומעמעם אותו בלילה. כדי לצאת, החזיקו את המנעול שבפינה במשך שתי שניות."
+    }
+  },
+  "boards": {
+    "smhub-nano": {
+      "note": "רדיו אחד מובנה. אותו שבב ואותה מערכת כמו ב-SMHUB Essentials."
+    },
+    "smhub-essentials": {
+      "note": "רדיו Zigbee ורדיו Thread מובנים, וחריץ ל-Z-Wave."
+    },
+    "milk-v-duo-s": {
+      "note": "אותו שבב כמו ב-SMHUB."
+    },
+    "luckfox-pico-ultra": {
+      "note": "לוח זעיר עם מעבד ARM של 32 ביט."
+    },
+    "laptop": {
+      "name": "מחשב נייד",
+      "note": "Linux או Windows, 64 ביט. כזה שנשאר דולק בבית."
+    },
+    "pc": {
+      "name": "מחשב PC",
+      "note": "Linux או Windows, 64 ביט. מחשב שולחני שנשאר דולק בבית."
+    },
+    "mini-pc": {
+      "name": "מיני PC",
+      "note": "Linux או Windows, 64 ביט. קטן ושקט, ובנוי להישאר דולק."
+    },
+    "single-board": {
+      "name": "מחשב לוח יחיד"
+    },
+    "android-tablet": {
+      "name": "טלפון או טאבלט Android",
+      "note": "HomeSM עצמו על טלפון או טאבלט Android, גם על מכשיר ישן."
+    },
+    "macbook": {
+      "note": "macOS על Apple silicon."
+    }
+  },
+  "footprint": {
+    "core": {
+      "label": "ליבה"
+    },
+    "zigbee": {
+      "label": "Zigbee"
+    },
+    "matter": {
+      "label": "Matter"
+    },
+    "zwave": {
+      "label": "Z-Wave"
+    },
+    "thread": {
+      "label": "Thread"
+    },
+    "tailscale": {
+      "label": "Tailscale"
+    },
+    "phones": {
+      "label": "טלפונים"
+    },
+    "all": {
+      "label": "כל אלה יחד"
+    },
+    "values": {
+      "memory": "~{mb} MB"
+    }
+  },
+  "remote-access": {
+    "tailscale": {
+      "title": "Tailscale",
+      "what": "הפעילו אותו בהגדרות, ואז אשרו את הרכזת ב-tailnet שלכם.",
+      "how": "ל-HomeSM יש לקוח Tailscale משלו, כך שאף אפליקציית Tailscale לא רצה על הרכזת. ב-SMHUB הוא תופס כ-{own} זיכרון, כשהאפליקציה של Tailscale עצמה תופסת כ-{app}{note}. הוא בנוי לשרת הבקרה של Tailscale ול-Headscale, ונבדק עם Headscale. מול מכשירים שמריצים Tailscale 1.106 ומעלה הוא משתמש בלחיצת היד הפוסט־קוונטית המקורית של Tailscale."
+    },
+    "remote-link": {
+      "title": "Remote Link",
+      "what": "החלופה לכלים שמגדירים לבד: חיבור בלחיצה אחת שאנחנו עובדים עליו. הוא מאפשר לכם להגיע לבית מכל מקום בעולם, עם אבטחה פוסט־קוונטית. הוא כבר זמין לבדיקות.",
+      "how": "לחצו על Connect this home, אשרו את כתובת הדוא״ל, והבית שלכם מקבל כתובת משלו. הרכזת פותחת מנהרות יוצאות אל שרת ממסר, שמעביר את התעבורה ולא יכול לקרוא אותה. אין מה להגדיר בנתב. הקישורים משתמשים בהחלפת מפתחות פוסט־קוונטית לצד הקלאסית."
+    },
+    "wireguard": {
+      "title": "WireGuard",
+      "what": "חברו את HomeSM לשרת WireGuard משלכם, ופתחו את הבית מכל מכשיר שמחובר אליו.",
+      "how": "HomeSM פונה לשרת שלכם ומשאיר את המנהרה פתוחה, כך שלא צריך לפתוח שום דבר בנתב. המנהרה רצה בתוך HomeSM, לצד כל VPN שכבר יש במחשב, וכברירת מחדל נוצר לה מפתח משותף מראש (pre-shared key)."
+    },
+    "ddns": {
+      "title": "DNS דינמי",
+      "what": "גישה לבית בשם משלכם, עם פורט פתוח בנתב.",
+      "how": "הבית שומר על שם אחד גם כשהכתובת שספק האינטרנט נותן לו משתנה: DuckDNS, Cloudflare, deSEC, No-IP, Dynu או שירות אחר. בדרך הזאת HomeSM לא מצפין את הדף שלו, ולכן שימו לפניו פרוקסי הפוך עם תעודה, או השתמשו באחת הדרכים האחרות."
+    },
+    "own-vpn": {
+      "title": "VPN משלכם",
+      "what": "כבר יש לכם VPN? HomeSM עובד מאחוריו.",
+      "how": "HomeSM עונה ברשת הביתית שלכם, כך שכל VPN שמגיע לרשת שלכם מגיע גם ל-HomeSM."
+    }
+  },
+  "networks": {
+    "zigbee": {
+      "name": "Zigbee",
+      "gets": "אורות, שקעים חכמים, חיישנים, כפתורים, תריסים, תרמוסטטים וראשי רדיאטור, מנעולים, מאווררים וצופרים, מיצרנים רבים.",
+      "needs": "רדיו Zigbee עם שבב של Texas Instruments או של Silicon Labs: זה שב-SMHUB, מקלון USB, או מתאם רשת כמו SLZB.",
+      "several": "עד {networks} רשתות Zigbee זו לצד זו, אחת לכל רדיו, ועד {devices} מכשירים בסך הכול."
+    },
+    "zwave": {
+      "name": "Z-Wave",
+      "gets": "שקעים חכמים, מתגים, עמעמים, תריסים, תרמוסטטים, מנעולים, חיישנים ושלטים, שנוספים עם קוד ה-QR שלהם.",
+      "needs": "בקר Z-Wave ב-USB, או בקר ש-SLZB מגיש דרך הרשת.",
+      "several": "רשת Z-Wave אחת לכל בקר, כמה רשתות זו לצד זו."
+    },
+    "matter": {
+      "name": "Matter",
+      "gets": "מכשירים עם הלוגו של Matter ב-Wi-Fi, ב-Ethernet וב-Thread, ומכשירים ששותפו מאפליקציות Matter אחרות עם קוד ההגדרה שלהם. עם קוד אפשר גם לשתף איתן את המכשירים שלכם.",
+      "needs": "שום דבר למכשירי Wi-Fi ו-Ethernet. מתאם Bluetooth ב-Linux כדי להגדיר מכשירים חדשים, ורדיו Thread למכשירים ב-Thread.",
+      "several": "כמה רשתות Matter, כל אחת עם המפתחות שלה."
+    },
+    "thread": {
+      "name": "Thread",
+      "gets": "HomeSM הוא נתב הגבול (border router) של Thread שלכם, כך שמכשירי Matter ב-Thread מצטרפים לבית.",
+      "needs": "רדיו Thread: זה שב-SMHUB, SLZB שמגיש רדיו כזה, או מקלון USB. Thread דורש Linux.",
+      "several": "עד {networks} רשתות Thread, אחת לכל רדיו."
+    },
+    "bluetooth": {
+      "name": "Bluetooth",
+      "gets": "חיישנים ותגים שמשדרים, כמו אלה של Xiaomi, Govee, Ruuvi ו-SwitchBot: מדחומים, חיישני דלת, תנועה ונזילה, כפתורים, ותגים שמראים מי נמצא בקרבת מקום.",
+      "needs": "מתאם Bluetooth ב-Linux, או מתווכי Bluetooth (proxy) ברשת. ל-SMHUB יש Bluetooth משלו."
+    },
+    "wifi": {
+      "name": "מכשירי Wi-Fi",
+      "gets": "Shelly, WLED, ESPHome, Tasmota, TP-Link Kasa ו-Tapo, טלוויזיות, רמקולים ומצלמות ב-Wi-Fi שלכם.",
+      "needs": "שום דבר. הם רק צריכים להיות באותה רשת."
+    },
+    "ethernet": {
+      "name": "מכשירי Ethernet",
+      "gets": "גשרי Hue, נתבים, קונסולות UniFi, NAS ו-UPS, מדפסות ומכשירים אחרים שמחוברים בכבל.",
+      "needs": "שום דבר. הם רק צריכים להיות באותה רשת."
+    },
+    "mqtt": {
+      "name": "MQTT",
+      "gets": "ברוקר ה-MQTT של HomeSM עצמו, והמכשירים שתוכנות אחרות מכריזות עליהם ב-MQTT, כמו גשרי Zigbee2MQTT.",
+      "needs": "שום תוספת. אפשר להשתמש בברוקר של HomeSM או בברוקר שכבר יש לכם."
+    },
+    "infrared": {
+      "name": "אינפרה-אדום",
+      "gets": "למדו את הכפתורים של השלטים שלכם ושלחו אותם מהאפליקציה ומכללים. עם Broadlink, גם שלטי רדיו של 433 ו-315 MHz.",
+      "needs": "האינפרה-אדום של SMHUB Essentials או Premium, או שלט אוניברסלי של Broadlink ברשת."
+    }
+  },
+  "integrations": {
+    "zigbee": {
+      "summary": "אורות, שקעים חכמים, חיישנים, כפתורים, תריסים, תרמוסטטים, מנעולים, מאווררים וצופרים של Zigbee, מיצרנים רבים."
+    },
+    "zwave": {
+      "summary": "שקעים חכמים, מתגים, עמעמים, תריסים, תרמוסטטים, מנעולים, חיישנים ושלטים של Z-Wave, עם SmartStart."
+    },
+    "matter": {
+      "summary": "מכשירי Matter ב-Wi-Fi, ב-Ethernet וב-Thread."
+    },
+    "thread": {
+      "summary": "נתב גבול של Thread על כל רדיו, למכשירי Matter ב-Thread."
+    },
+    "bluetooth": {
+      "summary": "חיישנים, משואות ותגים של Bluetooth שמשדרים, כמו אלה של Xiaomi, Govee, Ruuvi ו-SwitchBot, ונקלטים ברכזת או במתווכי Bluetooth."
+    },
+    "mqttsm": {
+      "summary": "ברוקר ה-MQTT של HomeSM עצמו, שבו נפגשים מכשירים, גשרים ומערכות אחרות."
+    },
+    "mqtt": {
+      "summary": "מכשירים ש-Zigbee2MQTT, Z-Wave JS UI, OpenMQTTGateway, ebusd ותוכנות אחרות מכריזים עליהם ב-MQTT."
+    },
+    "described": {
+      "summary": "מכשירי HTTP, MQTT ו-Modbus TCP פשוטים, שמתוארים בקובץ, בלי קוד."
+    },
+    "hub": {
+      "summary": "טבעת האור, הזמזם והכפתורים של ה-SMHUB עצמו, אינפרה-אדום ב-Essentials וב-Premium, והודעות טקסט כשמותקן מודם."
+    },
+    "smlight": {
+      "summary": "מתאמי SLZB ורכזות SMHUB: המצב שלהם, הרדיו שלהם והקושחה שלהם."
+    },
+    "wled": {
+      "summary": "אורות ופסי LED שמריצים WLED."
+    },
+    "shelly": {
+      "summary": "מכשירי Shelly מכל הדורות, דרך הממשקים המקומיים שלהם."
+    },
+    "esphome": {
+      "summary": "מכשירים עם קושחת ESPHome, רגילה או מוצפנת."
+    },
+    "tasmota": {
+      "summary": "שקעים חכמים, מתגים, אורות, מוני אנרגיה וחיישנים עם קושחת Tasmota."
+    },
+    "hue": {
+      "summary": "אורות, חיישנים ומתגים של Philips Hue, דרך עד 8 גשרי Hue."
+    },
+    "tplink": {
+      "summary": "שקעים חכמים, מתגים, נורות ופסי תאורה של TP-Link Kasa ו-Tapo, ברשת שלכם."
+    },
+    "broadlink": {
+      "summary": "שלטים אוניברסליים של Broadlink: לימוד ושליחה של כפתורי אינפרה-אדום ורדיו."
+    },
+    "camera": {
+      "summary": "מצלמות Reolink ו-ONVIF, וכל מצלמה לפי הכתובת שלה: תנועה, אנשים ולחיצות על פעמון הדלת בשביל הכללים שלכם, ותמונות סטילס בהתראות. בלי צפייה חיה ובלי הקלטה."
+    },
+    "fritz": {
+      "summary": "ה-FRITZ!Box כנתב, ומכשירי FRITZ!SmartHome שלו."
+    },
+    "unifi": {
+      "summary": "UniFi Network ו-Protect: נקודות גישה, יציאות PoE, נוכחות, מצלמות וחיישנים."
+    },
+    "servers": {
+      "summary": "NAS של Synology, UPS דרך Network UPS Tools, ו-AdGuard Home."
+    },
+    "nettools": {
+      "summary": "האם מחשב עונה, Wake on LAN, ובדיקת מהירות אינטרנט."
+    },
+    "printer": {
+      "summary": "מדפסות רשת: מה הן עושות, דיו וטונר, ודפים שהודפסו."
+    },
+    "phones": {
+      "summary": "מי בבית, לפי הטלפונים ב-Wi-Fi שלכם, ב-Linux וב-SMHUB."
+    },
+    "upnp": {
+      "summary": "נגני Sonos, UPnP ו-DLNA, רסיברים של Denon ו-Marantz, המוזיקה ב-NAS, ב-Plex או ב-Jellyfin, ונתבים עם UPnP."
+    },
+    "cast": {
+      "summary": "מכשירי Chromecast, רמקולים ומסכים של Google ו-Nest, וקבוצות רמקולים."
+    },
+    "tv": {
+      "summary": "LG webOS, Samsung Tizen, ומכשירי Android TV ו-Google TV."
+    },
+    "spotify": {
+      "summary": "מה שחשבון Spotify מנגן במכשירי Spotify Connect שלו."
+    },
+    "p1": {
+      "summary": "מונים חכמים שנקראים דרך יציאת ה-P1 שלהם, בכבל USB, בגשר רשת או במונה HomeWizard P1, יחד עם מוני הגז והמים שמחוברים אליהם."
+    },
+    "solar": {
+      "summary": "ממירים סולאריים, ממירים היברידיים וסוללות ביתיות ברשת שלכם: SMA, SolarEdge, KOSTAL ואחרים דרך SunSpec, Fronius, Tesla Powerwall 2 ו-Powerwall+, Huawei ו-Sungrow."
+    },
+    "charging": {
+      "summary": "עמדות טעינה שמדברות OCPP 1.6J, ומנהל הטעינה evcc."
+    },
+    "cars": {
+      "summary": "רכבים של Tesla, Volvo, Škoda, BMW ו-MINI, דרך השירותים של היצרנים."
+    },
+    "influxdb": {
+      "summary": "מעתיק את הקריאות והסטטיסטיקות של הבית ל-InfluxDB משלכם, בגרסה 1, 2 או 3."
+    },
+    "online": {
+      "summary": "מזג אוויר, מכ״ם גשם, תחזית סולארית, עוצמת פחמן, מחירי חשמל, תחנות רדיו, ערך מכתובת ווב, קול מדבר, ומודלי ה-AI Claude ו-Gemini."
+    },
+    "calsync": {
+      "summary": "יומנים שמסונכרנים בשני הכיוונים עם כל שרת CalDAV, כמו Nextcloud או iCloud, ויומנים שנקראים מקישור השיתוף שלהם."
+    },
+    "messages": {
+      "summary": "הודעות ל-Telegram, Slack, Teams, Element, דוא״ל, ntfy, Pushover, או לכתובת ווב כמו זו של Discord או של Gotify."
+    },
+    "alexa": {
+      "summary": "רמקולים ומסכי Echo: הכרזות, מצב נא לא להפריע, ומה שהם מנגנים."
+    },
+    "tuya": {
+      "summary": "מכשירים של האפליקציות Smart Life ו-Tuya Smart."
+    },
+    "smartthings": {
+      "summary": "המכשירים של בית SmartThings."
+    },
+    "homeconnect": {
+      "summary": "מכשירי חשמל של האפליקציה Home Connect, מ-Bosch, Siemens, Neff ואחרים."
+    },
+    "thinq": {
+      "summary": "מכשירי חשמל של LG שהאפליקציה LG ThinQ מחברת."
+    },
+    "ring": {
+      "summary": "פעמוני דלת ומצלמות של Ring, ו-Ring Alarm."
+    },
+    "roborock": {
+      "summary": "שואבי אבק רובוטיים של Roborock, החדרים שלהם והשטיפה שלהם."
+    },
+    "commands": {
+      "summary": "תוכנות במחשב כפקודות, חיישנים ומתגים."
+    },
+    "homes": {
+      "summary": "מכשירים נבחרים מהבתים האחרים שלכם, בזמן אמת בבית הזה."
+    },
+    "tailscale": {
+      "summary": "מצרף את הרכזת ל-tailnet שלכם, עם Tailscale או Headscale."
+    },
+    "wireguard": {
+      "summary": "מחבר את HomeSM לשרת WireGuard משלכם, כך שהמכשירים שמחוברים אליו פותחים את הבית מכל מקום."
+    },
+    "ddns": {
+      "summary": "שומר שם משלכם שמצביע על הבית שלכם: DuckDNS, Cloudflare, deSEC, No-IP, Dynu ואחרים."
+    }
+  },
+  "catalogue": {
+    "kinds": {
+      "device_descriptions": "תיאור מכשיר",
+      "recipe": "מתכון"
+    },
+    "levels": {
+      "official": "רשמי · נוצר ומתוחזק על ידי HomeSM",
+      "community": "קהילה · מאת {author}"
+    }
+  },
+  "footnotes": {
+    "memory": "נמדד ב-{date} על {machine} ({board}), בבית ניסיוני של {devices} מכשירים: הזיכרון התושב (resident) של הליבה, של תוכנת הטלפונים ושל תוכנות ה-Zigbee, Z-Wave, Matter ו-Thread, {all}, ב-{product} {version}. עם Zigbee בלבד הוא {zigbee}. תוכנת ה-Tailscale, שמאפשרת להגיע לבית מבחוץ, מוסיפה {outside}.",
+    "fresh": "בית חדש בלי מכשירים תופס {fresh}. תוכנה נטענת רק אחרי שמפעילים אותה.",
+    "sizes": "ההורדה היא בגודל של ארכיון ה-Linux. המקום בדיסק הוא הערכה לפי גודל קבצי התוכנה, לא מדידה.",
+    "context": "הדרישה המינימלית שפורסמה של מערכת אוטומציה ביתית פתוחה ונפוצה ל-Raspberry Pi או למכונה וירטואלית: {gb}. נקרא ב-{date}.",
+    "tailscale": "נמדד ב-{date} על {machine}: הזיכרון התושב (resident) של תוכנת ה-Tailscale של HomeSM ושל האפליקציה של Tailscale עצמה."
+  },
+  "appLanguages": {
+    "line": "האפליקציה עצמה מדברת יותר מ-{count} שפות."
+  }
+}

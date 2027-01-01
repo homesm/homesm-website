@@ -1,0 +1,416 @@
+{
+  "meta": {
+    "title": "Funksjoner",
+    "description": "Hva HomeSM gjør i et hjem: se og styre det, automatisere det, spørre en KI-assistent om det, dele familiens dag, se hvor energien går, og nå det hvor som helst fra."
+  },
+  "hero": {
+    "eyebrow": "Funksjoner",
+    "title": "Det et hjem trenger, uten rotet.",
+    "lead": "Se og styr hvert rom, automatiser med regler du kan lese, og spør KI-assistenten din om det. Del kalenderen, listene og chatten med alle som bor der, og se hvor energien din går.",
+    "alt": "Et rom i HomeSM: stemningene, lys som følger sola, og enhetene som kort."
+  },
+  "nav": {
+    "label": "Grupper av funksjoner"
+  },
+  "see": {
+    "name": "Se og styr",
+    "title": "Hele hjemmet ditt på én rolig skjerm.",
+    "lead": "Rom og enheter dukker opp etter hvert som de kobles til, ordnet på samme enkle måte på en bærbar PC, en mobil eller et nettbrett på veggen. Hvert valg er bare én bryter unna.",
+    "alt": "Startskjermen i HomeSM på en mobil, oppå et bilde av en innsjø: hvem som er hjemme, kameraet ved ytterdøra, en lampe, låsen og musikken.",
+    "items": {
+      "home": {
+        "name": "En startskjerm som bygger seg selv",
+        "text": "Rom og enheter finner plassen sin av seg selv. Fest det du bruker mest, og skjul det du aldri rører.",
+        "tech": "Skjermen settes sammen ut fra hjemmet; hver person beholder bare sine egne endringer, for hver type skjerm: mobil, bred skjerm og veggskjerm. En bryter for flere valg viser alle innstillinger og endrer ingenting av hva en person har lov til å gjøre."
+      },
+      "look": {
+        "name": "Ditt eget utseende",
+        "text": "Velg et tema, og legg et bilde bak startskjermen din. Plasser lamper og persienner på et bilde av rommet de er i.",
+        "tech": "Hver person velger et ferdig tema, en aksentfarge, lyst eller mørkt og et bilde bak startskjermen eller en side. Et bildekort har enheter, verdier og knapper der du plasserer dem. Nettleseren gjør hvert bilde mindre, og hjemmet ditt tar vare på det."
+      },
+      "attention": {
+        "name": "Det som trenger deg, først",
+        "text": "Vann, røyk, et svakt batteri eller en sensor som har blitt stille, vises øverst på startskjermen.",
+        "tech": "En stripe over startskjermen, der bare så lenge noe er galt: varsler for en alarm, vann, røyk og karbonmonoksid; advarsler for enheter som er stille, svake batterier og regler som mislyktes."
+      },
+      "rooms": {
+        "name": "Rom og enheter",
+        "text": "Hvert rom samler lysene, persiennene og klimaet sitt. Hver enhet viser hva den kan, på samme måte uansett produsent.",
+        "tech": "Hver enhet beskrives med typede egenskaper som følger betydningene i Matter. En verdi har med seg enheten, tidspunktet og kvaliteten sin."
+      },
+      "plan": {
+        "name": "En plantegning",
+        "text": "Tegn etasjene dine én gang. Lysene lyser på planen, og dører, vinduer og persienner beveger seg med de ekte.",
+        "tech": "Etasjene tegnes i nettleseren og lagres i hjemmet ditt. En visning av nettverkene på planen viser hvordan Zigbee-, Z-Wave-, Thread-, Bluetooth- og Wi-Fi-enheter når hverandre. Med en radarsensor viser planen hvor i rommet noen er, bare i øyeblikket."
+      },
+      "weather": {
+        "name": "Været, og regnet som er på vei",
+        "text": "Værmeldingen står på startskjermen, og et kart viser regnet rundt hjemmet ditt der en værtjeneste tilbyr det.",
+        "tech": "Værmeldingen kommer fra MET Norway. Regnradaren er den nasjonale værtjenestens egen, blant dem de i Tyskland, Slovenia, USA og Canada; en regel kan bruke om det regner, og hvor langt unna det nærmeste regnet er."
+      },
+      "panel": {
+        "name": "Et nettbrett på veggen",
+        "text": "Et hvilket som helst nettbrett blir en veggskjerm i nettleseren sin: større knapper, ingen menyer og en side som dempes om natten. På kjøkkenet kan det vise familiekalenderen. Når ingen rører det, kan det vise bilder fra hjemmet ditt.",
+        "tech": "Åpne adressen til hjemmet ditt med {code} på slutten, eller velg «Gjør dette til en veggskjerm» i innstillingene for den nettleseren. Det starter på startskjermen, en side, planen, familiekalenderen, barnevisningen eller Energi. Still inn selve nettbrettet til å holde skjermen på. For å gå ut holder du inne låsen i hjørnet i to sekunder."
+      },
+      "phone": {
+        "name": "Laget for mobilen",
+        "text": "Hver skjerm virker først og fremst på mobil, i nettleseren du allerede har. Appen for Android åpner hjemmet ditt uten passord når du har skannet en kode én gang.",
+        "tech": "Webappen er laget for små skjermer først, lys eller mørk slik enheten din er, med store berøringsflater, også for tastatur og skjermleser, og holder seg i ro når enheten din ber om mindre bevegelse."
+      }
+    }
+  },
+  "automate": {
+    "name": "Automatiser",
+    "title": "Regler du kan lese, og stole på før de kjører.",
+    "lead": "Si hva som skal skje med kort på vanlig språk. HomeSM sjekker hver regel når du lagrer den, lar deg prøve den mot gårsdagen og forteller deg hvorfor hver kjøring gjorde det den gjorde.",
+    "tabs": {
+      "label": "Én regel, to visninger",
+      "cards": "Kort",
+      "flow": "Flyt"
+    },
+    "alt": {
+      "cards": "En regel i redigeringsprogrammets enkle visning: når bevegelsessensoren i gangen ser noen, sett lampen i gangen til 70 prosent.",
+      "flow": "Den samme regelen som en flyt: utløseren og trinnet koblet sammen med en linje, med trinnene du kan legge til, listet ved siden av."
+    },
+    "items": {
+      "cards": {
+        "name": "Regler fra kort på vanlig språk",
+        "text": "Når noe skjer, bare hvis det passer, så gjør dette. Ingen kode og ikke noe skriptspråk å lære.",
+        "tech": "En regel er et typet dokument med utløsere, betingelser, trinn og en modus, beskrevet av et JSON Schema. Redigeringsprogrammet viser den samme regelen på fire måter: enkel, avansert, som tekst og som en flyt. En nettforespørsel fra en annen tjeneste kan også starte en regel."
+      },
+      "checked": {
+        "name": "Sjekket når du lagrer",
+        "text": "En regel som ikke kan virke, blir avvist før den noen gang kjører, og du ser alle problemene på én gang.",
+        "tech": "Uttrykk sjekkes for typer og enheter når regelen lagres; svaret nevner alle problemene, ikke bare det første."
+      },
+      "replay": {
+        "name": "Prøvd mot gårsdagen",
+        "text": "Prøv en regel med tenkte verdier, eller spill den av mot tidligere dager, før du stoler på den.",
+        "tech": "En tørrkjøring tar tenkte verdier og utfall og sender ingenting; en avspilling kjører regelen mot den registrerte historikken."
+      },
+      "why": {
+        "name": "Hver kjøring forklart",
+        "text": "Hver kjøring viser hva som startet den, og hvordan hver enhet svarte. Spør en hvilken som helst enhet hvorfor den endret seg.",
+        "tech": "Hver kjøring lagrer et spor, og hver endring i hjemmet har med seg årsaken sin, så aktiviteten i hjemmet kan svare på hvorfor."
+      },
+      "hunches": {
+        "name": "Regler det foreslår",
+        "text": "HomeSM legger merke til det du gjør hver kveld, og tilbyr å gjøre det til en regel.",
+        "tech": "Regnet ut hjemme én gang hver natt, ved å telle det som har skjedd de siste to ukene: ingen KI, og ingenting forlater huben. Et forslag gjør ingenting før du lager en regel av det."
+      },
+      "health": {
+        "name": "Regler som trenger et blikk",
+        "text": "HomeSM sier fra når en regel slutter å virke, eller når to regler krangler om den samme lampen.",
+        "tech": "En liste nevner hver regel med et problem, og hva problemet er: en enhet som er borte, kjøringer som mislykkes, en regel som starter seg selv, to regler som styrer den samme enheten mot hverandre."
+      },
+      "scenes": {
+        "name": "Scener, moduser og lys som følger sola",
+        "text": "Ett trykk for filmkveld. Modusene Hjemme, Borte, Natt og Ferie. Lys som følger sola, og stille timer om natten.",
+        "tech": "Scener og romstemninger; én hjemmemodus som alle regler kan lese, satt ut fra hvem som er hjemme; Adaptive Lighting, og lys etter bevegelse og lysstyrke; stille timer som demper og mykner det reglene gjør om natten. Hjelpere for tidtakere, tellere, ukeplaner, formler, statistikk og arbeidsdager med helligdager."
+      },
+      "speak": {
+        "name": "Musikk, radio og en stemme",
+        "text": "Spill en radiostasjon eller musikken på NAS-en din, og la en høyttaler si at klesvasken er ferdig.",
+        "tech": "Radiostasjoner og mediebiblioteker over UPnP (en NAS, Plex, Jellyfin) på Sonos, Chromecast og andre spillere. Et trinn i en regel sier en setning på høyttalerne dine, med en stemme fra ElevenLabs og din egen nøkkel."
+      }
+    }
+  },
+  "ai": {
+    "name": "Med KI",
+    "title": "Bygget for KI fra starten.",
+    "lead": "Spør om hjemmet ditt med dine egne ord, gjennom KI-assistenter som {claude}. De handler med dine rettigheter og ikke noe mer, gjennom en lokal MCP-server inne i HomeSM, i ditt eget hjem. Serveren er i testfasen nå.",
+    "items": {
+      "rights": {
+        "name": "Dine ord, dine rettigheter",
+        "text": "Assistenten ser og gjør bare det du selv får se og gjøre. En gjests assistent får en gjests hjem.",
+        "tech": "MCP-serveren er lokal: den er en del av HomeSM og svarer på hjemmenettverket ditt, over {transport} på {code}, med et token laget i Innstillinger. Den er ikke åpen mot internett. Alt en assistent gjør, registreres som assistentens, på vegne av personen, som når som helst kan trekke tilbake tilgangen. Verktøyene står i [MCP-kontrakten](mcp)."
+      },
+      "confirm": {
+        "name": "Låser, alarmer og garasjen krever at du bekrefter",
+        "text": "En assistent kan ikke låse opp en dør, slå av alarmen eller bevege garasjeporten før du bekrefter det.",
+        "tech": "Kommandoer til de beskyttede typene (låser, alarmer, garasjeporter og porter) krever personens bekreftelse. En assistent som ikke kan spørre, blir avvist, og det blir også en kommando personen ikke har lov til å sende."
+      },
+      "drafts": {
+        "name": "Regler skissert for din godkjenning",
+        "text": "En assistent kan lage utkast til en regel, en rutine eller en scene. Den gjør ingenting før en person godkjenner den.",
+        "tech": "Et utkast sjekkes som alle regler og venter i redigeringsprogrammet. Bare en person slår det på."
+      },
+      "step": {
+        "name": "KI som et trinn i en regel",
+        "text": "En regel kan stille en KI-modell, Claude eller Gemini, et spørsmål som ett av trinnene sine, med din egen nøkkel.",
+        "tech": "Trinnet sender spørsmålet og verdiene du velger, til modellen, med din egen nøkkel."
+      },
+      "typed": {
+        "name": "Et hjem en modell forstår",
+        "text": "Hver enhet, hvert rom og hver verdi har en type, så en modell leser hjemmet ditt ut fra typene, ikke bare ut fra navn.",
+        "tech": "Enheter beskrives med egenskapene og typene sine, og formatet for regler er et verktøy en assistent leser. Programmer får det samme gjennom OpenAPI-kontrakten."
+      },
+      "develop": {
+        "name": "Åpent for utvikling med KI",
+        "text": "Selve HomeSM er åpent for utvikling med KI: et KI-kodeverktøy finner klare kontrakter, dokumenter og sjekker å arbeide med.",
+        "tech": "Hvert grensesnitt har en maskinlesbar kontrakt med kontrollerte eksempler, kodelageret gir en kodeassistent reglene i prosjektet, og én kommando kjører alle sjekkene før en endring slås sammen."
+      }
+    }
+  },
+  "family": {
+    "name": "Familieliv",
+    "title": "Familiens dag, i én app.",
+    "lead": "En kalender for alle, delte lister, chat og en visning laget for barn, ved siden av lysene og varmen. Alle ser det som er deres.",
+    "alt": "Familiens uke i kalenderen: hver kalender i sin egen farge, og hver hendelse med sin person.",
+    "items": {
+      "calendar": {
+        "name": "En familiekalender",
+        "text": "Alles hendelser på ett sted, fra dagen til måneden, også i mobilens egen kalenderapp. Se når to hendelser for samme person kolliderer, og været der en hendelse finner sted.",
+        "tech": "Dag, Uke, Måned og Kommende, og samlinger som Familien eller Meg. Skriv en hendelse på én linje, for eksempel Svømming @Amy fre 17:00 hver uke. Kalendere i HomeSM, som en iPhone, en Mac, Thunderbird og Android med DAVx5 viser og endrer i sine egne apper; kalendere holdt i takt begge veier med en hvilken som helst CalDAV-server, og lest fra den delte lenken sin; helligdager og skoleferier; påminnelser. På en veggskjerm er den en familietavle: opptil sju dager, med dagens husarbeid. En kollisjon merkes og varsles, men blokkeres aldri. Været kommer fra MET Norway for omtrent ni dager fremover: bare stedet, avrundet til omtrent en kilometer, forlater hjemmet. En regel starter på en hendelse eller legger til en."
+      },
+      "kids": {
+        "name": "En visning laget for barn",
+        "text": "Store bilder og få ord: dagen som en vei, hva som skjer nå og etterpå, oppgaver med stjerner, og hvor mange ganger du må sove til en bursdag.",
+        "tech": "Barnevisningen starter som standard for et barn, og en veggskjerm kan starte på den: hendelsen akkurat nå i en ring som fylles, hva som skal med dit den er, uken som dagsbobler, husarbeid fra listene med stjerner, fire ønsker, og Les for meg via nettleseren eller en høyttaler i hjemmet."
+      },
+      "chat": {
+        "name": "Chat med familien, og med hjemmet",
+        "text": "Snakk med alle hjemme og del bilder. Si god natt til hjemmet, så gjør det det du har valgt, og svarer.",
+        "tech": "Samtaler i familien, i grupper og mellom to, lagret på din egen hub; ikke engang en administrator kan åpne en samtale vedkommende ikke er med i. En regel hører det som sies til hjemmet, og svarer på det, med knapper, og venter på svaret."
+      },
+      "lists": {
+        "name": "Delte lister",
+        "text": "Handlelister, gjøremålslister og lister over husarbeid for hele hjemmet. Si at du går og handler, så legger familien til det dere trenger, mens du er der.",
+        "tech": "Skriv Melk, 2 l, så er mengden satt. Seksjoner i samme rekkefølge som i butikken din, bilder, maler, hvem sin tur det er, gjentakelser, påminnelser og belønninger, og hvem som la til hva."
+      },
+      "alarm": {
+        "name": "En vekkerklokke som kjenner dagen din",
+        "text": "Den vekker deg tidligere når den første hendelsen din er tidlig, og hopper over helligdager og ferier. Hjemmet kan våkne med deg: lysene tennes sakte, og persiennene går opp.",
+        "tech": "Tider for hver ukedag; tidligere ved tidlige hendelser, som standard 45 minutter før den første og aldri før kl. 05:30; den hopper over helligdager, fridager og ferier. Alarmen er et varsel med Slumre og Stopp på personens mobil, åpne nettlesere og veggskjerm, og stille timer holder den aldri tilbake. Den ferdige regelen «Våkne sammen med hjemmet» tenner lysene sakte fra varmhvitt, åpner persiennene, hilser i en høyttaler og varmer opp på forhånd."
+      }
+    }
+  },
+  "energy": {
+    "name": "Energi",
+    "title": "Se hvor energien din går.",
+    "lead": "Strøm, gass og vann, med solen og batteriet der du har dem: hva hvert rom og hver enhet brukte, hva som alltid er på, og de beste timene for vaskemaskinen.",
+    "alt": "Energisiden: hvor energien for en dag kom fra, og hvor den gikk.",
+    "items": {
+      "flow": {
+        "name": "Hvor den kom fra, hvor den gikk",
+        "text": "Et bilde av dagen: inn fra nettet, solen og batteriet, ut til rommene og enhetene.",
+        "tech": "Energisiden har en Oversikt og faner for Strøm, Rom, Gass, Vann og Nå, per dag, uke, måned, år eller faktureringsperiode, sammenlignet med perioden før og med fjoråret. Et sammendrag av hver dag lagres for alltid, med nettets andel med lavt karbonutslipp. En veggskjerm kan starte på den."
+      },
+      "prices": {
+        "name": "Til dine egne priser",
+        "text": "Hva hver enhet og hvert rom brukte, og hva det kostet med tariffen din.",
+        "tech": "Tariffer for hvert hjem, for strøm, innmating, gass, vann og varme: faste, etter tid på døgnet, eller priser per kvarter med forhåndsinnstillinger for land, faste gebyrer og effektledd. Målere spørres én gang om hva de måler. Hent inn filen fra leverandøren din, sjekk en strømregning, og lagre en hvilken som helst periode som CSV."
+      },
+      "solar": {
+        "name": "Sol og batteri",
+        "text": "Solceller og et hjemmebatteri i samme bilde, med andelen sol i det hver enhet brukte.",
+        "tech": "Solvekselrettere og batterier: SMA, SolarEdge, KOSTAL og andre over SunSpec, Fronius, Tesla Powerwall 2 og Powerwall+, Huawei og Sungrow; balkongsolceller via OpenDTU, smarte strømmålere via P1-porten sin, og målere på Shelly, ESPHome, MQTT, Z-Wave og Matter. Batteriets blanding følges over dagene, så lagret sol forblir sol. En overskuddsstyring, og COP-en til en varmepumpe."
+      },
+      "alerts": {
+        "name": "Varslet i tide",
+        "text": "Et varsel når noe står på, en måler blir stille, vannet fortsetter å renne eller en dag ligger langt over det vanlige.",
+        "tech": "Energi-enheten i hjemmet har ferdige varsler, hvert av dem på når du velger det: står på, måler stille, langt over det vanlige, pris, vann renner, budsjett, effekt og faser. Grunnforbruk og konstant effekt finnes av seg selv."
+      },
+      "family": {
+        "name": "Hele familien hjelper til",
+        "text": "Kveldens plan nevner de beste timene for vaskemaskinen, oppvaskmaskinen og tørketrommelen, og barna jakter på det som alltid er på, for stjerner.",
+        "tech": "En linje i uken og et brev i måneden; mål og budsjetter med et dytt én gang per periode; strømjakten med stjernene til laget; en slukketime for husstanden; delt solstrøm i en bygning, fordelt etter en oppgitt nøkkel."
+      }
+    }
+  },
+  "remember": {
+    "name": "Husk",
+    "title": "Hva som skjedde, og hva det brukte.",
+    "lead": "HomeSM tar vare på historien til hjemmet ditt: hver måling som et diagram og en logg over hver endring, med en vei tilbake.",
+    "alt": "Siden til en klimasensor: temperaturen og luftfuktigheten nå, og et døgn med temperatur som et diagram.",
+    "items": {
+      "history": {
+        "name": "Historikk og diagrammer",
+        "text": "Se en hvilken som helst måling over et døgn, en uke eller en måned, tegnet som et tydelig diagram.",
+        "tech": "Målepunkter og statistikk for hvert femte minutt lagres i ti dager, statistikk for hver time uten grense. Målinger kan også kopieres til din egen InfluxDB, versjon 1, 2 eller 3, for verktøy som Grafana."
+      },
+      "undo": {
+        "name": "Endringer du kan angre",
+        "text": "De fleste endringer i oppsettet ditt kan angres, så du kan gå tilbake når noe ikke er riktig.",
+        "tech": "Konfigurasjonen er versjonert: et år med endringer, og hver av dem kan angres med et trykk. En enhet eller en person som ble fjernet, kommer ikke tilbake på denne måten. Regler beholder de lagrede versjonene sine."
+      }
+    }
+  },
+  "together": {
+    "name": "Bo sammen",
+    "title": "Laget for alle som bor der.",
+    "lead": "Hver person ser hjemmet slik de skal. En gjest får ett rom, et barn kan ikke åpne inngangsdøren, og hver person har sin egen meny.",
+    "alt": "Siden til en person: hjemme siden brikken i en skolesekk ble fanget opp, hvordan HomeSM vet det, hvem som får se det, og gruppene.",
+    "items": {
+      "people": {
+        "name": "Personer, grupper og gjester",
+        "text": "Gi hver person, gruppe eller gjest rettigheter per rom og per enhet, for de timene du velger.",
+        "tech": "Rettigheter per rom og enhet på den ene kommandoveien; grupper i grupper; timene når rettighetene gjelder; bare hjemmenettverket; innlogging med et ekstra trinn fra en autentiseringsapp."
+      },
+      "presence": {
+        "name": "Hvem som er hjemme, og hvor",
+        "text": "HomeSM vet hvem som er hjemme ut fra mobiler og brikker, og hver person bestemmer om det skal følge dem. Hver person kan dele hvor de er fra mobilen sin, og kartet viser dem sammen med steder som jobb eller skole.",
+        "tech": "Tilstedeværelse fra mobiler på Wi-Fi (på Linux og på en SMHUB), Bluetooth-brikker og enhetene en ruter ser. En person som slår det av, er den eneste som kan slå det på igjen. Når en regel låser opp døren idet du kommer, spør mobilen din deg først. Soner er sirkler rundt steder, og bare det siste stedet lagres, i minnet: HomeSM lagrer aldri et sted på et kart. En mobil deler stedet sitt bare på hjemmets sikre adresse, som den fra Remote Link."
+      },
+      "menu": {
+        "name": "Din egen meny",
+        "text": "Sett det du bruker mest, først, med hver sin meny for mobilen, nettbrettet og datamaskinen.",
+        "tech": "Rekkefølgen og utvalget av punkter til hver person følger med til hver nettleser. Administratorer velger hva hver meny kan inneholde, for alle eller for én person; rettighetene blir i People, og en side som er utelatt fra en meny, åpnes fortsatt fra adressen sin."
+      },
+      "notify": {
+        "name": "Varsler",
+        "text": "Varsler i den åpne appen, appen for Android, en chatte-app eller e-post, til riktig person, med et bilde når det hjelper.",
+        "tech": "Nettleseren mens HomeSM er åpent i den, appen for Android med knapper å svare med, Telegram med dine egne ord som kjører rutiner, Slack, Microsoft Teams, Element, e-post, ntfy, Pushover, en nettforespørsel, og tekstmeldinger der en SMHUB har et modem, valgt per person."
+      }
+    }
+  },
+  "connect": {
+    "name": "Koble til",
+    "title": "Enhetene dine, uansett hva de snakker.",
+    "lead": "Radionettverk, Wi-Fi, kabler og MQTT går side om side i ett hjem. Et nettverk nummer to av samme slag legges til på samme måte som det første, på en egen radio.",
+    "items": {
+      "several": {
+        "name": "Flere nettverk av samme slag",
+        "tech": "Hvert nettverk har sin egen radio, kanal, nøkler og sikkerhetskopi."
+      },
+      "bring": {
+        "name": "Ta med deg Zigbee-nettverket ditt",
+        "text": "Kommer du fra Zigbee2MQTT, eller har du en radio som allerede har et nettverk? HomeSM overtar nettverket, og enhetene dine forblir paret.",
+        "tech": "Fra selve radioen, eller fra coordinator_backup.json fra Zigbee2MQTT. Deretter kan du legge til lamper med Touchlink eller enheter med installasjonskode, binde en fjernkontroll direkte til en lampe, lage grupper, finne den beste kanalen og sjekke nettverket."
+      },
+      "replace": {
+        "name": "Bytt ut en ødelagt enhet",
+        "text": "En ny stikkontakt eller sensor tar plassen til den gamle, også når den er av et annet slag: navnet, rommet, reglene og historikken blir værende.",
+        "tech": "Før byttet viser en liste alt som bruker den gamle enheten, og om den nye også kan gjøre det. En enhet som bare har blitt stille, hentes tilbake steg for steg, med alt den hadde."
+      },
+      "guide": {
+        "name": "Veiledet, steg for steg",
+        "text": "Si hvordan en enhet kobles til, så leter HomeSM etter den på nettverket ditt eller åpner for paring, og leder deg gjennom resten.",
+        "tech": "Hver integrasjon har sitt eget veiledede oppsett i appen. En enhet som kobler seg til, får et navn, plasseres i et rom og vises på startskjermen."
+      },
+      "described": {
+        "name": "Enheter beskrevet uten kode",
+        "text": "Legg til en enkel enhet som snakker HTTP, MQTT eller Modbus TCP, ved å beskrive den i en fil.",
+        "tech": "En beskrivelse knytter enhetens verdier og kommandoer til egenskaper, og appen har et redigeringsverktøy og en tester for den."
+      },
+      "integrations": {
+        "name": "Mange innebygde integrasjoner",
+        "text": "Enhetsmerker, medier, nettverksverktøy og nettjenester, alt i den ene nedlastingen.",
+        "tech": "Hver integrasjon er en modul i HomeSM, vedlikeholdt og oppdatert sammen med det."
+      }
+    }
+  },
+  "homes": {
+    "name": "Mange hjem",
+    "title": "Én app for hvert hjem du tar deg av.",
+    "lead": "Et hus og sokkelleiligheten, en fritidsbolig, foreldrenes leilighet eller en hel bygning: HomeSM holder hvert hjem atskilt og lar deg nå alle fra ett sted.",
+    "items": {
+      "several": {
+        "name": "Flere hjem i én installasjon",
+        "text": "Opptil {homes} hjem deler én HomeSM og radioene, hvert med sine egne rom, regler, personer og tidssone.",
+        "tech": "Hjemmene holdes atskilt i én kjerne. En enhet kan flyttes fra ett hjem til et annet, og et nettverk betjener alle hjemmene eller dem du velger."
+      },
+      "building": {
+        "name": "En boligblokk",
+        "text": "Ett system for en hel bygning. Hver leilighet forblir privat, og inngangen og garasjen er felles.",
+        "tech": "En installasjon med leiligheter og fellesarealer, med medlemmer for hver leilighet, koder for innflytting og en utflytting som overlater leiligheten til den neste."
+      },
+      "linked": {
+        "name": "Koblede hjem",
+        "text": "Ta deg av foreldrenes leilighet fra appen til ditt eget hjem. Du ser og styrer det de deler, og ikke noe mer.",
+        "tech": "En kobling lages med en engangskode fra det andre hjemmet, og et hjem kan ha opptil {links} koblinger. Utvalgte enheter i det hjemmet vises så direkte i ditt, for regler, scener og kort.",
+        "lan": "Over nettverket ditt eller en VPN",
+        "relay": "Gjennom Remote Link"
+      }
+    }
+  },
+  "remote": {
+    "name": "Hvor som helst fra",
+    "title": "Nå hjemmet ditt når du er borte.",
+    "lead": "Bruk Tailscale, som er bygget inn i HomeSM, din egen WireGuard-server eller VPN-en du allerede har. Eller prøv Remote Link, tilkoblingen med ett klikk som vi arbeider med, og som allerede er tilgjengelig for testing. Ingen av disse krever endringer på ruteren din. Dynamisk DNS, for et eget navn, krever en åpen port.",
+    "more": "Om Remote Link"
+  },
+  "trust": {
+    "name": "Tillit",
+    "title": "Det klarer seg på egen hånd.",
+    "lead": "Hjemmet ditt kjører på din egen maskinvare, med internett frakoblet og uten konto. En del som svikter, starter igjen av seg selv, og én fil henter tilbake hjemmet ditt.",
+    "items": {
+      "offline": {
+        "name": "Virker uten nett",
+        "text": "Lys, regler og appen fortsetter å virke med internett frakoblet. Ingen konto nødvendig.",
+        "tech": "Lokalt først: HomeSM bruker internett bare til det det nevner, som oppdateringer og kartet, og hver regel sier om den trenger internett."
+      },
+      "restart": {
+        "name": "En del som svikter, starter på nytt av seg selv",
+        "text": "Hver type enhet er sitt eget program. Hvis ett stopper, starter det igjen, og resten av hjemmet ditt fortsetter.",
+        "tech": "Hver modul har sin egen minnegrense (ikke på Windows) og starter på nytt etter en pause som blir lengre; en som fortsetter å svikte, stoppes og nevnes på modulsiden. Kjernen starter i sikker modus når den ikke kan starte normalt."
+      },
+      "backup": {
+        "name": "Sikkerhetskopier med radionettverkene",
+        "text": "Én fil inneholder hjemmet ditt, Zigbee-nettverket medregnet. Gjenopprett den på en maskin av samme slag, med en Zigbee-radio av samme type, så følger enhetene med uten ny paring.",
+        "tech": "En konsistent kopi av hver database og av dataene til hver modul, med et SHA-256-manifest. Det tas en sikkerhetskopi før hver oppdatering. Ett av flere hjem kan gjenopprettes eller flyttes for seg selv. Etter en gjenoppretting må Remote Link og parede mobiler kobles til på nytt; på en annen maskin gjelder det også en VPN og tilkoblede kalenderkontoer."
+      },
+      "path": {
+        "name": "Én vei for alle kommandoer",
+        "text": "Et trykk, en regel, en assistent eller et annet program: hver kommando går gjennom den samme sjekken av hvem som får gjøre hva.",
+        "tech": "Rettigheter, beskyttede typer og stille timer ligger på den ene kommandoveien, og hver kommando husker hvem eller hva som sendte den."
+      },
+      "updates": {
+        "name": "Oppdateringer når du sier fra",
+        "text": "HomeSM sier fra når det finnes en ny versjon: hva som er nytt, hvor mye som lastes ned, og omtrent hvor lang tid det tar. Ingenting blir installert før du trykker «Oppdater».",
+        "tech": "HomeSM ser i sin egen liste over versjoner på GitHub 24 timer etter forrige gang og sier fra til administratorene om en ny. Etter et trykk på «Oppdater» henter det filen bare fra HomeSMs eget kodelager, sjekker SHA-512 for den, tar en sikkerhetskopi av hjemmet, installerer den nye versjonen og starter på nytt. Slik er det på Linux, i Docker, på SMHUB, på Windows og på macOS; på Android lastes appen ned, og Android spør før den installeres. Det er bygget, og begynner med den første offentlige utgivelsen."
+      },
+      "pq": {
+        "name": "Postkvante-sikkerhetstiltak",
+        "text": "Der HomeSM styrer begge ender av en forbindelse, beskytter en klassisk og en postkvante-metode den sammen, så en angriper ville måtte knekke begge.",
+        "tech": "Hybrid nøkkelutveksling, X25519 med ML-KEM-768 (FIPS 203), mellom hjemmet og Remote Link og mellom HomeSM-appen og hjemmet; gjennom Remote Link får en nettleser som tilbyr det, det også. Innstillinger viser for hver innlogget enhet om forbindelsene dens utenfra var postkvante-beskyttet, og én bryter kan kreve det. Nettleseren din sjekker fortsatt sertifikatet til hjemmet ditt på den klassiske måten, enheter beholder sin egen beskyttelse, og ingen utenfor HomeSM har gjennomgått dette designet ennå."
+      }
+    }
+  },
+  "build": {
+    "name": "Bygg videre",
+    "title": "Åpent for programmene du skriver.",
+    "lead": "Alt appen gjør, kan et program også gjøre. Med modulsettet kan en egen modul ta med enhetene HomeSM ikke kjenner ennå.",
+    "items": {
+      "api": {
+        "name": "API-et",
+        "text": "REST og direktehendelser over WebSocket, så dine egne programmer kan lese og styre hjemmet.",
+        "tech": "[OpenAPI-kontrakten](api) er fasiten: typene i webappen lages fra den, og hvert svar fra kjernen testes mot den. En webhook lar en hvilken som helst tjeneste starte en regel."
+      },
+      "kit": {
+        "name": "Modulsettet",
+        "text": "Skriv en modul for en ny enhetsfamilie i Rust, fra en mal med et fungerende eksempel og testene sine.",
+        "tech": "En modul snakker med kjernen over en versjonert [JSON-RPC-kontrakt](modules) på en lokal socket, og kjører som sitt eget program."
+      },
+      "market": {
+        "name": "Markedsplassen",
+        "text": "Apper, enhetsbeskrivelser og regeloppskrifter, fra HomeSM og fra fellesskapet, installert fra innstillingene i appen.",
+        "tech": "Enhetsbeskrivelser og oppskrifter er data, aldri kode. En app fra markedsplassen er et program fra utviklerens eget kodelager på GitHub og kjører som en egen prosess med rettighetene HomeSM har på maskinen. Å dele blir mulig når markedsplassen åpner: med et skjema, og en automatisk sjekk avgjør."
+      }
+    },
+    "licence": {
+      "closed": "Kjernen, webappen og modulsettet publiseres som åpen kildekode under lisensen {licence} med den første offentlige utgivelsen.",
+      "open": "Kjernen, webappen og modulsettet er åpen kildekode under lisensen {licence}."
+    }
+  },
+  "status": {
+    "eyebrow": "Status",
+    "title": "Hvor det står",
+    "lead": "HomeSM er på versjon {version}. Ikke alle deler har kommet like langt, så her står det hva du kan vente deg av hver av dem.",
+    "part": {
+      "label": "Delene i HomeSM og hvor langt hver av dem har kommet",
+      "name": "Del",
+      "stage": "Fase",
+      "means": "Hva du kan vente deg",
+      "via": "{network} via appen {app}",
+      "core": "Kjernen: appen, rom, regler, personer, historikk og sikkerhetskopier"
+    },
+    "means": {
+      "production": "Klar til daglig bruk.",
+      "candidate": "Komplett, og i de siste testene før det regnes som produksjonsklart. Enhetsmodeller som ingen har prøvd ennå, trenger kanskje mer arbeid.",
+      "dev": "Virker, og er der for å bli prøvd. Det kan fortsatt endre seg og svikte."
+    },
+    "unreleased": "Den første offentlige utgivelsen er under forberedelse."
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "meta": {
+    "title": "Lõimingud ja turuplats",
+    "description": "Kuidas HomeSM ühendab sinu seadmed sisseehitatud lõimingute abil, mis on turuplats, kuidas sealt midagi paigaldada ja kuidas jagada seda, mille oled teinud."
+  },
+  "hero": {
+    "eyebrow": "Turuplats",
+    "title": "Sisse ehitatud ja kõigile avatud.",
+    "lead": "Lõimingud ühendavad sinu seadmed ja teenused. Need on HomeSM-i osa, nii et midagi pole vaja otsida ega paigaldada. Turuplats on avatud kõigile: jaga, mille oled teinud, ja kasuta, mille on teinud teised."
+  },
+  "parts": {
+    "eyebrow": "Kaks osa",
+    "title": "Sisse ehitatud või turuplatsilt.",
+    "questions": {
+      "what": "Mis see on",
+      "who": "Kes selle teeb",
+      "run": "Kuidas see töötab",
+      "get": "Kuidas selle saad",
+      "update": "Kuidas seda uuendatakse"
+    },
+    "builtin": {
+      "title": "Sisseehitatud lõimingud",
+      "what": "HomeSM-i osa, mis suhtleb ühte liiki seadme või teenusega: raadiostandard nagu Bluetooth, ühe tootja lambid või veebikalender.",
+      "who": "HomeSM-i projekt. Need on kaasas iga versiooniga.",
+      "run": "Igaüks on omaette väike programm ja töötab ainult siis, kui on sisse lülitatud. Kui mõni tõrgub, töötavad reeglid ja rakendus edasi.",
+      "get": "Need on juba olemas. Vali seade, mida tahad lisada, ja HomeSM lülitab vajaliku sisse.",
+      "update": "Koos HomeSM-iga."
+    },
+    "market": {
+      "title": "Turuplats",
+      "what": "Kasulikud asjad, mis on tehtud teiste jaoks: rakendus, seadme kirjeldus või valmis reegel.",
+      "who": "Igaüks. Iga kirje juures on näha, kes selle tegi ja kas see tuleb HomeSM-ilt või kogukonnalt.",
+      "run": "HomeSM loeb kirjelduse või retsepti sisse ja teeb töö ise. Turuplatsi rakendus on programm, mis töötab HomeSM-i kõrval.",
+      "get": "Ava rakenduses {path}, vali kirje ja vajuta nuppu {install}.",
+      "update": "Rakendus pakub uut versiooni ja sina otsustad."
+    }
+  },
+  "builtin": {
+    "eyebrow": "Sisse ehitatud",
+    "title": "Üks standard, palju tootjaid.",
+    "lead": "Seade, mis räägib levinud standardi keelt, näiteks Matter, Zigbee, {zwave} või MQTT, ei vaja oma lõimingut, ükskõik kes selle tegi. Seadmetel ja teenustel, mis räägivad oma keelt, on lõiming siin.",
+    "groups": {
+      "standards": "Standardid",
+      "home": "Kodus ja kodu ümber",
+      "media": "Muusika ja teler",
+      "energy": "Energia",
+      "network": "Sinu võrk",
+      "services": "Teenused"
+    },
+    "kinds": {
+      "lights": "Lambid ja LED-ribad",
+      "plugs": "Pistikud ja lülitid",
+      "sensors": "Andurid",
+      "cameras": "Kaamerad",
+      "infrared": "Infrapunapuldid",
+      "speakers": "Kõlarid",
+      "tvs": "Telerid",
+      "music": "Muusikakogud",
+      "solar": "Päikeseinverterid",
+      "batteries": "Koduakud",
+      "meters": "Nutiarvestid",
+      "chargers": "Elektriauto laadijad",
+      "routers": "Ruuterid",
+      "servers": "Koduserverid",
+      "printers": "Printerid",
+      "vpn": "VPN",
+      "presence": "Telefonid WiFi-võrgus",
+      "calendars": "Kalendrid",
+      "weather": "Ilm",
+      "prices": "Elektrihinnad",
+      "messages": "Sõnumid",
+      "radio": "Raadiojaamad"
+    },
+    "more": "[Juhendid](docs) nimetavad tootjad ja mudelid ning ütlevad, kuidas igaüht ühendada.",
+    "later": "Mõned on veel valmis ja avanevad hiljem: osa ootab registreerimist tootja juures, osa tootja tingimuste kontrollimist."
+  },
+  "market": {
+    "eyebrow": "Turuplatsilt",
+    "title": "Õpeta oma kodule midagi uut.",
+    "lead": "Kirjeldused ja retseptid on teave, mida HomeSM loeb. Turuplatsi rakendus on kellegi teise programm: paigalda see ainult siis, kui usaldad selle tegijat.",
+    "descriptions": {
+      "title": "Seadmete kirjeldused",
+      "text": "Need lisavad seadme, mida HomeSM veel ei tunne. Kirjeldus ütleb, kuidas seadet koduvõrgu kaudu lugeda ja juhtida.",
+      "example": "Näiteks: elektriarvesti elektrikilbis."
+    },
+    "recipes": {
+      "title": "Retseptid",
+      "text": "Retsept on lünkadega reegel. Täida lüngad oma lampide, andurite ja kellaaegadega ning see töötab sinu kodus.",
+      "example": "Näiteks: tuli süttib, kui keegi liigub."
+    },
+    "code": {
+      "title": "Rakendused",
+      "text": "Teiste kirjutatud programmid, mis lisavad sinu kodule seadmeid. Rakendus saab sinu arvutis teha kõike, mida saab HomeSM, ja HomeSM ütleb seda enne paigaldamist. Rakendused töötavad 64-bitises Linuxis, näiteks SMHUB-is või Raspberry Pi arvutis."
+    }
+  },
+  "how": {
+    "eyebrow": "Kuidas see käib",
+    "title": "Ühest kodust igasse kodusse.",
+    "lead": "Turuplats on avalik nimekiri GitHubis. Makseid seal pole ja paigaldamiseks pole kontot vaja.",
+    "make": {
+      "title": "Tee",
+      "text": "Kirjelda rakenduses seadet või koosta reegel ja proovi seda kodus."
+    },
+    "share": {
+      "title": "Jaga",
+      "text": "Vajuta nuppu {share}. Rakendus kontrollib su tööd ja avab GitHubis vormi, mis on juba täidetud. Tee ruutu linnuke ja saada vorm ära."
+    },
+    "review": {
+      "title": "Kontroll",
+      "text": "Otsustab automaatne kontroll. Kui midagi on valesti, kirjutab see sinu vormi alla, mida parandada."
+    },
+    "publish": {
+      "title": "Avaldamine",
+      "text": "See ilmub turuplatsile koos sinu nimega."
+    },
+    "install": {
+      "title": "Paigaldamine",
+      "text": "Kodu administraator valib selle rakenduses. Kodu kontrollib faili veel kord ja lisab selle."
+    },
+    "repo": "Turuplatsi hoidla",
+    "hood": "Sinu kodu laadib kirje faili kataloogis antud aadressilt, ei loe rohkem, kui on seal märgitud suurus, ega kasuta sellest midagi, kui SHA-256 ja pikkus ei ole samad mis kataloogis. Arhiivi loeb kodu mälus ega paki seda kunagi lahti. Kirjeldust kontrollib kirjeldatud seadmete moodul, mis lükkab tagasi protokolli, mida see ei toeta, näiteks Zigbee või Matter. Retsept läbib sama kontrolli mis iga reegel. Kodu jätab meelde iga faili, mille ta paigaldas, nii et uuendamine või eemaldamine puudutab ainult neid ja see, mida ise muutsid, jääb sinu omaks.",
+    "formats": "Kuidas kirjet kirja panna: [turuplatsi vorming](marketplace) ja [seadmete kirjeldused](descriptions)."
+  },
+  "own": {
+    "eyebrow": "Tee ise",
+    "title": "Lisa see, mis on puudu.",
+    "lead": "Igaühe jaoks on oma viis, alates lühikese faili täitmisest kuni programmi kirjutamiseni.",
+    "describe": {
+      "title": "Kirjelda seadet",
+      "text": "Programmeerida pole vaja. Sobib sinu võrgus olevale seadmele, mis kasutab HTTP-d, MQTT-d või Modbusi. Kirjeldust saad turuplatsil jagada."
+    },
+    "program": {
+      "title": "Ühenda oma programm",
+      "text": "Mis tahes programmeerimiskeeles. Programm annab oma seadmetest teada MQTT kaudu ja need ilmuvad rakendusse nagu kõik teised."
+    },
+    "module": {
+      "title": "Kirjuta lõiming",
+      "text": "Uue seadmepere jaoks, meie moodulikomplektiga. Kasuta seda oma kodus või jaga turuplatsil rakendusena."
+    },
+    "api": {
+      "title": "Kasuta API-t",
+      "text": "Sinu enda skript või tööriist loeb ja juhib kodu, ainult nende õigustega, mille sa talle annad."
+    },
+    "guide": "Kõik viisid samm-sammult"
+  }
+}

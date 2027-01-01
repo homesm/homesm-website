@@ -1,0 +1,11 @@
+[
+  { "id": "zigbee", "app": "zeesm", "stage": "candidate", "severalNetworks": true, "limits": { "networks": 16, "devices": 1000 }, "radio": true },
+  { "id": "zwave", "app": "zwsm", "stage": "candidate", "severalNetworks": true, "limits": null, "radio": true },
+  { "id": "matter", "app": "mtsm", "stage": "dev", "severalNetworks": true, "limits": null, "radio": false },
+  { "id": "thread", "app": "thsm", "stage": "dev", "severalNetworks": true, "limits": { "networks": 8 }, "radio": true },
+  { "id": "bluetooth", "stage": "production", "severalNetworks": null, "limits": null, "radio": true },
+  { "id": "wifi", "stage": "production", "severalNetworks": null, "limits": null, "radio": false },
+  { "id": "ethernet", "stage": "production", "severalNetworks": null, "limits": null, "radio": false },
+  { "id": "mqtt", "stage": "production", "severalNetworks": null, "limits": null, "radio": false },
+  { "id": "infrared", "stage": "production", "severalNetworks": null, "limits": null, "radio": false }
+]

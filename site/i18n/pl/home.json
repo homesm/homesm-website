@@ -1,0 +1,786 @@
+{
+  "meta": {
+    "title": "{product} · Inteligentny dom, z którego skorzysta każdy domownik",
+    "description": "{product} łączy twoje światła, czujniki i urządzenia w jednej prostej aplikacji. Działa na jednej małej centralce albo na komputerze, który już masz, nie przestaje działać, gdy nie ma internetu, i od początku jest zbudowany z myślą o AI."
+  },
+  "hero": {
+    "eyebrow": "Inteligentny dom dla każdego",
+    "eyebrowTech": "Lekka automatyka domowa",
+    "title": "Inteligentny dom, z którego skorzysta każdy domownik",
+    "titleTech": "Cały inteligentny dom w mniej niż {memory}",
+    "lead": "{product} łączy twoje światła, czujniki i urządzenia w jednej prostej aplikacji. Działa na komputerze, który już masz, albo na jednej małej centralce, i nie przestaje działać, gdy nie ma internetu.",
+    "leadTech": "Zostań przy swoim obecnym komputerze: serwer nie jest potrzebny. {product} działa bez monitora i otwiera się w każdej przeglądarce, na tym komputerze albo na Macu, Raspberry Pi, małej centralce, a nawet na starym telefonie z Androidem, który leży w szufladzie. Jest napisany w Rust i startuje w około sekundę, bez chmury i bez konta.",
+    "pause": "Wstrzymaj animację",
+    "tags": {
+      "hub": "Centralka",
+      "car": "Samochód przyjeżdża",
+      "garage": "Brama garażowa · otwiera się",
+      "porch": "Światło na ganku · wł.",
+      "post": "Przyszła poczta",
+      "you": "Ty",
+      "door": "Drzwi wejściowe · otwarte",
+      "hall": "Światło w przedpokoju · wł.",
+      "evening": "Scena wieczorna",
+      "blinds": "Rolety · zamykają się",
+      "heating": "Ogrzewanie · {warm}",
+      "vacuum": "Odkurzacz · wraca do stacji",
+      "livingRoom": "Salon · {warm}",
+      "kitchen": "Kuchnia",
+      "hallRoom": "Przedpokój",
+      "bedroom": "Sypialnia · {cool}",
+      "bathroom": "Łazienka",
+      "garageRoom": "Garaż"
+    }
+  },
+  "film": {
+    "eyebrow": "Film",
+    "title": "Dzień w domu z {product}",
+    "titleTech": "{product} dla tych, którzy go budują i utrzymują",
+    "lead": "Krótki film bez dźwięku: rodzina, jej dom i jedna wspólna aplikacja.",
+    "leadTech": "Krótki film bez dźwięku: prawdziwa aplikacja, jej liczby i to, jak jest zbudowana.",
+    "alt": "Jasny dom bez przedniej ściany, a w pokojach rodzina.",
+    "altTech": "Cały inteligentny dom w mniej niż {memory}, obok ekranu głównego aplikacji.",
+    "controls": {
+      "play": "Odtwórz film",
+      "pause": "Pauza",
+      "replay": "Odtwórz ponownie",
+      "time": "Czas filmu"
+    },
+    "story": "Co pokazuje film",
+    "family": [
+      "Dom buduje się sam i pojawia się rodzina; światła, listy, kalendarz, czat, dzieci i energia odpowiadają po kolei.",
+      "Laptop instaluje go w trzech krokach, a działa na tym, co już masz.",
+      "Jedno stuknięcie w telefonie włącza lampę; reguła to trzy stuknięcia.",
+      "Rodzinny kalendarz, lista zakupów i czat, takie same na każdym ekranie.",
+      "Mia ma swój widok: swój dzień, swoje zadania i gwiazdki, swoją lampkę-gwiazdkę. Zamki zostają przy dorosłych.",
+      "Tablet na ścianie pokazuje, dokąd poszła energia z dnia: ze słońca, sieci i baterii do kuchenki, lodówki i reszty.",
+      "Urządzenia wielu rodzajów, potem inne domy, wszystko w jednej aplikacji.",
+      "Asystent AI sprawdza światła i po pytaniu zamyka drzwi na klucz.",
+      "Nadchodzi wieczór, w domu jest jasno, chmura nie jest potrzebna, a postkwantowe środki bezpieczeństwa są wbudowane."
+    ],
+    "tech": [
+      "Cały inteligentny dom w mniej niż {memory}, open source, w domu.",
+      "Komputery, systemy i procesory, na których działa.",
+      "Jego pamięć, program po programie.",
+      "Jak szybko startuje i odpowiada, i rozmiar pobierania.",
+      "Aplikacja na każdym ekranie: ekran główny, plan, panel ścienny.",
+      "Dokąd idzie energia: przepływ, moc teraz, rok miesiąc po miesiącu i liczniki pytane raz, czym są.",
+      "Kalendarz i listy, z których mogą korzystać reguły.",
+      "Czat z rodziną i z domem.",
+      "Własny kalendarz dziecka.",
+      "Uprawnienia według grup.",
+      "Wiele domów w jednej instalacji.",
+      "Kilka sieci każdego rodzaju.",
+      "Jedna reguła w czterech widokach.",
+      "Próba reguły, zanim zadziała.",
+      "Co zrobiło każde uruchomienie.",
+      "Jeden rdzeń z modułami wokół.",
+      "Postkwantowe środki bezpieczeństwa, wbudowane: hybrydowa wymiana kluczy na własnych połączeniach i jeden przełącznik, który wymaga jej z zewnątrz.",
+      "Napisany w Rust, i policzony.",
+      "Mniej sprzętu. Więcej domu."
+    ]
+  },
+  "numbers": {
+    "title": "Jak mało potrzebuje",
+    "simple": {
+      "title": "Łatwy dla wszystkich domowników",
+      "oneApp": {
+        "title": "Jedna aplikacja do wszystkiego",
+        "text": "Światła, czujniki i urządzenia wielu marek, razem w jednym miejscu."
+      },
+      "noCode": {
+        "title": "Reguły bez kodu",
+        "text": "Ustal, co robi twój dom, za pomocą kart opisanych zwykłymi słowami."
+      },
+      "anyScreen": {
+        "title": "Na każdym ekranie",
+        "text": "Twój telefon, tablet na ścianie albo komputer, prosto w przeglądarce."
+      },
+      "offline": {
+        "title": "Działa bez internetu",
+        "text": "Twój dom działa dalej, gdy zniknie połączenie."
+      }
+    },
+    "memory": "Pamięć całego domu, gdy włączone są wszystkie programy radiowe",
+    "download": "Plik do pobrania, razem z programami radiowymi",
+    "latency": "Od odczytu czujnika do polecenia reguły",
+    "start": "Czas uruchamiania",
+    "note": "Zmierzono {date} na {machine} ({board}) w domu testowym z {devices} urządzeniami: pamięć rezydentna rdzenia, programu telefonów oraz programów Zigbee, Z-Wave, Matter i Thread, {all}, w {product} {version}. Z samym Zigbee jest to {zigbee}. Program Tailscale, służący do łączenia się z domem z zewnątrz, dodaje {outside}. Plik do pobrania to rozmiar archiwum dla Linuksa. Czas od odczytu do polecenia to mediana wewnątrz {product}. Czas uruchamiania dotyczy rdzenia, od startu do pierwszej odpowiedzi, gdy uruchamia się ponownie."
+  },
+  "hardware": {
+    "eyebrow": "Sprzęt",
+    "title": "Działa niemal na niczym",
+    "lead": "Płytki, na których działa, oraz laptop, komputer, mini PC, telefon czy tablet, które być może już masz. Układ i pamięć każdego z nich znajdziesz na [stronie Pobierz](download).",
+    "examples": "{first}, {second} i inne",
+    "pause": "Wstrzymaj obracający się rząd płytek",
+    "simple": {
+      "title": "Wystarczy mu małe pudełko",
+      "lead": "Postaw małą centralkę na półce albo użyj laptopa lub komputera, który już masz.",
+      "hub": {
+        "title": "Mała centralka",
+        "text": "SMHUB ma wbudowane radia dla twoich świateł i czujników. Postaw go na półce i zostaw włączony."
+      },
+      "pc": {
+        "title": "Komputer, który już masz",
+        "text": "Laptop lub komputer, który zostaje włączony w domu, też może sterować twoim domem, z Linuksem, Windows lub macOS."
+      }
+    },
+    "built": "{product} jest napisany w Rust. Oto jego wersje, bez innego oprogramowania do instalowania:",
+    "start": {
+      "title": "Najszybszy sposób, by zacząć",
+      "pause": "Wstrzymaj przełączanie między tymi dwoma sposobami",
+      "pc": {
+        "tab": "Twój obecny komputer",
+        "title": "Uruchom go na swoim obecnym komputerze",
+        "get": "Pobierz {product} dla systemu Windows, Linux lub macOS i rozpakuj.",
+        "run": "Kliknij go dwukrotnie, a twój dom otworzy się w przeglądarce.",
+        "radios": "Urządzenia w Wi-Fi i Ethernecie nie potrzebują niczego więcej. Do urządzeń Zigbee, Z-Wave i Thread dodaj stick radiowy USB.",
+        "note": "Sticki USB działają w systemach Windows i Linux, na Macu jeszcze nie. Thread wymaga Linuksa."
+      },
+      "smhub": {
+        "title": "Weź SMHUB i uruchom go",
+        "radios": "Wszystko do kompletnego inteligentnego domu w jednym małym pudełku: Zigbee, Thread, podczerwień, Z-Wave, a nawet 4G.",
+        "note": "Podczerwień oraz miejsce na radio Z-Wave i modem 4G mają modele Essentials i Premium. Nano ma jedno radio, do Zigbee albo Thread.",
+        "models": "Zobacz modele SMHUB"
+      },
+      "on": "Włącz swój SMHUB.",
+      "install": "Otwórz {apps} i zainstaluj {product}.",
+      "word": {
+        "apps": "Aplikacje",
+        "install": "Zainstaluj",
+        "start": "Uruchom"
+      },
+      "kind": "Inteligentny dom"
+    }
+  },
+  "footprint": {
+    "eyebrow": "Zasoby",
+    "title": "Pamięć podrożała. {product} prawie jej nie używa.",
+    "lead": "Ceny pamięci gwałtownie wzrosły w {year}{n1}, a popularny otwarty system automatyki domowej wymaga komputera z co najmniej {gb}{n2}. {product} obsługuje cały dom w mniej niż {memory}{n3}, więc wystarczy małe albo stare urządzenie.",
+    "prices": "{source}, komunikat prasowy o cenach kontraktowych pamięci DRAM do komputerów PC, {date}.",
+    "timing": "Start: rdzeń od uruchomienia do pierwszej odpowiedzi, gdy uruchamia się ponownie, a jego dane już tam są; pierwsze uruchomienie trwa {first}. Procesor: sam rdzeń przez {minutes} min w domu testowym z {devices} urządzeniami. Oba pomiary z wersją wydaniową {product} {version}, {date}.",
+    "caption": "Zmierzono na {machine}{n4}",
+    "start": "Start, od uruchomienia do pierwszej odpowiedzi",
+    "startValue": "{seconds} s",
+    "cpu": "Użycie procesora przez rdzeń w typowym domu",
+    "cpuValue": "{percent}% jednego rdzenia",
+    "installed": "Po instalacji, ze wszystkimi programami radiowymi",
+    "installedValue": "~{mb} MB",
+    "download": "Plik do pobrania, archiwum dla Linuksa",
+    "downloadValue": "~{mb} MB",
+    "simple": {
+      "eyebrow": "Twój, u ciebie w domu",
+      "title": "Twój dom pozostaje twój",
+      "lead": "Wszystko działa u ciebie w domu, na twojej własnej centralce lub komputerze.",
+      "offline": {
+        "title": "Działa, gdy nie ma internetu",
+        "text": "Światła, ogrzewanie i twoje reguły działają dalej bez internetu."
+      },
+      "private": {
+        "title": "Twoje dane zostają w domu",
+        "text": "To, co dzieje się w domu, jest przechowywane na twojej własnej centralce lub komputerze."
+      },
+      "account": {
+        "title": "Konto niepotrzebne",
+        "text": "Nic nie może go wyłączyć z zewnątrz: żadnej kontroli licencji ani konta."
+      },
+      "quick": {
+        "title": "Odpowiada od razu",
+        "text": "Światła i reguły reagują natychmiast, bo nic nie czeka na odległy serwer."
+      }
+    }
+  },
+  "platforms": {
+    "eyebrow": "Platformy",
+    "title": "Działa na tym, co już masz",
+    "lead": "Każda wersja to jedno archiwum, bez niczego więcej do instalowania. Poniżej każda platforma z jej procesorem i wersją; jeden plik kopii zapasowej przenosi twoje pomieszczenia, reguły, osoby i historię z jednej na drugą.",
+    "arch": "{arch}, wersja {build}",
+    "noBuild": "{arch}, jeszcze bez wersji",
+    "simple": {
+      "title": "Korzystaj na każdym ekranie, jaki masz",
+      "lead": "Uruchom go raz w domu, a potem otwieraj swój dom na telefonie, tablecie na ścianie albo dowolnym komputerze.",
+      "phone": {
+        "title": "Twój telefon",
+        "text": "Otwórz swój dom w przeglądarce telefonu. Nic do instalowania."
+      },
+      "wall": {
+        "title": "Tablet na ścianie",
+        "text": "Każdy tablet staje się ekranem na ścianie dla całej rodziny. Nic do instalowania."
+      },
+      "browser": {
+        "title": "Dowolny komputer w domu",
+        "text": "Otwórz swój dom w przeglądarce, na dowolnym komputerze w domu."
+      },
+      "move": {
+        "title": "Przenieś się, kiedy chcesz",
+        "text": "Zacznij na laptopie lub komputerze, a później przenieś się na małą centralkę. Jeden plik kopii zapasowej przenosi twoje pomieszczenia, reguły, osoby i historię."
+      }
+    },
+    "yours": "Twój system",
+    "more": "Wybierz platformę",
+    "releases": "Wszystkie wydania na GitHubie"
+  },
+  "screens": {
+    "eyebrow": "Na co dzień",
+    "title": "Przyjazny dla wszystkich domowników",
+    "lead": "Domyślnie prosty. Każda opcja o jeden przełącznik dalej.",
+    "label": "Ekrany HomeSM",
+    "tabs": {
+      "home": {
+        "tab": "Dom",
+        "title": "Cały dom na jednym ekranie.",
+        "text": "Plan domu, kamery, ciepło i to, gdzie kto jest, na wybranym przez ciebie zdjęciu.",
+        "alt": "Ekran główny na zdjęciu jeziora: plan parteru, mapa z rodziną, kamery w ogrodzie i przy drzwiach wejściowych, termostat i lampa."
+      },
+      "garden": {
+        "tab": "Na zdjęciu",
+        "title": "Steruj rzeczami tam, gdzie są.",
+        "text": "Zrób zdjęcie pokoju albo ogrodu i umieść na nim jego lampy, rolety i wartości.",
+        "alt": "Zdjęcie domu i jego ogrodu z okrągłymi przyciskami: lampy, markiza, głośnik, podlewanie i temperatura na zewnątrz."
+      },
+      "look": {
+        "tab": "Twój własny wygląd",
+        "title": "Każdy urządza go po swojemu.",
+        "text": "Każda osoba wybiera kolory, obraz w tle ekranu i karty na nim.",
+        "alt": "Ekran główny dziecka w fiolecie, na rysunku dinozaura kredkami: obowiązki domowe, co dalej, sypialnia i jej lampy."
+      },
+      "rule": {
+        "tab": "Reguła",
+        "title": "Reguły z kart opisanych zwykłymi słowami.",
+        "text": "Gdy to się stanie, tylko jeśli tamto jest prawdą, zrób to. Bez pisania kodu.",
+        "alt": "Reguła w prostym widoku: gdy, tylko jeśli, wtedy."
+      },
+      "flow": {
+        "tab": "Jako przepływ",
+        "title": "Ta sama reguła jako przepływ.",
+        "text": "Każdy krok i to, dokąd prowadzi, z krokami, które można dodać, obok.",
+        "alt": "Ta sama reguła jako przepływ, z krokami do dodania obok."
+      },
+      "history": {
+        "tab": "Historia",
+        "title": "Każde urządzenie pamięta.",
+        "text": "Jego obecne wartości i to, jak zmieniały się przez ostatni dzień.",
+        "alt": "Czujnik klimatu z jego wartościami i temperaturą z 24 godzin."
+      },
+      "phone": {
+        "tab": "Na telefonie",
+        "title": "Przede wszystkim dla telefonu.",
+        "text": "Ten sam dom w kieszeni, w dowolnej przeglądarce.",
+        "alt": "Salon na telefonie: jego nastroje, światło i urządzenia."
+      }
+    },
+    "points": {
+      "builds": {
+        "title": "Ekran główny układa się sam",
+        "text": "Twój dom pojawia się pomieszczenie po pomieszczeniu. Nie trzeba niczego najpierw układać."
+      },
+      "rules": {
+        "title": "Reguły z kart opisanych zwykłymi słowami, bez kodu",
+        "text": "Wybierz „gdy”, „tylko jeśli” i „wtedy”. HomeSM sprawdza regułę przy zapisie."
+      },
+      "people": {
+        "title": "Każdy ma własne uprawnienia",
+        "text": "Gość dostaje jedno pomieszczenie. Dziecko nie otworzy drzwi."
+      }
+    },
+    "pointsTech": {
+      "builds": {
+        "title": "Układ wynika z pomieszczeń i urządzeń",
+        "text": "Ekran główny układa każde pomieszczenie według urządzeń, które się w nim znajdują. Każda osoba ma własny układ dla telefonu, szerokiego ekranu i panelu ściennego."
+      },
+      "rules": {
+        "title": "Reguły sprawdzane przy zapisie",
+        "text": "Reguła, która nie może zadziałać, jest odrzucana, zanim się uruchomi, z wymienieniem każdego problemu. Ta sama reguła otwiera się w czterech widokach: prostym, zaawansowanym, tekstowym i jako przepływ."
+      },
+      "people": {
+        "title": "Uprawnienia dla każdej osoby, pomieszczenie po pomieszczeniu",
+        "text": "Goście, dzieci i administratorzy dostają własne uprawnienia, a każda zmiana zapisuje regułę, osobę lub przycisk, który za nią stoi."
+      }
+    },
+    "plan": {
+      "title": "Twój dom z góry",
+      "lead": "Narysuj każde piętro raz. Od tej chwili plan pokazuje twój dom takim, jaki jest w tej chwili.",
+      "label": "Pora dnia na planie",
+      "day": {
+        "tab": "Dzień",
+        "text": "W dzień słońce wpada przez okna, które są do niego zwrócone.",
+        "alt": "Plan domu w dzień: garaż osobno obok domu z samochodem w środku, kuchnia, salon i przedpokój, słońce wpadające przez okna, otwarte drzwi na taras, wszystkie lampy zgaszone i otwarta skrzynka na listy przy ulicy."
+      },
+      "night": {
+        "tab": "Noc",
+        "text": "W nocy każda włączona lampa oświetla podłogę wokół siebie własnym kolorem.",
+        "alt": "To samo piętro w nocy: lampy świecą na ciepło biało, pomarańczowo, fioletowo i turkusowo, roleta w salonie opuszczona, okno w kuchni otwarte, brama garażowa zamknięta i skrzynka na listy zamknięta."
+      },
+      "points": {
+        "tap": {
+          "title": "Stuknij lampę, aby ją przełączyć",
+          "text": "Stuknij lampę na planie, aby ją włączyć lub wyłączyć. Przytrzymaj dowolne urządzenie, aby zobaczyć, co raportuje."
+        },
+        "state": {
+          "title": "Drzwi i okna takie, jakie są",
+          "text": "Drzwi, okna, rolety i brama garażowa pokazują swój prawdziwy stan: otwarte czy zamknięte, jak nisko opuszczone, zablokowane czy nie. Czujnik w skrzynce na listy pokazuje, kiedy przyszła poczta."
+        },
+        "sun": {
+          "title": "Słońce tam, gdzie naprawdę jest",
+          "text": "Ustaw, gdzie jest północ, a słońce będzie wpadać przez właściwe okna, zależnie od położenia domu i pory dnia. Od zmierzchu plan ciemnieje, więc włączone lampy się wyróżniają."
+        }
+      },
+      "hood": {
+        "rooms": "Wszystkie pomieszczenia piętra są na jednym planie: widzisz je naraz i stamtąd sterujesz każdym z nich.",
+        "drawn": "Każdy ekran i każda kopia zapasowa mają ten sam plan.",
+        "place": "Aby umieścić urządzenie, przeciągnij je z listy urządzeń, których jeszcze nie ma na planie. Pomieszczenia, ściany, drzwi, okna, meble i teksty rysuje się na siatce.",
+        "network": "Karta urządzenia może pokazać jego sieć na planie: linię od miejsca, w którym zaczyna się sieć, do każdego z jej urządzeń, w kolorze jego sygnału. Działa to dla {zigbee}, {zwave}, {thread}, {bluetooth} i {wifi}.",
+        "floors": "Narysuj tyle pięter, ile ma twój dom, każde z własnym planem."
+      }
+    },
+    "wall": {
+      "title": "Każdy tablet staje się panelem ściennym",
+      "lead": "Powieś tablet na ścianie, a pokaże jedną stronę twojego ekranu głównego i nic więcej. Gość może przełączać światła, ale nie dostanie się do ustawień.",
+      "label": "Gdzie wyświetla się ekran główny",
+      "app": {
+        "tab": "W aplikacji",
+        "text": "W aplikacji ekran główny ma obok siebie menu, a każda część twojego domu jest o jedno stuknięcie dalej.",
+        "alt": "Ekran główny w przeglądarce: menu obok, a plan, mapa, kamery i lampa na zdjęciu jeziora."
+      },
+      "wall": {
+        "tab": "Na ścianie",
+        "text": "Na ścianie ekran główny wypełnia tablet, z własnym układem, większymi przyciskami i bez menu. Kłódka w rogu jest drogą wyjścia.",
+        "alt": "Panel ścienny na tablecie: godzina, pogoda, plan piętra, co dalej dzisiaj i dwie lampy, bez menu i kłódka w dolnym rogu."
+      },
+      "idle": {
+        "caption": "Gdy nikt go nie dotyka",
+        "alt": "Panel ścienny, gdy nikt go nie dotyka: zdjęcie chaty nad jeziorem z godziną i datą w rogu."
+      },
+      "how": "Jak z niego korzystać",
+      "steps": {
+        "start": "Na tablecie zaloguj się i otwórz {settings} › {browser} › {panel}. Wybierz, co ma pokazywać, {home} albo własną stronę, i stuknij {make}. Albo otwórz adres swojego domu z {code} na końcu.",
+        "startSimple": "Na tablecie zaloguj się i otwórz {settings} › {browser} › {panel}. Wybierz, co ma pokazywać, {home} albo własną stronę, i stuknij {make}.",
+        "use": "Przy pierwszym dotknięciu wypełnia ekran i utrzymuje go włączonym. Karty i przyciski są większe, a menu nie ma. Po dwóch minutach bez dotyku pokazuje dużą godzinę i datę albo w dzień zdjęcia twojego domu, jedno po drugim. Od zachodu do wschodu słońca jest przyciemniony, a stuknięcie rozjaśnia go na minutę.",
+        "leave": "Aby wyjść, przytrzymaj kłódkę w dolnym rogu przez dwie sekundy i zaloguj się. Albo wpisz PIN, który administrator nadał panelowi."
+      },
+      "hood": {
+        "address": "Otwórz {home}, aby uzyskać panel ekranu głównego, albo {page}, aby uzyskać własną stronę. Dokładny adres znajdziesz w ustawieniach.",
+        "home": "http://<machine>:{port}/?panel",
+        "page": "http://<machine>:{port}/?panel=<page>",
+        "known": "Administrator może zrobić z niego panel znany centralce, z nazwą, własnym układem i PIN-em od 4 do 8 cyfr. Może on startować na ekranie głównym, stronie lub planie, a jego zegar można wyłączyć.",
+        "layouts": "W edytorze ekranu głównego każdy rodzaj ekranu może mieć własny układ: {phone}, {wide} i {panel}.",
+        "app": "Panel to ta sama aplikacja webowa, w dowolnej nowoczesnej przeglądarce. Nie trzeba instalować osobnej aplikacji."
+      }
+    }
+  },
+  "family": {
+    "eyebrow": "Życie rodzinne",
+    "title": "Dzień twojej rodziny w jednej aplikacji",
+    "lead": "Kalendarz, lista zakupów i rodzinny czat są obok świateł i ogrzewania. Każdy widzi to, co jego.",
+    "leadTech": "Kalendarze, listy i czat są przechowywane w samym domu, na twojej własnej centralce, a reguły mogą z nich korzystać.",
+    "label": "Ekrany dnia rodziny",
+    "tabs": {
+      "calendar": {
+        "tab": "Kalendarz",
+        "text": "Tydzień rodziny: każdy kalendarz w swoim kolorze, a przy każdym wydarzeniu osoba, której dotyczy.",
+        "alt": "Tydzień w kalendarzu: szkoła, dentysta, spotkanie zespołu, pianino, basen i piłka nożna, każdy kalendarz w swoim kolorze, a przy każdym wydarzeniu osoba, której dotyczy."
+      },
+      "kids": {
+        "tab": "Dzieci",
+        "text": "Własny widok dziecka: dzień jako droga, zadania i gwiazdki.",
+        "alt": "Widok dnia Mii: co jest teraz i co dalej, jej dzień jako droga i jej zadania z gwiazdkami."
+      },
+      "chat": {
+        "tab": "Czat",
+        "text": "Rodzina rozmawia, a dom też może odpowiedzieć.",
+        "alt": "Rozmowa rodziny w czacie aplikacji, z reakcjami na wiadomości."
+      },
+      "lists": {
+        "tab": "Listy",
+        "text": "Jedna lista zakupów dla wszystkich, podzielona na sekcje.",
+        "alt": "Lista zakupów podzielona na sekcje, takie jak owoce i warzywa, z ilością każdego produktu."
+      }
+    },
+    "points": {
+      "calendar": {
+        "title": "Jeden kalendarz dla całej rodziny",
+        "text": "Wydarzenia wszystkich w jednym miejscu. Połącz kalendarze, których już używasz, i zobacz, że dwa wydarzenia się pokrywają, zanim do tego dojdzie."
+      },
+      "kids": {
+        "title": "Widok dla dzieci",
+        "text": "Duże obrazki i mało słów: co jest teraz i co dalej, zadania z gwiazdkami i liczba nocy do urodzin."
+      },
+      "chat": {
+        "title": "Czat z rodziną i z domem",
+        "text": "Rozmawiaj ze wszystkimi w domu. Powiedz domowi dobranoc, a zrobi to, co wybierzesz, i odpowie."
+      },
+      "alarm": {
+        "title": "Budzik, który zna twój dzień",
+        "text": "Budzi cię wcześniej, gdy twoje pierwsze wydarzenie jest wcześnie: telefon pokazuje alarm, a światła powoli się rozjaśniają."
+      }
+    },
+    "pointsTech": {
+      "calendar": {
+        "title": "Kalendarze w domu, zsynchronizowane",
+        "text": "Dzień, Tydzień, Miesiąc i Nadchodzące. Dowolny serwer CalDAV w obie strony, aplikacja kalendarza w twoim telefonie, kalendarze z udostępnionego linku, święta państwowe i ferie szkolne, zaznaczone kolizje i pogoda w miejscu wydarzenia."
+      },
+      "kids": {
+        "title": "Widok dla dzieci",
+        "text": "Uruchamia się u dziecka, a panel ścienny może na nim startować: teraz i dalej w wypełniającym się pierścieniu, obowiązki z list z gwiazdkami i „Przeczytaj mi” na głośniku w domu."
+      },
+      "chat": {
+        "title": "Czat, na który mogą odpowiadać reguły",
+        "text": "Rozmowy całej rodziny, grup i dwóch osób, przechowywane na twojej centralce. Reguła słyszy wiadomość do domu i na nią odpowiada, z przyciskami i czekaniem na odpowiedź."
+      },
+      "alarm": {
+        "title": "Budzik z gotową regułą",
+        "text": "Alert z przyciskami „Drzemka” i „Zatrzymaj”, wcześniej przy wczesnych wydarzeniach, z pominięciem dni wolnych, nigdy niewstrzymywany przez ciszę nocną. „Budź się razem z domem” rozjaśnia światła, otwiera rolety i wcześniej zaczyna grzać."
+      }
+    }
+  },
+  "energy": {
+    "eyebrow": "Energia",
+    "title": "Zobacz, dokąd idzie twoja energia",
+    "lead": "Prąd, gaz i woda, dzień po dniu, a także słońce i bateria, jeśli je masz.",
+    "leadTech": "Każdy licznik jest pytany raz, co mierzy, a podsumowanie każdego dnia jest przechowywane w domu na zawsze: według urządzenia, pomieszczenia i źródła, według twojej własnej taryfy.",
+    "alt": "Strona Energia: energia z jednego dnia, na wejściu z sieci, słońca i baterii, na wyjściu do urządzeń.",
+    "points": {
+      "where": {
+        "title": "Dokąd poszła",
+        "text": "Obraz dnia: na wejściu sieć, słońce i bateria, na wyjściu pomieszczenia i urządzenia."
+      },
+      "most": {
+        "title": "Co zużyło najwięcej",
+        "text": "Urządzenia i pomieszczenia, które zużyły najwięcej, to, co działa cały czas, i powiadomienie, gdy coś zostało włączone."
+      },
+      "sun": {
+        "title": "Słońce i bateria",
+        "text": "Ile twojej energii pochodziło z własnego dachu i ile bateria zachowała na wieczór."
+      },
+      "hours": {
+        "title": "Lepsze godziny",
+        "text": "Plan na dziś wieczór podaje najlepsze godziny dla pralki, zmywarki i suszarki."
+      }
+    },
+    "pointsTech": {
+      "where": {
+        "title": "Przepływ i sumy",
+        "text": "Przegląd, Prąd, Pomieszczenia, Gaz, Woda i Teraz, według dnia, tygodnia, miesiąca, roku lub okresu rozliczeniowego, w porównaniu z zeszłym rokiem, z udziałem energii niskoemisyjnej w sieci."
+      },
+      "most": {
+        "title": "Alerty i stały pobór",
+        "text": "Gotowe alerty, każdy włączony, gdy go wybierzesz: pozostawione włączone, licznik milczy, daleko ponad normę, płynąca woda, budżet, limit mocy i fazy. Stały pobór w tle jest wykrywany samodzielnie."
+      },
+      "sun": {
+        "title": "Fotowoltaika, magazyny energii i liczniki",
+        "text": "SMA, SolarEdge, KOSTAL i inne przez SunSpec, Fronius, Tesla Powerwall 2 i Powerwall+, Huawei i Sungrow, OpenDTU, liczniki inteligentne P1 oraz liczniki na Shelly, ESPHome, MQTT, Z-Wave i Matter."
+      },
+      "hours": {
+        "title": "Taryfy i plany",
+        "text": "Stałe, zależne od pory dnia lub co kwadrans, z opłatami mocowymi; najlepsze godziny dla urządzeń, cele i budżety oraz polowanie na prąd dla dzieci."
+      }
+    }
+  },
+  "editors": {
+    "eyebrow": "Edytory",
+    "title": "Dopasuj go do siebie",
+    "lead": "Każdy edytor pokazuje wszystko, co możesz dodać, o jedno stuknięcie dalej.",
+    "label": "Edytory HomeSM",
+    "home": {
+      "tab": "Ekran główny",
+      "text": "Ekran główny w trybie edycji, z otwartym oknem {add}.",
+      "alt": "Ekran główny w trybie edycji z otwartą galerią kart: obowiązki domowe, radar deszczu, mapa domowników, co dalej, obraz z kamery, piętro planu, obraz ze sterowaniem, strona internetowa i karty zrobione przez innych.",
+      "figure": "Rodzaje kart do dodania",
+      "note": "Policzone w kodzie źródłowym {product} {date}: rodzaje kart w galerii, karta czatu, widoczna, gdy czat jest włączony, i karta filtra, którą dodaje {more}.",
+      "points": {
+        "cards": {
+          "title": "Karta na wszystko",
+          "text": "Urządzenia, pomieszczenia, kamery, mapa, plan piętra, zdjęcie ze sterowaniem, prognoza, energia, listy i więcej."
+        },
+        "pages": {
+          "title": "Własne strony i ulubione",
+          "text": "Dodaj stronę dla każdej części dnia i oznacz gwiazdką karty, które chcesz mieć na górze."
+        },
+        "own": {
+          "title": "Każdy układa po swojemu",
+          "text": "Każda osoba ma własny ekran, z układem dla telefonu, szerokiego ekranu i panelu ściennego."
+        }
+      }
+    },
+    "rules": {
+      "tab": "Reguły",
+      "text": "Reguła w widoku {flow}, z każdym rodzajem kroku do dodania obok.",
+      "textSimple": "Reguła narysowana jako obrazek jej kroków, z każdym rodzajem kroku, który możesz dodać, obok.",
+      "alt": "Reguła w widoku Schemat: o zachodzie słońca, jeśli ktoś jest w domu, przyciemnij lampy w salonie, odczekaj 10 minut, potem zamknij rolety i powiadom wszystkich domowników. Kroki do dodania są wymienione po lewej.",
+      "figure": "Rodzaje wyzwalaczy, warunków i kroków",
+      "note": "Policzone w kodzie źródłowym {product} {date}: to, co edytor reguł pozwala dodać, łącznie z rodzajami zaawansowanymi.",
+      "points": {
+        "views": {
+          "title": "Cztery widoki jednej reguły",
+          "text": "Przełączaj jedną regułę między czterema widokami: {simple}, {advanced}, {text} i {flow}."
+        },
+        "viewsSimple": {
+          "title": "Najpierw prosto, więcej, gdy zechcesz",
+          "text": "Zacznij od prostego widoku reguły. Przełącz się na więcej szczegółów albo na obrazek jej kroków, kiedy chcesz."
+        },
+        "blocks": {
+          "title": "Gotowe bloki",
+          "text": "Zacznij od gotowej reguły, takiej jak światło reagujące na ruch, i wypełnij luki."
+        },
+        "checked": {
+          "title": "Sprawdzane w trakcie tworzenia",
+          "text": "HomeSM sprawdza regułę, gdy ją tworzysz, i wskazuje każdy problem, zanim się uruchomi."
+        }
+      }
+    },
+    "plan": {
+      "tab": "Plan piętra",
+      "text": "Plan po kliknięciu {edit}: narzędzia rysowania i meble do rozstawienia.",
+      "alt": "Edytor planu: narzędzia do rysowania pomieszczeń, ścian, drzwi, okien, mebli, tekstów i obszarów kreskowanych, meble do rozstawienia, takie jak łóżko, sofa, samochód i skrzynka na listy, parter domu oraz urządzenia, których jeszcze nie ma na planie.",
+      "figure": "Meble",
+      "note": "Policzone w kodzie źródłowym {product} {date}: meble, które oferuje edytor planu.",
+      "points": {
+        "draw": {
+          "title": "Rysuj z dokładnością do centymetra",
+          "text": "Rysuj pomieszczenia i ściany na siatce w centymetrach. Każde pomieszczenie pokazuje swoją powierzchnię w trakcie rysowania."
+        },
+        "drawSimple": {
+          "title": "Narysuj swój dom",
+          "text": "Narysuj pomieszczenia, ściany, drzwi i okna każdego piętra. Każde pomieszczenie pokazuje swoją wielkość w trakcie rysowania."
+        },
+        "follow": {
+          "title": "Drzwi i okna, które nadążają",
+          "text": "Połącz drzwi lub okno z jego czujnikiem, a roletę, żaluzję zewnętrzną lub bramę garażową z jej silnikiem."
+        },
+        "followSimple": {
+          "title": "Drzwi i okna takie, jakie są",
+          "text": "Połącz drzwi lub okno z jego czujnikiem, a roletę lub bramę garażową z jej silnikiem, a plan pokaże, czy są otwarte, czy zamknięte."
+        },
+        "drag": {
+          "title": "Przeciągnij na niego urządzenia",
+          "text": "Urządzenia, których jeszcze nie ma na planie, czekają na liście obok. Przeciągnij każde tam, gdzie się znajduje."
+        }
+      }
+    }
+  },
+  "unique": {
+    "eyebrow": "Więcej niż zwykle",
+    "title": "Robi to, co inni obchodzą bokiem",
+    "networks": {
+      "title": "Kilka sieci każdego rodzaju naraz",
+      "text": "Do {networks} sieci Zigbee, jedna na radio, łącznie do {devices} urządzeń; do {thread} sieci Thread; jedna sieć Z-Wave na kontroler, kilka obok siebie; kilka sieci Matter, każda z własnymi kluczami."
+    },
+    "homes": {
+      "title": "Wiele domów w jednej aplikacji",
+      "text": "Do {homes} domów w jednej instalacji, każdy prywatny, na przykład mieszkania w budynku. Dom może mieć do {links} połączeń z domami działającymi na innych urządzeniach."
+    },
+    "diagram": "Jedna aplikacja obsługuje dwa domy i budynek z mieszkaniami. W pierwszym domu obok siebie działa kilka sieci urządzeń.",
+    "pause": "Wstrzymaj animację wielu domów",
+    "drawing": {
+      "hub": "Centralka",
+      "title": "Domy",
+      "home": "Dom",
+      "cabin": "Domek letniskowy",
+      "parents": "Mieszkanie rodziców",
+      "office": "Biuro",
+      "building": "Budynek",
+      "buildingTag_one": "Budynek z {count} mieszkaniem",
+      "buildingTag_few": "Budynek z {count} mieszkaniami",
+      "buildingTag_many": "Budynek z {count} mieszkaniami",
+      "buildingTag_other": "Budynek z {count} mieszkaniami",
+      "evening": "Scena wieczorna",
+      "heating": "Ogrzewanie do {temp}",
+      "lightsOn": "Światła wł.",
+      "lightsOff": "Światła wył.",
+      "flats_one": "{count} mieszkanie",
+      "flats_few": "{count} mieszkania",
+      "flats_many": "{count} mieszkań",
+      "flats_other": "{count} mieszkania"
+    },
+    "simple": {
+      "title": "Rośnie razem z twoim domem i rodziną",
+      "homes": {
+        "title": "Wszystkie twoje domy w jednej aplikacji",
+        "text": "Twój dom, mieszkanie rodziców i domek letniskowy, każdy na własnej centralce, obok siebie w jednej aplikacji."
+      },
+      "devices": {
+        "title": "Miejsce na każde urządzenie",
+        "text": "Dodawaj lampy, czujniki i włączniki w miarę, jak twój dom rośnie. Zmieści się też budynek z mieszkaniami, każde mieszkanie prywatne."
+      },
+      "replay": {
+        "title": "Wypróbuj regułę na wczorajszym dniu",
+        "text": "Zobacz, co nowa reguła zrobiłaby wczoraj, zanim pozwolisz jej działać."
+      },
+      "explain": {
+        "title": "Zapytaj dlaczego",
+        "text": "Zapytaj dowolne światło, dlaczego się włączyło, i zobacz regułę, osobę lub przycisk, który za tym stoi."
+      }
+    },
+    "replay": {
+      "title": "Przetestuj regułę na wczorajszym dniu",
+      "text": "Odtwórz nową regułę na tym, co naprawdę się wydarzyło, i zobacz, co by zrobiła, zanim jej zaufasz."
+    },
+    "explain": {
+      "title": "Każda akcja wyjaśniona",
+      "text": "Zapytaj dowolne urządzenie, dlaczego się zmieniło. HomeSM pokaże regułę, osobę lub przycisk, który za tym stoi."
+    },
+    "linked": "Połącz dom, który działa na innym urządzeniu, na przykład mieszkanie rodziców. Widzisz i sterujesz tym, co udostępnia, a jego urządzenia mogą brać udział w twoich regułach.",
+    "lan": "Przez twoją sieć domową lub własny VPN",
+    "relay": "Przez HomeSM Remote Link"
+  },
+  "ai": {
+    "eyebrow": "Najpierw AI",
+    "title": "Od początku zbudowany z myślą o AI",
+    "lead": "{product} ma wbudowany lokalny serwer MCP: asystent AI w twojej sieci domowej pracuje z twoim domem za pomocą {count} narzędzi, z twoimi uprawnieniami i niczym więcej. Jest teraz w fazie testów.",
+    "simple": {
+      "title": "Pytaj swój dom własnymi słowami",
+      "lead": "Rozmawiaj z asystentem AI o swoim domu tak, jak z człowiekiem. Robi tylko to, na co ty masz uprawnienia, i pyta cię, zanim otworzy zamek w drzwiach albo bramę garażową. Ta funkcja jest teraz w fazie testów.",
+      "words": {
+        "title": "Tylko to, co ty możesz",
+        "text": "Asystent widzi i robi tylko to, co ty możesz, a jego dostęp możesz odebrać w każdej chwili."
+      },
+      "ask": {
+        "title": "Pyta, zanim otworzy",
+        "text": "Najpierw pyta cię, zanim otworzy zamek w drzwiach, wyłączy alarm albo otworzy bramę garażową."
+      },
+      "drafts": {
+        "title": "Pomysły czekają na twoje „tak”",
+        "text": "Może zaproponować ci nową regułę. Nic się nie dzieje, dopóki jej nie zatwierdzisz."
+      },
+      "step": {
+        "title": "Reguły, które mogą zapytać AI",
+        "text": "Reguła może w jednym ze swoich kroków zadać pytanie AI, z twoim własnym kontem AI."
+      }
+    },
+    "chat": {
+      "label": "Przykładowa rozmowa z asystentem AI o domu",
+      "head": "Przykład z twoim asystentem AI",
+      "you": "Ty",
+      "assistant": "Asystent",
+      "tools": "Użyte narzędzia",
+      "q1": "Czy na dole coś jeszcze jest włączone?",
+      "a1": "Na dole są jeszcze włączone dwie rzeczy: światło w kuchni i telewizor. Wyłączyć je?",
+      "q2": "Otwórz garaż.",
+      "a2": "Otwarcie garażu wymaga twojego potwierdzenia. HomeSM właśnie cię o nie prosi.",
+      "confirm": "Otworzyć bramę garażową?",
+      "yes": "Potwierdź",
+      "no": "Anuluj"
+    },
+    "words": {
+      "title": "Twoje uprawnienia, zapisywane jako działania asystenta",
+      "text": "Asystent działa z uprawnieniami osoby, która go połączyła, przez token utworzony w ustawieniach. Wszystko, co robi, jest zapisywane jako działanie asystenta, w imieniu tej osoby, a jego dostęp można cofnąć w każdej chwili."
+    },
+    "ask": {
+      "title": "Zamki i alarmy czekają na ciebie",
+      "text": "Polecenia dla zamków, alarmów, bram garażowych i wjazdowych czekają na potwierdzenie osoby. Asystent, który nie może zapytać, zostaje odrzucony."
+    },
+    "drafts": {
+      "title": "Szkice czekają na akceptację",
+      "text": "Asystent przygotowuje szkic reguły, rutyny lub sceny. Szkic nic nie robi, dopóki człowiek go nie zatwierdzi."
+    },
+    "step": {
+      "title": "Krok AI w regule",
+      "text": "Jeden krok reguły zadaje pytanie modelowi AI, z twoim własnym kluczem."
+    },
+    "protocol": "Serwer MCP jest lokalny: jest częścią {product} na twoim własnym urządzeniu i odpowiada asystentom AI w twojej sieci domowej, każdemu z tokenem utworzonym w ustawieniach. Nie jest otwarty na internet. MCP to otwarty protokół, z którego korzystają asystenci AI, tacy jak {claude}; tutaj działa przez {transport} pod adresem {endpoint}.",
+    "tools_one": "{count} narzędzie:",
+    "tools_few": "{count} narzędzia:",
+    "tools_many": "{count} narzędzi:",
+    "tools_other": "{count} narzędzia:",
+    "typed": "Każde urządzenie ma typ wynikający z jego możliwości i rodzaju, więc model czyta twój dom z typów, a nie tylko z nazw.",
+    "contracts": "Inne programy korzystają z tego samego domu przez API, opisane jako [kontrakt OpenAPI](api). Szczegóły zawiera [kontrakt MCP](mcp)."
+  },
+  "runs": {
+    "eyebrow": "Architektura na 2027 rok",
+    "title": "Dba o siebie sam",
+    "lead": "Każda część HomeSM sama uruchamia się ponownie, a każda zmiana jest sprawdzana, zanim zostanie scalona.",
+    "simple": {
+      "eyebrow": "Bez zmartwień",
+      "title": "Sam o siebie dba",
+      "lead": "Uruchamia ponownie to, co się zatrzyma, trzyma twój dom w jednym pliku kopii zapasowej i wyłapuje błędy, zanim narobią kłopotów.",
+      "restart": {
+        "title": "Jeśli coś się zatrzyma, uruchomi się ponownie",
+        "text": "Każda część dba o siebie. Jeśli któraś się zatrzyma, sama uruchomi się ponownie, a reszta domu działa dalej."
+      },
+      "checked": {
+        "title": "Błędy wyłapywane wcześnie",
+        "text": "Reguła, która nie może zadziałać, jest odrzucana, zanim się uruchomi, z wymienieniem każdego problemu."
+      },
+      "backup": {
+        "title": "Jeden plik przechowuje wszystko",
+        "text": "Twoje pomieszczenia, reguły, osoby i historia w jednym pliku kopii zapasowej, gotowym do przywrócenia."
+      },
+      "updates": {
+        "title": "O aktualizacjach decydujesz ty",
+        "text": "HomeSM mówi ci, gdy jest nowa wersja. Gdy naciśniesz „Aktualizuj”, najpierw robi kopię zapasową twojego domu, a potem instaluje nową wersję."
+      }
+    },
+    "restart": {
+      "title": "Awaria uruchamia ponownie jedną część",
+      "text": "Każda rodzina urządzeń to osobny program. Jeśli jeden zawiedzie, ponownie uruchamia się ta część, nigdy cały dom."
+    },
+    "offline": {
+      "title": "Działa bez internetu",
+      "text": "Wszystko działa u ciebie w domu. Nic go nie wyłączy: żadnej kontroli licencji, żadnego konta."
+    },
+    "backup": {
+      "title": "Jeden plik z kopią twojego domu",
+      "text": "Razem z sieciami radiowymi. Przywróć go na urządzeniu tego samego rodzaju, z radiem Zigbee tego samego typu, a twoje urządzenia pozostaną sparowane. Remote Link, telefony i VPN trzeba połączyć ponownie."
+    },
+    "updates": {
+      "title": "Bez ciebie nic się nie aktualizuje",
+      "text": "HomeSM mówi, co nowego, ile trzeba pobrać i ile to mniej więcej potrwa. Gdy naciśniesz „Aktualizuj”, sprawdza pobrany plik, robi kopię zapasową domu i uruchamia się ponownie z nową wersją."
+    },
+    "pq": {
+      "title": "Postkwantowe środki bezpieczeństwa",
+      "text": "Własne połączenia HomeSM używają razem klasycznej i postkwantowej wymiany kluczy. Ustawienia pokazują dla każdego zalogowanego urządzenia, czy jego połączenia z zewnątrz były chronione postkwantowo, a jeden przełącznik może tego wymagać."
+    },
+    "aidev": {
+      "title": "Otwarty na programowanie z AI",
+      "text": "Kontrakty, dokumenty i testy są pisane zarówno dla ludzi, jak i dla narzędzi AI do programowania, więc na HomeSM może budować i człowiek, i AI."
+    },
+    "figures": {
+      "tests": "Testy automatyczne",
+      "contracts": "Kontrakty sprawdzane maszynowo",
+      "apiPaths": "Ścieżki API",
+      "crates": "Crate'y Rust"
+    },
+    "band": "Napisany w Rust. Każda zmiana przechodzi testy i kontrakty, zanim zostanie scalona.",
+    "open": "Rdzeń, aplikacja webowa i zestaw do tworzenia modułów zostaną opublikowane jako open source na licencji {licence} wraz z pierwszym publicznym wydaniem.",
+    "openPublic": "Rdzeń, aplikacja webowa i zestaw do tworzenia modułów są open source na licencji {licence}.",
+    "doc": "Przeczytaj, [jak zbudowany jest HomeSM](architecture).",
+    "note": "Policzone w kodzie źródłowym {product} {date}: funkcje testowe w jego crate'ach Rust (łącznie {tests}), wiersze jego tabeli kontraktów, które potwierdza jego pełne sprawdzenie, ścieżki jego kontraktu OpenAPI i crate'y jego przestrzeni roboczej."
+  },
+  "networks": {
+    "eyebrow": "Sieci",
+    "title": "Mówi każdym językiem twoich urządzeń",
+    "count": "Wiele wbudowanych integracji",
+    "several": "Kilka sieci obok siebie",
+    "simple": {
+      "count": "Wiele wbudowanych rodzin urządzeń i usług",
+      "title": "Działa z urządzeniami, które masz",
+      "lead": "Światła, czujniki i włączniki wielu producentów współpracują w jednej aplikacji.",
+      "kinds": {
+        "lights": "Światła i gniazdka",
+        "heating": "Ogrzewanie i głowice grzejnikowe",
+        "blinds": "Rolety i żaluzje",
+        "locks": "Zamki do drzwi",
+        "sensors": "Czujniki drzwi, ruchu i zalania",
+        "buttons": "Przyciski i włączniki",
+        "remotes": "Twoje piloty",
+        "media": "Telewizory i głośniki"
+      }
+    }
+  },
+  "remote": {
+    "eyebrow": "Z dowolnego miejsca",
+    "title": "Łącz się z domem z dowolnego miejsca. Router zostaw w spokoju.",
+    "simple": {
+      "title": "Łącz się z domem, gdy cię nie ma",
+      "lead": "Bezpiecznie i bez zmieniania czegokolwiek na routerze.",
+      "own": {
+        "title": "Przez prywatne połączenie",
+        "text": "Połącz telefon z domem przez prywatną sieć, którą raz konfigurujesz w ustawieniach aplikacji."
+      },
+      "link": {
+        "title": "Remote Link",
+        "text": "Niczego nie trzeba samodzielnie konfigurować: jedno kliknięcie i możesz otworzyć swój dom z każdego miejsca na świecie, przez połączenie z postkwantowym zabezpieczeniem. Wciąż nad nim pracujemy, a już jest dostępne do testów."
+      }
+    }
+  }
+}

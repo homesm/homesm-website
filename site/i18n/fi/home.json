@@ -1,0 +1,780 @@
+{
+  "meta": {
+    "title": "{product} · Älykoti, jota jokainen kotona osaa käyttää",
+    "description": "{product} kokoaa valosi, anturisi ja laitteesi yhteen helppoon sovellukseen. Se toimii yhdellä pienellä keskuksella tai PC:llä, joka sinulla jo on, jatkaa toimintaansa, kun internet on poikki, ja on tehty tekoälylle alusta asti."
+  },
+  "hero": {
+    "eyebrow": "Älykoti kaikille",
+    "eyebrowTech": "Kevyt kodin automaatio",
+    "title": "Älykoti, jota jokainen kotona osaa käyttää",
+    "titleTech": "Kokonainen älykoti alle {memory} muistilla",
+    "lead": "{product} kokoaa valosi, anturisi ja laitteesi yhteen helppoon sovellukseen. Se toimii PC:llä, joka sinulla jo on, tai yhdellä pienellä keskuksella, ja jatkaa toimintaansa, kun internet on poikki.",
+    "leadTech": "Pidä nykyinen PC:si: palvelinta ei tarvita. {product} toimii ilman näyttöä ja avautuu missä tahansa selaimessa, tuolla PC:llä tai Macilla, Raspberry Pillä, pienellä keskuksella ja jopa laatikossa lojuvalla vanhalla Android-puhelimella. Se on kirjoitettu Rustilla, käynnistyy noin sekunnissa eikä kaipaa pilveä eikä tiliä.",
+    "pause": "Keskeytä animaatio",
+    "tags": {
+      "hub": "Keskus",
+      "car": "Auto saapuu",
+      "garage": "Autotallin ovi · aukeaa",
+      "porch": "Kuistin valo · päällä",
+      "post": "Posti tuli",
+      "you": "Sinä",
+      "door": "Etuovi · auki",
+      "hall": "Eteisen valo · päällä",
+      "evening": "Iltakohtaus",
+      "blinds": "Verhot · sulkeutuvat",
+      "heating": "Lämmitys · {warm}",
+      "vacuum": "Imuri · palaa telakkaan",
+      "livingRoom": "Olohuone · {warm}",
+      "kitchen": "Keittiö",
+      "hallRoom": "Eteinen",
+      "bedroom": "Makuuhuone · {cool}",
+      "bathroom": "Kylpyhuone",
+      "garageRoom": "Autotalli"
+    }
+  },
+  "film": {
+    "eyebrow": "Elokuva",
+    "title": "Päivä kotona, mukana {product}",
+    "titleTech": "{product} niille, jotka rakentavat ja ylläpitävät sitä",
+    "lead": "Lyhyt elokuva ilman ääntä: perhe, sen koti ja yksi yhteinen sovellus.",
+    "leadTech": "Lyhyt elokuva ilman ääntä: oikea sovellus, sen luvut ja miten se on rakennettu.",
+    "alt": "Valoisa talo ilman etuseinää, perhe huoneissaan.",
+    "altTech": "Kokonainen älykoti alle {memory} muistilla, sovelluksen aloitusnäkymän vieressä.",
+    "controls": {
+      "play": "Toista elokuva",
+      "pause": "Tauko",
+      "replay": "Toista uudelleen",
+      "time": "Aika elokuvassa"
+    },
+    "story": "Mitä elokuva näyttää",
+    "family": [
+      "Talo rakentuu itsestään ja perhe ilmestyy; valot, listat, kalenteri, chat, lapset ja energia vastaavat vuorollaan.",
+      "Kannettava asentaa sen kolmessa vaiheessa, ja se toimii sillä, mitä sinulla jo on.",
+      "Napautus puhelimessa sytyttää lampun; sääntöön riittää kolme napautusta.",
+      "Perheen kalenteri, ostoslista ja chat, samanlaiset joka näytöllä.",
+      "Mian oma näkymä: hänen päivänsä, tehtävänsä ja tähtensä, hänen tähtilamppunsa. Lukot pysyvät aikuisilla.",
+      "Seinätabletti näyttää, mihin päivän energia meni: auringosta, verkosta ja akusta liedelle, jääkaapille ja muulle.",
+      "Monenlaisia laitteita, sitten muita koteja, kaikki yhdessä sovelluksessa.",
+      "Tekoälyavustaja tarkistaa valot ja lukitsee oven kysyttyään ensin.",
+      "Ilta tulee, talo pysyy valaistuna, pilveä ei tarvita, ja postkvanttiset turvatoimet ovat sisäänrakennettuina."
+    ],
+    "tech": [
+      "Kokonainen älykoti alle {memory} muistilla, avointa lähdekoodia, kotona.",
+      "Tietokoneet, järjestelmät ja suorittimet, joilla se toimii.",
+      "Sen muisti, ohjelma kerrallaan.",
+      "Kuinka nopeasti se käynnistyy ja vastaa, ja lataus.",
+      "Sovellus joka näytöllä: aloitusnäkymä, pohjapiirros, seinäpaneeli.",
+      "Mihin energia menee: virta, teho nyt, vuosi kuukausittain ja mittarit, joilta kysytään kerran, mitä ne ovat.",
+      "Kalenteri ja listat, joita säännöt voivat käyttää.",
+      "Chat perheen ja kodin kanssa.",
+      "Lapsen oma kalenteri.",
+      "Oikeudet ryhmittäin.",
+      "Monta kotia yhdessä asennuksessa.",
+      "Useita verkkoja kutakin tyyppiä.",
+      "Yksi sääntö neljänä näkymänä.",
+      "Säännön kokeilu ennen kuin se ajetaan.",
+      "Mitä kukin ajo teki.",
+      "Yksi ydin ja moduulit sen ympärillä.",
+      "Postkvanttiset turvatoimet, sisäänrakennettuina: hybridi avaintenvaihto omissa yhteyksissä ja yksi kytkin, jolla sitä voi vaatia ulkoa tulevilta yhteyksiltä.",
+      "Kirjoitettu Rustilla, ja laskettu.",
+      "Vähemmän laitteita. Enemmän kotia."
+    ]
+  },
+  "numbers": {
+    "title": "Kuinka vähän se tarvitsee",
+    "simple": {
+      "title": "Helppo jokaiselle kotona",
+      "oneApp": {
+        "title": "Yksi sovellus kaikkeen",
+        "text": "Monien merkkien valot, anturit ja laitteet yhdessä paikassa."
+      },
+      "noCode": {
+        "title": "Sääntöjä ilman koodia",
+        "text": "Rakenna kotisi toiminta selkokielisistä korteista."
+      },
+      "anyScreen": {
+        "title": "Millä tahansa näytöllä",
+        "text": "Puhelimesi, seinällä oleva tabletti tai tietokone, suoraan selaimessa."
+      },
+      "offline": {
+        "title": "Toimii ilman internetiä",
+        "text": "Kotisi toimii, vaikka yhteys katkeaisi."
+      }
+    },
+    "memory": "Koko kodin muisti, kun kaikki radio-ohjelmat ovat käynnissä",
+    "download": "Lataus radio-ohjelmineen",
+    "latency": "Anturin ilmoituksesta säännön komentoon",
+    "start": "Käynnistykseen kuluva aika",
+    "note": "Mitattu {date} laitteella {machine} ({board}) testikodissa, jossa on {devices} laitetta: ytimen, puhelinohjelman sekä Zigbee-, Z-Wave-, Matter- ja Thread-ohjelmien muistinkäyttö (resident), {all}, versiossa {product} {version}. Pelkällä Zigbeellä se on {zigbee}. Tailscale-ohjelma, jolla tavoitat kotisi muualta, lisää siihen {outside}. Lataus on Linux-arkiston koko. Aika ilmoituksesta komentoon on mediaani {product}:n sisällä. Käynnistysaika on ytimen aika käynnistyksestä ensimmäiseen vastaukseen, kun se käynnistyy uudelleen."
+  },
+  "hardware": {
+    "eyebrow": "Laitteisto",
+    "title": "Toimii lähes tyhjällä",
+    "lead": "Kortit, joilla se toimii, sekä kannettava, PC, minitietokone, puhelin tai tabletti, joka sinulla ehkä jo on. Kunkin piiri ja muisti löytyvät [Lataa-sivulta](download).",
+    "examples": "{first}, {second} ja muut",
+    "pause": "Keskeytä korttirivin pyöriminen",
+    "simple": {
+      "title": "Pieni laite on kaikki, mitä se tarvitsee",
+      "lead": "Laita pieni keskus hyllylle tai käytä kannettavaa tai PC:tä, joka sinulla jo on.",
+      "hub": {
+        "title": "Pieni keskus",
+        "text": "SMHUB:ssa on valmiina radiot valoillesi ja antureillesi. Laita se hyllylle ja jätä päälle."
+      },
+      "pc": {
+        "title": "Tietokone, joka sinulla jo on",
+        "text": "Kannettava tai PC, joka on aina päällä kotona, voi myös ohjata kotiasi Linuxilla, Windowsilla tai macOS:llä."
+      }
+    },
+    "built": "{product} on kirjoitettu Rustilla. Nämä ovat sen versiot, eikä muita ohjelmistoja tarvitse asentaa:",
+    "start": {
+      "title": "Nopein tapa aloittaa",
+      "pause": "Keskeytä vaihtuminen näiden kahden välillä",
+      "pc": {
+        "tab": "Nykyinen PC:si",
+        "title": "Käytä sitä nykyisellä PC:lläsi",
+        "get": "Lataa {product} Windowsille, Linuxille tai macOS:lle ja pura se.",
+        "run": "Kaksoisnapsauta sitä, ja kotisi avautuu selaimessa.",
+        "radios": "Wi-Fi- ja Ethernet-laitteet eivät tarvitse mitään lisää. Zigbee-, Z-Wave- ja Thread-laitteita varten tarvitset USB-radiotikun.",
+        "note": "USB-radiotikut toimivat Windowsissa ja Linuxissa, Macissa eivät vielä. Thread vaatii Linuxin."
+      },
+      "smhub": {
+        "title": "Hanki SMHUB ja käynnistä se",
+        "radios": "Kaikki kokonaiseen älykotiin yhdessä pienessä laitteessa: Zigbee, Thread, infrapuna, Z-Wave ja jopa 4G.",
+        "note": "Infrapuna sekä paikka Z-Wave-radiolle ja 4G-modeemille ovat Essentials- ja Premium-malleissa. Nanossa on yksi radio, Zigbeelle tai Threadille.",
+        "models": "Katso SMHUB-mallit"
+      },
+      "on": "Käynnistä SMHUB:si.",
+      "install": "Avaa {apps} ja asenna {product}.",
+      "word": {
+        "apps": "Sovellukset",
+        "install": "Asenna",
+        "start": "Käynnistä"
+      },
+      "kind": "Älykoti"
+    }
+  },
+  "footprint": {
+    "eyebrow": "Jalanjälki",
+    "title": "Muisti kallistui. {product} tuskin käyttää sitä.",
+    "lead": "Muistin hinnat nousivat jyrkästi vuonna {year}{n1}, ja eräs laajalti käytetty avoin kodin automaatiojärjestelmä vaatii koneen, jossa on vähintään {gb}{n2}. {product} pyörittää kokonaista kotia alle {memory} muistilla{n3}, joten pieni tai vanha kone riittää.",
+    "prices": "{source}, lehdistötiedote PC:iden DRAM-sopimushinnoista, {date}.",
+    "timing": "Käynnistys: ydin käynnistyksestä ensimmäiseen vastaukseen, kun se käynnistyy uudelleen ja sen tiedot ovat jo paikallaan; aivan ensimmäinen käynnistys kestää {first}. Suoritin: pelkkä ydin {minutes} minuutin ajan testikodissa, jossa on {devices} laitetta. Molemmat {product} {version} -julkaisuversiolla {date}.",
+    "caption": "Mitattu laitteella {machine}{n4}",
+    "start": "Käynnistys, käynnistyksestä vastaamiseen",
+    "startValue": "{seconds} s",
+    "cpu": "Ytimen suoritinkäyttö tavallisessa kodissa",
+    "cpuValue": "{percent} % yhdestä ytimestä",
+    "installed": "Asennettuna, kaikki radio-ohjelmat mukaan lukien",
+    "installedValue": "~{mb} MB",
+    "download": "Lataus, Linux-arkisto",
+    "downloadValue": "~{mb} MB",
+    "simple": {
+      "eyebrow": "Sinun, kotona",
+      "title": "Kotisi pysyy sinun",
+      "lead": "Kaikki toimii kotonasi, omalla keskuksellasi tai tietokoneellasi.",
+      "offline": {
+        "title": "Toimii, kun internet on poikki",
+        "text": "Valot, lämmitys ja sääntösi toimivat ilman internetiä."
+      },
+      "private": {
+        "title": "Tietosi pysyvät kotona",
+        "text": "Se, mitä kotona tapahtuu, säilyy omalla keskuksellasi tai tietokoneellasi."
+      },
+      "account": {
+        "title": "Tiliä ei tarvita",
+        "text": "Mikään ulkopuolinen ei voi sammuttaa sitä: ei lisenssitarkistusta eikä tiliä."
+      },
+      "quick": {
+        "title": "Vastaa heti",
+        "text": "Valot ja säännöt vastaavat saman tien, koska mikään ei odota kaukaista palvelinta."
+      }
+    }
+  },
+  "platforms": {
+    "eyebrow": "Alustat",
+    "title": "Toimii sillä, mitä sinulla jo on",
+    "lead": "Jokainen versio on yksi arkisto, eikä mitään muuta tarvitse asentaa. Alla jokainen alusta suorittimineen ja versioineen; yksi varmuuskopiotiedosto siirtää huoneesi, sääntösi, ihmisesi ja historiasi alustalta toiselle.",
+    "arch": "{arch}, versio {build}",
+    "noBuild": "{arch}, ei vielä versiota",
+    "simple": {
+      "title": "Käytä sitä kaikilla näytöilläsi",
+      "lead": "Asenna se kerran kotiin ja avaa kotisi sitten puhelimellasi, seinällä olevalla tabletilla tai millä tahansa tietokoneella.",
+      "phone": {
+        "title": "Puhelimesi",
+        "text": "Avaa kotisi puhelimesi selaimessa. Ei mitään asennettavaa."
+      },
+      "wall": {
+        "title": "Tabletti seinällä",
+        "text": "Mikä tahansa tabletti muuttuu koko perheen seinänäytöksi. Ei mitään asennettavaa."
+      },
+      "browser": {
+        "title": "Mikä tahansa kodin tietokone",
+        "text": "Avaa kotisi selaimessa millä tahansa talon tietokoneella."
+      },
+      "move": {
+        "title": "Siirrä milloin haluat",
+        "text": "Aloita kannettavalla tai PC:llä ja siirry myöhemmin pieneen keskukseen. Yksi varmuuskopiotiedosto siirtää huoneesi, sääntösi, ihmisesi ja historiasi."
+      }
+    },
+    "yours": "Sinun järjestelmäsi",
+    "more": "Valitse alustasi",
+    "releases": "Kaikki julkaisut GitHubissa"
+  },
+  "screens": {
+    "eyebrow": "Joka päivä",
+    "title": "Helppo jokaiselle kotona",
+    "lead": "Oletuksena yksinkertainen. Jokainen asetus yhden kytkimen päässä.",
+    "label": "HomeSM:n näkymät",
+    "tabs": {
+      "home": {
+        "tab": "Koti",
+        "title": "Koko kotisi yhdellä näytöllä.",
+        "text": "Pohjapiirros, kamerat, lämpö ja kunkin olinpaikka valitsemasi kuvan päällä.",
+        "alt": "Kotinäkymä järvikuvan päällä: alakerran pohjapiirros, kartta, jossa perhe näkyy, pihan ja etuoven kamerat, termostaatti ja lamppu."
+      },
+      "garden": {
+        "tab": "Valokuvan päällä",
+        "title": "Ohjaa asioita juuri siellä, missä ne ovat.",
+        "text": "Ota kuva huoneesta tai pihasta ja aseta sen lamput, kaihtimet ja arvot kuvan päälle.",
+        "alt": "Kuva talosta ja sen pihasta, päällä pyöreitä painikkeita: lamput, markiisi, kaiutin, kastelu ja ulkolämpötila."
+      },
+      "look": {
+        "tab": "Oma ulkoasu",
+        "title": "Jokainen tekee siitä omansa.",
+        "text": "Jokainen valitsee värit, näkymän taustakuvan ja sen kortit.",
+        "alt": "Lapsen kotinäkymä violettina vahaliiduilla piirretyn dinosauruksen päällä: kotityöt, mitä on seuraavaksi, makuuhuone ja sen lamput."
+      },
+      "rule": {
+        "tab": "Sääntö",
+        "title": "Sääntöjä selkokielisistä korteista.",
+        "text": "Kun tämä tapahtuu, vain jos tuo pitää paikkansa, tee sitten tämä. Ei koodia kirjoitettavaksi.",
+        "alt": "Sääntö yksinkertaisessa näkymässä: kun, vain jos, sitten."
+      },
+      "flow": {
+        "tab": "Kaaviona",
+        "title": "Sama sääntö kulkukaaviona.",
+        "text": "Jokainen vaihe ja minne se johtaa, ja lisättävät vaiheet vieressä.",
+        "alt": "Sama sääntö kulkukaaviona, lisättävät vaiheet vieressä."
+      },
+      "history": {
+        "tab": "Historia",
+        "title": "Jokainen laite muistaa.",
+        "text": "Sen arvot nyt ja miten ne muuttuivat viimeisen vuorokauden aikana.",
+        "alt": "Ilmastoanturi arvoineen ja 24 tunnin lämpötilahistoriineen."
+      },
+      "phone": {
+        "tab": "Puhelimessa",
+        "title": "Tehty ensin puhelimelle.",
+        "text": "Sama koti taskussasi, missä tahansa selaimessa.",
+        "alt": "Olohuone puhelimessa: sen tunnelmat, valo ja laitteet."
+      }
+    },
+    "points": {
+      "builds": {
+        "title": "Kotinäkymä rakentuu itsestään",
+        "text": "Kotisi ilmestyy huone kerrallaan. Mitään ei tarvitse järjestellä ensin."
+      },
+      "rules": {
+        "title": "Sääntöjä selkokielisistä korteista, ilman koodia",
+        "text": "Valitse kun, vain jos ja sitten. HomeSM tarkistaa säännön, kun tallennat sen."
+      },
+      "people": {
+        "title": "Jokainen saa omat oikeutensa",
+        "text": "Vieras saa yhden huoneen. Lapsi ei voi avata ovea."
+      }
+    },
+    "pointsTech": {
+      "builds": {
+        "title": "Aseteltu huoneiden ja laitteiden mukaan",
+        "text": "Kotinäkymä asettelee jokaisen huoneen siinä olevien laitteiden mukaan. Jokainen henkilö pitää oman asettelunsa puhelimelle, leveälle näytölle ja seinäpaneelille."
+      },
+      "rules": {
+        "title": "Säännöt tarkistetaan tallennettaessa",
+        "text": "Sääntö, joka ei voi toimia, hylätään ennen kuin se suoritetaan, ja jokainen ongelma nimetään. Sama sääntö aukeaa neljässä näkymässä: yksinkertainen, edistynyt, teksti ja kulkukaavio."
+      },
+      "people": {
+        "title": "Oikeudet jokaiselle henkilölle huone kerrallaan",
+        "text": "Vieraat, lapset ja ylläpitäjät saavat kukin omat oikeutensa, ja jokainen muutos kirjaa sen takana olevan säännön, henkilön tai painikkeen."
+      }
+    },
+    "plan": {
+      "title": "Kotisi ylhäältä päin",
+      "lead": "Piirrä jokainen kerros kerran. Siitä lähtien pohjapiirros näyttää kotisi juuri sellaisena kuin se on nyt.",
+      "label": "Vuorokaudenaika pohjapiirroksessa",
+      "day": {
+        "tab": "Päivä",
+        "text": "Päivällä aurinko paistaa sisään sen puoleisista ikkunoista.",
+        "alt": "Talon pohjapiirros päivällä: erillinen autotalli talon vieressä auto sisällä, keittiö, olohuone ja eteinen, auringonvaloa ikkunoista, terassin ovi auki, kaikki lamput pois päältä ja kadun varren postilaatikko auki."
+      },
+      "night": {
+        "tab": "Yö",
+        "text": "Yöllä jokainen palava lamppu valaisee lattiaa ympärillään omalla värillään.",
+        "alt": "Sama kerros yöllä: lamput palavat lämpimän valkoisina, oransseina, violetteina ja turkooseina, olohuoneen kaihdin alhaalla, keittiön ikkuna auki, autotallin ovi kiinni ja postilaatikko suljettuna."
+      },
+      "points": {
+        "tap": {
+          "title": "Napauta lamppua kytkeäksesi sen",
+          "text": "Napauta lamppua pohjapiirroksessa sytyttääksesi tai sammuttaaksesi sen. Pidä mitä tahansa laitetta painettuna nähdäksesi, mitä se ilmoittaa."
+        },
+        "state": {
+          "title": "Ovet ja ikkunat sellaisina kuin ne ovat",
+          "text": "Ovet, ikkunat, verhot ja autotallin ovi näyttävät todellisen tilansa: auki vai kiinni, kuinka alhaalla, lukossa vai ei. Postilaatikon anturi näyttää, milloin posti on tullut."
+        },
+        "sun": {
+          "title": "Aurinko siellä, missä se oikeasti on",
+          "text": "Aseta, missä suunnassa pohjoinen on, niin aurinko paistaa oikeista ikkunoista kotisi sijainnin ja vuorokaudenajan mukaan. Hämärästä alkaen pohjapiirros tummuu, joten palavat lamput erottuvat."
+        }
+      },
+      "hood": {
+        "rooms": "Kerroksen kaikki huoneet ovat samassa pohjapiirroksessa: näet ne kaikki kerralla ja ohjaat mitä tahansa niistä suoraan siitä.",
+        "drawn": "Jokaisella näytöllä ja jokaisessa varmuuskopiossa on sama pohjapiirros.",
+        "place": "Sijoita laite vetämällä se niiden laitteiden luettelosta, jotka eivät vielä ole pohjapiirroksessa. Huoneet, seinät, ovet, ikkunat, huonekalut ja tekstit piirretään ruudukolle.",
+        "network": "Laitteen kortti voi näyttää sen verkon pohjapiirroksessa: viivan verkon alkupisteestä jokaiseen sen laitteeseen, signaalin voimakkuutta kuvaavalla värillä. Tämä toimii verkoille {zigbee}, {zwave}, {thread}, {bluetooth} ja {wifi}.",
+        "floors": "Piirrä niin monta kerrosta kuin kodissasi on, kullekin oma pohjapiirroksensa."
+      }
+    },
+    "wall": {
+      "title": "Mikä tahansa tabletti muuttuu seinäpaneeliksi",
+      "lead": "Laita tabletti seinälle, niin se näyttää yhden kotinäkymäsi sivun eikä mitään muuta. Vieras voi kytkeä valoja mutta ei pääse asetuksiin.",
+      "label": "Missä kotinäkymä näkyy",
+      "app": {
+        "tab": "Sovelluksessa",
+        "text": "Sovelluksessa kotinäkymän vieressä on valikko, ja jokainen kotisi osa on yhden napautuksen päässä.",
+        "alt": "Kotinäkymä selaimessa: valikko vieressä sekä pohjapiirros, kartta, kamerat ja lamppu järvikuvan päällä."
+      },
+      "wall": {
+        "tab": "Seinällä",
+        "text": "Seinällä kotinäkymä täyttää tabletin omalla asettelullaan, suuremmin painikkein ja ilman valikoita. Kulman lukko on tie ulos.",
+        "alt": "Seinäpaneeli tabletissa: kellonaika, sää, pohjapiirros, mitä tänään on seuraavaksi ja kaksi lamppua, ei valikkoa ja lukko alakulmassa."
+      },
+      "idle": {
+        "caption": "Kun kukaan ei koske siihen",
+        "alt": "Seinäpaneeli, kun kukaan ei koske siihen: kuva järven rannan mökistä, kulmassa kellonaika ja päivämäärä."
+      },
+      "how": "Näin käytät sitä",
+      "steps": {
+        "start": "Kirjaudu tabletilla sisään ja avaa {settings} › {browser} › {panel}. Valitse, mitä se näyttää, {home} tai oma sivusi, ja napauta {make}. Tai avaa kotisi osoite niin, että sen lopussa on {code}.",
+        "startSimple": "Kirjaudu tabletilla sisään ja avaa {settings} › {browser} › {panel}. Valitse, mitä se näyttää, {home} tai oma sivusi, ja napauta {make}.",
+        "use": "Se täyttää näytön ensimmäisestä kosketuksesta ja pitää sen päällä. Kortit ja painikkeet ovat suurempia, eikä valikoita ole. Kun siihen ei ole koskettu kahteen minuuttiin, se näyttää kellonajan ja päivämäärän suurina tai päivällä kotisi kuvia yhden toisensa jälkeen. Auringonlaskun ja -nousun välillä se on himmennetty, ja napautus kirkastaa sen minuutiksi.",
+        "leave": "Poistu pitämällä alakulman lukkoa painettuna kaksi sekuntia ja kirjautumalla sisään. Tai syötä PIN-koodi, jonka ylläpitäjä antoi paneelille."
+      },
+      "hood": {
+        "address": "Avaa {home} saadaksesi paneelin kotinäkymästä tai {page} saadaksesi paneelin omasta sivustasi. Asetukset näyttävät tarkan osoitteen.",
+        "home": "http://<kone>:{port}/?panel",
+        "page": "http://<kone>:{port}/?panel=<sivu>",
+        "known": "Ylläpitäjä voi tehdä siitä paneelin, jonka keskus tuntee, omalla nimellä, omalla asettelulla ja 4–8-numeroisella PIN-koodilla. Se voi aueta kotinäkymään, sivulle tai pohjapiirrokseen, ja sen kellon voi poistaa käytöstä.",
+        "layouts": "Kotinäkymän editorissa jokaisella näyttötyypillä voi olla oma asettelunsa: {phone}, {wide} ja {panel}.",
+        "app": "Paneeli on sama verkkosovellus missä tahansa nykyaikaisessa selaimessa. Erillistä sovellusta ei tarvitse asentaa."
+      }
+    }
+  },
+  "family": {
+    "eyebrow": "Perhe-elämä",
+    "title": "Perheesi päivä yhdessä sovelluksessa",
+    "lead": "Kalenteri, ostoslista ja perheen chat ovat valojen ja lämmityksen rinnalla. Jokainen näkee omansa.",
+    "leadTech": "Kalenterit, listat ja chat säilytetään itse kodissa, omalla keskuksellasi, ja säännöt voivat käyttää niitä.",
+    "label": "Perheen päivän näkymät",
+    "tabs": {
+      "calendar": {
+        "tab": "Kalenteri",
+        "text": "Perheen viikko: jokainen kalenteri omalla värillään, ja jokaisesta tapahtumasta näkee, kenen se on.",
+        "alt": "Kalenterin viikko: koulu, hammaslääkäri, tiimipalaveri, pianotunti, uinti ja jalkapallo, jokainen kalenteri omalla värillään, ja jokaisesta tapahtumasta näkee, kenen se on."
+      },
+      "kids": {
+        "tab": "Lapset",
+        "text": "Lapsen oma näkymä: päivä polkuna, tehtävät ja tähdet.",
+        "alt": "Mian näkymä päivästään: mitä on nyt ja seuraavaksi, hänen päivänsä polkuna ja hänen tehtävänsä tähtineen."
+      },
+      "chat": {
+        "tab": "Chat",
+        "text": "Perhe juttelee, ja kotikin voi vastata.",
+        "alt": "Perheen keskustelu sovelluksen chatissa ja reaktioita viesteihin."
+      },
+      "lists": {
+        "tab": "Listat",
+        "text": "Yksi ostoslista kaikille, osioihin lajiteltuna.",
+        "alt": "Ostoslista lajiteltuna osioihin, kuten hedelmiin ja vihanneksiin, ja näkyvissä jokaisen tuotteen määrä."
+      }
+    },
+    "points": {
+      "calendar": {
+        "title": "Yksi kalenteri koko perheelle",
+        "text": "Kaikkien tapahtumat yhdessä paikassa. Linkitä kalenterit, joita jo käytät, ja huomaa päällekkäiset tapahtumat ennen kuin ne törmäävät."
+      },
+      "kids": {
+        "title": "Lapsille tehty näkymä",
+        "text": "Isot kuvat ja vähän sanoja: mitä on nyt ja seuraavaksi, tehtävät tähtineen ja montako yötä on syntymäpäivään."
+      },
+      "chat": {
+        "title": "Chat perheen ja kodin kanssa",
+        "text": "Juttele koko kotiväen kanssa. Toivota kodille hyvää yötä, niin se tekee, mitä olet valinnut, ja vastaa."
+      },
+      "alarm": {
+        "title": "Herätys, joka tuntee päiväsi",
+        "text": "Se herättää sinut aikaisemmin, kun päiväsi ensimmäinen tapahtuma on aikaisin: puhelimesi näyttää herätyksen, ja valot kirkastuvat hitaasti."
+      }
+    },
+    "pointsTech": {
+      "calendar": {
+        "title": "Kalenterit kotona, synkronoituina",
+        "text": "Päivä, Viikko, Kuukausi ja Tulossa. Mikä tahansa CalDAV-palvelin kumpaankin suuntaan, puhelimesi oma kalenterisovellus, kalenterit jakolinkistä, yleiset vapaapäivät ja koulujen lomat, päällekkäisyydet merkittyinä ja sää tapahtumapaikalla."
+      },
+      "kids": {
+        "title": "Lapset-näkymä",
+        "text": "Se aukeaa lapselle, ja seinäpaneeli voi aueta siihen: nyt ja seuraavaksi täyttyvässä renkaassa, kotityöt listoilta tähtineen ja ”Lue minulle” kodin kaiuttimesta."
+      },
+      "chat": {
+        "title": "Chat, johon säännöt voivat vastata",
+        "text": "Koko perheen, ryhmien ja kahden henkilön keskustelut, tallennettuina keskukseesi. Sääntö kuulee kodille lähetetyn viestin ja vastaa siihen, voi lisätä painikkeita ja odottaa vastausta."
+      },
+      "alarm": {
+        "title": "Herätys valmiilla säännöllä",
+        "text": "Hälytys, jossa on ”Torkku” ja ”Pysäytä”; aikaisemmin aikaisten tapahtumien päivinä, ohittaa lomat, eivätkä hiljaiset tunnit koskaan estä sitä. ”Herää kodin kanssa” kirkastaa valot hitaasti, avaa verhot ja lämmittää ennakkoon."
+      }
+    }
+  },
+  "energy": {
+    "eyebrow": "Energia",
+    "title": "Katso, mihin energiasi menee",
+    "lead": "Sähkö, kaasu ja vesi päivä päivältä sekä aurinko ja akku, jos sinulla on ne.",
+    "leadTech": "Jokaiselta mittarilta kysytään kerran, mitä se mittaa, ja jokaisesta päivästä säilytetään kotona yhteenveto pysyvästi: laitteittain, huoneittain ja lähteittäin, omalla tariffillasi.",
+    "alt": "Energia-sivu: yhden päivän energia sisään verkosta, auringosta ja akusta ja ulos laitteisiin.",
+    "points": {
+      "where": {
+        "title": "Minne se meni",
+        "text": "Kuva päivästä: sisään verkosta, auringosta ja akusta, ulos huoneisiin ja laitteisiin."
+      },
+      "most": {
+        "title": "Mikä kulutti eniten",
+        "text": "Eniten kuluttaneet laitteet ja huoneet, aina päällä olevat laitteet ja ilmoitus, kun jotain jää päälle."
+      },
+      "sun": {
+        "title": "Aurinko ja akku",
+        "text": "Kuinka suuri osa energiastasi tuli omalta katoltasi ja mitä akku säästi illaksi."
+      },
+      "hours": {
+        "title": "Paremmat tunnit",
+        "text": "Illan suunnitelma kertoo parhaat tunnit pyykinpesukoneelle, astianpesukoneelle ja kuivausrummulle."
+      }
+    },
+    "pointsTech": {
+      "where": {
+        "title": "Energiavirrat ja summat",
+        "text": "Yleiskuva, Sähkö, Huoneet, Kaasu, Vesi ja Nyt päivittäin, viikoittain, kuukausittain, vuosittain tai laskutuskausittain, verrattuna viime vuoteen ja sähköverkon vähähiilisen osuuden kera."
+      },
+      "most": {
+        "title": "Hälytykset ja aina päällä olevat",
+        "text": "Valmiit hälytykset, joista kukin on päällä, kun valitset sen: jäi päälle, mittari hiljaa, paljon tavallista suurempi, vesi valuu, budjetti, tehoraja ja vaiheet. Aina päällä oleva kulutus tunnistetaan itsestään."
+      },
+      "sun": {
+        "title": "Aurinkosähkö, akut ja mittarit",
+        "text": "SMA, SolarEdge, KOSTAL ja muut SunSpecin kautta, Fronius, Tesla Powerwall 2 ja Powerwall+, Huawei ja Sungrow, OpenDTU, P1-älymittarit sekä Shelly-, ESPHome-, MQTT-, Z-Wave- ja Matter-mittarit."
+      },
+      "hours": {
+        "title": "Tariffit ja suunnitelmat",
+        "text": "Kiinteä hinta, kellonajan mukaan tai varttihinnat, tehomaksuineen; parhaat tunnit kodinkoneille, tavoitteet ja budjetit sekä virtajahti lapsille."
+      }
+    }
+  },
+  "editors": {
+    "eyebrow": "Editorit",
+    "title": "Tee siitä omasi",
+    "lead": "Jokainen editori näyttää kaiken, mitä voit lisätä, yhden napautuksen päässä.",
+    "label": "HomeSM:n editorit",
+    "home": {
+      "tab": "Kotinäkymä",
+      "text": "Kotinäkymä muokkaustilassa, {add} auki.",
+      "alt": "Kotinäkymä muokkaustilassa korttigalleria auki: kotityöt, sadetutka, talouden kartta, mitä on seuraavaksi, kameran kuva, pohjapiirroksen kerros, kuva, jossa on säätimiä, verkkosivu ja muiden tekemät kortit.",
+      "figure": "Lisättäviä korttityyppejä",
+      "note": "Laskettu {product}:n lähdekoodista {date}: galleriassa olevat korttityypit, chat-kortti, joka näkyy, kun chat on käytössä, sekä suodatinkortti, jonka {more} lisää.",
+      "points": {
+        "cards": {
+          "title": "Kortti kaikkeen",
+          "text": "Laitteet, huoneet, kamerat, kartta, pohjapiirros, valokuva, jossa on säätimiä, ennuste, energia, listat ja paljon muuta."
+        },
+        "pages": {
+          "title": "Omat sivut ja suosikit",
+          "text": "Lisää sivu jokaiselle päiväsi osalle ja merkitse tähdellä kortit, jotka haluat ylimmiksi."
+        },
+        "own": {
+          "title": "Jokainen järjestää omansa",
+          "text": "Jokainen henkilö pitää oman näkymänsä, ja siinä asettelun puhelimelle, leveälle näytölle ja seinäpaneelille."
+        }
+      }
+    },
+    "rules": {
+      "tab": "Säännöt",
+      "text": "Sääntö {flow}-näkymässä, ja jokainen lisättävä vaihetyyppi sen vieressä.",
+      "textSimple": "Sääntö piirrettynä kuvaksi vaiheistaan, ja jokainen lisättävä vaihetyyppi sen vieressä.",
+      "alt": "Sääntö Flow-näkymässä: auringonlaskun aikaan, jos joku on kotona, himmennä olohuoneen lamput, odota 10 minuuttia, sulje sitten ikkunaluukut ja kerro kaikille kotona oleville. Lisättävät vaiheet on lueteltu vasemmalla.",
+      "figure": "Laukaisin-, ehto- ja vaihetyyppejä",
+      "note": "Laskettu {product}:n lähdekoodista {date}: mitä sääntöeditori tarjoaa lisättäväksi, edistyneet tyypit mukaan lukien.",
+      "points": {
+        "views": {
+          "title": "Neljä näkymää yhteen sääntöön",
+          "text": "Vaihda yhtä sääntöä neljän näkymän välillä: {simple}, {advanced}, {text} ja {flow}."
+        },
+        "viewsSimple": {
+          "title": "Ensin yksinkertainen, lisää kun haluat",
+          "text": "Aloita säännön selkeästä näkymästä. Vaihda tarkempaan näkymään tai kuvaan sen vaiheista, kun haluat."
+        },
+        "blocks": {
+          "title": "Valmiit lohkot",
+          "text": "Aloita valmiista säännöstä, kuten liikkeen mukaan syttyvästä valosta, ja täytä aukot."
+        },
+        "checked": {
+          "title": "Tarkistetaan rakentaessa",
+          "text": "HomeSM tarkistaa säännön, kun rakennat sitä, ja nimeää jokaisen ongelman ennen kuin sääntö toimii."
+        }
+      }
+    },
+    "plan": {
+      "tab": "Pohjapiirros",
+      "text": "Pohjapiirros toiminnon {edit} jälkeen: piirtotyökalut ja sijoitettavat huonekalut.",
+      "alt": "Pohjapiirroksen editori: työkalut huoneiden, seinien, ovien, ikkunoiden, huonekalujen, tekstien ja viivoitettujen alueiden piirtämiseen, sijoitettavat huonekalut, kuten sänky, sohva, auto ja postilaatikko, talon pohjakerros ja laitteet, jotka eivät vielä ole pohjapiirroksessa.",
+      "figure": "Huonekaluja",
+      "note": "Laskettu {product}:n lähdekoodista {date}: huonekalut, joita pohjapiirroksen editori tarjoaa.",
+      "points": {
+        "draw": {
+          "title": "Piirrä senttimetrin tarkkuudella",
+          "text": "Piirrä huoneet ja seinät senttimetriruudukolle. Jokainen huone näyttää pinta-alansa piirtäessäsi."
+        },
+        "drawSimple": {
+          "title": "Piirrä kotisi",
+          "text": "Piirrä jokaisen kerroksen huoneet, seinät, ovet ja ikkunat. Jokainen huone näyttää kokonsa piirtäessäsi."
+        },
+        "follow": {
+          "title": "Ovet ja ikkunat, jotka seuraavat",
+          "text": "Liitä ovi tai ikkuna sen anturiin ja verho, ikkunaluukku tai autotallin ovi sen moottoriin."
+        },
+        "followSimple": {
+          "title": "Ovet ja ikkunat sellaisina kuin ne ovat",
+          "text": "Yhdistä ovi tai ikkuna sen anturiin ja verho tai autotallin ovi sen moottoriin, niin pohjapiirros näyttää ne auki tai kiinni."
+        },
+        "drag": {
+          "title": "Vedä laitteet paikoilleen",
+          "text": "Laitteet, jotka eivät vielä ole pohjapiirroksessa, odottavat luettelossa sen vieressä. Vedä kukin sinne, missä se on."
+        }
+      }
+    }
+  },
+  "unique": {
+    "eyebrow": "Tavallista pidemmälle",
+    "title": "Tekee sen, minkä muut kiertävät",
+    "networks": {
+      "title": "Useita samantyyppisiä verkkoja yhtä aikaa",
+      "text": "Jopa {networks} Zigbee-verkkoa, yksi kutakin radiota kohden, yhteensä jopa {devices} laitetta; jopa {thread} Thread-verkkoa; yksi Z-Wave-verkko kutakin ohjainta kohden, useita rinnakkain; useita Matter-verkkoja, kullakin omat avaimensa."
+    },
+    "homes": {
+      "title": "Monta kotia yhdessä sovelluksessa",
+      "text": "Jopa {homes} kotia yhdessä asennuksessa, kukin yksityisenä, kuten kerrostalon asunnot. Koti voi linkittyä muilla koneilla toimiviin koteihin, enintään {links} linkkiä."
+    },
+    "diagram": "Yksi sovellus tavoittaa kaksi kotia ja kerrostalon. Ensimmäisessä kodissa toimii rinnakkain useita laiteverkkoja.",
+    "pause": "Keskeytä monen kodin animaatio",
+    "drawing": {
+      "hub": "Keskus",
+      "title": "Kodit",
+      "home": "Koti",
+      "cabin": "Mökki",
+      "parents": "Vanhempien asunto",
+      "office": "Toimisto",
+      "building": "Kerrostalo",
+      "buildingTag_one": "Talo, jossa {count} asunto",
+      "buildingTag_other": "Talo, jossa {count} asuntoa",
+      "evening": "Iltakohtaus",
+      "heating": "Lämmitys {temp}",
+      "lightsOn": "Valot päällä",
+      "lightsOff": "Valot pois",
+      "flats_one": "{count} asunto",
+      "flats_other": "{count} asuntoa"
+    },
+    "simple": {
+      "title": "Kasvaa kotisi ja perheesi mukana",
+      "homes": {
+        "title": "Kaikki kotisi yhdessä sovelluksessa",
+        "text": "Talosi, vanhempiesi asunto ja mökki, kukin omalla keskuksellaan, rinnakkain yhdessä sovelluksessa."
+      },
+      "devices": {
+        "title": "Tilaa jokaiselle laitteelle",
+        "text": "Lisää lamppuja, antureita ja kytkimiä kotisi kasvaessa. Myös kerrostalo mahtuu mukaan, ja jokainen asunto pysyy yksityisenä."
+      },
+      "replay": {
+        "title": "Kokeile sääntöä eiliseen",
+        "text": "Katso, mitä uusi sääntö olisi tehnyt eilen, ennen kuin annat sen toimia."
+      },
+      "explain": {
+        "title": "Kysy miksi",
+        "text": "Kysy miltä tahansa valolta, miksi se syttyi, ja näe sen takana oleva sääntö, henkilö tai painike."
+      }
+    },
+    "replay": {
+      "title": "Testaa sääntöä eilistä vasten",
+      "text": "Toista uusi sääntö sitä vasten, mitä todella tapahtui, ja katso, mitä se olisi tehnyt, ennen kuin luotat siihen."
+    },
+    "explain": {
+      "title": "Jokainen toiminto selitettynä",
+      "text": "Kysy miltä tahansa laitteelta, miksi se muuttui. HomeSM näyttää sen takana olevan säännön, henkilön tai painikkeen."
+    },
+    "linked": "Linkitä koti, joka toimii toisella koneella, kuten vanhempiesi asunto. Näet ja ohjaat sitä, mitä se jakaa, ja sen laitteet voivat olla mukana säännöissäsi.",
+    "lan": "Kotiverkkosi tai oman VPN:si kautta",
+    "relay": "HomeSM Remote Linkin kautta"
+  },
+  "ai": {
+    "eyebrow": "Tekoäly ensin",
+    "title": "Tehty tekoälylle alusta asti",
+    "lead": "{product} sisältää paikallisen MCP-palvelimen: tekoälyavustaja kotiverkossasi toimii kotisi kanssa {count} työkalun avulla, sinun oikeuksillasi eikä yhtään enempää. Palvelin on nyt testattavana.",
+    "simple": {
+      "title": "Kysy kodiltasi omin sanoin",
+      "lead": "Juttele tekoälyavustajan kanssa kodistasi kuin ihmisen kanssa. Se tekee vain sen, mitä sinä saat, ja kysyy sinulta ennen kuin avaa oven lukon tai autotallin. Tämä on nyt testattavana.",
+      "words": {
+        "title": "Vain se, mitä sinä saat",
+        "text": "Avustaja näkee ja tekee vain sen, mitä sinä saat, ja voit ottaa sen pääsyn pois milloin tahansa."
+      },
+      "ask": {
+        "title": "Se kysyy ennen kuin avaa",
+        "text": "Se kysyy sinulta ensin ennen kuin avaa oven lukon, kytkee hälytyksen pois tai avaa autotallin."
+      },
+      "drafts": {
+        "title": "Ideat odottavat lupaasi",
+        "text": "Se voi ehdottaa sinulle uutta sääntöä. Mitään ei tapahdu ennen kuin hyväksyt sen."
+      },
+      "step": {
+        "title": "Säännöt, jotka voivat kysyä tekoälyltä",
+        "text": "Sääntö voi yhtenä vaiheenaan kysyä tekoälyltä kysymyksen omalla tekoälytililläsi."
+      }
+    },
+    "chat": {
+      "label": "Esimerkkikeskustelu tekoälyavustajan kanssa kodista",
+      "head": "Esimerkki tekoälyavustajasi kanssa",
+      "you": "Sinä",
+      "assistant": "Avustaja",
+      "tools": "Käytetyt työkalut",
+      "q1": "Onko alakerrassa vielä jotain päällä?",
+      "a1": "Alakerrassa on vielä kaksi asiaa päällä: keittiön valo ja televisio. Sammutanko ne?",
+      "q2": "Avaa autotalli.",
+      "a2": "Autotallin avaaminen vaatii vahvistuksesi. HomeSM kysyy sitä sinulta nyt.",
+      "confirm": "Avataanko autotallin ovi?",
+      "yes": "Vahvista",
+      "no": "Peruuta"
+    },
+    "words": {
+      "title": "Sinun oikeutesi, kirjattuina avustajan nimiin",
+      "text": "Avustaja toimii sen henkilön oikeuksilla, joka yhdisti sen, tunnuksella, joka luodaan kohdassa Asetukset. Kaikki, mitä se tekee, kirjataan avustajan tekemäksi kyseisen henkilön puolesta, ja sen pääsyn voi perua milloin tahansa."
+    },
+    "ask": {
+      "title": "Lukot ja hälytykset odottavat sinua",
+      "text": "Lukkojen, hälytysten, autotallin ovien ja porttien komennot odottavat henkilön vahvistusta. Avustaja, joka ei voi kysyä, saa kieltävän vastauksen."
+    },
+    "drafts": {
+      "title": "Luonnokset odottavat hyväksyntää",
+      "text": "Avustaja laatii luonnoksen säännöstä, rutiinista tai kohtauksesta. Luonnos ei tee mitään ennen kuin ihminen hyväksyy sen."
+    },
+    "step": {
+      "title": "Tekoälyvaihe säännössä",
+      "text": "Säännön yksi vaihe esittää kysymyksen tekoälymallille omalla avaimellasi."
+    },
+    "protocol": "MCP-palvelin on paikallinen: se on osa {product}:ää omalla koneellasi ja vastaa kotiverkkosi tekoälyavustajille, joista kullakin on kohdassa Asetukset luotu tunnus. Se ei ole avoinna internetiin. MCP on avoin protokolla, jota tekoälyavustajat, kuten {claude}, käyttävät; tässä se toimii {transport} -yhteydellä osoitteessa {endpoint}.",
+    "tools_one": "{count} työkalu:",
+    "tools_other": "{count} työkalua:",
+    "typed": "Jokainen laite on tyypitetty ominaisuuksiensa ja tyyppinsä mukaan, joten malli lukee kotisi tyypeistä eikä pelkistä nimistä.",
+    "contracts": "Muut ohjelmat käyttävät samaa kotia API:n kautta, joka on kirjattu [OpenAPI-sopimukseksi](api). [MCP-sopimuksessa](mcp) ovat yksityiskohdat."
+  },
+  "runs": {
+    "eyebrow": "Vuoden 2027 arkkitehtuuri",
+    "title": "Hoitaa itse itsensä",
+    "lead": "Jokainen HomeSM:n osa käynnistyy uudelleen itsestään, ja jokainen muutos tarkistetaan ennen kuin se yhdistetään.",
+    "simple": {
+      "eyebrow": "Huoletonta",
+      "title": "Se pitää huolen itsestään",
+      "lead": "Se käynnistää uudelleen sen, mikä pysähtyy, pitää kotisi yhdessä varmuuskopiotiedostossa ja huomaa virheet ennen kuin niistä tulee ongelmia.",
+      "restart": {
+        "title": "Jos jokin pysähtyy, se käynnistyy uudelleen",
+        "text": "Jokainen osa pitää huolen itsestään. Jos yksi pysähtyy, se käynnistyy uudelleen itsestään, ja muu koti jatkaa toimintaansa."
+      },
+      "checked": {
+        "title": "Virheet huomataan ajoissa",
+        "text": "Sääntö, joka ei voi toimia, hylätään ennen kuin se suoritetaan, ja jokainen ongelma nimetään."
+      },
+      "backup": {
+        "title": "Yksi tiedosto säilyttää kaiken",
+        "text": "Huoneesi, sääntösi, ihmisesi ja historiasi yhdessä varmuuskopiotiedostossa, valmiina palautettavaksi."
+      },
+      "updates": {
+        "title": "Sinä päätät päivityksistä",
+        "text": "HomeSM kertoo, kun uusi versio on saatavilla. Paina ”Päivitä”, niin se tekee ensin kodistasi varmuuskopion ja asentaa sitten uuden version."
+      }
+    },
+    "restart": {
+      "title": "Kaatuminen käynnistää uudelleen yhden osan",
+      "text": "Jokainen laiteperhe on oma ohjelmansa. Jos yksi vikaantuu, vain se osa käynnistyy uudelleen, ei koskaan koko koti."
+    },
+    "offline": {
+      "title": "Toimii, vaikka internet olisi irti",
+      "text": "Kaikki toimii kotonasi. Mikään ei sammuta sitä: ei lisenssitarkistusta, ei tiliä."
+    },
+    "backup": {
+      "title": "Yksi tiedosto varmuuskopioi kotisi",
+      "text": "Radioverkot mukaan lukien. Palauta se samanlaiselle koneelle, jossa on samantyyppinen Zigbee-radio, niin laitteesi pysyvät paritettuina. Remote Link, puhelimet ja VPN on yhdistettävä uudelleen."
+    },
+    "updates": {
+      "title": "Mikään ei päivity ilman sinua",
+      "text": "HomeSM kertoo, mitä uutta on, paljonko ladataan ja kauanko se suunnilleen kestää. Paina ”Päivitä”, niin se tarkistaa latauksen, tekee kodista varmuuskopion ja käynnistyy uudelleen uudella versiolla."
+    },
+    "pq": {
+      "title": "Postkvanttiset turvatoimet",
+      "text": "HomeSM:n omat yhteydet käyttävät klassista ja postkvanttista avaintenvaihtoa yhdessä. Kohdassa Asetukset näkyy jokaisesta sisäänkirjautuneesta laitteesta, olivatko sen yhteydet ulkoa postkvanttisesti suojattuja, ja yhdellä kytkimellä suojauksen voi tehdä pakolliseksi."
+    },
+    "aidev": {
+      "title": "Avoin tekoälyavusteiselle kehitykselle",
+      "text": "Sopimukset, dokumentit ja tarkistukset on kirjoitettu yhtä lailla ihmisille ja tekoälyä käyttäville koodaustyökaluille, joten molemmat voivat rakentaa HomeSM:n päälle."
+    },
+    "figures": {
+      "tests": "Automaattiset testit",
+      "contracts": "Koneellisesti tarkistetut sopimukset",
+      "apiPaths": "API-polut",
+      "crates": "Rust-paketit (crates)"
+    },
+    "band": "Kirjoitettu Rustilla. Jokainen muutos läpäisee testit ja sopimukset ennen kuin se yhdistetään.",
+    "open": "Ydin, verkkosovellus ja moduulipaketti julkaistaan avoimena lähdekoodina {licence}-lisenssillä ensimmäisen julkisen julkaisun myötä.",
+    "openPublic": "Ydin, verkkosovellus ja moduulipaketti ovat avointa lähdekoodia {licence}-lisenssillä.",
+    "doc": "Lue, [miten HomeSM on rakennettu](architecture).",
+    "note": "Laskettu {product}:n lähdekoodista {date}: {tests} testifunktiota sen Rust-paketeissa, sen sopimustaulukon rivit, jotka sen täysi tarkistus todentaa, sen OpenAPI-sopimuksen polut sekä sen työtilan paketit."
+  },
+  "networks": {
+    "eyebrow": "Verkot",
+    "title": "Puhuu jokaista kieltä, jota laitteesi puhuvat",
+    "count": "Monta sisäänrakennettua integraatiota",
+    "several": "Useita verkkoja rinnakkain",
+    "simple": {
+      "count": "Monta laiteperhettä ja palvelua valmiina mukana",
+      "title": "Toimii laitteillasi, jotka sinulla jo on",
+      "lead": "Monien valmistajien valot, anturit ja kytkimet toimivat yhdessä yhdessä sovelluksessa.",
+      "kinds": {
+        "lights": "Valot ja pistorasiat",
+        "heating": "Lämmitys ja patteriventtiilit",
+        "blinds": "Verhot ja ikkunaluukut",
+        "locks": "Ovien lukot",
+        "sensors": "Ovi-, liike- ja vuotoanturit",
+        "buttons": "Painikkeet ja kytkimet",
+        "remotes": "Kaukosäätimesi",
+        "media": "Televisiot ja kaiuttimet"
+      }
+    }
+  },
+  "remote": {
+    "eyebrow": "Mistä tahansa",
+    "title": "Tavoita koti mistä tahansa. Anna reitittimen olla.",
+    "simple": {
+      "title": "Tavoita kotisi, kun olet poissa",
+      "lead": "Turvallisesti ja muuttamatta mitään reitittimessäsi.",
+      "own": {
+        "title": "Yksityisen yhteyden kautta",
+        "text": "Yhdistä puhelimesi kotiisi yksityisen verkon kautta, jonka määrität kerran sovelluksen asetuksista."
+      },
+      "link": {
+        "title": "Remote Link",
+        "text": "Sinun ei tarvitse määrittää mitään itse: yksi napsautus, ja voit avata kotisi mistä päin maailmaa tahansa postkvanttisesti suojatulla yhteydellä. Kehitämme sitä vielä, ja se on jo saatavilla testattavaksi."
+      }
+    }
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "meta": {
+    "title": "Integraatiot ja markkinapaikka",
+    "description": "Miten HomeSM yhdistää laitteesi sisäänrakennetuilla integraatioillaan, mikä markkinapaikka on, miten sieltä asennetaan ja miten jaat sen, mitä olet tehnyt."
+  },
+  "hero": {
+    "eyebrow": "Markkinapaikka",
+    "title": "Paljon valmiina, avoin kaikille.",
+    "lead": "Integraatioilla yhdistät laitteesi ja palvelusi. Ne ovat osa HomeSM:ää, joten sinun ei tarvitse etsiä eikä asentaa mitään. Markkinapaikka on avoin kaikille: jaa se, mitä olet tehnyt, ja käytä sitä, mitä muut ovat tehneet."
+  },
+  "parts": {
+    "eyebrow": "Kaksi osaa",
+    "title": "Valmiina mukana tai markkinapaikalta.",
+    "questions": {
+      "what": "Mikä se on",
+      "who": "Kuka sen tekee",
+      "run": "Miten se toimii",
+      "get": "Miten sen saa",
+      "update": "Miten se päivittyy"
+    },
+    "builtin": {
+      "title": "Sisäänrakennetut integraatiot",
+      "what": "Se HomeSM:n osa, joka keskustelee yhdenlaisten laitteiden tai yhden palvelun kanssa. Kyse voi olla langattomasta standardista, kuten Bluetoothista, yhden valmistajan valoista tai verkkokalenterista.",
+      "who": "HomeSM-projekti. Ne tulevat jokaisen julkaisun mukana.",
+      "run": "Jokainen on oma pieni ohjelmansa ja käynnissä vain, kun se on otettu käyttöön. Jos yksi vikaantuu, sääntösi ja sovellus toimivat edelleen.",
+      "get": "Ne ovat jo mukana. Valitse lisättävä laite, niin HomeSM ottaa käyttöön sen, mitä tarvitaan.",
+      "update": "HomeSM:n mukana."
+    },
+    "market": {
+      "title": "Markkinapaikka",
+      "what": "Hyödyllisiä asioita, jotka on tehty muita varten: sovellus, laitteen kuvaus tai valmis sääntö.",
+      "who": "Kuka tahansa. Jokaisesta kohteesta näkee, kuka sen on tehnyt ja tuleeko se HomeSM:ltä vai yhteisöltä.",
+      "run": "HomeSM lukee kuvauksen tai reseptin ja tekee työn itse. Markkinapaikan sovellus on ohjelma, joka toimii HomeSM:n rinnalla.",
+      "get": "Avaa sovelluksessa {path}, valitse kohde ja paina {install}.",
+      "update": "Sovellus tarjoaa uutta versiota, ja sinä päätät."
+    }
+  },
+  "builtin": {
+    "eyebrow": "Sisäänrakennettu",
+    "title": "Yksi standardi, monta valmistajaa.",
+    "lead": "Esimerkiksi Matter, Zigbee, {zwave} ja MQTT ovat yhteisiä standardeja. Niitä käyttävä laite ei tarvitse omaa integraatiota, olipa sen valmistaja kuka tahansa. Laitteilla ja palveluilla, jotka puhuvat omaa kieltään, on tässä omat integraationsa.",
+    "groups": {
+      "standards": "Standardit",
+      "home": "Kotona",
+      "media": "Musiikki ja TV",
+      "energy": "Energia",
+      "network": "Verkkosi",
+      "services": "Palvelut"
+    },
+    "kinds": {
+      "lights": "Valot ja LED-nauhat",
+      "plugs": "Pistorasiat ja kytkimet",
+      "sensors": "Anturit",
+      "cameras": "Kamerat",
+      "infrared": "Infrapunakaukosäätimet",
+      "speakers": "Kaiuttimet",
+      "tvs": "Televisiot",
+      "music": "Musiikkikokoelmat",
+      "solar": "Aurinkosähköinvertterit",
+      "batteries": "Kotiakut",
+      "meters": "Älymittarit",
+      "chargers": "Sähköautojen latausasemat",
+      "routers": "Reitittimet",
+      "servers": "Kotipalvelimet",
+      "printers": "Tulostimet",
+      "vpn": "VPN",
+      "presence": "Puhelimet Wi-Fi-verkossa",
+      "calendars": "Kalenterit",
+      "weather": "Sää",
+      "prices": "Sähkön hinnat",
+      "messages": "Viestit",
+      "radio": "Radioasemat"
+    },
+    "more": "[Ohjeissa](docs) kerrotaan valmistajat ja mallit sekä se, miten kukin yhdistetään.",
+    "later": "Muutama muu on jo tehty ja avautuu myöhemmin: osa odottaa rekisteröitymistä valmistajalle, osa valmistajan ehtojen tarkistusta."
+  },
+  "market": {
+    "eyebrow": "Markkinapaikalta",
+    "title": "Opeta kotisi tekemään jotain uutta.",
+    "lead": "Kuvaukset ja reseptit ovat tietoa, jota HomeSM lukee. Markkinapaikan sovellus on jonkun toisen tekemä ohjelma: asenna se vain, jos luotat sen tekijään.",
+    "descriptions": {
+      "title": "Laitekuvaukset",
+      "text": "Niillä lisäät laitteen, jota HomeSM ei vielä tunne. Kuvaus kertoo, miten laitteen tiedot luetaan ja miten sitä ohjataan kotiverkossasi.",
+      "example": "Esimerkiksi: energiamittari sähkökeskuksessa."
+    },
+    "recipes": {
+      "title": "Reseptit",
+      "text": "Resepti on sääntö, jossa on aukkoja. Täytä niihin omat valosi, anturisi ja kellonaikasi, ja se toimii kodissasi.",
+      "example": "Esimerkiksi: valo syttyy, kun joku liikkuu."
+    },
+    "code": {
+      "title": "Sovellukset",
+      "text": "Muiden kirjoittamia ohjelmia, jotka lisäävät laitteita kotiisi. Sovellus voi tehdä koneellasi kaiken, minkä HomeSM voi, ja HomeSM kertoo sen ennen kuin asennat sovelluksen. Sovellukset toimivat 64-bittisessä Linuxissa, kuten SMHUBissa tai Raspberry Pissä."
+    }
+  },
+  "how": {
+    "eyebrow": "Näin se toimii",
+    "title": "Yhdestä kodista kaikkiin koteihin.",
+    "lead": "Markkinapaikka on julkinen luettelo GitHubissa. Siellä ei ole maksuja, eikä asentamiseen tarvita tiliä.",
+    "make": {
+      "title": "Luominen",
+      "text": "Kuvaa laite tai rakenna sääntö sovelluksessa ja kokeile sitä kotona."
+    },
+    "share": {
+      "title": "Jakaminen",
+      "text": "Paina {share}. Sovellus tarkistaa työsi ja avaa GitHubissa valmiiksi täytetyn lomakkeen. Rastita ruutu ja lähetä se."
+    },
+    "review": {
+      "title": "Tarkistus",
+      "text": "Automaattinen tarkistus päättää. Jos jokin on väärin, se kertoo lomakkeesi alla, mitä pitää korjata."
+    },
+    "publish": {
+      "title": "Julkaisu",
+      "text": "Se ilmestyy markkinapaikalle, ja siinä näkyy sinun nimesi."
+    },
+    "install": {
+      "title": "Asennus",
+      "text": "Kodin ylläpitäjä valitsee sen sovelluksessa. Koti tarkistaa tiedoston vielä kerran ja lisää sen."
+    },
+    "repo": "Markkinapaikan repositorio",
+    "hood": "Kotisi hakee kohteen tiedoston luettelon antamasta osoitteesta, lukee enintään luettelon ilmoittaman koon eikä käytä siitä mitään, ellei sen SHA-256 ja pituus vastaa luettelon tietoja. Se lukee arkiston muistissa eikä koskaan pura sitä. Kuvauksen tarkistaa kuvattujen laitteiden moduuli, joka hylkää protokollan, jota se ei aja, kuten Zigbeen tai Matterin. Resepti käy läpi saman tarkistuksen kuin jokainen sääntö. Koti kirjaa jokaisen asentamansa tiedoston, joten päivitys tai poisto koskee vain niitä, ja itse muuttamasi asiat pysyvät sinun.",
+    "formats": "Näin kohde kirjoitetaan: [markkinapaikan muoto](marketplace) ja [laitekuvaukset](descriptions)."
+  },
+  "own": {
+    "eyebrow": "Tee oma",
+    "title": "Lisää se, mikä puuttuu.",
+    "lead": "Jokaiselle löytyy oma tapansa, lyhyen tiedoston täyttämisestä ohjelman kirjoittamiseen.",
+    "describe": {
+      "title": "Kuvaa laite",
+      "text": "Ei ohjelmointia. Verkossasi olevalle laitteelle, joka puhuu HTTP:tä, MQTT:tä tai Modbusia. Voit jakaa kuvauksen markkinapaikalla."
+    },
+    "program": {
+      "title": "Yhdistä ohjelmasi",
+      "text": "Millä tahansa ohjelmointikielellä. Ohjelma ilmoittaa laitteensa MQTT:n kautta, ja ne näkyvät sovelluksessa kuten muutkin."
+    },
+    "module": {
+      "title": "Kirjoita integraatio",
+      "text": "Uudelle laiteperheelle, moduulipaketillamme. Käytä sitä omassa kodissasi tai jaa se markkinapaikalla sovelluksena."
+    },
+    "api": {
+      "title": "Käytä API:a",
+      "text": "Oma skriptisi tai työkalusi lukee ja ohjaa kotia, mutta vain niillä oikeuksilla, jotka sille annat."
+    },
+    "guide": "Kaikki tavat, vaihe vaiheelta"
+  }
+}

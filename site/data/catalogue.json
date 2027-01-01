@@ -1,0 +1,151 @@
+{
+  "kind": "catalogue",
+  "issued": 1795132800,
+  "items": [
+    {
+      "level": "official",
+      "manifest": {
+        "format": 1,
+        "id": "homesm.eastron_sdm120",
+        "name": "Eastron SDM120 energy meter",
+        "summary": "A single-phase energy meter on an RS-485 line, read through a Modbus TCP gateway: voltage, current, power and energy.",
+        "version": "1.0.1",
+        "item": "device_descriptions",
+        "publisher": {
+          "id": "homesm",
+          "name": "HomeSM",
+          "url": "https://home-sm.com"
+        },
+        "licence": "Apache-2.0",
+        "homesm": ">=0.1.0",
+        "languages": [
+          "en"
+        ],
+        "files": [
+          {
+            "path": "eastron-sdm120.device.yaml",
+            "sha256": "ee151dcdbf8a3d5401133f5298f2aef176626dd803280e1fba91423f4444bfd3"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.1",
+          "homesm": ">=0.1.0",
+          "url": "https://raw.githubusercontent.com/homesm/homesm-marketplace/published/items/homesm.eastron_sdm120/1.0.1/homesm.eastron_sdm120-1.0.1.tar",
+          "sha256": "d5fef7356270a407e235988e0150454028f41a0637494e82972484f8f81d18ac",
+          "size": 4608
+        }
+      ]
+    },
+    {
+      "level": "official",
+      "manifest": {
+        "format": 1,
+        "id": "homesm.motion_light",
+        "name": "Light on with motion",
+        "summary": "Turns lights on when a motion sensor sees someone, and off when it has seen no one for a while.",
+        "version": "1.0.1",
+        "item": "recipe",
+        "publisher": {
+          "id": "homesm",
+          "name": "HomeSM",
+          "url": "https://home-sm.com"
+        },
+        "licence": "Apache-2.0",
+        "homesm": ">=0.1.0",
+        "languages": [
+          "en"
+        ],
+        "files": [
+          {
+            "path": "motion-light.recipe.json",
+            "sha256": "22009e847c7fb24f7690e65873a6c923b65aa3ca3de7cafef1637906d782cc35"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.1",
+          "homesm": ">=0.1.0",
+          "url": "https://raw.githubusercontent.com/homesm/homesm-marketplace/published/items/homesm.motion_light/1.0.1/homesm.motion_light-1.0.1.tar",
+          "sha256": "4484ff4c47826a3f449d9ba5be3f139f7f830fa85683b7c962e39bf824676903",
+          "size": 4608
+        }
+      ]
+    },
+    {
+      "level": "official",
+      "manifest": {
+        "format": 1,
+        "id": "homesm.tasmota_plug_http",
+        "name": "Tasmota plug with energy monitoring (HTTP)",
+        "summary": "A plug with Tasmota firmware, reached over its HTTP interface: on and off, power, voltage, current and energy.",
+        "version": "1.0.1",
+        "item": "device_descriptions",
+        "publisher": {
+          "id": "homesm",
+          "name": "HomeSM",
+          "url": "https://home-sm.com"
+        },
+        "licence": "Apache-2.0",
+        "homesm": ">=0.1.0",
+        "languages": [
+          "en"
+        ],
+        "files": [
+          {
+            "path": "tasmota-plug-http.device.yaml",
+            "sha256": "986e9f10b4f7082b310684ae92ead15884b8215aecc7486788c301ec40247929"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.1",
+          "homesm": ">=0.1.0",
+          "url": "https://raw.githubusercontent.com/homesm/homesm-marketplace/published/items/homesm.tasmota_plug_http/1.0.1/homesm.tasmota_plug_http-1.0.1.tar",
+          "sha256": "e39bad7d1de03e72ca25771362e1d3c44549f7b3b045c6a19641a81da8b0a222",
+          "size": 5120
+        }
+      ]
+    },
+    {
+      "level": "official",
+      "manifest": {
+        "format": 1,
+        "id": "homesm.tasmota_sensor_mqtt",
+        "name": "Tasmota AM2301 sensor (MQTT)",
+        "summary": "A Tasmota board with an AM2301 sensor, reporting temperature and humidity over MQTT.",
+        "version": "1.0.1",
+        "item": "device_descriptions",
+        "publisher": {
+          "id": "homesm",
+          "name": "HomeSM",
+          "url": "https://home-sm.com"
+        },
+        "licence": "Apache-2.0",
+        "homesm": ">=0.1.0",
+        "languages": [
+          "en"
+        ],
+        "files": [
+          {
+            "path": "tasmota-sensor-mqtt.device.yaml",
+            "sha256": "ddda6ca23274c76258a90860ff2271db2dbbac76af150a72e0ce491c81d545d8"
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.1",
+          "homesm": ">=0.1.0",
+          "url": "https://raw.githubusercontent.com/homesm/homesm-marketplace/published/items/homesm.tasmota_sensor_mqtt/1.0.1/homesm.tasmota_sensor_mqtt-1.0.1.tar",
+          "sha256": "384f4ee35f4d74cac3d3e5d1d7eec5d541d7639add851be21d953ebaa6c2f5f9",
+          "size": 4096
+        }
+      ]
+    }
+  ],
+  "withdrawn": []
+}

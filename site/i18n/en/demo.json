@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "title": "Live demo",
+    "description": "The live demo of HomeSM: the real app with a family's homes, for every visitor to click through. No account, and nothing you change is kept.",
+    "descriptionSoon": "The live demo of HomeSM opens with the first public release. Until then, a tour of its screens."
+  },
+  "hero": {
+    "eyebrow": "Live demo",
+    "title": "Look around in a family's homes",
+    "lead": "The real app with {homes} homes of one family, {rooms} rooms and {devices} devices, and a year behind them. Open every page, look through the cameras, switch the lights, read the family's chat. A few minutes later the home puts itself back.",
+    "leadSoon": "When it opens, the live demo runs the real app with {homes} homes of one family: {rooms} rooms, {devices} devices and a year behind them."
+  },
+  "launch": {
+    "soon": "The live demo opens with the first public release. Until then, [the tour below](try) shows it screen by screen.",
+    "open": "Open the live demo",
+    "why": "It opens with this week's password, which you get here.",
+    "script": "The live demo needs JavaScript. Switch it on in this browser, then load the page again.",
+    "alt": "The home screen of the demo: the plan of the ground floor, the cameras at the front door and in the garden, the weather, and who is home."
+  },
+  "password": {
+    "wait": "One moment, please",
+    "title": "This week's password",
+    "use": "The demo asks for it on the next page. It changes every Monday.",
+    "go": "Go to the demo",
+    "silent": "The demo does not answer right now. It is made anew every night, which takes about a minute.",
+    "busy": "Many people are asking right now. Please wait a little, then try again.",
+    "again": "Try again"
+  },
+  "try": {
+    "eyebrow": "The tour",
+    "title": "Things to try",
+    "leadSoon": "Small tasks for when the demo opens, each with the screen it starts on and what you will find there.",
+    "leadOpen": "Small tasks, each with the screen it starts on and what you will find there. In the demo, the button {look} shows you around as well.",
+    "startsOn": "Starts on {screen}",
+    "room": {
+      "title": "Switch a light",
+      "body": "Open {room} and tap a lamp, or choose a mood such as {mood}. It answers at once. A few minutes later the home puts itself back.",
+      "alt": "The living room in the mood Sunset: two lamps lit in its colours, the heating, the music and the blinds."
+    },
+    "plan": {
+      "title": "See the house from above",
+      "body": "Every floor and the garden are drawn as they are built. Tap a lamp on the plan to switch it, or hold any device to open it.",
+      "alt": "The plan of the ground floor with its rooms, furniture and devices, and the garage beside it."
+    },
+    "energy": {
+      "title": "Follow the energy",
+      "body": "See how the day's energy came from the sun, the battery and the grid, and where it went. {year} shows the months before, {now} this very moment.",
+      "alt": "The day's energy drawn as streams: from the grid, the sun and the battery into the house, and on to the car, the heat pump and the other devices."
+    },
+    "kids": {
+      "title": "See the day as a child does",
+      "body": "Behind the three dots, choose {kids}: what is now and what comes next, in pictures, for those who do not read yet. {read} says it aloud.",
+      "alt": "The calendar's view for children on a phone: a greeting, the weather with a jacket to take, and what is now."
+    },
+    "chat": {
+      "title": "Read the family's chat",
+      "body": "In {family} they write to each other. In {ask} the home itself answers, from what its devices say.",
+      "alt": "The family's chat on a phone: Eva is back from the pool, Mia wants noodles, and Leo has counted the lanes."
+    },
+    "mia": {
+      "title": "Look through a child's eyes",
+      "body": "Press {look} and choose {mia} under {as}. She is nine: she sees her chores and her stars, her room and her lamp, and no lock or alarm obeys her.",
+      "alt": "The home screen as Mia sees it: the children's chores, what comes next, the warmth of her room and her lamp."
+    },
+    "flow": {
+      "title": "Read a rule as a picture",
+      "body": "Open {rule} and choose {flow}: when the night is over, the shutters open, the kitchen lights up and the living room gets warm.",
+      "alt": "A rule in the Flow view: when the home wakes up in the morning, three paths open the shutters, light the kitchen and set the heating."
+    },
+    "why": {
+      "title": "Ask why the light came on",
+      "body": "The clock beside {rule} shows each time the rule ran: what started it, what it checked, and how the lamp answered.",
+      "alt": "The runs of a rule: the hall switch was pressed, it was dark outside, and the hall lamp came on."
+    },
+    "homes": {
+      "title": "Visit the other homes",
+      "body": "Go from the family's house to {flat}, to the cabin by the lake and to Eva's studio. Each is a home of its own, all in one app.",
+      "alt": "The homes on one page, each with its networks, its devices and that nothing needs attention."
+    }
+  },
+  "about": {
+    "eyebrow": "About the demo",
+    "title": "What the demo is",
+    "lead": "The same program that runs a home, started in demo mode, with a family's homes in it.",
+    "build": {
+      "title": "The real latest build",
+      "body": "The demo runs the newest build of {product}. What you see is what the program does."
+    },
+    "alive": {
+      "title": "Homes that keep running",
+      "body": "The devices keep reporting and the rules keep running while you look. Every night the demo is made anew, so that the family's day is always today."
+    },
+    "eyes": {
+      "title": "Another person, another view",
+      "body": "You come as Eva, who looks after all the homes. You may also look as Mia, as Grandma Vera or as Tom, who cleans on Thursdays, and see what each of them may see and do."
+    },
+    "switch": {
+      "title": "What you may switch",
+      "body": "Lights, blinds, heating, fans, music, scenes and the robot vacuum obey you. Locks, the alarm, settings and messages say that they are turned off in the demo."
+    },
+    "made": {
+      "title": "An invented family",
+      "body": "The people, their homes and their days are made up, and the pictures of them were made with AI."
+    },
+    "out": {
+      "title": "What it leaves out",
+      "maps": "Maps and the rain radar: the demo reaches nothing outside its own machine.",
+      "market": "Installing anything from the marketplace.",
+      "radios": "Real radios: the devices belong to the story.",
+      "homes": "Links to homes on other hubs.",
+      "home": "Your own devices need {product} in your home: on a small hub or a computer you already own.",
+      "download": "Run it at home"
+    }
+  }
+}

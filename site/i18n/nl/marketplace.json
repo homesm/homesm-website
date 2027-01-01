@@ -1,0 +1,146 @@
+{
+  "meta": {
+    "title": "Integraties en de marketplace",
+    "description": "Hoe HomeSM je apparaten verbindt via de ingebouwde integraties, wat de marketplace is, hoe je er iets uit installeert en hoe je deelt wat je hebt gemaakt."
+  },
+  "hero": {
+    "eyebrow": "Marketplace",
+    "title": "Al veel ingebouwd, en open voor iedereen.",
+    "lead": "Integraties verbinden je apparaten en diensten. Ze horen bij HomeSM, dus je hoeft niets te zoeken en niets te installeren. De marketplace staat open voor iedereen: deel wat je hebt gemaakt, en gebruik wat anderen hebben gemaakt."
+  },
+  "parts": {
+    "eyebrow": "Twee delen",
+    "title": "Ingebouwd, of uit de marketplace.",
+    "questions": {
+      "what": "Wat het is",
+      "who": "Wie het maakt",
+      "run": "Hoe het draait",
+      "get": "Hoe je het krijgt",
+      "update": "Hoe het wordt bijgewerkt"
+    },
+    "builtin": {
+      "title": "Ingebouwde integraties",
+      "what": "Het deel van HomeSM dat met één soort apparaat of dienst praat: een draadloze standaard zoals Bluetooth, de lampen van één fabrikant of een online agenda.",
+      "who": "Het HomeSM-project. Ze zitten in elke release.",
+      "run": "Elke integratie is een klein programma op zich, dat alleen draait als het aanstaat. Valt er een uit, dan blijven je regels en de app gewoon werken.",
+      "get": "Ze zijn er al. Kies een apparaat om toe te voegen, en HomeSM zet aan wat daarvoor nodig is.",
+      "update": "Samen met HomeSM."
+    },
+    "market": {
+      "title": "De marketplace",
+      "what": "Handige dingen die voor anderen zijn gemaakt: een app, de beschrijving van een apparaat of een kant-en-klare regel.",
+      "who": "Iedereen. Bij elk item staat wie het heeft gemaakt, en of het van HomeSM of uit de community komt.",
+      "run": "Een beschrijving of een recept leest HomeSM, dat het werk zelf doet. Een app uit de marketplace is een programma dat naast HomeSM draait.",
+      "get": "Open in de app {path}, kies een item en druk op {install}.",
+      "update": "De app biedt je de nieuwe versie aan, en jij beslist."
+    }
+  },
+  "builtin": {
+    "eyebrow": "Ingebouwd",
+    "title": "Eén standaard, veel fabrikanten.",
+    "lead": "Een apparaat dat een gangbare standaard spreekt, zoals Matter, Zigbee, {zwave} of MQTT, heeft geen eigen integratie nodig, wie het ook heeft gemaakt. Apparaten en diensten die hun eigen taal spreken, hebben er hier wel een.",
+    "groups": {
+      "standards": "Standaarden",
+      "home": "In en om het huis",
+      "media": "Muziek en tv",
+      "energy": "Energie",
+      "network": "Je netwerk",
+      "services": "Diensten"
+    },
+    "kinds": {
+      "lights": "Lampen en ledstrips",
+      "plugs": "Stekkers en schakelaars",
+      "sensors": "Sensoren",
+      "cameras": "Camera's",
+      "infrared": "Infrarood-afstandsbedieningen",
+      "speakers": "Speakers",
+      "tvs": "Tv's",
+      "music": "Muziekcollecties",
+      "solar": "Zonne-omvormers",
+      "batteries": "Thuisbatterijen",
+      "meters": "Slimme meters",
+      "chargers": "Laadpalen",
+      "routers": "Routers",
+      "servers": "Thuisservers",
+      "printers": "Printers",
+      "vpn": "VPN",
+      "presence": "Telefoons op de wifi",
+      "calendars": "Agenda's",
+      "weather": "Weer",
+      "prices": "Stroomprijzen",
+      "messages": "Berichten",
+      "radio": "Radiozenders"
+    },
+    "more": "[De documentatie](docs) noemt de fabrikanten en modellen en legt uit hoe je ze verbindt.",
+    "later": "Een paar andere zijn ook al gebouwd en gaan later open: sommige wachten op een registratie bij de fabrikant, andere op een controle van de voorwaarden van de fabrikant."
+  },
+  "market": {
+    "eyebrow": "Uit de marketplace",
+    "title": "Leer je huis iets nieuws.",
+    "lead": "Beschrijvingen en recepten zijn informatie die HomeSM leest. Een app uit de marketplace is een programma van iemand anders: installeer die alleen als je de maker vertrouwt.",
+    "descriptions": {
+      "title": "Apparaatbeschrijvingen",
+      "text": "Ze voegen een apparaat toe dat HomeSM nog niet kent. In een beschrijving staat hoe je het apparaat via je thuisnetwerk uitleest en bedient.",
+      "example": "Bijvoorbeeld: een energiemeter in de meterkast."
+    },
+    "recipes": {
+      "title": "Recepten",
+      "text": "Een recept is een regel met open plekken. Vul je eigen lampen, sensoren en tijden in, en het werkt in jouw huis.",
+      "example": "Bijvoorbeeld: het licht gaat aan als er iemand beweegt."
+    },
+    "code": {
+      "title": "Apps",
+      "text": "Programma's die anderen hebben geschreven en die apparaten aan je huis toevoegen. Een app kan op je machine alles wat HomeSM kan, en dat zegt HomeSM voordat je de app installeert. Apps draaien op 64-bits Linux, zoals op een SMHUB of een Raspberry Pi."
+    }
+  },
+  "how": {
+    "eyebrow": "Hoe het werkt",
+    "title": "Van één huis naar alle andere.",
+    "lead": "De marketplace is een openbare lijst op GitHub. Er zijn geen betalingen, en je hebt geen account nodig om er iets uit te installeren.",
+    "make": {
+      "title": "Maken",
+      "text": "Beschrijf een apparaat of maak een regel in de app, en probeer het thuis uit."
+    },
+    "share": {
+      "title": "Delen",
+      "text": "Druk op {share}. De app controleert je item en opent op GitHub een formulier dat al is ingevuld. Zet het vinkje en verstuur het."
+    },
+    "review": {
+      "title": "Controleren",
+      "text": "Een automatische controle beslist. Als er iets niet klopt, staat onder je formulier wat je moet verbeteren."
+    },
+    "publish": {
+      "title": "Publiceren",
+      "text": "Het verschijnt in de marketplace, met jouw naam erbij."
+    },
+    "install": {
+      "title": "Installeren",
+      "text": "De beheerder van een huis kiest het in de app. Het huis controleert het bestand nog een keer en voegt het toe."
+    },
+    "repo": "De repository van de marketplace",
+    "hood": "Je huis haalt het bestand van het item op van het adres dat de catalogus geeft, leest niet meer dan de grootte die daar staat, en gebruikt er niets van tenzij de SHA-256 en de lengte die van de catalogus zijn. Het leest het archief in het geheugen en pakt het nooit uit. Een beschrijving wordt gecontroleerd door de module voor beschreven apparaten, die een protocol weigert dat ze niet draait, zoals Zigbee of Matter. Een recept doorstaat de controle die elke regel doorstaat. Het huis houdt bij welke bestanden het heeft geïnstalleerd, zodat een update of een verwijdering alleen die raakt, en wat je zelf hebt veranderd van jou blijft.",
+    "formats": "Hoe een item wordt geschreven: [het marketplace-formaat](marketplace) en [apparaatbeschrijvingen](descriptions)."
+  },
+  "own": {
+    "eyebrow": "Zelf maken",
+    "title": "Voeg toe wat ontbreekt.",
+    "lead": "Er is voor iedereen een manier, van een kort bestand invullen tot een programma schrijven.",
+    "describe": {
+      "title": "Beschrijf een apparaat",
+      "text": "Zonder programmeren. Voor een apparaat op je netwerk dat HTTP, MQTT of Modbus spreekt. Je kunt de beschrijving delen in de marketplace."
+    },
+    "program": {
+      "title": "Verbind je programma",
+      "text": "In elke programmeertaal. Het meldt zijn apparaten aan via MQTT, en ze verschijnen in de app net als alle andere."
+    },
+    "module": {
+      "title": "Schrijf een integratie",
+      "text": "Voor een nieuwe familie apparaten, met onze modulekit. Gebruik de integratie in je eigen huis, of deel die als app in de marketplace."
+    },
+    "api": {
+      "title": "Gebruik de API",
+      "text": "Je eigen script of tool leest en bedient het huis, met alleen de rechten die jij geeft."
+    },
+    "guide": "Alle manieren, stap voor stap"
+  }
+}

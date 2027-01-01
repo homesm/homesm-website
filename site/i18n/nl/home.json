@@ -1,0 +1,768 @@
+{
+  "meta": {
+    "title": "{product} · Een slim huis dat iedereen thuis kan gebruiken",
+    "description": "{product} brengt je lampen, sensoren en apparaten samen in één eenvoudige app. Het draait op één kleine hub of een pc die je al hebt, blijft werken als het internet uitvalt, en is vanaf het begin gebouwd voor AI."
+  },
+  "hero": {
+    "eyebrow": "Een slim huis voor iedereen",
+    "eyebrowTech": "Lichte domotica",
+    "title": "Een slim huis dat iedereen thuis kan gebruiken",
+    "titleTech": "Een heel slim huis in minder dan {memory}",
+    "lead": "{product} brengt je lampen, sensoren en apparaten samen in één eenvoudige app. Het draait op een pc die je al hebt of op één kleine hub, en blijft werken als het internet uitvalt.",
+    "leadTech": "Houd je huidige pc: je hebt geen server nodig. {product} draait zonder scherm en opent in elke browser, op die pc of op een Mac, een Raspberry Pi, een kleine hub en zelfs op de oude Android-telefoon in je la. Het is geschreven in Rust en in ongeveer een seconde opgestart, zonder cloud en zonder account.",
+    "pause": "Animatie pauzeren",
+    "tags": {
+      "hub": "Hub",
+      "car": "Auto komt aan",
+      "garage": "Garagedeur · gaat open",
+      "porch": "Buitenlamp · aan",
+      "post": "Post is er",
+      "you": "Jij",
+      "door": "Voordeur · open",
+      "hall": "Lamp hal · aan",
+      "evening": "Avondscène",
+      "blinds": "Zonwering · gaat dicht",
+      "heating": "Verwarming · {warm}",
+      "vacuum": "Stofzuiger · terug naar dock",
+      "livingRoom": "Woonkamer · {warm}",
+      "kitchen": "Keuken",
+      "hallRoom": "Hal",
+      "bedroom": "Slaapkamer · {cool}",
+      "bathroom": "Badkamer",
+      "garageRoom": "Garage"
+    }
+  },
+  "film": {
+    "eyebrow": "De film",
+    "title": "Een dag thuis met {product}",
+    "titleTech": "{product} voor wie het bouwt en beheert",
+    "lead": "Een korte film zonder geluid: een gezin, hun huis en de ene app die ze delen.",
+    "leadTech": "Een korte film zonder geluid: de echte app, de cijfers en hoe hij gebouwd is.",
+    "alt": "Een licht huis zonder voorgevel, met het gezin in de kamers.",
+    "altTech": "Een heel slim huis in minder dan {memory}, naast het startscherm van de app.",
+    "controls": {
+      "play": "Film afspelen",
+      "pause": "Pauze",
+      "replay": "Opnieuw afspelen",
+      "time": "Tijd in de film"
+    },
+    "story": "Wat de film laat zien",
+    "family": [
+      "Het huis bouwt zichzelf op en het gezin verschijnt; lampen, lijsten, agenda, chat, kinderen en energie komen om de beurt aan bod.",
+      "Een laptop installeert het in drie stappen, en het draait op wat je al hebt.",
+      "Eén tik op de telefoon zet de lamp aan; een regel kost drie tikken.",
+      "De agenda, de boodschappenlijst en de chat van het gezin, op elk scherm hetzelfde.",
+      "Mia heeft haar eigen weergave: haar dag, haar taakjes en sterren, haar sterrenlamp. Sloten blijven bij de volwassenen.",
+      "De tablet aan de muur laat zien waar de energie van de dag heen ging: van zon, net en batterij naar het fornuis, de koelkast en de rest.",
+      "Apparaten van allerlei soorten, dan andere huizen, alles in één app.",
+      "Een AI-assistent controleert de lampen en doet na een vraag de deur op slot.",
+      "Het wordt avond, het huis blijft verlicht, er is geen cloud nodig, en postkwantum-beveiligingsmaatregelen zijn ingebouwd."
+    ],
+    "tech": [
+      "Een heel slim huis in minder dan {memory}, open source, thuis.",
+      "De computers, systemen en processors waarop het draait.",
+      "Het geheugen, programma voor programma.",
+      "Hoe snel het start en antwoordt, en de download.",
+      "De app op elk scherm: startscherm, plattegrond, wandpaneel.",
+      "Waar de energie heen gaat: de stroom, het vermogen nu, een jaar per maand en meters die één keer gevraagd wordt wat ze zijn.",
+      "Agenda en lijsten, die regels kunnen gebruiken.",
+      "Chatten met het gezin en met het huis.",
+      "De eigen agenda van een kind.",
+      "Rechten per groep.",
+      "Veel huizen in één installatie.",
+      "Meerdere netwerken van elk soort.",
+      "Eén regel in vier weergaven.",
+      "Een regel proberen voordat hij draait.",
+      "Wat elke run deed.",
+      "Eén kern met modules eromheen.",
+      "Postkwantum-beveiligingsmaatregelen, ingebouwd: hybride sleuteluitwisseling op de eigen verbindingen en één schakelaar die dat van buitenaf verplicht.",
+      "Geschreven in Rust, en geteld.",
+      "Minder hardware. Meer thuis."
+    ]
+  },
+  "numbers": {
+    "title": "Hoe weinig het nodig heeft",
+    "simple": {
+      "title": "Makkelijk voor iedereen thuis",
+      "oneApp": { "title": "Eén app voor alles", "text": "Lampen, sensoren en apparaten van veel merken, samen op één plek." },
+      "noCode": { "title": "Regels zonder code", "text": "Bepaal wat je huis doet met kaarten in gewone taal." },
+      "anyScreen": { "title": "Op elk scherm", "text": "Je telefoon, een tablet aan de muur of een computer, gewoon in de browser." },
+      "offline": { "title": "Werkt zonder internet", "text": "Je huis blijft draaien als de verbinding wegvalt." }
+    },
+    "memory": "Het geheugen van een heel huis, met elk radioprogramma aan",
+    "download": "De download, radioprogramma's inbegrepen",
+    "latency": "Van de melding van een sensor tot de opdracht van een regel",
+    "start": "De tijd die het opstarten kost",
+    "note": "Gemeten op {date} op een {machine} ({board}) in een testhuis met {devices} apparaten: het residente geheugen van de kern, het telefoonprogramma en de programma's voor Zigbee, Z-Wave, Matter en Thread, {all}, in {product} {version}. Met alleen Zigbee is het {zigbee}. Het Tailscale-programma, voor toegang van buitenaf, voegt {outside} toe. De download is de grootte van het Linux-archief. De tijd van een melding tot een opdracht is de mediaan binnen {product}. De start is die van de kern, van starten tot het eerste antwoord, als hij opnieuw start."
+  },
+  "hardware": {
+    "eyebrow": "Hardware",
+    "title": "Draait op bijna niets",
+    "lead": "De borden waarop het draait, en de laptop, pc, mini-pc, telefoon of tablet die je misschien al hebt. De chip en het geheugen van elk staan op [de downloadpagina](download).",
+    "examples": "{first}, {second} en andere",
+    "pause": "De draaiende rij borden pauzeren",
+    "simple": {
+      "title": "Een klein kastje is alles wat het nodig heeft",
+      "lead": "Zet een kleine hub op een plank, of gebruik een laptop of pc die je al hebt.",
+      "hub": {
+        "title": "Een kleine hub",
+        "text": "In een SMHUB zitten de radio's voor je lampen en sensoren al ingebouwd. Zet hem op een plank en laat hem aan."
+      },
+      "pc": {
+        "title": "Een computer die je al hebt",
+        "text": "Een laptop of pc die thuis aan blijft staan kan ook je huis draaien, met Linux, Windows of macOS."
+      }
+    },
+    "built": "{product} is geschreven in Rust. Dit zijn de builds, zonder andere software om te installeren:",
+    "start": {
+      "title": "De snelste manier om te beginnen",
+      "pause": "Het wisselen tussen de twee pauzeren",
+      "pc": {
+        "tab": "Je huidige pc",
+        "title": "Draai het op je huidige pc",
+        "get": "Download {product} voor Windows, Linux of macOS en pak het uit.",
+        "run": "Dubbelklik erop, en je huis opent in de browser.",
+        "radios": "Apparaten op wifi en ethernet hebben niets extra's nodig. Voor Zigbee-, Z-Wave- en Thread-apparaten voeg je een USB-radiostick toe.",
+        "note": "USB-radiosticks werken op Windows en Linux, op een Mac nog niet. Thread heeft Linux nodig."
+      },
+      "smhub": {
+        "title": "Neem een SMHUB en start hem",
+        "radios": "Alles voor een compleet smart home in één klein kastje: Zigbee, Thread, infrarood, Z-Wave en zelfs 4G.",
+        "note": "Infrarood, en plaats voor een Z-Wave-radio en een 4G-modem, zitten op de Essentials en Premium. De Nano heeft één radio, voor Zigbee of Thread.",
+        "models": "Bekijk de SMHUB-modellen"
+      },
+      "on": "Zet je SMHUB aan.",
+      "install": "Open {apps} en installeer {product}.",
+      "word": {
+        "apps": "Apps",
+        "install": "Installeren",
+        "start": "Starten"
+      },
+      "kind": "Slim huis"
+    }
+  },
+  "footprint": {
+    "eyebrow": "Voetafdruk",
+    "title": "Geheugen werd duur. {product} gebruikt er bijna niets van.",
+    "lead": "De geheugenprijzen stegen sterk in {year}{n1}, en een veelgebruikt open domoticasysteem vraagt om een machine met {gb} of meer{n2}. {product} draait een heel huis in minder dan {memory}{n3}, dus een kleine of een oude machine is genoeg.",
+    "prices": "{source}, persbericht over contractprijzen voor pc-DRAM, {date}.",
+    "timing": "Start: de kern van starten tot het eerste antwoord, als hij opnieuw start terwijl zijn gegevens er al zijn; de allereerste start duurt {first}. Processor: alleen de kern, over {minutes} minuten in een testhuis met {devices} apparaten. Beide met een release-build van {product} {version} op {date}.",
+    "caption": "Gemeten op een {machine}{n4}",
+    "start": "Start, van starten tot antwoorden",
+    "startValue": "{seconds} s",
+    "cpu": "Processorgebruik van de kern in een gewoon huis",
+    "cpuValue": "{percent}% van één kern",
+    "installed": "Geïnstalleerd, elk radioprogramma inbegrepen",
+    "installedValue": "~{mb} MB",
+    "download": "De download, het Linux-archief",
+    "downloadValue": "~{mb} MB",
+    "simple": {
+      "eyebrow": "Van jou, thuis",
+      "title": "Je huis blijft van jou",
+      "lead": "Alles draait bij je thuis, op je eigen hub of computer.",
+      "offline": {
+        "title": "Werkt als het internet uitvalt",
+        "text": "De lampen, de verwarming en je regels blijven werken zonder internet."
+      },
+      "private": {
+        "title": "Je gegevens blijven thuis",
+        "text": "Wat er thuis gebeurt, wordt bewaard op je eigen hub of computer."
+      },
+      "account": {
+        "title": "Geen account nodig",
+        "text": "Niets kan het van buitenaf uitzetten: geen licentiecontrole en geen account."
+      },
+      "quick": {
+        "title": "Reageert meteen",
+        "text": "Lampen en regels reageren direct, omdat niets wacht op een server ver weg."
+      }
+    }
+  },
+  "platforms": {
+    "eyebrow": "Platforms",
+    "title": "Draait op wat je al hebt",
+    "lead": "Elke build is één archief, zonder iets anders om te installeren. Elk platform hieronder met zijn processor en zijn build; één back-upbestand neemt je kamers, regels, mensen en geschiedenis mee van het ene naar het andere.",
+    "arch": "{arch}, build {build}",
+    "noBuild": "{arch}, nog geen build",
+    "simple": {
+      "title": "Gebruik het op elk scherm dat je hebt",
+      "lead": "Draai het één keer thuis, en open je huis dan op je telefoon, een tablet aan de muur of elke computer.",
+      "phone": {
+        "title": "Je telefoon",
+        "text": "Open je huis in de browser van je telefoon. Niets te installeren."
+      },
+      "wall": {
+        "title": "Een tablet aan de muur",
+        "text": "Elke tablet wordt een scherm aan de muur voor het hele gezin. Niets te installeren."
+      },
+      "browser": {
+        "title": "Elke computer thuis",
+        "text": "Open je huis in de browser, op elke computer in huis."
+      },
+      "move": {
+        "title": "Verhuis wanneer je wilt",
+        "text": "Begin op je laptop of pc en stap later over op een kleine hub. Eén back-upbestand neemt je kamers, regels, mensen en geschiedenis mee."
+      }
+    },
+    "yours": "Jouw systeem",
+    "more": "Kies je platform",
+    "releases": "Alle releases op GitHub"
+  },
+  "screens": {
+    "eyebrow": "Elke dag",
+    "title": "Vriendelijk voor iedereen thuis",
+    "lead": "Standaard eenvoudig. Elke optie één schakelaar verderop.",
+    "label": "Schermen van HomeSM",
+    "tabs": {
+      "home": {
+        "tab": "Thuis",
+        "title": "Je hele huis op één scherm.",
+        "text": "De plattegrond, de camera's, de warmte en waar iedereen is, op een foto die jij kiest.",
+        "alt": "Het startscherm op een foto van een meer: de plattegrond van de begane grond, een landkaart met het gezin erop, de camera's in de tuin en bij de voordeur, een thermostaat en een lamp."
+      },
+      "garden": {
+        "tab": "Op een foto",
+        "title": "Bedien alles precies waar het is.",
+        "text": "Maak een foto van een kamer of de tuin en zet de lampen, de zonwering en de waarden erop.",
+        "alt": "Een foto van een huis met tuin en ronde knoppen erop: de lampen, het zonnescherm, de speaker, de besproeiing en de buitentemperatuur."
+      },
+      "look": {
+        "tab": "Je eigen stijl",
+        "title": "Iedereen maakt het eigen.",
+        "text": "Iedereen kiest de kleuren, de foto achter het scherm en de kaarten erop.",
+        "alt": "Het startscherm van een kind in paars, op een krijttekening van een dinosaurus: de klusjes, wat er komt, de slaapkamer en de lampen daar."
+      },
+      "rule": {
+        "tab": "Een regel",
+        "title": "Regels met kaarten in gewone taal.",
+        "text": "Als dit gebeurt, alleen als dat klopt, doe dan dit. Geen code om te schrijven.",
+        "alt": "Een regel in de eenvoudige weergave: als, alleen als, dan."
+      },
+      "flow": {
+        "tab": "Als flow",
+        "title": "Dezelfde regel als flow.",
+        "text": "Elke stap en waar die heen leidt, met de stappen die je kunt toevoegen ernaast.",
+        "alt": "Dezelfde regel als flow, met de stappen om toe te voegen ernaast."
+      },
+      "history": {
+        "tab": "Geschiedenis",
+        "title": "Elk apparaat onthoudt.",
+        "text": "De waarden nu, en hoe ze veranderden in de afgelopen dag.",
+        "alt": "Een klimaatsensor met zijn waarden en 24 uur temperatuur."
+      },
+      "phone": {
+        "tab": "Op een telefoon",
+        "title": "Eerst gemaakt voor de telefoon.",
+        "text": "Hetzelfde huis in je broekzak, in elke browser.",
+        "alt": "De woonkamer op een telefoon: de sferen, het licht en de apparaten."
+      }
+    },
+    "points": {
+      "builds": {
+        "title": "Het startscherm bouwt zichzelf op",
+        "text": "Je huis verschijnt kamer voor kamer. Eerst iets indelen hoeft niet."
+      },
+      "rules": {
+        "title": "Regels met kaarten in gewone taal, geen code",
+        "text": "Kies als, alleen als en dan. HomeSM controleert de regel als je hem opslaat."
+      },
+      "people": {
+        "title": "Iedereen krijgt eigen rechten",
+        "text": "Een gast krijgt één kamer. Een kind kan de deur niet openen."
+      }
+    },
+    "pointsTech": {
+      "builds": {
+        "title": "Ingedeeld op basis van de kamers en apparaten",
+        "text": "Het startscherm deelt elke kamer in op basis van de apparaten erin. Elke persoon bewaart een eigen indeling voor de telefoon, een breed scherm en het wandpaneel."
+      },
+      "rules": {
+        "title": "Regels gecontroleerd bij het opslaan",
+        "text": "Een regel die niet kan werken wordt geweigerd voordat hij draait, met elk probleem bij naam. Dezelfde regel opent in vier weergaven: eenvoudig, geavanceerd, tekst en flow."
+      },
+      "people": {
+        "title": "Rechten per persoon, kamer voor kamer",
+        "text": "Gasten, kinderen en beheerders krijgen elk hun eigen rechten, en elke wijziging legt de regel, de persoon of de knop erachter vast."
+      }
+    },
+    "plan": {
+      "title": "Je huis van bovenaf",
+      "lead": "Teken elke verdieping één keer. Vanaf dan toont de plattegrond je huis zoals het op dit moment is.",
+      "label": "Tijd van de dag op de plattegrond",
+      "day": {
+        "tab": "Dag",
+        "text": "Overdag valt de zon binnen door de ramen die ernaar gericht zijn.",
+        "alt": "De plattegrond van een huis overdag: de vrijstaande garage naast het huis met een auto erin, de keuken, de woonkamer en de hal, zonlicht door de ramen, de terrasdeur open, elke lamp uit en de brievenbus aan de straat open."
+      },
+      "night": {
+        "tab": "Nacht",
+        "text": "'s Nachts verlicht elke lamp die aan is de vloer eromheen in haar eigen kleur.",
+        "alt": "Dezelfde verdieping 's nachts: de lampen aan in warm wit, oranje, violet en turquoise, het rolluik van de woonkamer omlaag, het keukenraam open, de garagedeur dicht en de brievenbus gesloten."
+      },
+      "points": {
+        "tap": {
+          "title": "Tik op een lamp om te schakelen",
+          "text": "Tik op een lamp op de plattegrond om haar aan of uit te zetten. Houd een apparaat vast om te zien wat het meldt."
+        },
+        "state": {
+          "title": "Deuren en ramen zoals ze zijn",
+          "text": "Deuren, ramen, zonwering en de garagedeur tonen hun echte toestand: open of dicht, hoe ver omlaag, op slot of niet. Een sensor in de brievenbus laat zien wanneer de post er is."
+        },
+        "sun": {
+          "title": "De zon waar hij echt staat",
+          "text": "Stel in waar het noorden is, en de zon valt binnen door de juiste ramen, naar de plek van je huis en de tijd van de dag. Vanaf de schemering wordt de plattegrond donkerder, zodat de lampen die aan zijn opvallen."
+        }
+      },
+      "hood": {
+        "rooms": "Alle kamers van een verdieping staan op één plattegrond: je ziet ze allemaal tegelijk en bedient elke kamer van daaruit.",
+        "drawn": "Elk scherm en elke back-up heeft dezelfde plattegrond.",
+        "place": "Om een apparaat te plaatsen, sleep je het uit de lijst van apparaten die nog niet op de plattegrond staan. Kamers, muren, deuren, ramen, meubels en teksten worden op een raster getekend.",
+        "network": "De kaart van een apparaat kan zijn netwerk op de plattegrond tonen: een lijn van waar het netwerk begint naar elk van zijn apparaten, in de kleur van het signaal. Dit werkt voor {zigbee}, {zwave}, {thread}, {bluetooth} en {wifi}.",
+        "floors": "Teken zoveel verdiepingen als je huis heeft, elk met een eigen plattegrond."
+      }
+    },
+    "wall": {
+      "title": "Elke tablet wordt een wandpaneel",
+      "lead": "Hang een tablet aan de muur en hij toont één pagina van je startscherm, en verder niets. Een bezoeker kan de lampen schakelen maar komt niet bij de instellingen.",
+      "label": "Waar het startscherm verschijnt",
+      "app": {
+        "tab": "In de app",
+        "text": "In de app staat het menu naast het startscherm, en elk deel van je huis is één tik verderop.",
+        "alt": "Het startscherm in een browser: het menu ernaast, en de plattegrond, de landkaart, de camera's en een lamp op een foto van een meer."
+      },
+      "wall": {
+        "tab": "Aan de muur",
+        "text": "Aan de muur vult het startscherm de tablet, met een eigen indeling, grotere knoppen en zonder menu's. Het slot in de hoek is de uitweg.",
+        "alt": "Het wandpaneel op een tablet: de tijd, het weer, de plattegrond, wat er vandaag komt en twee lampen, geen menu, en een slot in de onderhoek."
+      },
+      "idle": {
+        "caption": "Terwijl niemand hem aanraakt",
+        "alt": "Het wandpaneel terwijl niemand het aanraakt: een foto van een hut aan een meer, met de tijd en de datum in de hoek."
+      },
+      "how": "Zo gebruik je het",
+      "steps": {
+        "start": "Log op de tablet in en open {settings} › {browser} › {panel}. Kies wat hij toont, {home} of een eigen pagina, en tik op {make}. Of open het adres van je huis met {code} aan het eind.",
+        "startSimple": "Log op de tablet in en open {settings} › {browser} › {panel}. Kies wat hij toont, {home} of een eigen pagina, en tik op {make}.",
+        "use": "Bij de eerste aanraking vult hij het scherm en houdt hij het aan. Kaarten en knoppen zijn groter, en er zijn geen menu's. Na twee minuten zonder aanraking toont hij de tijd en de datum, groot, of overdag de foto's van je huis, een voor een. Tussen zonsondergang en zonsopkomst is hij gedimd, en een tik maakt hem een minuut lang helderder.",
+        "leave": "Om hem te verlaten, houd je het slot in de onderhoek twee seconden vast en log je in. Of voer de pincode in die een beheerder het paneel heeft gegeven."
+      },
+      "hood": {
+        "address": "Open {home} voor een paneel van het startscherm, of {page} voor een eigen pagina. De instellingen tonen het exacte adres.",
+        "home": "http://<machine>:{port}/?panel",
+        "page": "http://<machine>:{port}/?panel=<page>",
+        "known": "Een beheerder kan er een paneel van maken dat de hub kent, met een naam, een eigen indeling en een pincode van 4 tot 8 cijfers. Het kan starten op het startscherm, een pagina of de plattegrond, en de klok ervan kan uit.",
+        "layouts": "In de editor van het startscherm kan elke soort scherm een eigen indeling hebben: {phone}, {wide} en {panel}.",
+        "app": "Het paneel is dezelfde web-app, in elke moderne browser. Er is geen aparte app om te installeren."
+      }
+    }
+  },
+  "family": {
+    "eyebrow": "Gezinsleven",
+    "title": "De dag van je gezin, in één app",
+    "lead": "De agenda, de boodschappenlijst en de gezinschat staan naast de lampen en de verwarming. Iedereen ziet de eigen dingen.",
+    "leadTech": "Agenda's, lijsten en chat worden in het huis zelf bewaard, op je eigen hub, en regels kunnen ze gebruiken.",
+    "label": "Schermen van de dag van het gezin",
+    "tabs": {
+      "calendar": {
+        "tab": "Agenda",
+        "text": "De week van het gezin: elke agenda in een eigen kleur, elke afspraak met de persoon erbij.",
+        "alt": "De week in de agenda: school, een tandartsafspraak, een teamoverleg, piano, zwemmen en voetbal, elke agenda in een eigen kleur en elke afspraak met de persoon erbij."
+      },
+      "kids": {
+        "tab": "Kinderen",
+        "text": "De eigen weergave van een kind: de dag als een weg, taakjes en sterren.",
+        "alt": "Mia's weergave van haar dag: wat er nu en straks is, haar dag als een weg, en haar taakjes met sterren."
+      },
+      "chat": {
+        "tab": "Chat",
+        "text": "Het gezin praat, en het huis kan ook antwoorden.",
+        "alt": "Het gesprek van het gezin in de chat van de app, met reacties op de berichten."
+      },
+      "lists": {
+        "tab": "Lijsten",
+        "text": "Eén boodschappenlijst voor iedereen, ingedeeld in secties.",
+        "alt": "De boodschappenlijst, ingedeeld in secties zoals groente en fruit, met de hoeveelheid van elk artikel."
+      }
+    },
+    "points": {
+      "calendar": {
+        "title": "Eén agenda voor het hele gezin",
+        "text": "Ieders afspraken op één plek. Koppel de agenda's die je al gebruikt, en zie wanneer twee afspraken botsen voordat het zover is."
+      },
+      "kids": {
+        "title": "Een weergave voor kinderen",
+        "text": "Grote plaatjes en weinig woorden: wat er nu en straks is, taakjes met sterren, en hoe vaak nog slapen tot een verjaardag."
+      },
+      "chat": {
+        "title": "Chatten met het gezin, en met het huis",
+        "text": "Praat met iedereen thuis. Zeg welterusten tegen het huis, en het doet wat jij hebt gekozen en antwoordt."
+      },
+      "alarm": {
+        "title": "Een wekker die je dag kent",
+        "text": "Hij maakt je eerder wakker als je eerste afspraak vroeg is: je telefoon toont het alarm, en de lampen gaan langzaam aan."
+      }
+    },
+    "pointsTech": {
+      "calendar": {
+        "title": "Agenda's thuis, gelijk gehouden",
+        "text": "Dag, Week, Maand en Binnenkort. Elke CalDAV-server in beide richtingen, de eigen agenda-app van je telefoon, agenda's via een deellink, feestdagen en schoolvakanties, botsingen gemarkeerd, en het weer op de plek van een afspraak."
+      },
+      "kids": {
+        "title": "De Kinderweergave",
+        "text": "Die start voor een kind, en een wandpaneel kan erop starten: nu en straks in een ring die volloopt, klusjes uit de lijsten met sterren, en Voorlezen op een speaker van het huis."
+      },
+      "chat": {
+        "title": "Chat waarop regels kunnen antwoorden",
+        "text": "Gesprekken van het gezin, van groepen en met z'n tweeën, bewaard op je hub. Een regel hoort een bericht aan het huis en beantwoordt het, met knoppen en wachten op het antwoord."
+      },
+      "alarm": {
+        "title": "Een wekker met een kant-en-klare regel",
+        "text": "Een melding met Sluimeren en Stoppen, eerder bij vroege afspraken, feestdagen en vakanties overgeslagen, nooit tegengehouden door stille uren. ‘Wakker worden met het huis’ laat de lampen langzaam opkomen, opent de rolluiken en verwarmt vooraf."
+      }
+    }
+  },
+  "energy": {
+    "eyebrow": "Energie",
+    "title": "Zie waar je energie heen gaat",
+    "lead": "Stroom, gas en water, dag na dag, met de zon en de batterij als je die hebt.",
+    "leadTech": "Elke meter wordt één keer gevraagd wat hij meet, en een samenvatting van elke dag wordt voor altijd in het huis bewaard: per apparaat, per kamer en per bron, tegen je eigen tarief.",
+    "alt": "De pagina Energie: de energie van een dag, binnen van het net, de zon en de batterij, en naar buiten naar de apparaten.",
+    "points": {
+      "where": {
+        "title": "Waar het heen ging",
+        "text": "Een beeld van de dag: binnen van het net, de zon en de batterij, naar buiten naar de kamers en de apparaten."
+      },
+      "most": {
+        "title": "Wat het meest verbruikte",
+        "text": "De apparaten en kamers die het meest verbruikten, wat altijd aan staat, en een melding als iets aan blijft staan."
+      },
+      "sun": {
+        "title": "De zon en de batterij",
+        "text": "Hoeveel van je energie van je eigen dak kwam, en wat de batterij bewaarde voor de avond."
+      },
+      "hours": {
+        "title": "Betere uren",
+        "text": "Het plan voor vanavond noemt de beste uren voor de wasmachine, de vaatwasser en de droger."
+      }
+    },
+    "pointsTech": {
+      "where": {
+        "title": "De energiestroom en de totalen",
+        "text": "Overzicht, Stroom, Kamers, Gas, Water en Nu, per dag, week, maand, jaar of afrekenperiode, vergeleken met vorig jaar, met het koolstofarme aandeel van het net."
+      },
+      "most": {
+        "title": "Meldingen en sluipverbruik",
+        "text": "Kant-en-klare meldingen, elk aan als jij hem kiest: blijft aan, meter stil, ver boven normaal, water loopt, budget, capaciteit en fasen. Sluipverbruik wordt vanzelf gevonden."
+      },
+      "sun": {
+        "title": "Zon, batterijen en meters",
+        "text": "SMA, SolarEdge, KOSTAL en andere via SunSpec, Fronius, Tesla Powerwall 2 en Powerwall+, Huawei en Sungrow, OpenDTU, slimme P1-meters, en meters op Shelly, ESPHome, MQTT, Z-Wave en Matter."
+      },
+      "hours": {
+        "title": "Tarieven en plannen",
+        "text": "Vast, per tijd van de dag of per kwartier, met capaciteitstarieven; de beste uren voor apparaten, doelen en budgetten, en een stroomjacht voor kinderen."
+      }
+    }
+  },
+  "editors": {
+    "eyebrow": "Editors",
+    "title": "Maak het van jou",
+    "lead": "Elke editor toont alles wat je kunt toevoegen, één tik verderop.",
+    "label": "Editors van HomeSM",
+    "home": {
+      "tab": "Startscherm",
+      "text": "Het startscherm in bewerkmodus, met {add} open.",
+      "alt": "Het startscherm in bewerkmodus met de galerij met kaarten open: klusjes, een regenradar, een landkaart van het huishouden, wat er komt, een camerabeeld, een verdieping van de plattegrond, een foto met bediening, een webpagina en kaarten van anderen.",
+      "figure": "Soorten kaarten om toe te voegen",
+      "note": "Geteld in de broncode van {product} op {date}: de soorten kaarten in de galerij, de chatkaart, die verschijnt zolang de chat aan staat, en de filterkaart, die {more} toevoegt.",
+      "points": {
+        "cards": {
+          "title": "Een kaart voor alles",
+          "text": "Apparaten, kamers, camera's, een landkaart, de plattegrond, een foto met bediening, de weersverwachting, energie, lijsten en meer."
+        },
+        "pages": {
+          "title": "Eigen pagina's en favorieten",
+          "text": "Voeg een pagina toe voor elk deel van je dag, en geef de kaarten die je bovenaan wilt een ster."
+        },
+        "own": {
+          "title": "Iedereen deelt zijn eigen scherm in",
+          "text": "Elke persoon bewaart een eigen scherm, met een indeling voor de telefoon, een breed scherm en het wandpaneel."
+        }
+      }
+    },
+    "rules": {
+      "tab": "Regels",
+      "text": "Een regel in de weergave {flow}, met elke soort stap om toe te voegen ernaast.",
+      "textSimple": "Een regel getekend als plaatje van zijn stappen, met elke soort stap die je kunt toevoegen ernaast.",
+      "alt": "Een regel in de weergave Flow: bij zonsondergang, als er iemand thuis is, dim de lampen in de woonkamer, wacht 10 minuten, sluit dan de rolluiken en laat het iedereen thuis weten. De stappen om toe te voegen staan links.",
+      "figure": "Soorten triggers, voorwaarden en stappen",
+      "note": "Geteld in de broncode van {product} op {date}: wat de regeleditor aanbiedt om toe te voegen, de geavanceerde soorten inbegrepen.",
+      "points": {
+        "views": {
+          "title": "Vier weergaven van één regel",
+          "text": "Wissel één regel tussen vier weergaven: {simple}, {advanced}, {text} en {flow}."
+        },
+        "viewsSimple": {
+          "title": "Eerst eenvoudig, meer als je dat wilt",
+          "text": "Begin met een eenvoudige weergave van de regel. Schakel naar meer detail, of naar een plaatje van de stappen, wanneer je wilt."
+        },
+        "blocks": {
+          "title": "Kant-en-klare blokken",
+          "text": "Begin met een kant-en-klare regel, zoals een lamp die beweging volgt, en vul de open plekken in."
+        },
+        "checked": {
+          "title": "Gecontroleerd terwijl je bouwt",
+          "text": "HomeSM controleert de regel terwijl je hem bouwt en noemt elk probleem voordat hij draait."
+        }
+      }
+    },
+    "plan": {
+      "tab": "Plattegrond",
+      "text": "De plattegrond na {edit}: het tekengereedschap en de meubels om te plaatsen.",
+      "alt": "De plattegrondeditor: het gereedschap om kamers, muren, deuren, ramen, meubels, teksten en gearceerde vlakken te tekenen, de meubels om te plaatsen, zoals een bed, een bank, een auto en een brievenbus, de begane grond van het huis, en de apparaten die nog niet op de plattegrond staan.",
+      "figure": "Meubelstukken",
+      "note": "Geteld in de broncode van {product} op {date}: de meubels die de plattegrondeditor aanbiedt.",
+      "points": {
+        "draw": {
+          "title": "Tekenen op de centimeter",
+          "text": "Teken kamers en muren op een raster in centimeters. Elke kamer toont haar oppervlakte terwijl je tekent."
+        },
+        "drawSimple": {
+          "title": "Teken je huis",
+          "text": "Teken de kamers, muren, deuren en ramen van elke verdieping. Elke kamer toont haar grootte terwijl je tekent."
+        },
+        "follow": {
+          "title": "Deuren en ramen die meebewegen",
+          "text": "Koppel een deur of een raam aan zijn sensor, en zonwering, een rolluik of de garagedeur aan de motor."
+        },
+        "followSimple": {
+          "title": "Deuren en ramen zoals ze zijn",
+          "text": "Koppel een deur of een raam aan zijn sensor, en zonwering of de garagedeur aan de motor, en de plattegrond toont ze open of dicht."
+        },
+        "drag": {
+          "title": "Sleep apparaten erop",
+          "text": "Apparaten die nog niet op de plattegrond staan, wachten in een lijst ernaast. Sleep elk naar de plek waar het staat."
+        }
+      }
+    }
+  },
+  "unique": {
+    "eyebrow": "Meer dan gewoon",
+    "title": "Doet waar anderen omheen werken",
+    "networks": {
+      "title": "Meerdere netwerken van elke soort tegelijk",
+      "text": "Tot {networks} Zigbee-netwerken, één per radio, met in totaal tot {devices} apparaten; tot {thread} Thread-netwerken; één Z-Wave-netwerk per controller, meerdere naast elkaar; meerdere Matter-netwerken, elk met eigen sleutels."
+    },
+    "homes": {
+      "title": "Veel huizen in één app",
+      "text": "Tot {homes} huizen in één installatie, elk privé, zoals de appartementen van een gebouw. Een huis koppelt met huizen die op andere machines draaien, tot {links} koppelingen."
+    },
+    "diagram": "Eén app bereikt twee huizen en een appartementengebouw. In het eerste huis draaien meerdere netwerken met apparaten naast elkaar.",
+    "pause": "De animatie van de huizen pauzeren",
+    "drawing": {
+      "hub": "Hub",
+      "title": "Huizen",
+      "home": "Thuis",
+      "cabin": "Vakantiehuisje",
+      "parents": "Flat van ouders",
+      "office": "Kantoor",
+      "building": "Gebouw",
+      "buildingTag_one": "Gebouw met {count} appartement",
+      "buildingTag_other": "Gebouw met {count} appartementen",
+      "evening": "Avondscène",
+      "heating": "Verwarming naar {temp}",
+      "lightsOn": "Lampen aan",
+      "lightsOff": "Lampen uit",
+      "flats_one": "{count} appartement",
+      "flats_other": "{count} appartementen"
+    },
+    "simple": {
+      "title": "Groeit mee met je huis en je gezin",
+      "homes": {
+        "title": "Al je huizen in één app",
+        "text": "Je huis, het appartement van je ouders en een vakantiehuisje, elk op een eigen hub, naast elkaar in één app."
+      },
+      "devices": {
+        "title": "Ruimte voor elk apparaat",
+        "text": "Voeg lampen, sensoren en schakelaars toe terwijl je huis groeit. Een appartementengebouw past ook, elk appartement privé."
+      },
+      "replay": {
+        "title": "Probeer een regel op gisteren",
+        "text": "Zie wat een nieuwe regel gisteren zou hebben gedaan, voordat je hem laat draaien."
+      },
+      "explain": {
+        "title": "Vraag waarom",
+        "text": "Vraag een lamp waarom hij aanging, en zie de regel, de persoon of de knop erachter."
+      }
+    },
+    "replay": {
+      "title": "Test een regel op gisteren",
+      "text": "Speel een nieuwe regel opnieuw af op wat er echt gebeurde, en zie wat hij zou hebben gedaan voordat je hem vertrouwt."
+    },
+    "explain": {
+      "title": "Elke actie uitgelegd",
+      "text": "Vraag elk apparaat waarom het veranderde. HomeSM toont de regel, de persoon of de knop erachter."
+    },
+    "linked": "Koppel een huis dat op een andere machine draait, zoals het appartement van je ouders. Je ziet en bedient wat het deelt, en de apparaten ervan kunnen meedoen in je regels.",
+    "lan": "Via je thuisnetwerk of je eigen VPN",
+    "relay": "Via HomeSM Remote Link"
+  },
+  "ai": {
+    "eyebrow": "AI eerst",
+    "title": "Vanaf het begin gebouwd voor AI",
+    "lead": "{product} heeft een lokale MCP-server ingebouwd: een AI-assistent op je thuisnetwerk werkt met je huis via {count} tools, met jouw rechten en niets meer. De server is nu in de testfase.",
+    "simple": {
+      "title": "Vraag je huis iets in je eigen woorden",
+      "lead": "Praat met een AI-assistent over je huis, zoals je met een mens zou doen. Hij doet alleen wat jij mag, en vraagt het je voordat hij een deur ontgrendelt of de garage opent. Dit is nu in de testfase.",
+      "words": {
+        "title": "Alleen wat jij mag",
+        "text": "De assistent ziet en doet alleen wat jij mag, en je kunt de toegang op elk moment intrekken."
+      },
+      "ask": {
+        "title": "Hij vraagt het voordat hij opent",
+        "text": "Hij vraagt het je eerst voordat hij een deur ontgrendelt, het alarm uitzet of de garage opent."
+      },
+      "drafts": {
+        "title": "Ideeën wachten op jouw ja",
+        "text": "Hij kan een nieuwe regel voor je voorstellen. Er gebeurt niets totdat jij die goedkeurt."
+      },
+      "step": {
+        "title": "Regels die een AI iets kunnen vragen",
+        "text": "Een regel kan een AI een vraag stellen als een van zijn stappen, met je eigen AI-account."
+      }
+    },
+    "chat": {
+      "label": "Een voorbeeldgesprek met een AI-assistent over het huis",
+      "head": "Een voorbeeld met je AI-assistent",
+      "you": "Jij",
+      "assistant": "Assistent",
+      "tools": "Gebruikte tools",
+      "q1": "Staat er beneden nog iets aan?",
+      "a1": "Er staan beneden nog twee dingen aan: de keukenlamp en de tv. Zal ik ze uitzetten?",
+      "q2": "Open de garage.",
+      "a2": "Voor het openen van de garage is je bevestiging nodig. HomeSM vraagt het je nu.",
+      "confirm": "De garagedeur openen?",
+      "yes": "Bevestigen",
+      "no": "Annuleren"
+    },
+    "words": {
+      "title": "Jouw rechten, vastgelegd als van de assistent",
+      "text": "Een assistent handelt met de rechten van de persoon die hem heeft verbonden, via een token dat in Instellingen is gemaakt. Alles wat hij doet wordt vastgelegd als van de assistent, namens die persoon, en de toegang kan op elk moment worden ingetrokken."
+    },
+    "ask": {
+      "title": "Sloten en alarmen wachten op jou",
+      "text": "Opdrachten aan sloten, alarmen, garagedeuren en hekken wachten op de bevestiging van de persoon. Een assistent die niet kan vragen wordt geweigerd."
+    },
+    "drafts": {
+      "title": "Concepten wachten op goedkeuring",
+      "text": "Een assistent maakt een concept van een regel, een routine of een scène. Een concept doet niets totdat een mens het goedkeurt."
+    },
+    "step": {
+      "title": "Een AI-stap in een regel",
+      "text": "Eén stap van een regel stelt een AI-model een vraag, met je eigen sleutel."
+    },
+    "protocol": "De MCP-server is lokaal: hij is een onderdeel van {product} op je eigen machine en geeft antwoord aan AI-assistenten op je thuisnetwerk, elk met een token dat in Instellingen is gemaakt. Hij staat niet open voor het internet. MCP is het open protocol dat AI-assistenten zoals {claude} gebruiken; hier loopt het over {transport} op {endpoint}.",
+    "tools_one": "{count} tool:",
+    "tools_other": "{count} tools:",
+    "typed": "Elk apparaat is getypeerd door zijn mogelijkheden en zijn soort, zodat een model je huis leest aan de hand van de typen, niet alleen van namen.",
+    "contracts": "Andere programma's gebruiken hetzelfde huis via de API, vastgelegd als een [OpenAPI-contract](api). Het [MCP-contract](mcp) bevat de details."
+  },
+  "runs": {
+    "eyebrow": "Architectuur van 2027",
+    "title": "Regelt zichzelf",
+    "lead": "Elk onderdeel van HomeSM herstart vanzelf, en elke wijziging wordt gecontroleerd voordat ze wordt samengevoegd.",
+    "simple": {
+      "eyebrow": "Zorgeloos",
+      "title": "Het zorgt voor zichzelf",
+      "lead": "Het herstart wat stopt, bewaart je huis in één back-upbestand en vangt fouten op voordat ze problemen geven.",
+      "restart": {
+        "title": "Als iets stopt, start het opnieuw",
+        "text": "Elk onderdeel zorgt voor zichzelf. Als er een stopt, start het vanzelf opnieuw, en de rest van je huis gaat door."
+      },
+      "checked": {
+        "title": "Fouten vroeg opgevangen",
+        "text": "Een regel die niet kan werken wordt geweigerd voordat hij draait, met elk probleem bij naam."
+      },
+      "backup": {
+        "title": "Eén bestand bewaart alles",
+        "text": "Je kamers, regels, mensen en geschiedenis in één back-upbestand, klaar om terug te zetten."
+      },
+      "updates": {
+        "title": "Jij beslist over updates",
+        "text": "HomeSM zegt het je als er een nieuwe versie is. Druk op ‘Bijwerken’ en het maakt eerst een back-up van je huis en installeert daarna de nieuwe versie."
+      }
+    },
+    "restart": {
+      "title": "Een crash herstart één onderdeel",
+      "text": "Elke apparaatfamilie is een eigen programma. Als er een faalt, herstart dat onderdeel, nooit het huis."
+    },
+    "offline": {
+      "title": "Werkt zonder internet",
+      "text": "Alles draait bij je thuis. Niets kan het uitzetten: geen licentiecontrole, geen account."
+    },
+    "backup": {
+      "title": "Eén bestand maakt een back-up van je huis",
+      "text": "Radionetwerken inbegrepen. Zet het terug op een machine van dezelfde soort, met een Zigbee-radio van hetzelfde type, en je apparaten blijven gekoppeld. Remote Link, telefoons en VPN moeten opnieuw worden gekoppeld."
+    },
+    "updates": {
+      "title": "Geen update zonder jou",
+      "text": "HomeSM zegt wat er nieuw is, hoeveel er wordt gedownload en hoelang het ongeveer duurt. Druk op ‘Bijwerken’ en het controleert de download, maakt een back-up van het huis en start opnieuw met de nieuwe versie."
+    },
+    "pq": {
+      "title": "Postkwantum-beveiligingsmaatregelen",
+      "text": "De eigen verbindingen van HomeSM gebruiken een klassieke en een postkwantum-sleuteluitwisseling samen. Instellingen toont voor elk ingelogd apparaat of zijn verbindingen van buitenaf postkwantum-beveiligd waren, en één schakelaar kan het verplichten."
+    },
+    "aidev": {
+      "title": "Open voor ontwikkeling met AI",
+      "text": "Contracten, documenten en controles zijn geschreven voor mensen en ook voor AI-programmeertools, zodat beide op HomeSM kunnen voortbouwen."
+    },
+    "figures": {
+      "tests": "Automatische tests",
+      "contracts": "Machinaal gecontroleerde contracten",
+      "apiPaths": "API-paden",
+      "crates": "Rust-crates"
+    },
+    "band": "Geschreven in Rust. Elke wijziging doorstaat de tests en de contracten voordat ze wordt samengevoegd.",
+    "open": "De kern, de web-app en de modulekit worden met de eerste publieke release als open source gepubliceerd onder {licence}.",
+    "openPublic": "De kern, de web-app en de modulekit zijn open source onder {licence}.",
+    "doc": "Lees [hoe HomeSM is opgebouwd](architecture).",
+    "note": "Geteld in de broncode van {product} op {date}: {tests} testfuncties in de Rust-crates, de rijen van de contractentabel, die de volledige controle bewijst, de paden van het OpenAPI-contract en de crates van de workspace."
+  },
+  "networks": {
+    "eyebrow": "Netwerken",
+    "title": "Spreekt elke taal die je apparaten spreken",
+    "count": "Veel integraties ingebouwd",
+    "several": "Meerdere netwerken naast elkaar",
+    "simple": {
+      "count": "Veel apparaatfamilies en diensten ingebouwd",
+      "title": "Werkt met de apparaten die je hebt",
+      "lead": "Lampen, sensoren en schakelaars van veel fabrikanten werken samen in één app.",
+      "kinds": {
+        "lights": "Lampen en stekkers",
+        "heating": "Verwarming en radiatorkranen",
+        "blinds": "Zonwering en rolluiken",
+        "locks": "Deursloten",
+        "sensors": "Deur-, bewegings- en lekkagesensoren",
+        "buttons": "Knoppen en schakelaars",
+        "remotes": "Je afstandsbedieningen",
+        "media": "Tv's en speakers"
+      }
+    }
+  },
+  "remote": {
+    "eyebrow": "Overal",
+    "title": "Bereik je huis overal. Laat de router met rust.",
+    "simple": {
+      "title": "Bereik je huis als je weg bent",
+      "lead": "Veilig, en zonder iets op je router te veranderen.",
+      "own": {
+        "title": "Via een privéverbinding",
+        "text": "Verbind je telefoon met je huis via een privénetwerk dat je één keer instelt, vanuit de instellingen van de app."
+      },
+      "link": {
+        "title": "Remote Link",
+        "text": "Je hoeft zelf niets in te stellen: één klik, en je kunt je huis vanaf elke plek ter wereld openen, via een verbinding met postkwantum-beveiliging. We werken er nog aan, en je kunt het al testen."
+      }
+    }
+  }
+}

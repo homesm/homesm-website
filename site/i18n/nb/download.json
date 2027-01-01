@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "title": "Last ned",
+    "description": "Hvor HomeSM kjører, hva du laster ned, maskinvaren det trenger og hvordan du sjekker en nedlasting."
+  },
+  "hero": {
+    "eyebrow": "Last ned",
+    "title": "Går på det du allerede eier",
+    "lead": "Ett arkiv inneholder hele HomeSM: programmet, radioprogrammene og webappen, uten annen programvare å installere. Legg det på en hub eller en datamaskin du allerede har, og åpne hjemmet ditt i nettleseren. Du trenger ingen konto. På en Mac kommer radioprogrammene senere.",
+    "version": "Versjon {version}",
+    "released": "Utgitt {date}",
+    "notes": "Versjonsmerknader",
+    "notYet": "Den første offentlige utgivelsen er under forberedelse. [Installasjonsveiledningen](install) viser hvordan den skal installeres."
+  },
+  "platforms": {
+    "eyebrow": "Plattformer",
+    "title": "Velg plattform",
+    "lead": "Velg én for å se hva du laster ned, trinnene og hva som er annerledes der.",
+    "elsewhere": "På mobilen? Åpne hjemmet ditt i mobilens nettleser. Selve HomeSM kjører på hver plattform som er merket {ready} her, også på en gammel Android-mobil.",
+    "label": "Plattformer",
+    "yours": "Ditt system",
+    "get": "Hva du laster ned",
+    "file": "Fil",
+    "size": "Størrelse",
+    "checksum": "Sjekksum",
+    "download": "Last ned",
+    "github": "Last ned fra {github}",
+    "sizes": "Størrelsene på filene som ble bygget {date}; de publiserte filene kan avvike.",
+    "steps": "Trinn",
+    "different": "Hva som er annerledes her",
+    "guide": "Alle kommandoene i installasjonsveiledningen",
+    "docs": "Mer i Running HomeSM",
+    "image": "Et minimalt image for x86-64 og ARM 64-bit, i det offentlige registeret til GitHub med hver utgivelse.",
+    "imageLink": "Se kommandoen",
+    "nothing": "Ingenting å laste ned. Veggskjermen er webappen, åpen i nettbrettets nettleser.",
+    "later": "Flere plattformer"
+  },
+  "docker": {
+    "eyebrow": "Containere",
+    "title": "Kjør det i Docker",
+    "lead": "Et minimalt image: HomeSM og webappen, og ingenting annet, ikke engang et skall. Det kjører som en vanlig bruker og holder hjemmet ditt i et volum.",
+    "registry": "Hver utgivelse publiserer imaget i det offentlige registeret til GitHub, fra og med den første. Du trenger ingen konto for å laste det ned.",
+    "label": "Docker-kommandoen",
+    "image": "{image} er det nyeste stabile imaget. Hjemmet ditt ligger i volumet {volume}, som lever lenger enn containeren.",
+    "network": "Bak en publisert port hører ikke HomeSM enheter som melder seg selv. På en Linux-maskin løser {host} i stedet for {port} det.",
+    "more": "Kjøre HomeSM i Docker"
+  },
+  "hardware": {
+    "eyebrow": "Maskinvare",
+    "title": "Maskinene det kjører på",
+    "lead": "En liten hub, en datamaskin eller en gammel mobil du allerede har, er nok.",
+    "caption": "Maskinene HomeSM kjører på",
+    "machine": "Maskin",
+    "chip": "Brikke",
+    "memory": "Minne",
+    "none": "Ikke oppgitt",
+    "radios": "Hva en radio trenger",
+    "radiosLead": "HomeSM når enhetene gjennom en radio: en som er bygget inn i huben, en USB-pinne eller en koordinator i nettverket ditt. På Android er det alltid den i nettverket ditt. Enheter på Wi-Fi og Ethernet trenger ingenting ekstra.",
+    "linux": "Thread, og oppsett av Matter-enheter over Bluetooth, krever Linux."
+  },
+  "box": {
+    "eyebrow": "I esken",
+    "title": "Hva som er i esken",
+    "lead": "Ett arkiv inneholder alt. Ingen konto, og ingen sky.",
+    "core": {
+      "title": "Kjernen",
+      "text": "Ett program holder hjemmet ditt: enheter, rom, regler, personer og rettighetene deres, historikk og sikkerhetskopier."
+    },
+    "app": {
+      "title": "Webappen",
+      "text": "Appen for alle skjermer, levert av kjernen. Åpne den i nettleseren på mobilen, nettbrettet eller datamaskinen."
+    },
+    "radios": {
+      "title": "Radioprogrammene",
+      "text": "Zigbee, Z-Wave, Matter og Thread, og Tailscale og WireGuard for å nå hjemmet ditt når du er borte. Hvert kjører som sitt eget program, og ett som stopper, startes igjen. Mac-versjonen har dem ikke ennå."
+    },
+    "account": {
+      "title": "Ingen konto",
+      "text": "Du setter opp hjemmet ditt på din egen maskin. Den første personen du oppretter, blir administrator."
+    },
+    "cloud": {
+      "title": "Ingen sky",
+      "text": "Hjemmet ditt kjører på maskinen din og fortsetter å virke med internett frakoblet."
+    },
+    "updates": {
+      "title": "Oppdateringer",
+      "text": "HomeSM sier fra om en ny versjon: hva som er nytt, hvor mye som lastes ned, og omtrent hvor lang tid det tar. Ingenting blir installert før du trykker «Oppdater». Da tar HomeSM en sikkerhetskopi av hjemmet ditt, installerer versjonen og starter på nytt. På Android lastes den nye appen ned, og Android spør deg før den installeres."
+    }
+  },
+  "verify": {
+    "eyebrow": "Sjekksummer",
+    "title": "Sjekk nedlastingen",
+    "lead": "Hver utgivelse oppgir sjekksummen for hver av filene sine i {sums}, ved siden av filene. Kjør dette i mappen med nedlastingen din:",
+    "label": "Sjekk sjekksummene",
+    "ok": "Den skriver {ok} ved siden av hver fil som stemmer.",
+    "windows": "På Windows viser PowerShell sjekksummen for en fil. Sammenlign den med filens linje i {sums}.",
+    "windowsLabel": "Sjekksummen for en fil på Windows",
+    "origin": "GitHub registrerer også hvor hver fil ble bygget. Med GitHubs eget kommandolinjeverktøy kan du sjekke at en fil er laget fra kildekoden til HomeSM, av arbeidsflyten som lager utgivelsene:",
+    "originLabel": "Sjekk hvor en fil ble bygget",
+    "updates": "Når HomeSM installerer en oppdatering selv, trenger du ikke noe av dette: det henter filen bare fra sitt eget kodelager på GitHub, sjekker SHA-512-sjekksummen og installerer ingenting som ikke stemmer."
+  },
+  "needs": {
+    "eyebrow": "Krav",
+    "title": "Minne og plass det trenger",
+    "lead": "Et helt hjem bruker under {memory} minne, og et program du ikke bruker, blir ikke lastet inn. Et mye brukt åpent system for hjemmeautomasjon krever en maskin med {gb} eller mer{note}.",
+    "memory": "Minnet til et helt hjem, med alle radioprogrammene i gang",
+    "disk": "Plassen på disken, med alle radioprogrammene",
+    "download": "Nedlastingen, radioprogrammene medregnet"
+  }
+}

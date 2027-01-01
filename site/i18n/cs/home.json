@@ -1,0 +1,786 @@
+{
+  "meta": {
+    "title": "{product} · Chytrá domácnost, kterou zvládne každý doma",
+    "description": "{product} spojí vaše světla, senzory a zařízení v jedné jednoduché aplikaci. Běží na jednom malém hubu nebo na PC, které už máte, funguje dál, i když vypadne internet, a od začátku je stavěný pro AI."
+  },
+  "hero": {
+    "eyebrow": "Chytrá domácnost pro každého",
+    "eyebrowTech": "Úsporná automatizace domácnosti",
+    "title": "Chytrá domácnost, kterou zvládne každý doma",
+    "titleTech": "Celá chytrá domácnost pod {memory}",
+    "lead": "{product} spojí vaše světla, senzory a zařízení v jedné jednoduché aplikaci. Běží na PC, které už máte, nebo na jednom malém hubu, a funguje dál, i když vypadne internet.",
+    "leadTech": "Nechte si své současné PC: žádný server nepotřebujete. {product} běží bez monitoru a otevřete ho v každém prohlížeči, na tomto PC nebo na Macu, Raspberry Pi, malém hubu, a dokonce i na starém telefonu s Androidem, který vám leží v šuplíku. Je napsaný v Rustu a naběhne asi za sekundu, bez cloudu a bez účtu.",
+    "pause": "Pozastavit animaci",
+    "tags": {
+      "hub": "Hub",
+      "car": "Přijíždí auto",
+      "garage": "Garážová vrata · otevírají se",
+      "porch": "Světlo u vchodu · zapnuto",
+      "post": "Přišla pošta",
+      "you": "Vy",
+      "door": "Vchodové dveře · otevřeno",
+      "hall": "Světlo v předsíni · zapnuto",
+      "evening": "Večerní scéna",
+      "blinds": "Žaluzie · zatahují se",
+      "heating": "Topení · {warm}",
+      "vacuum": "Vysavač · zpět do doku",
+      "livingRoom": "Obývák · {warm}",
+      "kitchen": "Kuchyně",
+      "hallRoom": "Předsíň",
+      "bedroom": "Ložnice · {cool}",
+      "bathroom": "Koupelna",
+      "garageRoom": "Garáž"
+    }
+  },
+  "film": {
+    "eyebrow": "Film",
+    "title": "Den doma s {product}",
+    "titleTech": "{product} pro ty, kdo ho stavějí a provozují",
+    "lead": "Krátký film bez zvuku: rodina, její domov a jedna společná aplikace.",
+    "leadTech": "Krátký film bez zvuku: skutečná aplikace, její čísla a jak je postavená.",
+    "alt": "Světlý dům bez přední stěny, rodina ve svých pokojích.",
+    "altTech": "Celá chytrá domácnost pod {memory} vedle domovské obrazovky aplikace.",
+    "controls": {
+      "play": "Přehrát film",
+      "pause": "Pozastavit",
+      "replay": "Přehrát znovu",
+      "time": "Čas ve filmu"
+    },
+    "story": "Co film ukazuje",
+    "family": [
+      "Dům se sám postaví a objeví se rodina; postupně se ozvou světla, seznamy, kalendář, chat, děti a energie.",
+      "Notebook ho nainstaluje ve třech krocích a běží na tom, co už máte.",
+      "Klepnutím na telefonu se rozsvítí lampa; pravidlo zabere tři klepnutí.",
+      "Rodinný kalendář, nákupní seznam a chat, stejné na každé obrazovce.",
+      "Mia má svůj pohled: svůj den, úkoly a hvězdy, svou hvězdnou lampu. Zámky zůstávají dospělým.",
+      "Tablet na zdi ukazuje, kam šla energie dne: ze slunce, sítě a baterie ke sporáku, lednici a zbytku.",
+      "Zařízení mnoha druhů, pak další domovy, vše v jedné aplikaci.",
+      "AI asistent zkontroluje světla a po dotazu zamkne dveře.",
+      "Přijde večer, dům zůstane rozsvícený, žádný cloud není potřeba a postkvantová bezpečnostní opatření jsou vestavěná."
+    ],
+    "tech": [
+      "Celá chytrá domácnost pod {memory}, open source, doma.",
+      "Počítače, systémy a procesory, na kterých běží.",
+      "Jeho paměť, program po programu.",
+      "Jak rychle startuje a odpovídá, a velikost stažení.",
+      "Aplikace na každé obrazovce: domovská obrazovka, plán, nástěnný panel.",
+      "Kam jde energie: tok, výkon teď, rok po měsících a měřiče, kterých se jednou zeptá, čím jsou.",
+      "Kalendář a seznamy, se kterými umí pracovat pravidla.",
+      "Chat s rodinou i s domovem.",
+      "Vlastní kalendář dítěte.",
+      "Práva podle skupin.",
+      "Mnoho domovů v jedné instalaci.",
+      "Několik sítí každého druhu.",
+      "Jedno pravidlo ve čtyřech pohledech.",
+      "Vyzkoušení pravidla dřív, než se spustí.",
+      "Co udělal každý běh.",
+      "Jedno jádro a kolem něj moduly.",
+      "Postkvantová bezpečnostní opatření, vestavěná: hybridní výměna klíčů na vlastních spojeních a jeden přepínač, který ji vyžaduje pro spojení zvenčí.",
+      "Napsáno v Rustu a spočítáno.",
+      "Méně hardwaru. Víc domova."
+    ]
+  },
+  "numbers": {
+    "title": "Jak málo potřebuje",
+    "simple": {
+      "title": "Snadné pro všechny doma",
+      "oneApp": {
+        "title": "Jedna aplikace na všechno",
+        "text": "Světla, senzory a zařízení mnoha značek pohromadě na jednom místě."
+      },
+      "noCode": {
+        "title": "Pravidla bez kódu",
+        "text": "Sestavte, co váš domov dělá, z karet v běžném jazyce."
+      },
+      "anyScreen": {
+        "title": "Na jakékoli obrazovce",
+        "text": "Na telefonu, tabletu na zdi nebo počítači, přímo v prohlížeči."
+      },
+      "offline": {
+        "title": "Funguje bez internetu",
+        "text": "Váš domov běží dál, i když vypadne připojení."
+      }
+    },
+    "memory": "Paměť celého domova, když běží všechny rádiové programy",
+    "download": "Stažený soubor včetně rádiových programů",
+    "latency": "Od hlášení senzoru po příkaz pravidla",
+    "start": "Doba spuštění",
+    "note": "Změřeno {date} na {machine} ({board}) v testovací domácnosti s {devices} zařízeními: rezidentní paměť jádra, programu pro telefony a programů Zigbee, Z-Wave, Matter a Thread, {all}, ve verzi {product} {version}. Se samotným Zigbee je to {zigbee}. Program Tailscale, který slouží k přístupu zvenčí, přidá {outside}. Stažený soubor má velikost archivu pro Linux. Doba od hlášení po příkaz je medián uvnitř {product}. Spuštění je doba jádra od startu po první odpověď, když se spouští znovu."
+  },
+  "hardware": {
+    "eyebrow": "Hardware",
+    "title": "Běží skoro na ničem",
+    "lead": "Desky, na kterých běží, a notebook, PC, mini PC, telefon nebo tablet, které už možná máte. Čip a paměť každého z nich najdete na [stránce Stáhnout](download).",
+    "examples": "{first}, {second} a další",
+    "pause": "Pozastavit otáčející se řadu desek",
+    "simple": {
+      "title": "Stačí mu malá krabička",
+      "lead": "Postavte malý hub na poličku, nebo použijte notebook či PC, které už máte.",
+      "hub": {
+        "title": "Malý hub",
+        "text": "SMHUB má rádia pro vaše světla a senzory vestavěná. Postavte ho na poličku a nechte zapnutý."
+      },
+      "pc": {
+        "title": "Počítač, který už máte",
+        "text": "Notebook nebo PC, které zůstává doma zapnuté, může řídit i váš domov, s Linuxem, Windows nebo macOS."
+      }
+    },
+    "built": "{product} je napsaný v Rustu. Toto jsou jeho sestavení, bez dalšího softwaru k instalaci:",
+    "start": {
+      "title": "Nejrychlejší způsob, jak začít",
+      "pause": "Pozastavit přepínání mezi oběma způsoby",
+      "pc": {
+        "tab": "Vaše současné PC",
+        "title": "Spusťte ho na svém současném PC",
+        "get": "Stáhněte si {product} pro Windows, Linux nebo macOS a rozbalte ho.",
+        "run": "Dvakrát na něj klikněte a váš domov se otevře v prohlížeči.",
+        "radios": "Zařízení na Wi-Fi a Ethernetu nepotřebují nic navíc. Pro zařízení Zigbee, Z-Wave a Thread přidejte rádiový USB adaptér.",
+        "note": "USB adaptéry fungují ve Windows a Linuxu, na Macu zatím ne. Thread vyžaduje Linux."
+      },
+      "smhub": {
+        "title": "Pořiďte si SMHUB a spusťte ho",
+        "radios": "Vše pro celou chytrou domácnost v jedné malé krabičce: Zigbee, Thread, infračervené ovládání, Z-Wave a dokonce i 4G.",
+        "note": "Infračervené ovládání a místo pro rádio Z-Wave a 4G modem mají Essentials a Premium. Nano má jedno rádio, pro Zigbee nebo Thread.",
+        "models": "Prohlédnout modely SMHUB"
+      },
+      "on": "Zapněte svůj SMHUB.",
+      "install": "Otevřete {apps} a nainstalujte {product}.",
+      "word": {
+        "apps": "Aplikace",
+        "install": "Nainstalovat",
+        "start": "Spustit"
+      },
+      "kind": "Chytrá domácnost"
+    }
+  },
+  "footprint": {
+    "eyebrow": "Nároky",
+    "title": "Paměť zdražila. {product} jí skoro nepotřebuje.",
+    "lead": "Ceny pamětí v roce {year} prudce vzrostly{n1} a rozšířený otevřený systém pro automatizaci domácnosti žádá počítač s {gb} nebo více{n2}. {product} provozuje celý domov s méně než {memory}{n3}, takže stačí malé nebo staré zařízení.",
+    "prices": "{source}, tisková zpráva o smluvních cenách DRAM pro PC, {date}.",
+    "timing": "Spuštění: jádro od startu po první odpověď, když se spouští znovu a jeho data už tam jsou; úplně první spuštění trvá {first}. Procesor: samotné jádro po dobu {minutes} minut v testovací domácnosti s {devices} zařízeními. Obojí s produkčním sestavením {product} {version}, {date}.",
+    "caption": "Změřeno na {machine}{n4}",
+    "start": "Spuštění od startu po první odpověď",
+    "startValue": "{seconds} s",
+    "cpu": "Vytížení procesoru jádrem v běžném domově",
+    "cpuValue": "{percent} % jednoho jádra",
+    "installed": "Po instalaci, včetně všech rádiových programů",
+    "installedValue": "~{mb} MB",
+    "download": "Stažený soubor, archiv pro Linux",
+    "downloadValue": "~{mb} MB",
+    "simple": {
+      "eyebrow": "Vaše, doma",
+      "title": "Váš domov zůstává váš",
+      "lead": "Všechno běží u vás doma, na vašem vlastním hubu nebo počítači.",
+      "offline": {
+        "title": "Funguje, i když vypadne internet",
+        "text": "Světla, topení i vaše pravidla fungují dál bez internetu."
+      },
+      "private": {
+        "title": "Vaše data zůstávají doma",
+        "text": "Co se děje doma, se uchovává na vašem vlastním hubu nebo počítači."
+      },
+      "account": {
+        "title": "Bez účtu",
+        "text": "Nic ho nemůže vypnout zvenčí: žádná kontrola licence a žádný účet."
+      },
+      "quick": {
+        "title": "Reaguje hned",
+        "text": "Světla a pravidla reagují okamžitě, protože nic nečeká na vzdálený server."
+      }
+    }
+  },
+  "platforms": {
+    "eyebrow": "Platformy",
+    "title": "Běží na tom, co už vlastníte",
+    "lead": "Každé sestavení je jeden archiv, nic dalšího k instalaci. Níže každá platforma s procesorem a sestavením; jeden soubor zálohy přenese vaše místnosti, pravidla, lidi a historii z jedné na druhou.",
+    "arch": "{arch}, sestavení {build}",
+    "noBuild": "{arch}, zatím bez sestavení",
+    "simple": {
+      "title": "Používejte ho na každé obrazovce, kterou máte",
+      "lead": "Spusťte ho jednou doma a pak otevírejte svůj domov na telefonu, tabletu na zdi nebo na jakémkoli počítači.",
+      "phone": {
+        "title": "Váš telefon",
+        "text": "Otevřete svůj domov v prohlížeči telefonu. Nic k instalaci."
+      },
+      "wall": {
+        "title": "Tablet na zdi",
+        "text": "Z každého tabletu se stane obrazovka na zdi pro celou rodinu. Nic k instalaci."
+      },
+      "browser": {
+        "title": "Jakýkoli počítač doma",
+        "text": "Otevřete svůj domov v prohlížeči, na kterémkoli počítači v domě."
+      },
+      "move": {
+        "title": "Přesuňte se, kdy chcete",
+        "text": "Začněte na notebooku nebo PC a později přejděte na malý hub. Jeden soubor zálohy přenese vaše místnosti, pravidla, lidi a historii."
+      }
+    },
+    "yours": "Váš systém",
+    "more": "Vyberte svou platformu",
+    "releases": "Všechna vydání na GitHubu"
+  },
+  "screens": {
+    "eyebrow": "Každý den",
+    "title": "Přívětivý pro všechny doma",
+    "lead": "Ve výchozím stavu jednoduchý. Každá možnost na jeden přepínač.",
+    "label": "Obrazovky HomeSM",
+    "tabs": {
+      "home": {
+        "tab": "Domov",
+        "title": "Celý domov na jedné obrazovce.",
+        "text": "Plán vašeho domova, kamery, teplo a to, kde kdo je, na obrázku, který si vyberete.",
+        "alt": "Domovská obrazovka přes fotku jezera: plán přízemí, mapa s rodinou, kamery na zahradě a u vchodových dveří, termostat a lampa."
+      },
+      "garden": {
+        "tab": "Na fotce",
+        "title": "Ovládejte věci přímo tam, kde jsou.",
+        "text": "Vyfoťte místnost nebo zahradu a umístěte na fotku její lampy, žaluzie a hodnoty.",
+        "alt": "Fotka domu a jeho zahrady s kulatými tlačítky: lampy, markýza, reproduktor, zavlažování a venkovní teplota."
+      },
+      "look": {
+        "tab": "Váš vlastní vzhled",
+        "title": "Každý si ho udělá po svém.",
+        "text": "Každý si vybere barvy, obrázek za obrazovkou a karty na ní.",
+        "alt": "Dětská domovská obrazovka ve fialové přes kresbu dinosaura voskovkami: domácí práce, co je dál, ložnice a její lampy."
+      },
+      "rule": {
+        "tab": "Pravidlo",
+        "title": "Pravidla z karet v běžném jazyce.",
+        "text": "Když se stane tohle, jen pokud platí tamto, pak udělej tohle. Žádný kód k psaní.",
+        "alt": "Pravidlo v jednoduchém zobrazení: když, jen pokud, pak."
+      },
+      "flow": {
+        "tab": "Jako tok",
+        "title": "Stejné pravidlo jako tok.",
+        "text": "Každý krok a kam vede, vedle něj kroky, které můžete přidat.",
+        "alt": "Stejné pravidlo jako tok, vedle něj kroky k přidání."
+      },
+      "history": {
+        "tab": "Historie",
+        "title": "Každé zařízení si pamatuje.",
+        "text": "Jeho aktuální hodnoty a jak se měnily za poslední den.",
+        "alt": "Klimatický senzor s hodnotami a 24 hodinami teploty."
+      },
+      "phone": {
+        "tab": "Na telefonu",
+        "title": "Stavěno nejdřív pro telefon.",
+        "text": "Stejný domov v kapse, v jakémkoli prohlížeči.",
+        "alt": "Obývací pokoj na telefonu: jeho nálady, světlo a zařízení."
+      }
+    },
+    "points": {
+      "builds": {
+        "title": "Domovská obrazovka se sestaví sama",
+        "text": "Váš domov se objeví místnost po místnosti. Nic není třeba předem uspořádat."
+      },
+      "rules": {
+        "title": "Pravidla z karet v běžném jazyce, bez kódu",
+        "text": "Vyberte když, jen pokud a pak. HomeSM pravidlo zkontroluje při uložení."
+      },
+      "people": {
+        "title": "Každý má svá oprávnění",
+        "text": "Host dostane jednu místnost. Dítě neotevře dveře."
+      }
+    },
+    "pointsTech": {
+      "builds": {
+        "title": "Rozvržení podle místností a zařízení",
+        "text": "Domovská obrazovka rozvrhne každou místnost podle zařízení v ní. Každá osoba si uchovává vlastní rozvržení pro telefon, širokou obrazovku a nástěnný panel."
+      },
+      "rules": {
+        "title": "Pravidla kontrolovaná při uložení",
+        "text": "Pravidlo, které nemůže fungovat, je odmítnuto dřív, než poběží, a každý problém je pojmenován. Stejné pravidlo se otevře ve čtyřech zobrazeních: jednoduché, pokročilé, text a tok."
+      },
+      "people": {
+        "title": "Oprávnění pro každou osobu, místnost po místnosti",
+        "text": "Hosté, děti i správci mají každý svá oprávnění a každá změna zaznamená pravidlo, osobu nebo tlačítko, které za ní stojí."
+      }
+    },
+    "plan": {
+      "title": "Váš domov shora",
+      "lead": "Nakreslete každé podlaží jednou. Od té chvíle plán ukazuje váš domov takový, jaký je právě teď.",
+      "label": "Denní doba na plánu",
+      "day": {
+        "tab": "Den",
+        "text": "Ve dne svítí slunce dovnitř okny, která jsou k němu otočená.",
+        "alt": "Plán domu ve dne: garáž samostatně vedle domu s autem uvnitř, kuchyně, obývací pokoj a předsíň, sluneční světlo okny, otevřené dveře na terasu, všechny lampy zhasnuté a otevřená poštovní schránka u ulice."
+      },
+      "night": {
+        "tab": "Noc",
+        "text": "V noci každá rozsvícená lampa osvětlí podlahu kolem sebe vlastní barvou.",
+        "alt": "Stejné podlaží v noci: lampy svítí teple bílou, oranžovou, fialovou a tyrkysovou, roleta v obývacím pokoji je stažená, okno v kuchyni otevřené, garážová vrata zavřená a poštovní schránka zavřená."
+      },
+      "points": {
+        "tap": {
+          "title": "Klepnutím lampu přepnete",
+          "text": "Klepněte na lampu na plánu a zapnete ji nebo vypnete. Podržte kterékoli zařízení a uvidíte, co hlásí."
+        },
+        "state": {
+          "title": "Dveře a okna tak, jak jsou",
+          "text": "Dveře, okna, žaluzie a garážová vrata ukazují svůj skutečný stav: otevřeno nebo zavřeno, jak hluboko jsou stažené, zamčeno nebo ne. Senzor v poštovní schránce ukáže, kdy přišla pošta."
+        },
+        "sun": {
+          "title": "Slunce tam, kde opravdu je",
+          "text": "Nastavte, kde je sever, a slunce bude svítit správnými okny podle polohy vašeho domova a denní doby. Od soumraku plán tmavne, takže rozsvícené lampy vyniknou."
+        }
+      },
+      "hood": {
+        "rooms": "Všechny místnosti podlaží jsou na jednom plánu: vidíte je všechny najednou a odtud ovládáte kteroukoli z nich.",
+        "drawn": "Každá obrazovka a každá záloha má stejný plán.",
+        "place": "Zařízení umístíte tak, že ho přetáhnete ze seznamu zařízení, která ještě nejsou na plánu. Místnosti, zdi, dveře, okna, nábytek a texty se kreslí do mřížky.",
+        "network": "Karta zařízení může na plánu ukázat jeho síť: čáru od místa, kde síť začíná, ke každému jejímu zařízení, v barvě jeho signálu. Funguje to pro {zigbee}, {zwave}, {thread}, {bluetooth} a {wifi}.",
+        "floors": "Nakreslete tolik podlaží, kolik má váš domov, každé s vlastním plánem."
+      }
+    },
+    "wall": {
+      "title": "Z každého tabletu se stane nástěnný panel",
+      "lead": "Pověste tablet na zeď a ukáže jednu stránku vaší domovské obrazovky a nic jiného. Návštěva může rozsvítit, ale do nastavení se nedostane.",
+      "label": "Kde se domovská obrazovka zobrazuje",
+      "app": {
+        "tab": "V aplikaci",
+        "text": "V aplikaci má domovská obrazovka vedle sebe nabídku a každá část domova je na jedno klepnutí.",
+        "alt": "Domovská obrazovka v prohlížeči: vedle ní nabídka a plán, mapa, kamery a lampa přes fotku jezera."
+      },
+      "wall": {
+        "tab": "Na zdi",
+        "text": "Na zdi domovská obrazovka vyplní tablet, s vlastním rozvržením, většími tlačítky a bez nabídek. Zámek v rohu je cesta ven.",
+        "alt": "Nástěnný panel na tabletu: čas, počasí, plán podlaží, co je dnes dál a dvě lampy, žádná nabídka a zámek v dolním rohu."
+      },
+      "idle": {
+        "caption": "Když se ho nikdo nedotýká",
+        "alt": "Nástěnný panel, když se ho nikdo nedotýká: fotka srubu u jezera s časem a datem v rohu."
+      },
+      "how": "Jak ho používat",
+      "steps": {
+        "start": "Na tabletu se přihlaste a otevřete {settings} › {browser} › {panel}. Vyberte, co má ukazovat, {home} nebo vlastní stránku, a klepněte na {make}. Nebo otevřete adresu svého domova s {code} na konci.",
+        "startSimple": "Na tabletu se přihlaste a otevřete {settings} › {browser} › {panel}. Vyberte, co má ukazovat, {home} nebo vlastní stránku, a klepněte na {make}.",
+        "use": "Při prvním dotyku vyplní obrazovku a nechá ji zapnutou. Karty a tlačítka jsou větší a nejsou tu žádné nabídky. Po dvou minutách bez dotyku ukáže velký čas a datum, nebo ve dne jednu po druhé fotky vašeho domova. Mezi západem a východem slunce je ztlumený a klepnutím se na minutu rozjasní.",
+        "leave": "Pro odchod podržte zámek v dolním rohu dvě sekundy a přihlaste se. Nebo zadejte PIN, který panelu přidělil správce."
+      },
+      "hood": {
+        "address": "Otevřete {home} pro panel domovské obrazovky, nebo {page} pro vlastní stránku. Přesnou adresu ukáže nastavení.",
+        "home": "http://<počítač>:{port}/?panel",
+        "page": "http://<počítač>:{port}/?panel=<stránka>",
+        "known": "Správce z něj může udělat panel, který hub zná, s názvem, vlastním rozvržením a PINem o 4 až 8 číslicích. Může začínat na domovské obrazovce, stránce nebo plánu a jeho hodiny lze vypnout.",
+        "layouts": "V editoru domovské obrazovky může mít každý druh obrazovky vlastní rozvržení: {phone}, {wide} a {panel}.",
+        "app": "Panel je stejná webová aplikace, v jakémkoli moderním prohlížeči. Žádnou samostatnou aplikaci není třeba instalovat."
+      }
+    }
+  },
+  "family": {
+    "eyebrow": "Rodinný život",
+    "title": "Den vaší rodiny v jedné aplikaci",
+    "lead": "Kalendář, nákupní seznam a rodinný chat jsou vedle světel a topení. Každý vidí to, co je jeho.",
+    "leadTech": "Kalendáře, seznamy a chat jsou uložené přímo v domově, na vašem vlastním hubu, a mohou je používat pravidla.",
+    "label": "Obrazovky rodinného dne",
+    "tabs": {
+      "calendar": {
+        "tab": "Kalendář",
+        "text": "Týden rodiny: každý kalendář ve své barvě, u každé události osoba, které se týká.",
+        "alt": "Týden v kalendáři: škola, zubař, týmová schůzka, klavír, plavání a fotbal, každý kalendář ve své barvě a u každé události osoba, které se týká."
+      },
+      "kids": {
+        "tab": "Děti",
+        "text": "Vlastní pohled dítěte: den jako cesta, úkoly a hvězdy.",
+        "alt": "Miin pohled na její den: co je teď a co bude dál, její den jako cesta a její úkoly s hvězdami."
+      },
+      "chat": {
+        "tab": "Chat",
+        "text": "Rodina si povídá a domov může odpovídat taky.",
+        "alt": "Rozhovor rodiny v chatu aplikace, s reakcemi na zprávy."
+      },
+      "lists": {
+        "tab": "Seznamy",
+        "text": "Jeden nákupní seznam pro všechny, rozdělený do sekcí.",
+        "alt": "Nákupní seznam rozdělený do sekcí, například ovoce a zelenina, s množstvím u každé položky."
+      }
+    },
+    "points": {
+      "calendar": {
+        "title": "Jeden kalendář pro celou rodinu",
+        "text": "Události všech na jednom místě. Propojte kalendáře, které už používáte, a uvidíte, že se dvě události kryjí, dřív než k tomu dojde."
+      },
+      "kids": {
+        "title": "Pohled pro děti",
+        "text": "Velké obrázky a málo slov: co je teď a co bude dál, úkoly s hvězdami a počet spaní do narozenin."
+      },
+      "chat": {
+        "title": "Chat s rodinou i s domovem",
+        "text": "Mluvte se všemi doma. Popřejte domovu dobrou noc, a on udělá, co jste zvolili, a odpoví."
+      },
+      "alarm": {
+        "title": "Budík, který zná váš den",
+        "text": "Vzbudí vás dřív, když je vaše první událost brzy: telefon ukáže budík a světla se pomalu rozsvítí."
+      }
+    },
+    "pointsTech": {
+      "calendar": {
+        "title": "Kalendáře doma, synchronizované",
+        "text": "Den, Týden, Měsíc a Nadcházející. Jakýkoli server CalDAV oběma směry, kalendářová aplikace přímo ve vašem telefonu, kalendáře ze sdíleného odkazu, státní svátky a školní prázdniny, označené kolize a počasí v místě události."
+      },
+      "kids": {
+        "title": "Pohled pro děti",
+        "text": "Spustí se dítěti a nástěnný panel na něm může začínat: teď a dál v kruhu, který se plní, domácí práce ze seznamů s hvězdami a „Přečti mi to“ na reproduktoru v domově."
+      },
+      "chat": {
+        "title": "Chat, na který umí odpovídat pravidla",
+        "text": "Konverzace rodiny, skupin a dvou osob, uložené na vašem hubu. Pravidlo slyší zprávu pro domov a odpoví na ni, s tlačítky a čekáním na odpověď."
+      },
+      "alarm": {
+        "title": "Budík s hotovým pravidlem",
+        "text": "Upozornění s tlačítky Odložit a Zastavit, dřív kvůli časným událostem, volné dny vynechá, noční klid ho nikdy nezadrží. „Probouzet se s domovem“ pomalu rozsvítí světla, otevře žaluzie a předem zatopí."
+      }
+    }
+  },
+  "energy": {
+    "eyebrow": "Energie",
+    "title": "Podívejte se, kam jde vaše energie",
+    "lead": "Elektřina, plyn a voda, den po dni, a kde je máte, i slunce a baterie.",
+    "leadTech": "Každého měřiče se HomeSM jednou zeptá, co měří, a souhrn každého dne se v domově uchovává navždy: podle zařízení, podle místnosti a podle zdroje, za váš vlastní tarif.",
+    "alt": "Stránka Energie: energie jednoho dne, dovnitř ze sítě, ze slunce a z baterie a ven do zařízení.",
+    "points": {
+      "where": {
+        "title": "Kam šla",
+        "text": "Obraz dne: dovnitř ze sítě, ze slunce a z baterie, ven do místností a zařízení."
+      },
+      "most": {
+        "title": "Co spotřebovalo nejvíc",
+        "text": "Zařízení a místnosti, které spotřebovaly nejvíc, co běží stále, a upozornění, když něco zůstane zapnuté."
+      },
+      "sun": {
+        "title": "Slunce a baterie",
+        "text": "Kolik vaší energie přišlo z vlastní střechy a co baterie uschovala na večer."
+      },
+      "hours": {
+        "title": "Lepší hodiny",
+        "text": "Dnešní večerní plán uvádí nejlepší hodiny pro pračku, myčku a sušičku."
+      }
+    },
+    "pointsTech": {
+      "where": {
+        "title": "Tok a součty",
+        "text": "Přehled, Elektřina, Místnosti, Plyn, Voda a Teď, po dnech, týdnech, měsících, letech nebo zúčtovacích obdobích, ve srovnání s loňským rokem, s nízkoemisním podílem sítě."
+      },
+      "most": {
+        "title": "Upozornění a trvalý odběr",
+        "text": "Hotová upozornění, každé zapnuté, až když si ho zvolíte: zůstalo zapnuté, měřič mlčí, daleko nad obvyklou spotřebou, tekoucí voda, rozpočet, příkon a fáze. Trvalý odběr se najde sám."
+      },
+      "sun": {
+        "title": "Fotovoltaika, baterie a měřiče",
+        "text": "SMA, SolarEdge, KOSTAL a další přes SunSpec, Fronius, Tesla Powerwall 2 a Powerwall+, Huawei a Sungrow, OpenDTU, chytré elektroměry P1 a měřiče na Shelly, ESPHome, MQTT, Z-Wave a Matter."
+      },
+      "hours": {
+        "title": "Tarify a plány",
+        "text": "Pevné, podle denní doby nebo po čtvrthodinách, s poplatky za rezervovaný příkon; nejlepší hodiny pro spotřebiče, cíle a rozpočty a hon na spotřebu pro děti."
+      }
+    }
+  },
+  "editors": {
+    "eyebrow": "Editory",
+    "title": "Udělejte si ho po svém",
+    "lead": "Každý editor ukazuje vše, co můžete přidat, na jedno klepnutí.",
+    "label": "Editory HomeSM",
+    "home": {
+      "tab": "Domovská obrazovka",
+      "text": "Domovská obrazovka v režimu úprav s otevřenou nabídkou {add}.",
+      "alt": "Domovská obrazovka v režimu úprav s otevřenou galerií karet: domácí práce, srážkový radar, mapa domácnosti, co je dál, obraz z kamery, podlaží plánu, obrázek s ovládáním, webová stránka a karty od jiných.",
+      "figure": "Druhy karet k přidání",
+      "note": "Spočítáno ve zdrojovém kódu {product} dne {date}: druhy karet v galerii, karta chatu, která se zobrazuje, když je chat zapnutý, a karta filtru, kterou přidává {more}.",
+      "points": {
+        "cards": {
+          "title": "Karta na všechno",
+          "text": "Zařízení, místnosti, kamery, mapa, plán podlaží, fotka s ovládáním, předpověď, energie, seznamy a další."
+        },
+        "pages": {
+          "title": "Vlastní stránky a oblíbené",
+          "text": "Přidejte stránku pro každou část dne a označte hvězdičkou karty, které chcete mít nahoře."
+        },
+        "own": {
+          "title": "Každý si to uspořádá po svém",
+          "text": "Každá osoba má vlastní obrazovku s rozvržením pro telefon, širokou obrazovku a nástěnný panel."
+        }
+      }
+    },
+    "rules": {
+      "tab": "Pravidla",
+      "text": "Pravidlo v zobrazení {flow}, vedle něj všechny druhy kroků k přidání.",
+      "textSimple": "Pravidlo nakreslené jako obrázek svých kroků, vedle něj všechny druhy kroků, které můžete přidat.",
+      "alt": "Pravidlo v zobrazení Tok: při západu slunce, pokud je někdo doma, ztlum lampy v obývacím pokoji, počkej 10 minut, pak zatáhni rolety a dej vědět všem doma. Kroky k přidání jsou vlevo.",
+      "figure": "Druhy spouštěčů, podmínek a kroků",
+      "note": "Spočítáno ve zdrojovém kódu {product} dne {date}: co editor pravidel nabízí k přidání, včetně pokročilých druhů.",
+      "points": {
+        "views": {
+          "title": "Čtyři zobrazení jednoho pravidla",
+          "text": "Přepínejte jedno pravidlo mezi čtyřmi zobrazeními: {simple}, {advanced}, {text} a {flow}."
+        },
+        "viewsSimple": {
+          "title": "Nejdřív jednoduše, víc, když chcete",
+          "text": "Začněte jednoduchým zobrazením pravidla. Když budete chtít, přepněte na podrobnější, nebo na obrázek jeho kroků."
+        },
+        "blocks": {
+          "title": "Hotové bloky",
+          "text": "Začněte hotovým pravidlem, například světlem, které reaguje na pohyb, a vyplňte prázdná místa."
+        },
+        "checked": {
+          "title": "Kontrola už při sestavování",
+          "text": "HomeSM kontroluje pravidlo, zatímco ho sestavujete, a pojmenuje každý problém dřív, než poběží."
+        }
+      }
+    },
+    "plan": {
+      "tab": "Půdorys",
+      "text": "Plán po stisknutí {edit}: kreslicí nástroje a nábytek k umístění.",
+      "alt": "Editor plánu: nástroje pro kreslení místností, zdí, dveří, oken, nábytku, textů a šrafovaných ploch, nábytek k umístění, například postel, pohovka, auto a poštovní schránka, přízemí domu a zařízení, která ještě nejsou na plánu.",
+      "figure": "Kusy nábytku",
+      "note": "Spočítáno ve zdrojovém kódu {product} dne {date}: nábytek, který nabízí editor plánu.",
+      "points": {
+        "draw": {
+          "title": "Kreslení na centimetry",
+          "text": "Kreslete místnosti a zdi do mřížky v centimetrech. Každá místnost při kreslení ukazuje svou plochu."
+        },
+        "drawSimple": {
+          "title": "Nakreslete svůj domov",
+          "text": "Nakreslete místnosti, zdi, dveře a okna každého podlaží. Každá místnost při kreslení ukazuje svou velikost."
+        },
+        "follow": {
+          "title": "Dveře a okna podle skutečnosti",
+          "text": "Propojte dveře nebo okno s jeho senzorem a žaluzii, roletu nebo garážová vrata s jejich motorem."
+        },
+        "followSimple": {
+          "title": "Dveře a okna tak, jak jsou",
+          "text": "Spárujte dveře nebo okno s jeho senzorem a žaluzii nebo garážová vrata s jejich motorem a plán je ukáže otevřené nebo zavřené."
+        },
+        "drag": {
+          "title": "Přetáhněte na něj zařízení",
+          "text": "Zařízení, která ještě nejsou na plánu, čekají v seznamu vedle něj. Přetáhněte každé tam, kde je."
+        }
+      }
+    }
+  },
+  "unique": {
+    "eyebrow": "Nad rámec běžného",
+    "title": "Umí to, co jiní obcházejí",
+    "networks": {
+      "title": "Několik sítí každého druhu najednou",
+      "text": "Sítě Zigbee: až {networks}, jedna na rádio, celkem až {devices} zařízení; sítě Thread: až {thread}; jedna síť Z-Wave na každý ovladač, několik vedle sebe; několik sítí Matter, každá s vlastními klíči."
+    },
+    "homes": {
+      "title": "Mnoho domovů v jedné aplikaci",
+      "text": "Až {homes} domovů v jedné instalaci, každý soukromý, například byty v bytovém domě. Domov se může propojit s domovy, které běží na jiných počítačích, až {links} propojení."
+    },
+    "diagram": "Jedna aplikace obsluhuje dva domovy a bytový dům. V prvním domově běží vedle sebe několik sítí zařízení.",
+    "pause": "Pozastavit animaci více domovů",
+    "drawing": {
+      "hub": "Hub",
+      "title": "Domovy",
+      "home": "Domov",
+      "cabin": "Chata",
+      "parents": "Byt rodičů",
+      "office": "Kancelář",
+      "building": "Bytový dům",
+      "buildingTag_one": "Bytový dům: {count} byt",
+      "buildingTag_few": "Bytový dům: {count} byty",
+      "buildingTag_many": "Bytový dům: {count} bytu",
+      "buildingTag_other": "Bytový dům: {count} bytů",
+      "evening": "Večerní scéna",
+      "heating": "Topení na {temp}",
+      "lightsOn": "Světla zapnutá",
+      "lightsOff": "Světla vypnutá",
+      "flats_one": "{count} byt",
+      "flats_few": "{count} byty",
+      "flats_many": "{count} bytu",
+      "flats_other": "{count} bytů"
+    },
+    "simple": {
+      "title": "Roste s vaším domovem i rodinou",
+      "homes": {
+        "title": "Všechny vaše domovy v jedné aplikaci",
+        "text": "Váš dům, byt rodičů a chata, každý na vlastním hubu, vedle sebe v jedné aplikaci."
+      },
+      "devices": {
+        "title": "Místo pro každé zařízení",
+        "text": "Přidávejte lampy, senzory a spínače, jak váš domov roste. Vejde se i bytový dům, každý byt soukromý."
+      },
+      "replay": {
+        "title": "Vyzkoušejte pravidlo na včerejšku",
+        "text": "Podívejte se, co by nové pravidlo udělalo včera, než ho necháte běžet."
+      },
+      "explain": {
+        "title": "Zeptejte se proč",
+        "text": "Zeptejte se kteréhokoli světla, proč se rozsvítilo, a uvidíte pravidlo, osobu nebo tlačítko, které za tím stojí."
+      }
+    },
+    "replay": {
+      "title": "Otestujte pravidlo na včerejšku",
+      "text": "Přehrajte nové pravidlo nad tím, co se skutečně stalo, a uvidíte, co by udělalo, než mu začnete věřit."
+    },
+    "explain": {
+      "title": "Každá akce vysvětlená",
+      "text": "Zeptejte se kteréhokoli zařízení, proč se změnilo. HomeSM ukáže pravidlo, osobu nebo tlačítko, které za tím stojí."
+    },
+    "linked": "Propojte domov, který běží na jiném počítači, například byt rodičů. Vidíte a ovládáte, co sdílí, a jeho zařízení se mohou účastnit vašich pravidel.",
+    "lan": "Přes vaši domácí síť nebo vlastní VPN",
+    "relay": "Přes HomeSM Remote Link"
+  },
+  "ai": {
+    "eyebrow": "AI na prvním místě",
+    "title": "Od začátku stavěný pro AI",
+    "lead": "{product} má vestavěný místní server MCP: AI asistent ve vaší domácí síti pracuje s vaším domovem pomocí {count} nástrojů, s vašimi oprávněními a ničím víc. Nyní se testuje.",
+    "simple": {
+      "title": "Ptejte se domova vlastními slovy",
+      "lead": "Mluvte s AI asistentem o svém domově jako s člověkem. Udělá jen to, co smíte vy, a zeptá se vás, než odemkne dveře nebo otevře garáž. Tato funkce se nyní testuje.",
+      "words": {
+        "title": "Jen to, co smíte",
+        "text": "Asistent vidí a dělá jen to, co smíte vy, a jeho přístup můžete kdykoli odebrat."
+      },
+      "ask": {
+        "title": "Před otevřením se zeptá",
+        "text": "Než odemkne dveře, vypne alarm nebo otevře garáž, nejdřív se vás zeptá."
+      },
+      "drafts": {
+        "title": "Nápady čekají na vaše ano",
+        "text": "Může vám navrhnout nové pravidlo. Nic se nestane, dokud ho neschválíte."
+      },
+      "step": {
+        "title": "Pravidla, která se mohou zeptat AI",
+        "text": "Pravidlo se může jako jeden ze svých kroků zeptat AI, s vaším vlastním účtem AI."
+      }
+    },
+    "chat": {
+      "label": "Ukázkový rozhovor s AI asistentem o domově",
+      "head": "Ukázka s vaším AI asistentem",
+      "you": "Vy",
+      "assistant": "Asistent",
+      "tools": "Použité nástroje",
+      "q1": "Je dole ještě něco zapnuté?",
+      "a1": "Dole jsou ještě zapnuté dvě věci: světlo v kuchyni a televize. Mám je vypnout?",
+      "q2": "Otevři garáž.",
+      "a2": "Otevření garáže vyžaduje vaše potvrzení. HomeSM se vás teď ptá.",
+      "confirm": "Otevřít garážová vrata?",
+      "yes": "Potvrdit",
+      "no": "Zrušit"
+    },
+    "words": {
+      "title": "Vaše oprávnění, zaznamenaná jako činnost asistenta",
+      "text": "Asistent jedná s oprávněními osoby, která ho připojila, tokenem vytvořeným v nastavení. Vše, co udělá, se zaznamená jako jeho činnost, pro tu osobu, a jeho přístup lze kdykoli odebrat."
+    },
+    "ask": {
+      "title": "Zámky a alarmy na vás počkají",
+      "text": "Příkazy pro zámky, alarmy, garážová vrata a brány čekají na potvrzení osoby. Asistent, který se zeptat nemůže, je odmítnut."
+    },
+    "drafts": {
+      "title": "Návrhy čekají na schválení",
+      "text": "Asistent navrhne pravidlo, rutinu nebo scénu. Návrh nic nedělá, dokud ho člověk neschválí."
+    },
+    "step": {
+      "title": "Krok AI v pravidle",
+      "text": "Jeden krok pravidla položí otázku modelu AI, s vaším vlastním klíčem."
+    },
+    "protocol": "Server MCP je místní: je součástí {product} na vašem vlastním zařízení a odpovídá AI asistentům ve vaší domácí síti, každému s tokenem vytvořeným v nastavení. Není otevřený do internetu. MCP je otevřený protokol, který používají AI asistenti jako {claude}; tady běží přes {transport} na {endpoint}.",
+    "tools_one": "{count} nástroj:",
+    "tools_few": "{count} nástroje:",
+    "tools_many": "{count} nástroje:",
+    "tools_other": "{count} nástrojů:",
+    "typed": "Každé zařízení je typované svými schopnostmi a druhem, takže model čte váš domov z typů, nejen z názvů.",
+    "contracts": "Ostatní programy používají stejný domov přes API, popsané jako [kontrakt OpenAPI](api). Podrobnosti najdete v [kontraktu MCP](mcp)."
+  },
+  "runs": {
+    "eyebrow": "Architektura roku 2027",
+    "title": "Stará se sám o sebe",
+    "lead": "Každá část HomeSM se restartuje sama a každá změna je zkontrolována, než se začlení.",
+    "simple": {
+      "eyebrow": "Bez starostí",
+      "title": "Postará se sám o sebe",
+      "lead": "Restartuje, co se zastaví, drží váš domov v jednom souboru zálohy a zachytí chyby dřív, než způsobí potíže.",
+      "restart": {
+        "title": "Když se něco zastaví, znovu se spustí",
+        "text": "Každá část se stará sama o sebe. Když se jedna zastaví, sama se znovu spustí a zbytek domova běží dál."
+      },
+      "checked": {
+        "title": "Chyby zachycené včas",
+        "text": "Pravidlo, které nemůže fungovat, je odmítnuto dřív, než poběží, a každý problém je pojmenován."
+      },
+      "backup": {
+        "title": "Jeden soubor uchová vše",
+        "text": "Vaše místnosti, pravidla, lidé a historie v jednom souboru zálohy, připravené k obnovení."
+      },
+      "updates": {
+        "title": "O aktualizacích rozhodujete vy",
+        "text": "HomeSM vám řekne, když je k dispozici nová verze. Stiskněte „Aktualizovat“ a HomeSM nejdřív zálohuje váš domov a pak novou verzi nainstaluje."
+      }
+    },
+    "restart": {
+      "title": "Pád restartuje jednu část",
+      "text": "Každá rodina zařízení je samostatný program. Když jeden selže, restartuje se ta část, nikdy celý domov."
+    },
+    "offline": {
+      "title": "Funguje s odpojeným internetem",
+      "text": "Všechno běží u vás doma. Nic ho nevypne: žádná kontrola licence, žádný účet."
+    },
+    "backup": {
+      "title": "Jeden soubor zálohuje váš domov",
+      "text": "Včetně rádiových sítí. Obnovte ho na počítači stejného druhu se stejným typem rádia Zigbee a vaše zařízení zůstanou spárovaná. Remote Link, telefony a VPN je potom třeba propojit znovu."
+    },
+    "updates": {
+      "title": "Bez vás se nic neaktualizuje",
+      "text": "HomeSM řekne, co je nového, kolik se stáhne a jak dlouho to asi potrvá. Stiskněte „Aktualizovat“ a HomeSM zkontroluje stažený soubor, zálohuje domov a restartuje se s novou verzí."
+    },
+    "pq": {
+      "title": "Postkvantová bezpečnostní opatření",
+      "text": "Vlastní spojení HomeSM používají klasickou a postkvantovou výměnu klíčů zároveň. Nastavení ukazuje u každého přihlášeného zařízení, zda byla jeho spojení zvenčí chráněna postkvantově, a jeden přepínač to může vyžadovat."
+    },
+    "aidev": {
+      "title": "Otevřený pro vývoj s AI",
+      "text": "Kontrakty, dokumenty a kontroly jsou psané pro lidi i pro programovací nástroje s AI, takže na HomeSM mohou stavět obě strany."
+    },
+    "figures": {
+      "tests": "Automatické testy",
+      "contracts": "Strojově ověřované kontrakty",
+      "apiPaths": "Cesty API",
+      "crates": "Crates v Rustu"
+    },
+    "band": "Napsáno v Rustu. Každá změna projde testy a kontrakty, než se začlení.",
+    "open": "Jádro, webová aplikace a sada pro moduly budou s prvním veřejným vydáním zveřejněny jako open source pod licencí {licence}.",
+    "openPublic": "Jádro, webová aplikace a sada pro moduly jsou open source pod licencí {licence}.",
+    "doc": "Přečtěte si, [jak je HomeSM postaven](architecture).",
+    "note": "Spočítáno ve zdrojovém kódu {product} dne {date}: {tests} testovacích funkcí v jeho crates v Rustu, řádky jeho tabulky kontraktů, které dokazuje jeho úplná kontrola, cesty jeho kontraktu OpenAPI a crates jeho workspace."
+  },
+  "networks": {
+    "eyebrow": "Sítě",
+    "title": "Mluví všemi jazyky vašich zařízení",
+    "count": "Mnoho vestavěných integrací",
+    "several": "Několik sítí vedle sebe",
+    "simple": {
+      "count": "Mnoho vestavěných rodin zařízení a služeb",
+      "title": "Funguje se zařízeními, která máte",
+      "lead": "Světla, senzory a spínače od mnoha výrobců spolupracují v jedné aplikaci.",
+      "kinds": {
+        "lights": "Světla a zásuvky",
+        "heating": "Topení a termostatické hlavice",
+        "blinds": "Žaluzie a rolety",
+        "locks": "Dveřní zámky",
+        "sensors": "Senzory dveří, pohybu a úniku vody",
+        "buttons": "Tlačítka a spínače",
+        "remotes": "Vaše dálkové ovladače",
+        "media": "Televize a reproduktory"
+      }
+    }
+  },
+  "remote": {
+    "eyebrow": "Odkudkoli",
+    "title": "K domovu odkudkoli. Router nechte být.",
+    "simple": {
+      "title": "K domovu, i když jste pryč",
+      "lead": "Bezpečně a bez jakýchkoli změn na routeru.",
+      "own": {
+        "title": "Přes soukromé připojení",
+        "text": "Připojte telefon k domovu přes soukromou síť, kterou jednou nastavíte v nastavení aplikace."
+      },
+      "link": {
+        "title": "Remote Link",
+        "text": "Nic nemusíte sami nastavovat: stačí jedno kliknutí a svůj domov můžete otevřít odkudkoli na světě, přes spojení s postkvantovým zabezpečením. Ještě na něm pracujeme a už je dostupné k testování."
+      }
+    }
+  }
+}

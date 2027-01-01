@@ -1,0 +1,245 @@
+{
+  "meta": {
+    "title": "Rólunk",
+    "description": "A HomeSM, egy független, nyílt forráskódú okosotthon-projekt története: hogyan kezdődött, ki fog gondoskodni róla, mit képvisel, és hogyan bánik az adataiddal a HomeSM Remote Link és ez a weboldal."
+  },
+  "hero": {
+    "eyebrow": "Rólunk",
+    "title": "Egy kis hubbal kezdődött",
+    "lead": "A {product} a {name} rövidítése. Független, nyílt forráskódú okosotthon-rendszer, otthoni használatra ingyenes."
+  },
+  "story": {
+    "eyebrow": "A történetünk",
+    "title": "Hogyan született a {product}",
+    "hub": {
+      "title": "Egy hub, egy szerény terv",
+      "first": "Az egész egy kis okosotthon-hubbal, az SMHUB-bal kezdődött, és egy egyszerű kívánsággal: legyen egy szoftver, amely ezen egymaga elvisz egy otthont. A terv szerény volt: kapcsolja a lámpákat, olvassa az érzékelőket, és férjen el egy nagyon kicsi kártya memóriájában.",
+      "second": "Ez az utolsó rész határozott meg mindent, ami utána jött. Ha kevés a memória, az ember kétszer is meggondolja, mit tesz bele, és elsőre rendesen megcsinálja."
+    },
+    "appetite": {
+      "title": "Egyik dolog hozta a másikat",
+      "first": "Aztán a lámpák működtek, és olyan szabályokat akartunk, amelyek megmondják, miért futottak le. A szabályok működtek, és egy alaprajzon szerettük volna látni őket. Az alaprajz után jöttek a bevásárlólisták, majd egy naptár, mert egy otthonnak azt is tudnia kell, mikor kezdődik az iskola, aztán egy chat a családnak, egy gyerekeknek készült nézet, és egy oldal, amely megmutatja, hová megy az energia.",
+      "second": "Mindezt senki sem tervezte el. Minden, ami működött, megmutatta a következőt, ami még hiányzott."
+    },
+    "whole": {
+      "title": "Kinőtte a hubját",
+      "first": "Egy nap már nem egyetlen hub szoftvere volt. Futott PC-n is, sok gyártó eszközeivel szót értett, és egész okosotthon-rendszer lett belőle. Így saját nevet kapott: {product}."
+    }
+  },
+  "join": {
+    "eyebrow": "Csatlakozz",
+    "title": "Az ajtó nyitva áll",
+    "lead": "A {product} fejlődését bárki segítheti, bárhonnan, azzal, amihez ért. Nem kell programozónak lenned.",
+    "build": {
+      "title": "Építs",
+      "body": "Írj kódot, írj le egy eszközt, amelyet a {product} még nem ismer, vagy tervezz áramköri lapot vagy dobozt."
+    },
+    "shape": {
+      "title": "Formáld",
+      "body": "Rajzolj meg egy képernyőt, egyszerűsíts egy mondatot, vagy tedd érthetővé az alkalmazást a saját nyelveden."
+    },
+    "try": {
+      "title": "Próbáld ki",
+      "body": "Használd otthon, és mondd el, mi nem sikerült, és minek örülne a családod."
+    },
+    "share": {
+      "title": "Oszd meg",
+      "body": "Írj útmutatót, segíts a szomszédnak az első lámpával, vagy hozd, amit az energiáról, a biztonságról vagy egy projekt közös viteléről tudsz."
+    },
+    "state": "Szeretnél segíteni, vagy van egy ötleted? A projekt a GitHubon él, ott mondhatod el."
+  },
+  "values": {
+    "eyebrow": "Értékek",
+    "title": "Amit képvisel",
+    "lead": "Egyetlen gondolat hajtja a {product} rendszert: nagy otthon, apró erőforrásigénnyel. Hat dolog teszi ezt valóra.",
+    "lean": {
+      "title": "Szinte semmin elfut",
+      "body": "Egy egész otthon kevesebb mint {memory} memóriával. Elég hozzá egy kis hub vagy egy számítógép, ami már megvan."
+    },
+    "own": {
+      "title": "Azon fut, ami már megvan",
+      "body": "Egy laptop, egy PC, egy Raspberry Pi vagy egy {smhub}, és egy {docker} futtatására képes NAS. Egyetlen mentési fájl viszi át az otthon szobáit, szabályait és előzményeit egyik gépről a másikra."
+    },
+    "friendly": {
+      "title": "Barátságos az egész családnak",
+      "body": "Alapból egyszerű, minden beállítás egy kapcsolónyira van. A kezdőképernyő magától felépül, a szabályok pedig közérthető kártyákból állnak össze."
+    },
+    "more": {
+      "title": "Megoldja, amit mások megkerülnek",
+      "body": "Egyszerre több {zigbee}-, {zwave}- és {thread}-hálózat, sok otthon egy alkalmazásban, a tegnapi napon kipróbált szabályok, és minden művelet megmagyarázva."
+    },
+    "ai": {
+      "title": "Kezdettől fogva MI-re tervezve",
+      "body": "Minden eszköznek és értéknek típusa van, így egy MI-modell ki tudja olvasni az otthont. Egy asszisztensnek a te jogosultságaid vannak meg, és semmi több, a zárakhoz, a riasztóhoz és a garázshoz pedig előbb a te megerősítésed kell. Maga a projekt nyitott az MI-vel végzett fejlesztésre."
+    },
+    "itself": {
+      "title": "Magától működik",
+      "body": "Minden része külön program, és önállóan újraindul. Internet nélkül is működik, és semmi sem kapcsolhatja ki: nincs licencellenőrzés, nincs fiók. Minden szabályt ellenőriz, mielőtt lefuttatja, és minden frissítés előtt mentést készít."
+    }
+  },
+  "source": {
+    "eyebrow": "A kód",
+    "title": "Nyílt forráskód",
+    "lead": "A {product} magja, webes alkalmazása és modulkészlete {licence} licenc alatt nyílt forráskódú lesz.",
+    "leadPublic": "A {product} magja, webes alkalmazása és modulkészlete {licence} licenc alatt nyílt forráskódú.",
+    "code": {
+      "title": "A mag, a webes alkalmazás és a modulkészlet",
+      "soon": "A tárolóik az első nyilvános kiadással nyílnak meg. Akkor minden sorukat elolvashatod, és magad is lefordíthatod őket.",
+      "public": "A tárolóik nyilvánosak: olvasd el minden sorukat, és fordítsd le őket magad."
+    },
+    "market": {
+      "title": "A Piactér",
+      "body": "A {product} rendszerhez készült alkalmazások, eszközleírások és receptek listája, egy nyilvános tárolóban. Űrlappal megosztani a Piactér megnyitásától lehet.",
+      "link": "A Piactér a GitHubon"
+    }
+  },
+  "association": {
+    "title": "Az egyesület",
+    "first": "Nonprofit egyesületet alapítunk a {product} és a hasonló projektek kezelésére: {association} ({site}).",
+    "second": "Minden Remote Link-előfizetés segíti a projekt növekedését: teljes egészében, száz százalékban a fejlesztésre megy."
+  },
+  "remote": {
+    "eyebrow": "Távoli elérés",
+    "title": "Mi az a {link}",
+    "lead": "A {product} enélkül is működteti az otthonodat, ingyen és fiók nélkül. A Remote Link ráadás azokra az időkre, amikor nem vagy otthon.",
+    "first": "Egykattintásos kapcsolat az otthonodhoz, a világ bármely pontjáról. Megnyomod a „Az otthon összekapcsolása” gombot, megerősíted az e-mail-címedet, és az otthonod saját címet kap. A routeren semmit sem kell beállítani.",
+    "second": "A kapcsolatot maga az otthonod nyitja meg, egy továbbító szerver pedig úgy adja tovább, hogy közben nem tudja elolvasni. A klasszikus kulcscsere mellett posztkvantum kulcscsere is működik. A Remote Linken még dolgozunk, de tesztelésre már elérhető.",
+    "more": "Hogyan működik a Remote Link",
+    "date": "A változat kelte: {date}",
+    "privacy": {
+      "title": "Adatvédelem",
+      "lead": "Egy mondatban: az otthonod otthon marad, és mi csak azt őrizzük meg, ami az összekapcsolásához kell.",
+      "home": {
+        "title": "Ami az otthonodban marad",
+        "text": "Az eszközeid, az előzményeid, a szabályaid, az otthonod lakói és a jelszavaik a saját gépeden maradnak. Ezekből semmi sem jut el hozzánk."
+      },
+      "keep": {
+        "title": "Amit megőrzünk",
+        "text": "Az e-mail-címedet, és minden összekapcsolt otthonodról a nevét, a gépe modelljét, a rajta futó {product} verzióját, a címét, az előfizetését, és azt, hogy mennyi forgalmat használt egy hónapban. Ha fizetsz, a számlázási címed országát is."
+      },
+      "relay": {
+        "title": "Amit a továbbító szerver lát",
+        "text": "Azt, hogy melyik otthont keresik, mennyi adat halad át, és amíg egy kapcsolat tart, azt is, hogy milyen internetcímről érkezik. A tartalom egészen az otthonodig titkosítva van. A továbbító szerver nem tudja sem elolvasni, sem megváltoztatni. Csak két számot őriz meg: az adatmennyiséget és a kapcsolatok számát."
+      },
+      "helpers": {
+        "title": "Akik nekünk dolgoznak",
+        "text": "Az {aws} Németországban működteti a fiókszolgáltatást, és elküldi a bejelentkezési kódokat; egy kérés áthaladhat valamelyik, más országban lévő telephelyén. A {hetzner} Németországban működteti a továbbító szervereket. A {stripe} intézi a fizetéseket, így a kártyád adatai sosem jutnak el hozzánk."
+      },
+      "cookies": {
+        "title": "Sütik",
+        "text": "A fiókoldalak csak azokat a sütiket helyezik el, amelyek a bejelentkezéshez és a fizetéshez kellenek. Senkit sem követünk, adatot nem adunk el, és nincs reklám. A visszaélések ellen nagyjából egy óráig számoljuk a bejelentkezési próbálkozásokat, az internetcímed tárolása nélkül."
+      },
+      "public": {
+        "title": "Amit bárki láthat",
+        "text": "Az otthonod webes címe egy véletlenszerű név, amelyhez a {letsencrypt} ad tanúsítványt. Mint a weben minden tanúsítvány, ez is szerepel egy nyilvános listán. A lista a címet mutatja, arról pedig semmit, hogy ki lakik ott."
+      },
+      "long": {
+        "title": "Meddig őrizzük meg",
+        "text": "Amíg nem törlöd a fiókodat: akkor az e-mail-címed és az otthonaid azonnal törlődnek. A műszaki naplók 30 nap, a biztonsági mentések 35 nap után tűnnek el. Az elvégzett műveletek feljegyzése, az e-mail-címed nélkül, két évig marad meg, egy eltávolított otthon véletlenszerű neve pedig egy évig. A {stripe} addig őrzi a számlákat, ameddig a törvény előírja. Ha egy bejelentkezési kódot nem sikerült kézbesíteni neked, vagy levélszemétnek jelölted, az {aws} megtartja az e-mail-címedet azoknak a címeknek a listáján, amelyekre már nem ír."
+      },
+      "rights": {
+        "title": "A jogaid",
+        "text": "Megkérdezheted, milyen adatokat őrzünk rólad, kérheted a javításukat vagy a törlésüket, magaddal viheted őket, vagy tiltakozhatsz a felhasználásuk ellen. Panaszt is tehetsz annak az országnak az adatvédelmi hatóságánál, ahol élsz."
+      },
+      "who": {
+        "title": "Ki a felelős",
+        "text": "Amíg a {product} projektnek nincs saját jogi formája, a Remote Linket a partnerünkön keresztül kínáljuk. Ez a partner, a {company}, felel ezekért az adatokért. Postacíme: {address}."
+      }
+    },
+    "terms": {
+      "title": "Felhasználási feltételek",
+      "lead": "Ezek a feltételek csak a Remote Linkre vonatkoznak. Magára a {product} rendszerre a saját nyílt forráskódú licence érvényes.",
+      "what": {
+        "title": "Amit kapsz",
+        "text": "Az otthonod saját címet kap, és bárhonnan eléred, amíg az otthonod működik és kapcsolódik az internethez. A Remote Link most tesztelésre való, ezért még változhat, szünetelhet vagy hibázhat."
+      },
+      "account": {
+        "title": "A fiókod",
+        "text": "Az e-mail-címeddel és az oda küldött kóddal jelentkezel be. Vigyázz arra a postafiókra: aki el tudja olvasni, az be is tud jelentkezni. Csak olyan otthont kapcsolj össze, amely a tiéd, vagy amelynek a tulajdonosa beleegyezik, legfeljebb 20-at."
+      },
+      "price": {
+        "title": "Mennyibe kerül",
+        "text": "Otthononként fizetsz, havonta vagy évente. [Az árat](price) a Remote Link oldalán találod, és fizetés előtt látod a teljes összeget, adóval együtt. Az előfizetés magától megújul, amíg le nem mondod."
+      },
+      "cancel": {
+        "title": "Lemondás",
+        "text": "A fiókoldalakon bármikor lemondhatod. A Remote Link ezután a kifizetett időszak végéig működik, és többet nem számítunk fel. Ha eltávolítod az otthont vagy törlöd a fiókot, az előfizetés azonnal megszűnik, és az időszak hátralévő részének árát nem térítjük vissza, kivéve a lent említett 14 napon belül. Maga az otthonod ugyanúgy működik tovább, mint addig."
+      },
+      "withdraw": {
+        "title": "Ha meggondolod magad",
+        "text": "Az Európai Unió fogyasztói az előfizetéstől számított 14 napon belül indokolás nélkül elállhatnak, és visszakapják a pénzüket. Ha azt kérted, hogy azonnal kezdjük el, csak az elállásig eltelt napokért fizetsz. Elég egy levél a lenti címre."
+      },
+      "failed": {
+        "title": "Ha egy fizetés nem sikerül",
+        "text": "Újra megpróbáljuk, és az otthonod 14 napig elérhető marad. Utána a távoli elérés leáll, amíg egy fizetés nem sikerül."
+      },
+      "fair": {
+        "title": "Méltányos használat",
+        "text": "Minden otthonhoz havi 50 GB forgalom jár. Efölött a kapcsolat a hónap végéig lassabb, de sosem szakítjuk meg. Kérjük, ne támadd és ne terheld túl a szolgáltatást, és ne használd semmi olyanra, ami törvénybe ütközik."
+      },
+      "promise": {
+        "title": "Amit nem ígérhetünk",
+        "text": "A Remote Link működése megszakadhat. Ne hagyatkozz egyedül rá riasztásnál, egészségügyi szükségletnél vagy bármi olyannál, ahol valaki megsérülhet. Teljes mértékben felelünk azért a kárért, amelyet szándékosan vagy súlyos gondatlansággal okozunk, és minden olyan esetben, amikor a törvény így rendelkezik. Egyébként, amennyire a törvény megengedi, nem felelünk az enyhe gondatlanságért, a közvetett kárért és az elmaradt haszonért."
+      },
+      "changes": {
+        "title": "Ha ezek a feltételek változnak",
+        "text": "Az érvényes feltételek mindig itt vannak. Mielőtt a feltételek vagy az ár változása az előfizetésedet érintené, időben szólunk, hogy lemondhasd. A már kifizetett időszak marad, ahogy volt."
+      },
+      "law": {
+        "title": "A védelmed",
+        "text": "Azok a törvények, amelyek a fogyasztókat védik abban az országban, ahol élsz, mindig érvényesek."
+      },
+      "who": {
+        "title": "Ki nyújtja",
+        "text": "Amíg a {product} projektnek nincs saját jogi formája, a Remote Linket a partnerünkön keresztül kínáljuk. Ezt a megállapodást ezzel a partnerrel kötöd: {company}, {address}."
+      }
+    }
+  },
+  "website": {
+    "eyebrow": "Ez a weboldal",
+    "title": "Semmit sem gyűjt rólad",
+    "lead": "Nincs fiók, nincsenek sütik, nincsenek űrlapok, nem számoljuk a látogatókat, és semmi sem töltődik be más weboldalakról, hacsak te nem kéred.",
+    "visit": {
+      "title": "Mi történik, amikor itt jársz",
+      "choices": {
+        "title": "A választásaid nálad maradnak",
+        "text": "Amit itt kiválasztasz, például a világos vagy a sötét megjelenést vagy egy nyelvet, azt a saját böngésződ jegyzi meg. Nekünk sosem küldi el."
+      },
+      "language": {
+        "title": "A böngésződ nyelve",
+        "text": "Az oldalak azon a nyelven nyílnak meg, amelyet a böngésződ kér, vagy angolul, ha az a nyelv nincs meg nálunk. Ez a böngésződben dől el: mi nem gyűjtjük és nem tároljuk ezt az adatot."
+      },
+      "host": {
+        "title": "Az oldalak kiszolgálása",
+        "text": "Az oldalakat az {aws} szolgálja ki, amelynek szüksége van az internetcímedre, hogy válaszolni tudjon neked, ahogy minden weboldalnak. A látogatásokról nem vezetünk naplót."
+      },
+      "demo": {
+        "title": "Az élő demó",
+        "text": "Amíg meg nem nyomod az e heti jelszó gombját, semmilyen kérés nem indul el. Utána a böngésződ a demó szerverétől kéri el a jelszót, és a szervernek szüksége van az internetcímedre, hogy válaszolni tudjon neked, ahogy minden weboldalnak. Az oldal sehol sem tárolja a jelszót."
+      },
+      "city": {
+        "title": "A városod a demóban",
+        "text": "A demó Londonban játszódik, amíg az első oldalán ki nem választod a saját városodat. A demó szervere megkeresi a listájában, és nem tárolja. A választott várost a böngésződ jegyzi meg."
+      },
+      "app": {
+        "title": "Maga a {product}",
+        "text": "Remote Link nélkül a {product} semmit sem küld nekünk. A frissítései és a Piactér listája olyan fájlok, amelyeket innen tölt le: {github}. Ez a szolgáltatás látja, melyik internetcímről jön a kérés. Fiók nem kell hozzá, és a kérésben semmi sem nevez meg téged vagy az otthonodat."
+      }
+    },
+    "terms": {
+      "title": "A weboldal használati feltételei",
+      "use": {
+        "title": "Használd szabadon",
+        "text": "Olvasd, hivatkozz rá, idézz belőle, és oszd meg."
+      },
+      "care": {
+        "title": "Gonddal írva",
+        "text": "Ügyelünk rá, hogy az oldalak pontosak legyenek, de lehetnek bennük hibák, és a {product} továbbléphetett azóta, hogy egy oldal elkészült."
+      },
+      "others": {
+        "title": "Nevek és hivatkozások",
+        "text": "A terméknevek a tulajdonosaikéi. A hivatkozások mások weboldalaira vezetnek, akiknek saját szabályaik vannak."
+      }
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "title": "Download",
+    "description": "Onde o HomeSM roda, o que você baixa, o hardware de que ele precisa e como verificar um download."
+  },
+  "hero": {
+    "eyebrow": "Download",
+    "title": "Roda no que você já tem",
+    "lead": "Um só arquivo compactado contém todo o HomeSM: o programa, os seus programas de rádio e o app web, sem nenhum outro software para instalar. Coloque-o em um hub ou em um computador que você já tem e abra a sua casa no navegador. Você não precisa de conta. Em um Mac, os programas de rádio ainda estão por vir.",
+    "version": "Versão {version}",
+    "released": "Lançada em {date}",
+    "notes": "Notas de versão",
+    "notYet": "A primeira versão pública está sendo preparada. O [guia de instalação](install) mostra como ela será instalada."
+  },
+  "platforms": {
+    "eyebrow": "Plataformas",
+    "title": "Escolha a sua plataforma",
+    "lead": "Escolha uma para ver o que você baixa, os passos e o que muda nela.",
+    "elsewhere": "No celular? Abra a sua casa no navegador do celular. O HomeSM em si roda em cada plataforma marcada aqui como {ready}, inclusive em um celular Android antigo.",
+    "label": "Plataformas",
+    "yours": "O seu sistema",
+    "get": "O que você baixa",
+    "file": "Arquivo",
+    "size": "Tamanho",
+    "checksum": "Checksum",
+    "download": "Download",
+    "github": "Baixar do {github}",
+    "sizes": "Tamanhos dos arquivos gerados em {date}; os arquivos publicados podem ser diferentes.",
+    "steps": "Passos",
+    "different": "O que muda aqui",
+    "guide": "Todos os comandos no guia de instalação",
+    "docs": "Mais na documentação sobre como rodar o HomeSM",
+    "image": "Uma imagem mínima para x86-64 e ARM de 64 bits, no registro público do GitHub com cada versão.",
+    "imageLink": "Ver o comando",
+    "nothing": "Nada para baixar. O painel de parede é o app web, aberto no navegador do tablet.",
+    "later": "Mais plataformas"
+  },
+  "docker": {
+    "eyebrow": "Contêineres",
+    "title": "Rode no Docker",
+    "lead": "Uma imagem mínima: o HomeSM e o seu app web, e nada mais, nem mesmo um shell. Ela roda como um usuário comum e guarda a sua casa em um volume.",
+    "registry": "Cada versão publica a imagem no registro público do GitHub, a começar pela primeira. Você não precisa de conta para baixá-la.",
+    "label": "O comando do Docker",
+    "image": "{image} é a imagem estável mais recente. A sua casa fica guardada no volume {volume}, que sobrevive ao contêiner.",
+    "network": "Atrás de uma porta publicada, o HomeSM não ouve os dispositivos que se anunciam. Em uma máquina Linux, {host} no lugar de {port} resolve isso.",
+    "more": "Rodar o HomeSM no Docker"
+  },
+  "hardware": {
+    "eyebrow": "Hardware",
+    "title": "As máquinas em que ele roda",
+    "lead": "Basta um hub pequeno, um computador ou um celular antigo que você já tem.",
+    "caption": "As máquinas em que o HomeSM roda",
+    "machine": "Máquina",
+    "chip": "Chip",
+    "memory": "Memória",
+    "none": "Não informado",
+    "radios": "Do que um rádio precisa",
+    "radiosLead": "O HomeSM alcança os dispositivos por um rádio: um embutido no hub, um pendrive USB ou um coordenador na sua rede. No Android, é sempre o da sua rede. Dispositivos em Wi-Fi e Ethernet não precisam de nada a mais.",
+    "linux": "O Thread, e a configuração de dispositivos Matter por Bluetooth, precisam de Linux."
+  },
+  "box": {
+    "eyebrow": "Na caixa",
+    "title": "O que vem na caixa",
+    "lead": "Um só arquivo compactado contém tudo. Sem conta e sem nuvem.",
+    "core": {
+      "title": "O núcleo",
+      "text": "Um só programa guarda a sua casa: dispositivos, cômodos, regras, pessoas e os direitos delas, histórico e backups."
+    },
+    "app": {
+      "title": "O app web",
+      "text": "O app para todas as telas, servido pelo núcleo. Abra-o no navegador do seu celular, tablet ou computador."
+    },
+    "radios": {
+      "title": "Os programas de rádio",
+      "text": "Zigbee, Z-Wave, Matter e Thread, e o Tailscale e o WireGuard para acessar a sua casa de fora. Cada um roda como um programa próprio, e um que para é iniciado de novo. A versão para Mac ainda não os tem."
+    },
+    "account": {
+      "title": "Sem conta",
+      "text": "Você configura a sua casa na sua própria máquina. A primeira pessoa que você cria é a administradora."
+    },
+    "cloud": {
+      "title": "Sem nuvem",
+      "text": "A sua casa roda na sua máquina e continua funcionando com a internet desligada."
+    },
+    "updates": {
+      "title": "Atualizações",
+      "text": "O HomeSM avisa quando há uma nova versão: o que há de novo, quanto será baixado e quanto tempo leva mais ou menos. Nada é instalado até você tocar em “Atualizar”. Então o HomeSM faz um backup da sua casa, instala a versão e reinicia. No Android, o novo app é baixado, e o Android pergunta a você antes de instalá-lo."
+    }
+  },
+  "verify": {
+    "eyebrow": "Checksums",
+    "title": "Verifique o seu download",
+    "lead": "Cada versão lista o checksum de cada um dos seus arquivos em {sums}, ao lado dos arquivos. Na pasta do seu download, execute:",
+    "label": "Verificar os checksums",
+    "ok": "Ele escreve {ok} ao lado de cada arquivo que confere.",
+    "windows": "No Windows, o PowerShell mostra o checksum de um arquivo. Compare-o com a linha do arquivo em {sums}.",
+    "windowsLabel": "O checksum de um arquivo no Windows",
+    "origin": "O GitHub também registra onde cada arquivo foi gerado. Com a ferramenta de linha de comando do próprio GitHub, você pode verificar que um arquivo foi feito a partir do código-fonte do HomeSM, pelo seu workflow de lançamento:",
+    "originLabel": "Verificar onde um arquivo foi gerado",
+    "updates": "Quando o próprio HomeSM instala uma atualização, você não precisa de nada disto: ele pega o arquivo só no seu próprio repositório no GitHub, verifica o checksum SHA-512 e não instala nada que não confira."
+  },
+  "needs": {
+    "eyebrow": "Requisitos",
+    "title": "A memória e o espaço de que ele precisa",
+    "lead": "Uma casa inteira ocupa menos de {memory} de memória, e um programa que você não usa não é carregado. Um sistema aberto de automação residencial muito usado pede uma máquina com {gb} ou mais{note}.",
+    "memory": "A memória de uma casa inteira, com todos os programas de rádio ligados",
+    "disk": "O espaço em disco, com todos os programas de rádio",
+    "download": "O download, incluindo os programas de rádio"
+  }
+}

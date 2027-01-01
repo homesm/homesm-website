@@ -1,0 +1,780 @@
+{
+  "meta": {
+    "title": "{product} · Nutikodu, millega saavad hakkama kõik kodus",
+    "description": "{product} toob sinu tuled, andurid ja seadmed kokku ühte lihtsasse rakendusse. See töötab ühes väikeses keskseadmes või arvutis, mis sul juba on, töötab edasi ka siis, kui internetti pole, ja on algusest peale loodud AI jaoks."
+  },
+  "hero": {
+    "eyebrow": "Nutikodu kõigile",
+    "eyebrowTech": "Kerge koduautomaatika",
+    "title": "Nutikodu, millega saavad hakkama kõik kodus",
+    "titleTech": "Terve nutikodu, alla {memory} mälu",
+    "lead": "{product} toob sinu tuled, andurid ja seadmed kokku ühte lihtsasse rakendusse. See töötab arvutis, mis sul juba on, või ühes väikeses keskseadmes ja töötab edasi ka siis, kui internetti pole.",
+    "leadTech": "Jää oma praeguse arvuti juurde: serverit pole vaja. {product} töötab ilma ekraanita ja avaneb igas brauseris, selles arvutis või Macis, Raspberry Pis, väikeses keskseadmes ja isegi sahtlisse jäänud vanas Android-telefonis. See on kirjutatud Rustis ja käivitub umbes sekundiga, ilma pilve ja kontota.",
+    "pause": "Peata animatsioon",
+    "tags": {
+      "hub": "Keskseade",
+      "car": "Auto saabub",
+      "garage": "Garaažiuks · avaneb",
+      "porch": "Verandatuli · sees",
+      "post": "Post saabus",
+      "you": "Sina",
+      "door": "Välisuks · avatud",
+      "hall": "Esikutuli · sees",
+      "evening": "Õhtustseen",
+      "blinds": "Rulood · sulguvad",
+      "heating": "Küte · {warm}",
+      "vacuum": "Tolmuimeja · läheb laadima",
+      "livingRoom": "Elutuba · {warm}",
+      "kitchen": "Köök",
+      "hallRoom": "Esik",
+      "bedroom": "Magamistuba · {cool}",
+      "bathroom": "Vannituba",
+      "garageRoom": "Garaaž"
+    }
+  },
+  "film": {
+    "eyebrow": "Film",
+    "title": "Üks päev kodus, kus on {product}",
+    "titleTech": "{product} neile, kes seda ehitavad ja käitavad",
+    "lead": "Lühike helita film: pere, nende kodu ja üks ühine rakendus.",
+    "leadTech": "Lühike helita film: päris rakendus, selle arvud ja see, kuidas see on ehitatud.",
+    "alt": "Valgusküllane maja, mille esisein on eest võetud, ja pere oma tubades.",
+    "altTech": "Terve nutikodu, alla {memory} mälu, ja selle kõrval rakenduse avakuva.",
+    "controls": {
+      "play": "Esita film",
+      "pause": "Peata",
+      "replay": "Esita uuesti",
+      "time": "Aeg filmis"
+    },
+    "story": "Mida film näitab",
+    "family": [
+      "Maja ehitab end ise üles ja pere ilmub välja; lambid, nimekirjad, kalender, vestlus, lapsed ja energia vastavad kordamööda.",
+      "Sülearvuti paigaldab selle kolme sammuga ja see töötab sellel, mis sul juba on.",
+      "Puudutus telefonis lülitab lambi sisse; reegliks piisab kolmest puudutusest.",
+      "Pere kalender, ostunimekiri ja vestlus, igal ekraanil ühesugused.",
+      "Mia enda vaade: tema päev, toimetused ja tähekesed, tema tähelamp. Lukud jäävad täiskasvanute hoolde.",
+      "Tahvelarvuti seinal näitab, kuhu päeva energia läks: sisse päikesest, elektrivõrgust ja akust, välja pliidile, külmkapile ja kõigele muule.",
+      "Mitut liiki seadmed, siis teised kodud, kõik ühes rakenduses.",
+      "AI-assistent vaatab tuled üle ja lukustab ukse, kui on enne küsinud.",
+      "Saabub õhtu, maja jääb valgeks, pilve pole vaja ja postkvantturbe meetmed on sisse ehitatud."
+    ],
+    "tech": [
+      "Terve nutikodu, alla {memory} mälu, avatud lähtekoodiga, kodus.",
+      "Arvutid, süsteemid ja protsessorid, millel see töötab.",
+      "Selle mälu, programm programmi haaval.",
+      "Kui kiiresti see käivitub ja vastab, ning allalaadimine.",
+      "Rakendus igal ekraanil: avakuva, plaan, seinapaneel.",
+      "Kuhu energia läheb: energiavoog, praegune võimsus, aasta kuude kaupa ja arvestid, millelt küsitakse üks kord, mis need on.",
+      "Kalender ja nimekirjad, mida reeglid saavad kasutada.",
+      "Vestlus perega ja koduga.",
+      "Lapse oma kalender.",
+      "Õigused rühmade kaupa.",
+      "Mitu kodu ühes paigalduses.",
+      "Mitu võrku igast liigist.",
+      "Üks reegel neljas vaates.",
+      "Reegli proovimine enne, kui see tööle hakkab.",
+      "Mida iga käivitus tegi.",
+      "Üks tuum ja moodulid selle ümber.",
+      "Postkvantturbe meetmed, sisse ehitatud: hübriidne võtmevahetus oma ühendustes ja üks lüliti, mis teeb selle väljast ühendudes kohustuslikuks.",
+      "Kirjutatud Rustis ja üle loendatud.",
+      "Vähem riistvara. Rohkem kodu."
+    ]
+  },
+  "numbers": {
+    "title": "Kui vähe see vajab",
+    "simple": {
+      "title": "Lihtne kõigile kodus",
+      "oneApp": {
+        "title": "Üks rakendus kõige jaoks",
+        "text": "Paljude tootjate tuled, andurid ja seadmed ühes kohas koos."
+      },
+      "noCode": {
+        "title": "Reeglid ilma koodita",
+        "text": "Pane lihtsas keeles kaartidest kokku, mida su kodu teeb."
+      },
+      "anyScreen": {
+        "title": "Igal ekraanil",
+        "text": "Telefonis, tahvelarvutis seinal või arvutis, otse brauseris."
+      },
+      "offline": {
+        "title": "Töötab ilma internetita",
+        "text": "Kodu töötab edasi ka siis, kui ühendus katkeb."
+      }
+    },
+    "memory": "Terve kodu mälu, kõik raadioprogrammid sees",
+    "download": "Allalaadimine koos raadioprogrammidega",
+    "latency": "Anduri teatest reegli käsuni",
+    "start": "Käivitumiseks kuluv aeg",
+    "note": "Mõõdetud: {date}, seade {machine} ({board}), testkodu, kus on {devices} seadet. Tuuma, telefonide programmi ning Zigbee, Z-Wave’i, Matteri ja Threadi programmide residentne mälu on kokku {all}, versioon {product} {version}. Ainult Zigbeega on see {zigbee}. Tailscale’i programm, millega pääseb koju väljastpoolt, lisab {outside}. Allalaadimine on Linuxi arhiivi suurus. Aeg teatest käsuni on mediaan, mõõdetud rakenduse {product} sees. Käivitumise aeg on tuuma oma, käivitamisest esimese vastuseni, kui see käivitub uuesti."
+  },
+  "hardware": {
+    "eyebrow": "Riistvara",
+    "title": "Töötab peaaegu mitte millegi peal",
+    "lead": "Plaadid, millel see töötab, ning sülearvuti, lauaarvuti, miniarvuti, telefon või tahvelarvuti, mis sul võib juba olla. Igaühe kiip ja mälu on kirjas [allalaadimise lehel](download).",
+    "examples": "{first}, {second} ja teised",
+    "pause": "Peata liikuv plaatide rida",
+    "simple": {
+      "title": "Piisab väikesest karbist",
+      "lead": "Pane väike keskseade riiulile või kasuta süle- või lauaarvutit, mis sul juba on.",
+      "hub": {
+        "title": "Väike keskseade",
+        "text": "SMHUB-i on tulede ja andurite raadiod sisse ehitatud. Pane see riiulile ja jäta sisse."
+      },
+      "pc": {
+        "title": "Arvuti, mis sul juba on",
+        "text": "Sinu koduga saab hakkama ka süle- või lauaarvuti, mis on kodus kogu aeg sees, kas Linuxi, Windowsi või macOS-iga."
+      }
+    },
+    "built": "{product} on kirjutatud Rustis. Need on selle versioonid, muud tarkvara pole vaja paigaldada:",
+    "start": {
+      "title": "Kiireim viis alustada",
+      "pause": "Peata kahe võimaluse vaheldumine",
+      "pc": {
+        "tab": "Sinu praegune arvuti",
+        "title": "Käivita see oma praeguses arvutis",
+        "get": "Laadi {product} alla Windowsi, Linuxi või macOS-i jaoks ja paki see lahti.",
+        "run": "Topeltklõpsa seda ja sinu kodu avaneb brauseris.",
+        "radios": "WiFi- ja Ethernet-seadmed ei vaja midagi lisaks. Zigbee-, Z-Wave’i- ja Thread-seadmete jaoks lisa USB-raadioadapter.",
+        "note": "USB-raadioadapterid töötavad Windowsis ja Linuxis, Macis veel mitte. Thread vajab Linuxit."
+      },
+      "smhub": {
+        "title": "Hangi SMHUB ja pane see tööle",
+        "radios": "Kõik terve targa kodu jaoks ühes väikeses karbis: Zigbee, Thread, infrapuna, Z-Wave ja isegi 4G.",
+        "note": "Infrapuna ning koht Z-Wave’i raadio ja 4G-modemi jaoks on mudelitel Essentials ja Premium. Nanol on üks raadio, kas Zigbee või Threadi jaoks.",
+        "models": "Vaata SMHUB-i mudeleid"
+      },
+      "on": "Lülita oma SMHUB sisse.",
+      "install": "Ava {apps} ja paigalda {product}.",
+      "word": {
+        "apps": "Rakendused",
+        "install": "Paigalda",
+        "start": "Käivita"
+      },
+      "kind": "Nutikodu"
+    }
+  },
+  "footprint": {
+    "eyebrow": "Mälukasutus",
+    "title": "Mälu läks kalliks. {product} peaaegu ei kasutagi seda.",
+    "lead": "Mälu hinnad tõusid {year}. aastal järsult{n1} ja üks laialt kasutatav avatud koduautomaatika süsteem nõuab arvutit, milles on vähemalt {gb}{n2}. {product} saab terve koduga hakkama nii, et mälu kulub alla {memory}{n3}, seega sobib ka väike või vana arvuti.",
+    "prices": "{source}, pressiteade PC DRAM-mälu lepinguhindade kohta, {date}.",
+    "timing": "Käivitumine: tuum käivitamisest esimese vastuseni, kui see käivitub uuesti ja andmed on juba olemas; kõige esimene käivitumine võtab aega {first}. Protsessor: ainult tuum, mõõdetud testkodus, kus on {devices} seadet; mõõtmise kestus minutites: {minutes}. Mõlemad on mõõdetud väljalaskeversiooniga {product} {version}, {date}.",
+    "caption": "Mõõdetud seadmel {machine}{n4}",
+    "start": "Käivitumine, käivitamisest vastamiseni",
+    "startValue": "{seconds} s",
+    "cpu": "Tuuma protsessorikasutus tavalises kodus",
+    "cpuValue": "{percent}% ühest protsessorituumast",
+    "installed": "Paigaldatuna, koos kõigi raadioprogrammidega",
+    "installedValue": "~{mb} MB",
+    "download": "Allalaadimine, Linuxi arhiiv",
+    "downloadValue": "~{mb} MB",
+    "simple": {
+      "eyebrow": "Sinu oma, kodus",
+      "title": "Sinu kodu jääb sinu omaks",
+      "lead": "Kõik töötab sinu kodus, sinu enda keskseadmes või arvutis.",
+      "offline": {
+        "title": "Töötab ka siis, kui internetti pole",
+        "text": "Tuled, küte ja sinu reeglid töötavad edasi ka ilma internetita."
+      },
+      "private": {
+        "title": "Sinu andmed jäävad koju",
+        "text": "See, mis kodus juhtub, jääb sinu enda keskseadmesse või arvutisse."
+      },
+      "account": {
+        "title": "Kontot pole vaja",
+        "text": "Keegi ei saa seda väljastpoolt välja lülitada: pole litsentsikontrolli ega kontot."
+      },
+      "quick": {
+        "title": "Vastab kohe",
+        "text": "Tuled ja reeglid vastavad otsekohe, sest miski ei oota kauget serverit."
+      }
+    }
+  },
+  "platforms": {
+    "eyebrow": "Platvormid",
+    "title": "Töötab sellel, mis sul juba on",
+    "lead": "Iga versioon on üks arhiiv, muud pole vaja paigaldada. Allpool on kõik platvormid koos protsessori ja versiooniga; üks varukoopiafail viib ruumid, reeglid, inimesed ja ajaloo ühest teise.",
+    "arch": "{arch}, versioon {build}",
+    "noBuild": "{arch}, versiooni veel pole",
+    "simple": {
+      "title": "Kasuta seda igal ekraanil, mis sul on",
+      "lead": "Pane see kodus üks kord tööle ja ava siis oma kodu telefonis, tahvelarvutis seinal või ükskõik millises arvutis.",
+      "phone": {
+        "title": "Sinu telefon",
+        "text": "Ava oma kodu telefoni brauseris. Midagi pole vaja paigaldada."
+      },
+      "wall": {
+        "title": "Tahvelarvuti seinal",
+        "text": "Igast tahvelarvutist saab seinaekraan kogu perele. Midagi pole vaja paigaldada."
+      },
+      "browser": {
+        "title": "Iga arvuti kodus",
+        "text": "Ava oma kodu brauseris, ükskõik millises maja arvutis."
+      },
+      "move": {
+        "title": "Koli siis, kui tahad",
+        "text": "Alusta süle- või lauaarvutis ja koli hiljem väikesesse keskseadmesse. Üks varukoopiafail viib kaasa ruumid, reeglid, inimesed ja ajaloo."
+      }
+    },
+    "yours": "Sinu süsteem",
+    "more": "Vali oma platvorm",
+    "releases": "Kõik väljalasked GitHubis"
+  },
+  "screens": {
+    "eyebrow": "Iga päev",
+    "title": "Sõbralik kõigile kodus",
+    "lead": "Vaikimisi lihtne. Kõik valikud on ühe lüliti kaugusel.",
+    "label": "HomeSM-i kuvad",
+    "tabs": {
+      "home": {
+        "tab": "Kodu",
+        "title": "Terve kodu ühel ekraanil.",
+        "text": "Kodu plaan, kaamerad, soojus ja see, kus keegi on, sinu valitud pildi peal.",
+        "alt": "Avakuva järve foto peal: alumise korruse plaan, kaart perega, kaamerad aias ja välisukse juures, termostaat ja lamp."
+      },
+      "garden": {
+        "tab": "Foto peal",
+        "title": "Juhi asju otse seal, kus need on.",
+        "text": "Pildista tuba või aeda ja pane selle lambid, rulood ja näidud foto peale.",
+        "alt": "Foto majast ja selle aiast, peal ümmargused nupud: lambid, markiis, kõlar, kastmine ja välistemperatuur."
+      },
+      "look": {
+        "tab": "Oma välimus",
+        "title": "Igaüks teeb selle enda nägu.",
+        "text": "Igaüks valib värvid, pildi ekraani taustaks ja kaardid sellel.",
+        "alt": "Lapse avakuva lillades toonides rasvakriitidega joonistatud dinosauruse peal: kodutööd, mis tuleb järgmisena, magamistuba ja selle lambid."
+      },
+      "rule": {
+        "tab": "Reegel",
+        "title": "Reeglid lihtsas keeles kaartidest.",
+        "text": "Kui see juhtub, aga ainult siis, kui too kehtib, siis tee nii. Koodi pole vaja kirjutada.",
+        "alt": "Reegel lihtsas vaates: „kui“, „ainult siis, kui“ ja „siis“."
+      },
+      "flow": {
+        "tab": "Voona",
+        "title": "Sama reegel voona.",
+        "text": "Iga samm ja see, kuhu see viib, ning kõrval sammud, mida saad lisada.",
+        "alt": "Sama reegel voona, kõrval sammud, mida saab lisada."
+      },
+      "history": {
+        "tab": "Ajalugu",
+        "title": "Iga seade peab meeles.",
+        "text": "Selle praegused väärtused ja kuidas need viimase ööpäeva jooksul muutusid.",
+        "alt": "Kliimaandur oma väärtuste ja 24 tunni temperatuuriga."
+      },
+      "phone": {
+        "tab": "Telefonis",
+        "title": "Tehtud ennekõike telefonile.",
+        "text": "Sama kodu sinu taskus, igas brauseris.",
+        "alt": "Elutuba telefonis: selle meeleolud, tuli ja seadmed."
+      }
+    },
+    "points": {
+      "builds": {
+        "title": "Avakuva ehitab end ise",
+        "text": "Sinu kodu ilmub ruum ruumi haaval. Enne pole vaja midagi paika seada."
+      },
+      "rules": {
+        "title": "Reeglid lihtsas keeles kaartidest, ilma koodita",
+        "text": "Vali „kui“, „ainult siis, kui“ ja „siis“. HomeSM kontrollib reeglit, kui selle salvestad."
+      },
+      "people": {
+        "title": "Igaühel on oma õigused",
+        "text": "Külaline saab ühe ruumi. Laps ei saa ust avada."
+      }
+    },
+    "pointsTech": {
+      "builds": {
+        "title": "Paigutus ruumide ja seadmete järgi",
+        "text": "Avakuva paigutab iga ruumi selles olevate seadmete järgi. Igal inimesel on oma paigutus telefoni, laia ekraani ja seinapaneeli jaoks."
+      },
+      "rules": {
+        "title": "Reegleid kontrollitakse salvestamisel",
+        "text": "Reegel, mis ei saa töötada, lükatakse tagasi enne käivitumist ja iga probleem nimetatakse. Sama reegel avaneb neljas vaates: lihtne, täpsem, tekst ja voog."
+      },
+      "people": {
+        "title": "Igaühe õigused, ruum ruumi haaval",
+        "text": "Külalistel, lastel ja administraatoritel on igaühel oma õigused ning iga muudatuse juurde jääb kirja reegel, inimene või nupp, mis selle tegi."
+      }
+    },
+    "plan": {
+      "title": "Sinu kodu ülalt vaadates",
+      "lead": "Joonista iga korrus üks kord. Edaspidi näitab plaan sinu kodu nii, nagu see praegu on.",
+      "label": "Kellaaeg plaanil",
+      "day": {
+        "tab": "Päev",
+        "text": "Päeval paistab päike sisse akendest, mis on päikese poole.",
+        "alt": "Maja plaan päeval: garaaž eraldi maja kõrval, auto sees, köök, elutuba ja esik, päikesevalgus akendest, terrassiuks lahti, kõik lambid väljas ja tänavaäärne postkast avatud."
+      },
+      "night": {
+        "tab": "Öö",
+        "text": "Öösel valgustab iga sees olev lamp põrandat enda ümber oma värvi valgusega.",
+        "alt": "Sama korrus öösel: lambid põlevad soojas valges, oranžis, violetses ja türkiissinises toonis, elutoa välisruloo on all, köögiaken lahti, garaažiuks kinni ja postkast suletud."
+      },
+      "points": {
+        "tap": {
+          "title": "Puuduta lampi, et seda lülitada",
+          "text": "Puuduta plaanil lampi, et see sisse või välja lülitada. Hoia sõrme mis tahes seadmel, et näha, mida see teatab."
+        },
+        "state": {
+          "title": "Uksed ja aknad nii, nagu need on",
+          "text": "Uksed, aknad, rulood ja garaažiuks näitavad oma tegelikku olekut: avatud või suletud, kui palju all, lukus või mitte. Postkasti andur näitab, millal post on tulnud."
+        },
+        "sun": {
+          "title": "Päike seal, kus see päriselt on",
+          "text": "Määra, kus on põhi, ja päike paistab sisse õigetest akendest, sinu kodu asukoha ja kellaaja järgi. Hämarast alates läheb plaan tumedamaks, nii et põlevad lambid paistavad hästi välja."
+        }
+      },
+      "hood": {
+        "rooms": "Kõik korruse ruumid on ühel plaanil: näed neid korraga ja saad sealt igaüht juhtida.",
+        "drawn": "Igal ekraanil ja igas varukoopias on sama plaan.",
+        "place": "Seadme paigutamiseks lohista see nende seadmete nimekirjast, mida plaanil veel pole. Ruumid, seinad, uksed, aknad, mööbel ja tekstid joonistatakse ruudustikule.",
+        "network": "Seadme kaart saab näidata plaanil selle võrku: joon võrgu alguspunktist iga selle seadmeni, signaali värvi. See töötab nende võrkudega: {zigbee}, {zwave}, {thread}, {bluetooth} ja {wifi}.",
+        "floors": "Joonista nii palju korruseid, kui su kodus on, igaüks oma plaaniga."
+      }
+    },
+    "wall": {
+      "title": "Igast tahvelarvutist saab seinapaneel",
+      "lead": "Pane tahvelarvuti seinale ja see näitab üht avakuva lehte ning mitte midagi muud. Külaline saab tulesid lülitada, aga seadetesse ta ei pääse.",
+      "label": "Kus avakuva näha on",
+      "app": {
+        "tab": "Rakenduses",
+        "text": "Rakenduses on avakuva kõrval menüü ja kodu iga osa on ühe puudutuse kaugusel.",
+        "alt": "Avakuva brauseris: kõrval menüü ning plaan, kaart, kaamerad ja lamp järve foto peal."
+      },
+      "wall": {
+        "tab": "Seinal",
+        "text": "Seinal täidab avakuva kogu tahvelarvuti, sellel on oma paigutus ja suuremad nupud ning menüüsid pole. Välja pääseb nurgas oleva luku kaudu.",
+        "alt": "Seinapaneel tahvelarvutis: kellaaeg, ilm, korruse plaan, mis täna järgmisena tuleb ja kaks lampi, menüüd pole ja alumises nurgas on lukk."
+      },
+      "idle": {
+        "caption": "Kui keegi seda ei puuduta",
+        "alt": "Seinapaneel, kui keegi seda ei puuduta: foto järveäärsest palkmajast, nurgas kellaaeg ja kuupäev."
+      },
+      "how": "Kuidas seda kasutada",
+      "steps": {
+        "start": "Logi tahvelarvutis sisse ja ava {settings} › {browser} › {panel}. Vali, mida see näitab, kas {home} või sinu enda leht, ja puuduta nuppu {make}. Või ava oma kodu aadress, mille lõpus on {code}.",
+        "startSimple": "Logi tahvelarvutis sisse ja ava {settings} › {browser} › {panel}. Vali, mida see näitab, kas {home} või sinu enda leht, ja puuduta nuppu {make}.",
+        "use": "Esimesest puudutusest täidab see kogu ekraani ja hoiab ekraani sees. Kaardid ja nupud on suuremad ja menüüsid pole. Kui seda pole kaks minutit puudutatud, näitab see suurelt kellaaega ja kuupäeva või päeval üksteise järel sinu kodu fotosid. Päikeseloojangust päikesetõusuni on see hämardatud ja puudutus teeb selle minutiks heledamaks.",
+        "leave": "Väljumiseks hoia alumises nurgas olevat lukku kaks sekundit all ja logi sisse. Või sisesta PIN-kood, mille administraator paneelile andis."
+      },
+      "hood": {
+        "address": "Ava {home}, et saada avakuva paneel, või {page}, et saada sinu enda lehe paneel. Täpne aadress on seadetes.",
+        "home": "http://<machine>:{port}/?panel",
+        "page": "http://<machine>:{port}/?panel=<page>",
+        "known": "Administraator saab teha sellest paneeli, mida keskseade tunneb: oma nime, oma paigutuse ja 4–8-kohalise PIN-koodiga. See võib alata avakuvast, mõnest lehest või plaanist ja selle kella saab välja lülitada.",
+        "layouts": "Avakuva muutmisel saab igal ekraaniliigil olla oma paigutus: {phone}, {wide} ja {panel}.",
+        "app": "Paneel on seesama veebirakendus igas tänapäevases brauseris. Eraldi rakendust pole vaja paigaldada."
+      }
+    }
+  },
+  "family": {
+    "eyebrow": "Pereelu",
+    "title": "Sinu pere päev ühes rakenduses",
+    "lead": "Kalender, ostunimekiri ja perevestlus on tulede ja kütte kõrval. Igaüks näeb seda, mis on tema oma.",
+    "leadTech": "Kalendrid, nimekirjad ja vestlus on kodus endas, sinu enda keskseadmes, ja reeglid saavad neid kasutada.",
+    "label": "Pere päeva kuvad",
+    "tabs": {
+      "calendar": {
+        "tab": "Kalender",
+        "text": "Pere nädal: iga kalender oma värvi, iga sündmus koos inimesega.",
+        "alt": "Kalendri nädal: kool, hambaarst, koosolek, klaver, ujumine ja jalgpall, iga kalender oma värvi ja iga sündmus koos inimesega."
+      },
+      "kids": {
+        "tab": "Lapsed",
+        "text": "Lapse enda vaade: päev nagu tee, toimetused ja tähekesed.",
+        "alt": "Mia vaade oma päevale: mis on praegu ja mis järgmisena, tema päev nagu tee ning toimetused koos tähekestega."
+      },
+      "chat": {
+        "tab": "Vestlus",
+        "text": "Pere räägib ja kodu saab ka vastata.",
+        "alt": "Pere vestlus rakenduses, sõnumitel on reaktsioonid."
+      },
+      "lists": {
+        "tab": "Nimekirjad",
+        "text": "Üks ostunimekiri kõigile, osadeks jagatud.",
+        "alt": "Ostunimekiri, jagatud osadeks, näiteks puu- ja köögiviljad, iga asja juures kogus."
+      }
+    },
+    "points": {
+      "calendar": {
+        "title": "Üks kalender kogu perele",
+        "text": "Kõigi sündmused ühes kohas. Ühenda kalendrid, mida juba kasutad, ja näe aegsasti, kui kaks sündmust kattuvad."
+      },
+      "kids": {
+        "title": "Lastele tehtud vaade",
+        "text": "Suured pildid ja vähe sõnu: mis on praegu ja mis järgmisena, toimetused koos tähekestega ja mitu ööd on sünnipäevani."
+      },
+      "chat": {
+        "title": "Vestle pere ja koduga",
+        "text": "Räägi kõigiga kodus. Soovi kodule head ööd ja see teeb, mida sa oled valinud, ning vastab."
+      },
+      "alarm": {
+        "title": "Äratus, mis tunneb sinu päeva",
+        "text": "See äratab sind varem, kui esimene sündmus on vara: telefon näitab äratust ja tuled lähevad tasapisi heledamaks."
+      }
+    },
+    "pointsTech": {
+      "calendar": {
+        "title": "Kalendrid kodus, alati ajakohased",
+        "text": "Päev, nädal, kuu ja tulekul. Iga CalDAV-server mõlemas suunas, telefoni enda kalendrirakendus, jagatud lingiga kalendrid, riigipühad ja koolivaheajad, märgitud kattumised ja sündmuse koha ilm."
+      },
+      "kids": {
+        "title": "Lastevaade",
+        "text": "See avaneb lapsele ja ka seinapaneel võib sellest alata: praegune ja järgmine täituvas rõngas, nimekirjade toimetused koos tähekestega ja „Loe mulle ette“ kodu kõlarist."
+      },
+      "chat": {
+        "title": "Vestlus, millele reeglid saavad vastata",
+        "text": "Pere, rühmade ja kahe inimese vestlused, mida hoitakse sinu keskseadmes. Reegel kuuleb kodule saadetud sõnumit ja vastab sellele, nuppudega ja vastust oodates."
+      },
+      "alarm": {
+        "title": "Äratus koos valmis reegliga",
+        "text": "Äratus nuppudega „Lükka edasi“ ja „Lõpeta“: varajaste sündmuste puhul varem, pühadel jääb vahele ja vaikne aeg seda kinni ei hoia. „Ärka koos koduga“ teeb tuled tasapisi heledamaks, avab rulood ja kütab ette."
+      }
+    }
+  },
+  "energy": {
+    "eyebrow": "Energia",
+    "title": "Vaata, kuhu sinu energia läheb",
+    "lead": "Elekter, gaas ja vesi päevade kaupa, koos päikese ja akuga, kui need sul on.",
+    "leadTech": "Igalt arvestilt küsitakse üks kord, mida see mõõdab, ja iga päeva kokkuvõte jääb koju alatiseks: seadmete, ruumide ja allikate kaupa, sinu enda tariifiga.",
+    "alt": "Energialeht: ühe päeva energia, sisse elektrivõrgust, päikesest ja akust ning välja seadmetele.",
+    "points": {
+      "where": {
+        "title": "Kuhu see läks",
+        "text": "Päev ühe pildina: sisse elektrivõrgust, päikesest ja akust, välja ruumidesse ja seadmetele."
+      },
+      "most": {
+        "title": "Mis tarbis kõige rohkem",
+        "text": "Seadmed ja ruumid, mis tarbisid kõige rohkem, mis on pidevalt sees, ja märguanne, kui midagi on sisse jäänud."
+      },
+      "sun": {
+        "title": "Päike ja aku",
+        "text": "Kui palju energiat tuli sinu enda katuselt ja mida aku õhtuks alles hoidis."
+      },
+      "hours": {
+        "title": "Paremad tunnid",
+        "text": "Tänase õhtu kava näitab parimaid tunde pesumasinale, nõudepesumasinale ja kuivatile."
+      }
+    },
+    "pointsTech": {
+      "where": {
+        "title": "Energiavoog ja kogusummad",
+        "text": "Ülevaade, elekter, ruumid, gaas, vesi ja praegu, päeva, nädala, kuu, aasta või arveldusperioodi kaupa, võrreldes eelmise aastaga ja koos elektrivõrgu vähese süsinikuheitega osaga."
+      },
+      "most": {
+        "title": "Hoiatused ja pidevtarbimine",
+        "text": "Valmis hoiatused, millest igaüks on sees siis, kui selle valid: sisse jäänud, arvesti vaikib, tavapärasest palju rohkem, vesi jookseb, eelarve, võimsuse piir ja faasid. Pidevtarbimine leitakse automaatselt."
+      },
+      "sun": {
+        "title": "Päikeseenergia, akud ja arvestid",
+        "text": "SMA, SolarEdge, KOSTAL ja teised SunSpeci kaudu, Fronius, Tesla Powerwall 2 ja Powerwall+, Huawei ja Sungrow, OpenDTU, P1-nutiarvestid ning Shelly, ESPHome’i, MQTT, Z-Wave’i ja Matteri arvestid."
+      },
+      "hours": {
+        "title": "Tariifid ja kavad",
+        "text": "Kindel hind, kellaaja järgi või veerandtunni kaupa, koos võimsustasudega; kodumasinate parimad tunnid, eesmärgid ja eelarved ning elektrijaht lastele."
+      }
+    }
+  },
+  "editors": {
+    "eyebrow": "Muutmine",
+    "title": "Tee see enda omaks",
+    "lead": "Igas muutmisvaates on kõik, mida saad lisada, ühe puudutuse kaugusel.",
+    "label": "HomeSM-i muutmisvaated",
+    "home": {
+      "tab": "Avakuva",
+      "text": "Avakuva muutmisel, avatud on {add}.",
+      "alt": "Avakuva muutmisel, kaardigalerii on avatud: kodutööd, vihmaradar, leibkonna kaart, mis tuleb järgmisena, kaamera pilt, plaani korrus, juhtnuppudega pilt, veebileht ja teiste tehtud kaardid.",
+      "figure": "Liiki kaarte, mida lisada",
+      "note": "Loendatud rakenduse {product} lähtekoodist seisuga {date}: galerii kaardiliigid, vestluse kaart, mis on näha siis, kui vestlus on sees, ja filtrikaart, mille lisab {more}.",
+      "points": {
+        "cards": {
+          "title": "Kaart kõige jaoks",
+          "text": "Seadmed, ruumid, kaamerad, kaart, korruse plaan, juhtnuppudega foto, prognoos, energia, nimekirjad ja palju muud."
+        },
+        "pages": {
+          "title": "Sinu enda lehed ja lemmikud",
+          "text": "Lisa leht iga päevaosa jaoks ja märgi lemmikuks kaardid, mida tahad näha üleval."
+        },
+        "own": {
+          "title": "Igaüks seab oma kuva ise",
+          "text": "Igal inimesel on oma kuva, eraldi paigutusega telefoni, laia ekraani ja seinapaneeli jaoks."
+        }
+      }
+    },
+    "rules": {
+      "tab": "Reeglid",
+      "text": "Reegel vaates {flow}, kõrval kõik sammuliigid, mida saab lisada.",
+      "textSimple": "Reegel oma sammude pildina, kõrval kõik sammuliigid, mida saad lisada.",
+      "alt": "Reegel skeemina: kui päikeseloojangul on keegi kodus, hämarda elutoa lambid, oota 10 minutit, sulge siis välisrulood ja anna kõigile kodus teada. Lisatavad sammud on loetletud vasakul.",
+      "figure": "Liiki päästikuid, tingimusi ja samme",
+      "note": "Loendatud rakenduse {product} lähtekoodist seisuga {date}: mida saab reegli muutmisel lisada, ka täpsemad liigid kaasa arvatud.",
+      "points": {
+        "views": {
+          "title": "Ühe reegli neli vaadet",
+          "text": "Vaata üht reeglit neljas vaates: {simple}, {advanced}, {text} ja {flow}."
+        },
+        "viewsSimple": {
+          "title": "Alguses lihtne, soovi korral rohkem",
+          "text": "Alusta reegli lihtsast vaatest. Kui tahad, vaata rohkem üksikasju või sammude pilti."
+        },
+        "blocks": {
+          "title": "Valmis plokid",
+          "text": "Alusta valmis reeglist, näiteks tulest, mis süttib liikumise peale, ja täida lüngad."
+        },
+        "checked": {
+          "title": "Kontrollitakse juba tegemise ajal",
+          "text": "HomeSM kontrollib reeglit selle tegemise ajal ja nimetab iga probleemi enne, kui reegel käivitub."
+        }
+      }
+    },
+    "plan": {
+      "tab": "Korruseplaan",
+      "text": "Plaan pärast nupu {edit} puudutamist: joonistusvahendid ja mööbel, mida paigutada.",
+      "alt": "Plaani muutmine: vahendid ruumide, seinte, uste, akende, mööbli, tekstide ja viirutatud alade joonistamiseks, paigutatav mööbel, näiteks voodi, diivan, auto ja postkast, maja esimene korrus ning seadmed, mida plaanil veel pole.",
+      "figure": "Mööblieset",
+      "note": "Loendatud rakenduse {product} lähtekoodist seisuga {date}: mööbel, mida plaani muutmisel pakutakse.",
+      "points": {
+        "draw": {
+          "title": "Joonista sentimeetri täpsusega",
+          "text": "Joonista ruumid ja seinad sentimeetriruudustikule. Iga ruum näitab joonistamise ajal oma pindala."
+        },
+        "drawSimple": {
+          "title": "Joonista oma kodu",
+          "text": "Joonista iga korruse ruumid, seinad, uksed ja aknad. Iga ruum näitab joonistamise ajal oma suurust."
+        },
+        "follow": {
+          "title": "Uksed ja aknad, mis käivad kaasa",
+          "text": "Seo uks või aken selle anduriga ning ruloo, välisruloo või garaažiuks selle mootoriga."
+        },
+        "followSimple": {
+          "title": "Uksed ja aknad nii, nagu need on",
+          "text": "Seo uks või aken selle anduriga ning ruloo või garaažiuks selle mootoriga, ja plaan näitab, kas need on avatud või suletud."
+        },
+        "drag": {
+          "title": "Lohista seadmed plaanile",
+          "text": "Seadmed, mida plaanil veel pole, ootavad selle kõrval nimekirjas. Lohista igaüks sinna, kus see on."
+        }
+      }
+    }
+  },
+  "unique": {
+    "eyebrow": "Tavapärasest rohkem",
+    "title": "Oskab seda, milleks teised otsivad kõrvalteid",
+    "networks": {
+      "title": "Mitu võrku igast liigist korraga",
+      "text": "Kuni {networks} Zigbee-võrku, igal raadiol üks, ja kokku kuni {devices} seadet; kuni {thread} Thread-võrku; üks Z-Wave-võrk iga kontrolleri kohta, mitu kõrvuti; mitu Matter-võrku, igaühel oma võtmed."
+    },
+    "homes": {
+      "title": "Mitu kodu ühes rakenduses",
+      "text": "Kuni {homes} kodu ühes paigalduses, igaüks privaatne, näiteks ühe maja korterid. Kodu saab ühendada kodudega, mis töötavad teistes arvutites, kuni {links} ühendust."
+    },
+    "diagram": "Üks rakendus ulatub kahte koju ja ühte kortermajja. Esimeses kodus töötab kõrvuti mitu seadmete võrku.",
+    "pause": "Peata paljude kodude animatsioon",
+    "drawing": {
+      "hub": "Keskseade",
+      "title": "Kodud",
+      "home": "Kodu",
+      "cabin": "Suvila",
+      "parents": "Vanemate korter",
+      "office": "Kontor",
+      "building": "Kortermaja",
+      "buildingTag_one": "Kortermaja, {count} korter",
+      "buildingTag_other": "Kortermaja, {count} korterit",
+      "evening": "Õhtustseen",
+      "heating": "Küte: {temp}",
+      "lightsOn": "Tuled sees",
+      "lightsOff": "Tuled väljas",
+      "flats_one": "{count} korter",
+      "flats_other": "{count} korterit"
+    },
+    "simple": {
+      "title": "Kasvab koos sinu kodu ja perega",
+      "homes": {
+        "title": "Kõik sinu kodud ühes rakenduses",
+        "text": "Sinu maja, vanemate korter ja suvila, igaüks oma keskseadmega, kõrvuti ühes rakenduses."
+      },
+      "devices": {
+        "title": "Ruumi igale seadmele",
+        "text": "Lisa lampe, andureid ja lüliteid, kui kodu kasvab. Ka kortermaja mahub ära ja iga korter on privaatne."
+      },
+      "replay": {
+        "title": "Proovi reeglit eilse päeva peal",
+        "text": "Vaata, mida uus reegel oleks eile teinud, enne kui selle tööle lased."
+      },
+      "explain": {
+        "title": "Küsi, miks",
+        "text": "Küsi igalt tulelt, miks see süttis, ja näe reeglit, inimest või nuppu, mis selle põhjustas."
+      }
+    },
+    "replay": {
+      "title": "Testi reeglit eilse päeva peal",
+      "text": "Mängi uus reegel läbi selle peal, mis päriselt juhtus, ja vaata, mida see oleks teinud, enne kui seda usaldad."
+    },
+    "explain": {
+      "title": "Iga toiming on selgitatud",
+      "text": "Küsi igalt seadmelt, miks see muutus. HomeSM näitab reeglit, inimest või nuppu, mis selle põhjustas."
+    },
+    "linked": "Ühenda kodu, mis töötab teises arvutis, näiteks vanemate korter. Näed ja juhid seda, mida see jagab, ja selle seadmed saavad osaleda sinu reeglites.",
+    "lan": "Koduvõrgu või sinu enda VPN-i kaudu",
+    "relay": "HomeSM Remote Linki kaudu"
+  },
+  "ai": {
+    "eyebrow": "AI esikohal",
+    "title": "Algusest peale loodud AI jaoks",
+    "lead": "{product} sisaldab kohalikku MCP-serverit: sinu koduvõrgus olev AI-assistent saab koduga töötamiseks {count} tööriista, sinu õigused ja mitte midagi rohkemat. Praegu on see testimisel.",
+    "simple": {
+      "title": "Küsi kodult oma sõnadega",
+      "lead": "Räägi AI-assistendiga oma kodust nagu inimesega. See teeb ainult seda, mida sina tohid, ja küsib sinult enne, kui avab ukseluku või garaaži. Praegu on see testimisel.",
+      "words": {
+        "title": "Ainult see, mida sina tohid",
+        "text": "Assistent näeb ja teeb ainult seda, mida sina tohid, ja selle ligipääsu saad igal ajal ära võtta."
+      },
+      "ask": {
+        "title": "Enne avamist küsib",
+        "text": "Enne kui see avab ukseluku, võtab kodu valvest maha või avab garaaži, küsib see sinult."
+      },
+      "drafts": {
+        "title": "Ideed ootavad sinu jah-sõna",
+        "text": "See võib pakkuda sulle uut reeglit. Midagi ei juhtu enne, kui sa selle heaks kiidad."
+      },
+      "step": {
+        "title": "Reeglid, mis saavad AI-lt küsida",
+        "text": "Reegel saab ühe sammuna AI-lt midagi küsida, sinu enda AI-konto kaudu."
+      }
+    },
+    "chat": {
+      "label": "Näide vestlusest AI-assistendiga kodu teemal",
+      "head": "Näide sinu AI-assistendiga",
+      "you": "Sina",
+      "assistant": "Assistent",
+      "tools": "Kasutatud tööriistad",
+      "q1": "Kas all on veel midagi sees?",
+      "a1": "All on veel kaks asja sees: köögituli ja teler. Kas lülitan need välja?",
+      "q2": "Ava garaaž.",
+      "a2": "Garaaži avamiseks on vaja sinu kinnitust. HomeSM küsib seda sinult praegu.",
+      "confirm": "Kas avada garaažiuks?",
+      "yes": "Kinnita",
+      "no": "Tühista"
+    },
+    "words": {
+      "title": "Sinu õigused, kirja läheb assistent",
+      "text": "Assistent tegutseb selle inimese õigustega, kes ta ühendas, seadetes loodud pääsutõendi abil. Kõik, mida ta teeb, läheb kirja assistendi tegevusena selle inimese nimel, ja ligipääsu saab igal ajal ära võtta."
+    },
+    "ask": {
+      "title": "Lukud ja valve ootavad sind",
+      "text": "Lukkude, valve, garaažiuste ja väravate käsud ootavad inimese kinnitust. Assistent, kes ei saa küsida, saab keeldumise."
+    },
+    "drafts": {
+      "title": "Mustandid ootavad heakskiitu",
+      "text": "Assistent koostab reegli, rutiini või stseeni mustandi. Mustand ei tee midagi enne, kui inimene selle heaks kiidab."
+    },
+    "step": {
+      "title": "AI-samm reeglis",
+      "text": "Üks reegli samm esitab AI-mudelile küsimuse, sinu enda võtmega."
+    },
+    "protocol": "MCP-server on kohalik: {product} sisaldab seda sinu enda arvutis ja see vastab koduvõrgus olevatele AI-assistentidele, igaühel seadetes loodud pääsutõend. Internetile see avatud ei ole. MCP on avatud protokoll, mida kasutavad AI-assistendid, näiteks {claude}; siin on selle transpordiks {transport} ja aadressiks {endpoint}.",
+    "tools_one": "{count} tööriist:",
+    "tools_other": "{count} tööriista:",
+    "typed": "Iga seade on kirjeldatud oma võimete ja liigi järgi, nii et mudel loeb sinu kodu tüüpidest, mitte ainult nimedest.",
+    "contracts": "Teised programmid kasutavad sama kodu API kaudu, mis on kirja pandud [OpenAPI-kirjeldusena](api). Üksikasjad on [MCP-liidese kirjelduses](mcp)."
+  },
+  "runs": {
+    "eyebrow": "2027. aasta arhitektuur",
+    "title": "Saab ise hakkama",
+    "lead": "HomeSM-i iga osa käivitub ise uuesti ja iga muudatust kontrollitakse enne ühendamist.",
+    "simple": {
+      "eyebrow": "Muretu",
+      "title": "Hoolitseb enda eest ise",
+      "lead": "See käivitab uuesti selle, mis seiskub, hoiab sinu kodu ühes varukoopiafailis ja leiab vead enne, kui neist tüli tuleb.",
+      "restart": {
+        "title": "Kui midagi seiskub, käivitub see uuesti",
+        "text": "Iga osa hoolitseb enda eest. Kui üks seiskub, käivitub see ise uuesti ja ülejäänud kodu töötab edasi."
+      },
+      "checked": {
+        "title": "Vead leitakse vara",
+        "text": "Reegel, mis ei saa töötada, lükatakse tagasi enne käivitumist ja iga probleem nimetatakse."
+      },
+      "backup": {
+        "title": "Üks fail hoiab kõike",
+        "text": "Sinu ruumid, reeglid, inimesed ja ajalugu ühes varukoopiafailis, valmis taastamiseks."
+      },
+      "updates": {
+        "title": "Uuenduste üle otsustad sina",
+        "text": "HomeSM annab teada, kui on uus versioon. Vajuta nuppu „Uuenda“, siis teeb see kõigepealt sinu kodust varukoopia ja paigaldab seejärel uue versiooni."
+      }
+    },
+    "restart": {
+      "title": "Kokkujooksmine käivitab uuesti ühe osa",
+      "text": "Iga seadmepere on omaette programm. Kui üks neist üles ütleb, käivitub uuesti see osa, mitte kunagi kogu kodu."
+    },
+    "offline": {
+      "title": "Töötab ka siis, kui internet on lahti ühendatud",
+      "text": "Kõik töötab sinu kodus. Miski ei lülita seda välja: pole litsentsikontrolli ega kontot."
+    },
+    "backup": {
+      "title": "Üks fail varundab kogu kodu",
+      "text": "Ka raadiovõrgud on kaasas. Taasta see samasuguses arvutis, millel on sama tüüpi Zigbee-raadio, ja seadmed jäävad seotuks. Remote Link, telefonid ja VPN tuleb uuesti ühendada."
+    },
+    "updates": {
+      "title": "Ilma sinuta ei uuendata midagi",
+      "text": "HomeSM ütleb, mis on uut, kui palju laaditakse alla ja kui kaua see umbes aega võtab. Vajuta nuppu „Uuenda“, siis kontrollib see allalaaditud faili, teeb kodust varukoopia ja taaskäivitub uue versiooniga."
+    },
+    "pq": {
+      "title": "Postkvantturbe meetmed",
+      "text": "HomeSM-i enda ühendused kasutavad koos klassikalist ja postkvantvõtmevahetust. Seadetes on iga sisselogitud seadme kohta näha, kas selle ühendused väljastpoolt olid postkvantkaitsega, ja ühe lülitiga saab seda nõuda."
+    },
+    "aidev": {
+      "title": "Avatud AI-ga arendamisele",
+      "text": "Liideste kirjeldused, dokumendid ja kontrollid on kirjutatud nii inimestele kui ka AI-programmeerimisvahenditele, nii et mõlemad saavad HomeSM-i edasi ehitada."
+    },
+    "figures": {
+      "tests": "Automaattestid",
+      "contracts": "Masinaga kontrollitud lepingud",
+      "apiPaths": "API-teed",
+      "crates": "Rusti paketid (crates)"
+    },
+    "band": "Kirjutatud Rustis. Iga muudatus läbib enne ühendamist testid ja lepingud.",
+    "open": "Tuum, veebirakendus ja moodulikomplekt avaldatakse esimese avaliku väljalaskega avatud lähtekoodina, litsents {licence}.",
+    "openPublic": "Tuum, veebirakendus ja moodulikomplekt on avatud lähtekoodiga, litsents {licence}.",
+    "doc": "Loe, [kuidas HomeSM on ehitatud](architecture).",
+    "note": "Loendatud rakenduse {product} lähtekoodist seisuga {date}: {tests} testfunktsiooni selle Rusti pakettides, lepingute tabeli read, mida täiskontroll tõendab, OpenAPI-kirjelduse teed ja tööruumi paketid."
+  },
+  "networks": {
+    "eyebrow": "Võrgud",
+    "title": "Räägib kõiki keeli, mida sinu seadmed räägivad",
+    "count": "Palju lõiminguid on sisse ehitatud",
+    "several": "Mitu võrku kõrvuti",
+    "simple": {
+      "count": "Palju seadmeperesid ja teenuseid on sisse ehitatud",
+      "title": "Töötab seadmetega, mis sul on",
+      "lead": "Paljude tootjate tuled, andurid ja lülitid töötavad koos ühes rakenduses.",
+      "kinds": {
+        "lights": "Tuled ja pistikud",
+        "heating": "Küte ja radiaatoriventiilid",
+        "blinds": "Rulood ja välisrulood",
+        "locks": "Ukselukud",
+        "sensors": "Ukse-, liikumis- ja lekkeandurid",
+        "buttons": "Nupud ja lülitid",
+        "remotes": "Sinu kaugjuhtimispuldid",
+        "media": "Telerid ja kõlarid"
+      }
+    }
+  },
+  "remote": {
+    "eyebrow": "Kõikjalt",
+    "title": "Jõua koju kõikjalt. Ruuter jäta rahule.",
+    "simple": {
+      "title": "Ole koduga ühenduses ka siis, kui oled ära",
+      "lead": "Turvaliselt ja ilma ruuteris midagi muutmata.",
+      "own": {
+        "title": "Privaatse ühenduse kaudu",
+        "text": "Ühenda telefon koduga privaatse võrgu kaudu, mille seadistad üks kord rakenduse seadetes."
+      },
+      "link": {
+        "title": "Remote Link",
+        "text": "Sa ei pea ise midagi seadistama: üks klõps ja saad oma kodu avada kõikjalt maailmast, postkvantturbega ühenduse kaudu. Me alles töötame selle kallal, aga testimiseks on see juba saadaval."
+      }
+    }
+  }
+}

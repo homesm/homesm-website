@@ -1,0 +1,132 @@
+{
+  "site": {
+    "skip": "Vai al contenuto",
+    "title": "{page} · {product}",
+    "meaning": "{product} sta per {name}."
+  },
+  "nav": {
+    "label": "Principale",
+    "menu": "Menu",
+    "home": "Home",
+    "features": "Funzioni",
+    "download": "Download",
+    "marketplace": "Marketplace",
+    "demo": "Demo live",
+    "docs": "Documentazione",
+    "github": "HomeSM su GitHub",
+    "close": "Chiudi il menu"
+  },
+  "language": {
+    "menu": "Lingua",
+    "offer": "Questa pagina è disponibile anche in italiano.",
+    "offerLink": "Leggila in italiano",
+    "dismiss": "No, grazie"
+  },
+  "theme": {
+    "dark": "Tema scuro"
+  },
+  "depth": {
+    "simple": "Semplice",
+    "technical": "Tecnica",
+    "show": "Mostra:"
+  },
+  "status": {
+    "available": "Disponibile",
+    "ready": "Pronto",
+    "testing": "Da provare ora",
+    "soon": "In arrivo",
+    "planned": "Previsto"
+  },
+  "stage": {
+    "production": "Produzione",
+    "candidate": "Release candidate",
+    "dev": "Versione di sviluppo"
+  },
+  "release": {
+    "ready": "HomeSM si apre al pubblico con la sua prima versione. «Pronto» indica ciò che è già stato realizzato per questa versione."
+  },
+  "cta": {
+    "tour": "Fai il tour",
+    "demo": "Prova la demo live",
+    "download": "Scarica",
+    "docs": "Leggi la documentazione"
+  },
+  "close": {
+    "eyebrow": "Inizia",
+    "title": "Meno hardware. Più casa.",
+    "lead": {
+      "soon": "Fai subito il tour dell'app. La demo live e il download arrivano con la prima versione pubblica.",
+      "demo": "Esplora subito una casa nella demo live. Il download arriva con la prima versione pubblica.",
+      "release": "Fai il tour dell'app, oppure installa HomeSM su un computer che hai già.",
+      "both": "Esplora una casa nella demo live, oppure installa HomeSM su un computer che hai già."
+    },
+    "story": "La storia di HomeSM"
+  },
+  "hood": {
+    "label": "Sotto il cofano"
+  },
+  "copy": {
+    "copy": "Copia",
+    "copied": "Copiato",
+    "failed": "Non copiato"
+  },
+  "figure": {
+    "note": "Nota {mark}",
+    "about": "circa {value}",
+    "under": "meno di {value}",
+    "plus": "{value}+"
+  },
+  "footer": {
+    "tagline": "Domotica leggera, realizzata da HomeSM.",
+    "product": "Prodotto",
+    "explore": "Esplora",
+    "project": "Progetto",
+    "features": "Funzioni",
+    "download": "Download",
+    "install": "Guida all'installazione",
+    "releases": "Note di rilascio",
+    "demo": "Demo live",
+    "marketplace": "Marketplace",
+    "docs": "Documentazione",
+    "remoteLink": "Remote Link",
+    "about": "Chi siamo",
+    "github": "GitHub",
+    "provided": "{product} è un progetto open source indipendente.",
+    "trademarks": "I nomi dei prodotti sono marchi dei rispettivi proprietari. HomeSM non è affiliato né approvato da essi."
+  },
+  "art": {
+    "memory": {
+      "label": "La memoria dei programmi di HomeSM, fianco a fianco: circa {total} MB in tutto.",
+      "added": "Caricati solo quando li attivi",
+      "running": "con i programmi principali in esecuzione",
+      "mb": "{mb} MB"
+    },
+    "compare": {
+      "label": "HomeSM, con i suoi programmi principali in esecuzione, usa circa {ours} MB. Un sistema domotico open source molto diffuso chiede una macchina con {gb} GB o più.",
+      "theirs": "La macchina richiesta da un sistema domotico open source molto diffuso",
+      "theirsValue": "{gb} GB o più"
+    },
+    "homes": {
+      "label": "Una sola app raggiunge due case e un condominio. Nella prima casa, due reti Zigbee e una rete Z-Wave funzionano fianco a fianco.",
+      "app": "Una sola app",
+      "home": "Casa",
+      "second": "Seconda casa",
+      "building": "Condominio"
+    },
+    "arch": {
+      "label": "Come è costruito HomeSM: il nucleo contiene il modello, le regole e i permessi. L'app web, l'API e i webhook comunicano con il nucleo. Ogni famiglia di dispositivi è un modulo a sé, collegato al nucleo tramite JSON-RPC su un socket locale, e un modulo che si blocca viene riavviato da solo.",
+      "ui": "App web",
+      "uiNote": "su ogni schermo",
+      "api": "API",
+      "webhooks": "qualsiasi servizio può avviare una regola",
+      "core": "Nucleo",
+      "model": "Modello",
+      "rules": "Regole",
+      "permissions": "Permessi",
+      "contract": "JSON-RPC su un socket locale",
+      "restarting": "in riavvio",
+      "more": "Altri moduli",
+      "restart": "Un crash riavvia quella parte, mai la casa."
+    }
+  }
+}

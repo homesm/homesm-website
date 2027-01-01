@@ -1,0 +1,132 @@
+{
+  "site": {
+    "skip": "Aller au contenu",
+    "title": "{page} · {product}",
+    "meaning": "{product} signifie {name}."
+  },
+  "nav": {
+    "label": "Principal",
+    "menu": "Menu",
+    "home": "Accueil",
+    "features": "Fonctions",
+    "download": "Télécharger",
+    "marketplace": "Place de marché",
+    "demo": "Démo en direct",
+    "docs": "Docs",
+    "github": "HomeSM sur GitHub",
+    "close": "Fermer le menu"
+  },
+  "language": {
+    "menu": "Langue",
+    "offer": "Cette page existe aussi en français.",
+    "offerLink": "La lire en français",
+    "dismiss": "Non, merci"
+  },
+  "theme": {
+    "dark": "Thème sombre"
+  },
+  "depth": {
+    "simple": "Simple",
+    "technical": "Technique",
+    "show": "Afficher :"
+  },
+  "status": {
+    "available": "Disponible",
+    "ready": "Prêt",
+    "testing": "À tester maintenant",
+    "soon": "Bientôt",
+    "planned": "Prévu"
+  },
+  "stage": {
+    "production": "Production",
+    "candidate": "Version candidate",
+    "dev": "Version de dev"
+  },
+  "release": {
+    "ready": "HomeSM s'ouvre au public avec sa première version. Prêt indique ce qui est construit pour elle."
+  },
+  "cta": {
+    "tour": "Faire la visite",
+    "demo": "Essayer la démo en direct",
+    "download": "Télécharger",
+    "docs": "Lire la doc"
+  },
+  "close": {
+    "eyebrow": "Pour commencer",
+    "title": "Moins de matériel. Plus de maison.",
+    "lead": {
+      "soon": "Faites dès maintenant la visite de l'app. La démo en direct et le téléchargement ouvrent avec la première version publique.",
+      "demo": "Parcourez dès maintenant une maison dans la démo en direct. Le téléchargement ouvre avec la première version publique.",
+      "release": "Faites la visite de l'app, ou installez HomeSM sur un ordinateur que vous avez déjà.",
+      "both": "Parcourez une maison dans la démo en direct, ou installez HomeSM sur un ordinateur que vous avez déjà."
+    },
+    "story": "L'histoire de HomeSM"
+  },
+  "hood": {
+    "label": "Sous le capot"
+  },
+  "copy": {
+    "copy": "Copier",
+    "copied": "Copié",
+    "failed": "Non copié"
+  },
+  "figure": {
+    "note": "Note {mark}",
+    "about": "environ {value}",
+    "under": "moins de {value}",
+    "plus": "{value}+"
+  },
+  "footer": {
+    "tagline": "La domotique légère, faite par HomeSM.",
+    "product": "Produit",
+    "explore": "Découvrir",
+    "project": "Projet",
+    "features": "Fonctions",
+    "download": "Télécharger",
+    "install": "Guide d'installation",
+    "releases": "Notes de version",
+    "demo": "Démo en direct",
+    "marketplace": "Place de marché",
+    "docs": "Docs",
+    "remoteLink": "Remote Link",
+    "about": "À propos",
+    "github": "GitHub",
+    "provided": "{product} est un projet open source indépendant.",
+    "trademarks": "Les noms de produits sont des marques de leurs propriétaires. HomeSM n'est ni affilié à eux ni approuvé par eux."
+  },
+  "art": {
+    "memory": {
+      "label": "La mémoire des programmes de HomeSM, côte à côte : environ {total} MB en tout.",
+      "added": "Chargés seulement si vous les activez",
+      "running": "avec ses programmes principaux en marche",
+      "mb": "{mb} MB"
+    },
+    "compare": {
+      "label": "HomeSM, avec ses programmes principaux en marche, utilise environ {ours} MB. Un système domotique ouvert très répandu demande une machine de {gb} GB ou plus.",
+      "theirs": "La machine que demande un système domotique ouvert très répandu",
+      "theirsValue": "{gb} GB ou plus"
+    },
+    "homes": {
+      "label": "Une seule app atteint deux maisons et un immeuble d'appartements. Dans la première maison, deux réseaux Zigbee et un réseau Z-Wave fonctionnent côte à côte.",
+      "app": "Une seule app",
+      "home": "Maison",
+      "second": "Deuxième maison",
+      "building": "Immeuble d'appartements"
+    },
+    "arch": {
+      "label": "Comment HomeSM est construit : le cœur contient le modèle, les règles et les droits. L'app web, l'API et les webhooks lui parlent. Chaque famille d'appareils est un module à part, relié au cœur par JSON-RPC sur un socket local, et un module qui plante redémarre tout seul.",
+      "ui": "App web",
+      "uiNote": "sur tous les écrans",
+      "api": "API",
+      "webhooks": "n'importe quel service peut lancer une règle",
+      "core": "Cœur",
+      "model": "Modèle",
+      "rules": "Règles",
+      "permissions": "Droits",
+      "contract": "JSON-RPC sur un socket local",
+      "restarting": "redémarrage",
+      "more": "Autres modules",
+      "restart": "Un plantage redémarre cette partie, jamais la maison."
+    }
+  }
+}

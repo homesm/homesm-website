@@ -1,0 +1,39 @@
+# The dependency bot. Each block opens at most one pull request a week with
+# that ecosystem's minor and patch updates together; a major update comes in a
+# pull request of its own. The workflow .github/workflows/check.yml runs the
+# check on every pull request, Dependabot's too. Security fixes do not wait
+# for the week: with "Dependabot security updates" turned on in the
+# repository, they are opened as soon as an advisory is published.
+version: 2
+updates:
+  # The Markdown renderer, pinned exactly in package.json and
+  # package-lock.json at the root.
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      npm:
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
+  # The screenshot tools (Playwright and sharp), pinned in tools/shots/
+  # package.json and package-lock.json. They are not part of the build; the
+  # check runs tools/check-browser.mjs with this Playwright when it is
+  # installed.
+  - package-ecosystem: npm
+    directory: /tools/shots
+    schedule:
+      interval: weekly
+    groups:
+      shots:
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
+  # The actions of .github/workflows/, each pinned to a full commit.
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      actions:
+        patterns: ["*"]
+        update-types: ["minor", "patch"]

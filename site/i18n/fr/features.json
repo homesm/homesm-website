@@ -1,0 +1,416 @@
+{
+  "meta": {
+    "title": "Fonctions",
+    "description": "Ce que HomeSM fait dans une maison : la voir et la piloter, l'automatiser, interroger un assistant IA à son sujet, partager la journée de la famille, voir où va l'énergie, et la joindre de partout."
+  },
+  "hero": {
+    "eyebrow": "Fonctions",
+    "title": "Ce dont une maison a besoin, sans le superflu.",
+    "lead": "Voyez et pilotez chaque pièce, automatisez-la avec des règles lisibles, et interrogez votre assistant IA à son sujet. Partagez le calendrier, les listes et le chat avec tous ceux qui y vivent, et voyez où va votre énergie.",
+    "alt": "Une pièce dans HomeSM : ses ambiances, les lumières qui suivent le soleil, et ses appareils sous forme de cartes."
+  },
+  "nav": {
+    "label": "Groupes de fonctions"
+  },
+  "see": {
+    "name": "Voir et piloter",
+    "title": "Toute votre maison sur un seul écran apaisé.",
+    "lead": "Les pièces et les appareils apparaissent dès qu'ils arrivent, disposés de la même façon simple sur un portable, un téléphone ou une tablette au mur. Chaque option est à un interrupteur près.",
+    "alt": "L'écran d'accueil de HomeSM sur un téléphone, sur la photo d'un lac : qui est à la maison, la caméra de la porte d'entrée, une lampe, la serrure et la musique.",
+    "items": {
+      "home": {
+        "name": "Un écran d'accueil qui se construit tout seul",
+        "text": "Les pièces et les appareils trouvent leur place d'eux-mêmes. Épinglez ce que vous utilisez le plus et masquez ce que vous ne touchez jamais.",
+        "tech": "L'écran est déduit de la maison ; chaque personne ne garde que ses propres modifications, pour chaque type d'écran : téléphone, grand écran et panneau mural. Un interrupteur pour plus d'options affiche tous les réglages et ne change rien à ce qu'une personne a le droit de faire."
+      },
+      "look": {
+        "name": "Votre propre style",
+        "text": "Choisissez un thème et mettez une photo derrière votre écran d'accueil. Placez lampes et stores sur une photo de la pièce où ils se trouvent.",
+        "tech": "Chaque personne choisit un thème tout prêt, une couleur d'accent, clair ou sombre, et une image derrière l'écran d'accueil ou une page. Une carte image porte des appareils, des valeurs et des boutons là où vous les placez. Le navigateur réduit chaque image, et votre maison la garde."
+      },
+      "attention": {
+        "name": "D'abord ce qui a besoin de vous",
+        "text": "De l'eau, de la fumée, une pile faible ou un capteur devenu muet s'affichent en haut de l'écran d'accueil.",
+        "tech": "Un bandeau au-dessus de l'écran d'accueil, présent seulement tant que quelque chose ne va pas : des alertes pour une alarme, de l'eau, de la fumée et du monoxyde de carbone ; des avertissements pour les appareils muets, les piles faibles et les règles qui ont échoué."
+      },
+      "rooms": {
+        "name": "Pièces et appareils",
+        "text": "Chaque pièce rassemble ses lumières, ses stores et son climat. Chaque appareil montre ce qu'il sait faire, de la même façon quel que soit le fabricant.",
+        "tech": "Chaque appareil est décrit par des capacités typées qui suivent les significations de Matter. Une valeur porte son unité, son horodatage et sa qualité."
+      },
+      "plan": {
+        "name": "Un plan de la maison",
+        "text": "Dessinez vos étages une fois. Les lumières brillent sur le plan, et les portes, les fenêtres et les stores bougent avec les vrais.",
+        "tech": "Les étages sont dessinés dans le navigateur et gardés dans votre maison. Une vue des réseaux sur le plan montre comment les appareils Zigbee, Z-Wave, Thread, Bluetooth et Wi-Fi se relient entre eux. Avec un capteur radar, le plan montre où quelqu'un se trouve dans la pièce, en direct seulement."
+      },
+      "weather": {
+        "name": "La météo, et la pluie qui arrive",
+        "text": "Les prévisions sont sur l'écran d'accueil, et une carte montre la pluie autour de chez vous là où un service météo la propose.",
+        "tech": "Les prévisions viennent de MET Norway. Le radar de pluie est celui d'un service météo national, parmi lesquels ceux d'Allemagne, de Slovénie, des États-Unis et du Canada ; une règle peut tenir compte de la pluie et de la distance de la pluie la plus proche."
+      },
+      "panel": {
+        "name": "Une tablette au mur",
+        "text": "N'importe quelle tablette devient un panneau mural dans son navigateur : des boutons plus grands, pas de menus, et une page qui s'atténue la nuit. Dans la cuisine, elle peut afficher le calendrier de la famille. Quand personne n'y touche, elle peut afficher les photos de votre maison.",
+        "tech": "Ouvrez l'adresse de votre maison avec {code} à la fin, ou choisissez « En faire un panneau mural » dans les réglages de ce navigateur. Il s'ouvre sur l'écran d'accueil, une page, le plan, le calendrier de la famille, la vue Enfants ou Énergie. Réglez la tablette elle-même pour que son écran reste allumé. Pour en sortir, maintenez le cadenas dans le coin pendant deux secondes."
+      },
+      "phone": {
+        "name": "Fait pour le téléphone",
+        "text": "Chaque écran est d'abord pensé pour le téléphone, dans le navigateur que vous avez déjà. L'app pour Android ouvre votre maison sans mot de passe une fois que vous avez scanné un code.",
+        "tech": "L'app web est d'abord conçue pour les petits écrans, claire ou sombre selon votre appareil, avec de grandes zones tactiles, aussi pour un clavier et un lecteur d'écran, et reste immobile quand votre appareil demande moins d'animations."
+      }
+    }
+  },
+  "automate": {
+    "name": "Automatiser",
+    "title": "Des règles lisibles, auxquelles vous pouvez vous fier avant qu'elles s'exécutent.",
+    "lead": "Dites ce qui doit se passer avec des cartes en langage courant. HomeSM vérifie chaque règle quand vous l'enregistrez, vous permet de l'essayer sur la journée d'hier, et vous dit pourquoi chaque exécution a fait ce qu'elle a fait.",
+    "tabs": {
+      "label": "Une règle, deux vues",
+      "cards": "Cartes",
+      "flow": "Flux"
+    },
+    "alt": {
+      "cards": "Une règle dans la vue simple de l'éditeur : quand le détecteur de mouvement de l'entrée voit quelqu'un, régler la lampe de l'entrée sur 70 pour cent.",
+      "flow": "La même règle sous forme de flux : le déclencheur et l'étape reliés par une ligne, avec à côté la liste des étapes que vous pouvez ajouter."
+    },
+    "items": {
+      "cards": {
+        "name": "Des règles à partir de cartes en langage courant",
+        "text": "Quand quelque chose se produit, seulement si cela convient, alors faire ceci. Pas de code ni de langage de script à apprendre.",
+        "tech": "Une règle est un document typé de déclencheurs, de conditions, d'étapes et d'un mode, décrit par un JSON Schema. L'éditeur montre la même règle de quatre façons : simple, avancée, en texte et sous forme de flux. Une requête web d'un autre service peut aussi lancer une règle."
+      },
+      "checked": {
+        "name": "Vérifiée à l'enregistrement",
+        "text": "Une règle qui ne peut pas fonctionner est refusée avant même de s'exécuter, et vous voyez tous les problèmes d'un coup.",
+        "tech": "Les expressions sont vérifiées pour leurs types et leurs unités à l'enregistrement de la règle ; la réponse nomme chaque problème, pas seulement le premier."
+      },
+      "replay": {
+        "name": "Essayée sur la journée d'hier",
+        "text": "Essayez une règle avec des valeurs fictives, ou rejouez-la sur des jours passés, avant de vous y fier.",
+        "tech": "Un essai à blanc prend des valeurs et des résultats fictifs et n'envoie rien ; une relecture exécute la règle sur l'historique enregistré."
+      },
+      "why": {
+        "name": "Chaque exécution expliquée",
+        "text": "Chaque exécution montre ce qui l'a lancée et comment chaque appareil a répondu. Demandez à n'importe quel appareil pourquoi il a changé.",
+        "tech": "Chaque exécution garde une trace, et chaque changement dans la maison porte sa cause, si bien que l'activité de la maison peut répondre au pourquoi."
+      },
+      "hunches": {
+        "name": "Les règles qu'il vous propose",
+        "text": "HomeSM remarque ce que vous faites chaque soir, et propose d'en faire une règle.",
+        "tech": "Calculé chez vous une fois par nuit, en comptant ce qui s'est passé ces deux dernières semaines : pas d'IA, et rien ne quitte le hub. Une suggestion ne fait rien tant que vous n'en faites pas une règle."
+      },
+      "health": {
+        "name": "Les règles à revoir",
+        "text": "HomeSM vous prévient quand une règle ne fonctionne plus, ou quand deux règles se disputent une même lampe.",
+        "tech": "Une liste nomme chaque règle qui a un problème, et lequel : un appareil disparu, des exécutions qui échouent, une règle qui se lance elle-même, deux règles qui règlent le même appareil l'une contre l'autre."
+      },
+      "scenes": {
+        "name": "Scènes, modes et lumière qui suit le soleil",
+        "text": "Une touche pour la soirée cinéma. Les modes Maison, Absent, Nuit et Vacances. Une lumière qui suit le soleil, et des heures calmes la nuit.",
+        "tech": "Des scènes et des ambiances de pièce ; un mode de maison que chaque règle peut lire, déduit de qui est à la maison ; Adaptive Lighting, et des lumières selon le mouvement et la luminosité ; des heures calmes qui atténuent et adoucissent ce que font les règles la nuit. Des aides pour minuteries, compteurs, plannings hebdomadaires, formules, statistiques, et jours ouvrés avec jours fériés."
+      },
+      "speak": {
+        "name": "Musique, radio et une voix",
+        "text": "Écoutez une station de radio ou la musique de votre NAS, et laissez une enceinte dire que la lessive est terminée.",
+        "tech": "Stations de radio et bibliothèques multimédias via UPnP (un NAS, Plex, Jellyfin) sur Sonos, Chromecast et d'autres lecteurs. Une étape d'une règle dit une phrase sur vos enceintes, avec une voix d'ElevenLabs et votre propre clé."
+      }
+    }
+  },
+  "ai": {
+    "name": "Avec l'IA",
+    "title": "Conçu pour l'IA dès le départ.",
+    "lead": "Interrogez votre maison avec vos propres mots, par des assistants IA comme {claude}. Ils agissent avec vos droits et rien de plus, par un serveur MCP local intégré à HomeSM, dans votre propre maison. Il est actuellement en phase de test.",
+    "items": {
+      "rights": {
+        "name": "Vos mots, vos droits",
+        "text": "L'assistant ne voit et ne fait que ce que vous pouvez voir et faire. L'assistant d'un invité voit la maison d'un invité.",
+        "tech": "Le serveur MCP est local : il fait partie de HomeSM et répond sur votre réseau domestique, par {transport} à {code}, avec un jeton créé dans les réglages. Il n'est pas ouvert à internet. Tout ce que fait un assistant est enregistré au nom de l'assistant, pour la personne, qui peut retirer son accès à tout moment. Les outils sont dans le [contrat MCP](mcp)."
+      },
+      "confirm": {
+        "name": "Les serrures, les alarmes et le garage demandent votre confirmation",
+        "text": "Un assistant ne peut pas déverrouiller une porte, désarmer l'alarme ni manœuvrer la porte du garage tant que vous ne l'avez pas confirmé.",
+        "tech": "Les commandes vers les types protégés (serrures, alarmes, portes de garage et portails) demandent la confirmation de la personne. Un assistant qui ne peut pas la demander est refusé, tout comme une commande que la personne n'a pas le droit d'envoyer."
+      },
+      "drafts": {
+        "name": "Des règles proposées pour votre accord",
+        "text": "Un assistant peut rédiger une règle, une routine ou une scène. Elle ne fait rien tant qu'une personne ne l'a pas approuvée.",
+        "tech": "Un brouillon est vérifié comme n'importe quelle règle et attend dans l'éditeur. Seule une personne l'active."
+      },
+      "step": {
+        "name": "L'IA comme étape d'une règle",
+        "text": "Une règle peut poser une question à un modèle d'IA, Claude ou Gemini, comme l'une de ses étapes, avec votre propre clé.",
+        "tech": "L'étape envoie au modèle la question et les valeurs que vous choisissez, avec votre propre clé."
+      },
+      "typed": {
+        "name": "Une maison qu'un modèle comprend",
+        "text": "Chaque appareil, pièce et valeur a un type, si bien qu'un modèle lit votre maison d'après ses types, pas seulement d'après des noms.",
+        "tech": "Les appareils sont décrits par leurs capacités et leurs types, et le format des règles est un outil qu'un assistant lit. Les programmes obtiennent la même chose par le contrat OpenAPI."
+      },
+      "develop": {
+        "name": "Ouvert au développement avec l'IA",
+        "text": "HomeSM lui-même est ouvert au développement avec l'IA : un outil de programmation IA y trouve des contrats, des documents et des vérifications clairs avec lesquels travailler.",
+        "tech": "Chaque interface a un contrat lisible par une machine, avec des exemples vérifiés, le dépôt indique à un assistant de programmation les règles du projet, et une seule commande lance toutes les vérifications avant qu'une modification soit fusionnée."
+      }
+    }
+  },
+  "family": {
+    "name": "Vie de famille",
+    "title": "La journée de votre famille, dans une seule app.",
+    "lead": "Un calendrier pour tous, des listes partagées, un chat et une vue faite pour les enfants, à côté des lumières et du chauffage. Chacun voit ce qui le concerne.",
+    "alt": "La semaine de la famille dans le calendrier : chaque calendrier dans sa propre couleur, et chaque événement avec sa personne.",
+    "items": {
+      "calendar": {
+        "name": "Un calendrier familial",
+        "text": "Les événements de chacun au même endroit, du jour au mois, y compris dans l'app de calendrier de votre téléphone. Voyez quand deux événements d'une même personne se chevauchent, et la météo là où un événement a lieu.",
+        "tech": "Jour, Semaine, Mois et À venir, et des ensembles comme Famille ou Moi. Saisissez un événement en une ligne, par exemple Natation @Amy ven 17:00 chaque semaine. Des calendriers gardés dans HomeSM, qu'un iPhone, un Mac, Thunderbird et Android avec DAVx5 affichent et modifient dans leurs propres apps ; des calendriers synchronisés dans les deux sens avec tout serveur CalDAV, et lus depuis leur lien de partage ; jours fériés et vacances scolaires ; rappels. Sur un panneau mural, c'est un tableau de famille : jusqu'à sept jours, avec les tâches ménagères du jour. Un chevauchement est marqué et signalé, jamais bloqué. La météo vient de MET Norway pour environ neuf jours : seul le lieu, arrondi à environ un kilomètre, quitte la maison. Une règle démarre sur un événement ou en ajoute un."
+      },
+      "kids": {
+        "name": "Une vue faite pour les enfants",
+        "text": "De grandes images et peu de mots : la journée comme une route, ce qui se passe maintenant et ensuite, des tâches avec des étoiles, et le nombre de dodos avant un anniversaire.",
+        "tech": "La vue Enfants s'ouvre par défaut pour un enfant, et un panneau mural peut s'ouvrir dessus : l'événement en cours dans un anneau qui se remplit, ce qu'il faut emporter là où il a lieu, la semaine en bulles de jours, les tâches ménagères des listes avec des étoiles, quatre souhaits, et « Lire à voix haute » par le navigateur ou un haut-parleur de la maison."
+      },
+      "chat": {
+        "name": "Le chat avec la famille, et avec la maison",
+        "text": "Discutez avec tous ceux de la maison et partagez des photos. Dites bonne nuit à la maison : elle fait ce que vous avez choisi, et répond.",
+        "tech": "Des conversations de la famille, de groupes et à deux, gardées sur votre propre hub ; même un administrateur ne peut pas ouvrir celle à laquelle il ne participe pas. Une règle entend ce qui est dit à la maison et y répond, avec des boutons et une attente de la réponse."
+      },
+      "lists": {
+        "name": "Listes partagées",
+        "text": "Listes de courses, de choses à faire et de tâches ménagères pour toute la maison. Dites que vous partez faire les courses, et la famille ajoute ce qu'il vous faut pendant que vous y êtes.",
+        "tech": "Tapez Lait, 2 l et la quantité est réglée. Des rubriques dans l'ordre de votre magasin, photos, modèles, tours de rôle, répétitions, rappels et récompenses, et qui a ajouté quoi."
+      },
+      "alarm": {
+        "name": "Un réveil qui connaît votre journée",
+        "text": "Il vous réveille plus tôt quand votre premier événement est tôt, et saute les jours fériés et les vacances. La maison peut se réveiller avec vous : les lumières s'allument doucement et les volets s'ouvrent.",
+        "tech": "Des heures pour chaque jour de la semaine ; plus tôt pour les événements matinaux, par défaut 45 minutes avant le premier et jamais avant 05:30 ; il saute les jours fériés, les jours de congé et les vacances. Le réveil est une alerte avec Répéter et Arrêter sur le téléphone, les navigateurs ouverts et le panneau mural de la personne, et les heures calmes ne la retiennent jamais. La règle toute prête, « Se réveiller avec la maison », allume les lumières progressivement depuis un blanc chaud, ouvre les volets, salue sur un haut-parleur et chauffe à l'avance."
+      }
+    }
+  },
+  "energy": {
+    "name": "Énergie",
+    "title": "Voyez où va votre énergie.",
+    "lead": "Électricité, gaz et eau, avec le soleil et la batterie si vous en avez : ce que chaque pièce et chaque appareil a consommé, ce qui reste toujours allumé, et les meilleures heures pour la machine à laver.",
+    "alt": "La page Énergie : d'où est venue l'énergie d'une journée et où elle est allée.",
+    "items": {
+      "flow": {
+        "name": "D'où elle est venue, où elle est allée",
+        "text": "Une image de la journée : ce qui entre depuis le réseau, le soleil et la batterie, ce qui sort vers les pièces et les appareils.",
+        "tech": "La page Énergie a une Vue d'ensemble et des onglets Électricité, Pièces, Gaz, Eau et En ce moment, par jour, semaine, mois, année ou période de facturation, comparés à la période précédente et à l'année dernière. Un résumé de chaque jour est gardé pour toujours, avec la part bas carbone du réseau. Un panneau mural peut s'ouvrir dessus."
+      },
+      "prices": {
+        "name": "À vos propres prix",
+        "text": "Ce que chaque appareil et chaque pièce a consommé, et ce que cela a coûté à votre tarif.",
+        "tech": "Des tarifs pour chaque maison, pour l'électricité, l'injection, le gaz, l'eau et la chaleur : fixes, selon l'heure de la journée, ou des prix au quart d'heure avec des préréglages par pays, des abonnements et des frais de puissance. Les compteurs sont interrogés une fois sur ce qu'ils mesurent. Importez le fichier de votre fournisseur, vérifiez une facture d'électricité, et enregistrez n'importe quelle période en CSV."
+      },
+      "solar": {
+        "name": "Soleil et batterie",
+        "text": "Des panneaux solaires et une batterie domestique dans la même image, avec la part de soleil dans ce que chaque appareil a consommé.",
+        "tech": "Onduleurs solaires et batteries : SMA, SolarEdge, KOSTAL et d'autres via SunSpec, Fronius, Tesla Powerwall 2 et Powerwall+, Huawei et Sungrow ; solaire de balcon via OpenDTU, compteurs communicants par leur port P1, et compteurs sur Shelly, ESPHome, MQTT, Z-Wave et Matter. Le mélange de la batterie est suivi d'un jour à l'autre, si bien que le soleil stocké reste du soleil. Un gestionnaire de surplus, et le COP d'une pompe à chaleur."
+      },
+      "alerts": {
+        "name": "Prévenu à temps",
+        "text": "Un avis quand quelque chose est resté allumé, qu'un compteur se tait, que l'eau coule sans arrêt ou qu'une journée dépasse de loin l'habitude.",
+        "tech": "L'appareil Énergie de la maison a des alertes toutes prêtes, chacune active quand vous la choisissez : resté allumé, compteur muet, bien au-dessus de l'habitude, prix, eau qui coule, budget, puissance et phases. La consommation permanente et la puissance constante sont détectées d'elles-mêmes."
+      },
+      "family": {
+        "name": "Toute la famille s'y met",
+        "text": "Le plan de ce soir indique les meilleures heures pour le lave-linge, le lave-vaisselle et le sèche-linge, et les enfants traquent ce qui reste toujours allumé, pour gagner des étoiles.",
+        "tech": "Une ligne chaque semaine et une lettre chaque mois ; des objectifs et des budgets avec un rappel une fois par période ; la chasse aux watts avec les étoiles de l'équipe ; une heure d'extinction pour le foyer ; le solaire partagé dans un immeuble, réparti selon une clé fixée."
+      }
+    }
+  },
+  "remember": {
+    "name": "Mémoriser",
+    "title": "Ce qui s'est passé, et ce que cela a consommé.",
+    "lead": "HomeSM garde l'histoire de votre maison : chaque mesure en graphique, et la trace de chaque modification, avec un retour en arrière possible.",
+    "alt": "La page d'un capteur de climat : la température et l'humidité actuelles, et une journée de température en graphique.",
+    "items": {
+      "history": {
+        "name": "Historique et graphiques",
+        "text": "Voyez n'importe quelle mesure sur un jour, une semaine ou un mois, sous forme de graphique clair.",
+        "tech": "Les échantillons et les statistiques toutes les cinq minutes sont gardés dix jours, les statistiques horaires sans limite. Les mesures peuvent aussi être copiées vers votre propre InfluxDB, version 1, 2 ou 3, pour des outils comme Grafana."
+      },
+      "undo": {
+        "name": "Des modifications réversibles",
+        "text": "La plupart des modifications de votre configuration peuvent être annulées, pour revenir en arrière quand quelque chose ne va pas.",
+        "tech": "La configuration est versionnée : une année de modifications, chacune annulée d'une touche. Un appareil ou une personne supprimés ne reviennent pas de cette façon. Les règles gardent leurs versions enregistrées."
+      }
+    }
+  },
+  "together": {
+    "name": "Vivre ensemble",
+    "title": "Fait pour tous ceux qui y vivent.",
+    "lead": "Chaque personne voit la maison comme il se doit. Un invité a une pièce, un enfant ne peut pas ouvrir la porte d'entrée, et chacun a son propre menu.",
+    "alt": "La page d'une personne : à la maison depuis que la balise du cartable a été captée, comment HomeSM le sait, qui peut le voir, et les groupes.",
+    "items": {
+      "people": {
+        "name": "Personnes, groupes et invités",
+        "text": "Donnez à chaque personne, groupe ou invité des droits par pièce et par appareil, pour les heures que vous choisissez.",
+        "tech": "Des droits par pièce et par appareil sur l'unique chemin des commandes ; des groupes dans des groupes ; les heures où les droits s'appliquent ; le réseau domestique seulement ; la connexion avec une seconde étape par une app d'authentification."
+      },
+      "presence": {
+        "name": "Qui est à la maison, et où",
+        "text": "HomeSM sait qui est à la maison grâce aux téléphones et aux balises, et chaque personne décide s'il la suit. Chacun peut partager où il est depuis son téléphone, et la carte le montre avec des lieux comme le travail ou l'école.",
+        "tech": "La présence d'après les téléphones sur le Wi-Fi (sous Linux et sur un SMHUB), les balises Bluetooth et les appareils que voit un routeur. Une personne qui la désactive est la seule à pouvoir la réactiver. Quand une règle déverrouille la porte à votre arrivée, votre téléphone vous demande d'abord. Les zones sont des cercles autour de lieux, et seul le dernier lieu est gardé, en mémoire : HomeSM ne garde jamais un lieu sur une carte. Un téléphone ne partage son lieu que sur l'adresse sécurisée de la maison, comme celle de Remote Link."
+      },
+      "menu": {
+        "name": "Un menu à vous",
+        "text": "Mettez en premier ce que vous utilisez le plus, avec un menu propre au téléphone, à la tablette et à l'ordinateur.",
+        "tech": "L'ordre et le choix des éléments de chaque personne la suivent dans chaque navigateur. Les administrateurs choisissent ce que chaque menu peut contenir, pour tous ou pour une personne ; les droits restent dans Personnes, et une page retirée d'un menu s'ouvre toujours depuis son adresse."
+      },
+      "notify": {
+        "name": "Notifications",
+        "text": "Des alertes dans l'app ouverte, l'app pour Android, une app de messagerie ou par e-mail, pour la bonne personne, avec une photo quand c'est utile.",
+        "tech": "Le navigateur tant que HomeSM y est ouvert, l'app pour Android avec des boutons pour répondre, Telegram avec vos propres mots qui lancent des routines, Slack, Microsoft Teams, Element, e-mail, ntfy, Pushover, une requête web, et des SMS là où un SMHUB a un modem, choisis pour chaque personne."
+      }
+    }
+  },
+  "connect": {
+    "name": "Connecter",
+    "title": "Vos appareils, quelle que soit leur langue.",
+    "lead": "Réseaux radio, Wi-Fi, câbles et MQTT fonctionnent côte à côte dans une même maison. Un deuxième réseau du même type s'ajoute comme le premier, sur sa propre radio.",
+    "items": {
+      "several": {
+        "name": "Plusieurs réseaux d'un même type",
+        "tech": "Chaque réseau a sa propre radio, son canal, ses clés et sa sauvegarde."
+      },
+      "bring": {
+        "name": "Emportez votre réseau Zigbee",
+        "text": "Vous venez de Zigbee2MQTT, ou votre radio a déjà un réseau ? HomeSM reprend le réseau, et vos appareils restent appairés.",
+        "tech": "Depuis la radio elle-même, ou depuis le fichier coordinator_backup.json de Zigbee2MQTT. Ensuite, ajoutez des lampes par Touchlink ou des appareils par code d'installation, liez une télécommande directement à une lampe, créez des groupes, trouvez le meilleur canal et vérifiez le réseau."
+      },
+      "replace": {
+        "name": "Remplacez un appareil en panne",
+        "text": "Une prise ou un capteur neuf prend la place de l'ancien appareil, même s'il est d'un autre type : son nom, sa pièce, ses règles et son historique restent.",
+        "tech": "Avant le remplacement, une liste montre tout ce qui utilise l'ancien appareil et si le nouveau sait le faire aussi. Un appareil qui s'est seulement tu est ramené étape par étape, avec tout ce qu'il avait."
+      },
+      "guide": {
+        "name": "Guidé, étape par étape",
+        "text": "Dites comment un appareil se connecte : HomeSM le cherche sur votre réseau ou ouvre l'appairage, et vous guide pour la suite.",
+        "tech": "Chaque intégration a sa propre configuration guidée dans l'app. Un appareil qui arrive reçoit un nom et une pièce, et s'affiche sur l'écran d'accueil."
+      },
+      "described": {
+        "name": "Des appareils décrits sans code",
+        "text": "Ajoutez un appareil simple qui parle HTTP, MQTT ou Modbus TCP en le décrivant dans un fichier.",
+        "tech": "Une description associe les valeurs et les commandes de l'appareil à des capacités, et l'app a un éditeur et un testeur pour cela."
+      },
+      "integrations": {
+        "name": "De nombreuses intégrations incluses",
+        "text": "Marques d'appareils, multimédia, outils réseau et services en ligne, le tout dans un seul téléchargement.",
+        "tech": "Chaque intégration est un module de HomeSM, maintenu et mis à jour avec lui."
+      }
+    }
+  },
+  "homes": {
+    "name": "Plusieurs maisons",
+    "title": "Une seule app pour chaque maison dont vous vous occupez.",
+    "lead": "Une maison et son appartement avec jardin, une maison de vacances, l'appartement de vos parents ou un immeuble entier : HomeSM garde chaque maison à part et vous permet de toutes les joindre depuis un même endroit.",
+    "items": {
+      "several": {
+        "name": "Plusieurs maisons dans une seule installation",
+        "text": "Jusqu'à {homes} maisons partagent un même HomeSM et ses radios, chacune avec ses propres pièces, règles, personnes et fuseau horaire.",
+        "tech": "Les maisons sont tenues à part dans un même cœur. Un appareil peut passer d'une maison à une autre, et un réseau dessert toutes les maisons ou celles que vous choisissez."
+      },
+      "building": {
+        "name": "Un immeuble d'appartements",
+        "text": "Un seul système pour tout un immeuble. Chaque appartement reste privé, et l'entrée et le garage sont partagés.",
+        "tech": "Une installation d'appartements et de parties communes, avec des membres pour chaque appartement, des codes d'emménagement, et un déménagement qui transmet l'appartement."
+      },
+      "linked": {
+        "name": "Maisons liées",
+        "text": "Veillez sur l'appartement de vos parents depuis l'app de votre propre maison. Vous voyez et pilotez ce qu'ils partagent, et rien de plus.",
+        "tech": "Un lien se crée avec un code à usage unique venant de l'autre maison, et une maison peut avoir jusqu'à {links} liens. Des appareils choisis de cette maison apparaissent alors en direct dans la vôtre, pour les règles, les scènes et les cartes.",
+        "lan": "Par votre réseau ou un VPN",
+        "relay": "Par Remote Link"
+      }
+    }
+  },
+  "remote": {
+    "name": "De partout",
+    "title": "Joignez votre maison à distance.",
+    "lead": "Utilisez Tailscale, intégré à HomeSM, votre propre serveur WireGuard ou le VPN que vous avez déjà. Ou essayez Remote Link, la connexion en un clic sur laquelle nous travaillons, déjà disponible pour des tests. Aucun de ces moyens ne demande de modification sur votre routeur. Le DNS dynamique, pour un nom bien à vous, a besoin d'un port ouvert.",
+    "more": "À propos de Remote Link"
+  },
+  "trust": {
+    "name": "Confiance",
+    "title": "Il tourne tout seul.",
+    "lead": "Votre maison tourne sur votre propre matériel, sans internet et sans compte. Une partie qui tombe en panne redémarre toute seule, et un seul fichier restaure votre maison.",
+    "items": {
+      "offline": {
+        "name": "Fonctionne hors ligne",
+        "text": "Les lumières, les règles et l'app continuent de fonctionner sans internet. Aucun compte nécessaire.",
+        "tech": "Le local d'abord : HomeSM ne va sur internet que pour ce qu'il nomme, comme les mises à jour et la carte, et chaque règle indique si elle a besoin d'internet."
+      },
+      "restart": {
+        "name": "Une partie en panne redémarre seule",
+        "text": "Chaque type d'appareil est un programme à part. Si l'un s'arrête, il redémarre, et le reste de votre maison continue.",
+        "tech": "Chaque module a sa propre limite de mémoire (pas sous Windows) et redémarre après une pause qui s'allonge ; un module qui échoue sans cesse est arrêté et signalé sur la page des modules. Le cœur démarre en mode sans échec quand il ne peut pas démarrer normalement."
+      },
+      "backup": {
+        "name": "Des sauvegardes avec les réseaux radio",
+        "text": "Un seul fichier contient votre maison, réseau Zigbee compris. Restaurez-le sur une machine du même type, avec une radio Zigbee du même modèle, et vos appareils suivent sans nouvel appairage.",
+        "tech": "Une copie cohérente de chaque base de données et des données de chaque module, avec un manifeste SHA-256. Une sauvegarde est faite avant chaque mise à jour. Une maison parmi plusieurs peut être restaurée ou déplacée seule. Après une restauration, Remote Link et les téléphones appairés doivent être connectés de nouveau ; sur une autre machine, un VPN et les comptes de calendrier reliés aussi."
+      },
+      "path": {
+        "name": "Un seul chemin pour toutes les commandes",
+        "text": "Une touche, une règle, un assistant ou un autre programme : chaque commande passe la même vérification de qui a le droit de faire quoi.",
+        "tech": "Les droits, les types protégés et les heures calmes se trouvent sur l'unique chemin des commandes, et chaque commande garde qui ou quoi l'a envoyée."
+      },
+      "updates": {
+        "name": "Des mises à jour quand vous le dites",
+        "text": "HomeSM vous dit quand il y a une nouvelle version : ce qui est nouveau, la taille du téléchargement et le temps qu'il faut environ. Rien ne s'installe tant que vous n'appuyez pas sur « Mettre à jour ».",
+        "tech": "HomeSM consulte sa propre liste des versions sur GitHub 24 heures après la dernière consultation et signale une nouvelle version aux administrateurs. Après un appui sur « Mettre à jour », il prend le fichier uniquement dans le dépôt de HomeSM, vérifie son SHA-512, fait une sauvegarde de la maison, installe la nouvelle version et redémarre. C'est pareil sous Linux, dans Docker, sur le SMHUB, sous Windows et sous macOS ; sur Android, l'app est téléchargée, et Android demande l'accord avant de l'installer. C'est construit, et cela commence avec la première version publiée."
+      },
+      "pq": {
+        "name": "Mesures de sécurité post-quantiques",
+        "text": "Là où HomeSM contrôle les deux bouts d'une liaison, une méthode classique et une méthode post-quantique la protègent ensemble, si bien qu'un attaquant devrait casser les deux.",
+        "tech": "Échange de clés hybride, X25519 avec ML-KEM-768 (FIPS 203), entre la maison et Remote Link et entre l'app HomeSM et la maison ; via Remote Link, un navigateur qui le propose en bénéficie aussi. Les réglages montrent pour chaque appareil connecté si ses connexions depuis l'extérieur étaient protégées de façon post-quantique, et un interrupteur peut l'exiger. Votre navigateur vérifie toujours le certificat de votre maison de manière classique, les appareils gardent leur propre protection, et personne en dehors de HomeSM n'a encore examiné cette conception."
+      }
+    }
+  },
+  "build": {
+    "name": "Construire dessus",
+    "title": "Ouvert aux programmes que vous écrivez.",
+    "lead": "Tout ce que fait l'app, un programme peut le faire aussi. Avec le kit de modules, votre propre module peut apporter les appareils que HomeSM ne connaît pas encore.",
+    "items": {
+      "api": {
+        "name": "L'API",
+        "text": "REST et événements en direct par WebSocket, pour que vos propres programmes puissent lire et piloter la maison.",
+        "tech": "Le [contrat OpenAPI](api) fait foi : les types de l'app web en sont tirés, et chaque réponse du cœur est testée par rapport à lui. Un webhook permet à n'importe quel service de lancer une règle."
+      },
+      "kit": {
+        "name": "Le kit de modules",
+        "text": "Écrivez en Rust un module pour une nouvelle famille d'appareils, à partir d'un modèle avec un exemple qui fonctionne et ses tests.",
+        "tech": "Un module parle au cœur selon un [contrat JSON-RPC](modules) versionné sur un socket local, et tourne comme un programme à part."
+      },
+      "market": {
+        "name": "La place de marché",
+        "text": "Des apps, des descriptions d'appareils et des recettes de règles, de HomeSM et de la communauté, installées depuis les réglages de l'app.",
+        "tech": "Les descriptions d'appareils et les recettes sont des données, jamais du code. Une app de la place de marché est un programme qui vient du dépôt GitHub de son auteur et s'exécute comme un processus à part, avec les droits de HomeSM sur la machine. Le partage sera possible à l'ouverture de la place de marché : par un formulaire, et un contrôle automatique décide."
+      }
+    },
+    "licence": {
+      "closed": "Le cœur, l'app web et le kit de modules seront publiés en open source sous la licence {licence} avec la première version publique.",
+      "open": "Le cœur, l'app web et le kit de modules sont open source sous la licence {licence}."
+    }
+  },
+  "status": {
+    "eyebrow": "État",
+    "title": "Où en sont les choses",
+    "lead": "HomeSM en est à la version {version}. Toutes les parties n'en sont pas au même point : voici ce qu'il faut attendre de chacune.",
+    "part": {
+      "label": "Les parties de HomeSM et où en est chacune",
+      "name": "Partie",
+      "stage": "Stade",
+      "means": "À quoi s'attendre",
+      "via": "{network} via l'app {app}",
+      "core": "Le cœur : l'app, les pièces, les règles, les personnes, l'historique et les sauvegardes"
+    },
+    "means": {
+      "production": "Prêt pour un usage quotidien.",
+      "candidate": "Complet, et dans ses derniers tests avant de passer au stade Production. Les modèles d'appareils que personne n'a encore essayés peuvent demander du travail.",
+      "dev": "Fonctionne, et est là pour être essayé. Peut encore changer et tomber en panne."
+    },
+    "unreleased": "La première version publique est en préparation."
+  }
+}

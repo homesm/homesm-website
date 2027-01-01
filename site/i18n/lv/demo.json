@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "title": "Tiešsaistes demo",
+    "description": "HomeSM tiešsaistes demo: īstā lietotne ar vienas ģimenes mājokļiem, kurā ikviens var visu izklikšķināt. Bez konta, un nekas no tā, ko maini, netiek saglabāts.",
+    "descriptionSoon": "HomeSM tiešsaistes demo tiks atvērts līdz ar pirmo publisko versiju. Līdz tam – ekskursija pa tā ekrāniem."
+  },
+  "hero": {
+    "eyebrow": "Tiešsaistes demo",
+    "title": "Apskaties, kā dzīvo kāda ģimene",
+    "lead": "Īstā lietotne ar vienas ģimenes mājām: {homes} mājokļi, {rooms} telpas, {devices} ierīces un vesels gads vēstures. Atver jebkuru lapu, paskaties kamerās, ieslēdz gaismas, palasi ģimenes čatu. Pēc dažām minūtēm mājas pašas atgriežas iepriekšējā stāvoklī.",
+    "leadSoon": "Kad tiešsaistes demo tiks atvērts, tajā darbosies īstā lietotne ar vienas ģimenes mājām: {homes} mājokļi, {rooms} telpas, {devices} ierīces un vesels gads vēstures."
+  },
+  "launch": {
+    "soon": "Tiešsaistes demo tiks atvērts līdz ar pirmo publisko versiju. Līdz tam to ekrānu pa ekrānam parāda [ekskursija tālāk šajā lapā](try).",
+    "open": "Atvērt tiešsaistes demo",
+    "why": "To atver ar šīs nedēļas paroli, un to tu saņemsi šeit.",
+    "script": "Tiešsaistes demo vajag JavaScript. Ieslēdz to šajā pārlūkā un tad ielādē lapu vēlreiz.",
+    "alt": "Demo sākuma ekrāns: pirmā stāva plāns, kameras pie ārdurvīm un dārzā, laikapstākļi un tas, kas ir mājās."
+  },
+  "password": {
+    "wait": "Vienu mirkli",
+    "title": "Šīs nedēļas parole",
+    "use": "Demo to prasīs nākamajā lapā. Tā mainās katru pirmdienu.",
+    "go": "Doties uz demo",
+    "silent": "Demo pašlaik neatbild. Katru nakti to izveido no jauna, un tas aizņem apmēram minūti.",
+    "busy": "Pašlaik paroli prasa daudzi. Mazliet pagaidi un tad mēģini vēlreiz.",
+    "again": "Mēģināt vēlreiz"
+  },
+  "try": {
+    "eyebrow": "Ekskursija",
+    "title": "Ko izmēģināt",
+    "leadSoon": "Mazi uzdevumi laikam, kad demo tiks atvērts: pie katra ir ekrāns, kurā tas sākas, un tas, ko tur atradīsi.",
+    "leadOpen": "Mazi uzdevumi: pie katra ir ekrāns, kurā tas sākas, un tas, ko tur atradīsi. Pašā demo tevi izvadās arī poga „{look}”.",
+    "startsOn": "Sākas ekrānā „{screen}”",
+    "room": {
+      "title": "Ieslēdz gaismu",
+      "body": "Atver telpu „{room}” un pieskaries lampai vai izvēlies noskaņu, piemēram, „{mood}”. Gaisma atbild uzreiz. Pēc dažām minūtēm mājas pašas atgriežas iepriekšējā stāvoklī.",
+      "alt": "Viesistaba noskaņā „Saulriets”: divas lampas deg tās krāsās, redzama apkure, mūzika un žalūzijas."
+    },
+    "plan": {
+      "title": "Paskaties uz māju no augšas",
+      "body": "Katrs stāvs un dārzs ir uzzīmēts tā, kā tas ir uzbūvēts. Pieskaries lampai plānā, lai to ieslēgtu vai izslēgtu, vai pieskaries jebkurai ierīcei un turi, lai to atvērtu.",
+      "alt": "Pirmā stāva plāns ar telpām, mēbelēm un ierīcēm, un blakus garāža."
+    },
+    "energy": {
+      "title": "Izseko enerģijai",
+      "body": "Apskaties, kā dienas enerģija nāca no saules, akumulatora un elektrotīkla un kur tā palika. „{year}” rāda iepriekšējos mēnešus, „{now}” – tieši šo brīdi.",
+      "alt": "Dienas enerģija, uzzīmēta kā straumes: no elektrotīkla, saules un akumulatora uz māju un tālāk uz auto, siltumsūkni un citām ierīcēm."
+    },
+    "kids": {
+      "title": "Ieraugi dienu tā, kā to redz bērns",
+      "body": "Pieskaries trim punktiem un izvēlies „{kids}”: kas notiek tagad un kas būs pēc tam, attēlos, tiem, kas vēl nelasa. Poga „{read}” to nolasa skaļi.",
+      "alt": "Kalendāra bērnu skats tālrunī: sveiciens, laikapstākļi ar padomu paņemt jaku un tas, kas notiek tagad."
+    },
+    "chat": {
+      "title": "Palasi ģimenes čatu",
+      "body": "Sarunā „{family}” ģimene sarakstās savā starpā. Sarunā „{ask}” atbild pašas mājas, un atbildes tās ņem no tā, ko saka ierīces.",
+      "alt": "Ģimenes čats tālrunī: Eva ir atpakaļ no baseina, Mia grib nūdeles, un Leo ir saskaitījis celiņus."
+    },
+    "mia": {
+      "title": "Paskaties ar bērna acīm",
+      "body": "Nospied „{look}” un sadaļā „{as}” izvēlies {mia}. Viņai ir deviņi gadi: viņa redz savus pienākumus un zvaigznes, savu telpu un savu lampu, un neviena slēdzene vai signalizācija viņai neklausa.",
+      "alt": "Sākuma ekrāns, kādu to redz Mia: bērnu pienākumi, kas būs pēc tam, cik silti ir viņas telpā, un viņas lampa."
+    },
+    "flow": {
+      "title": "Izlasi noteikumu kā attēlu",
+      "body": "Atver noteikumu „{rule}” un izvēlies „{flow}”: kad nakts beidzas, atveras slēģi, virtuvē iedegas gaisma un viesistabā kļūst silti.",
+      "alt": "Noteikums shēmas skatā: kad mājas no rīta mostas, trīs ceļi atver slēģus, iededz gaismu virtuvē un iestata apkuri."
+    },
+    "why": {
+      "title": "Pajautā, kāpēc iedegās gaisma",
+      "body": "Pulkstenis pie noteikuma „{rule}” rāda katru reizi, kad tas nostrādāja: kas to palaida, ko tas pārbaudīja un kā atbildēja lampa.",
+      "alt": "Noteikuma izpildes: tika nospiests gaiteņa slēdzis, ārā bija tumšs, un gaiteņa lampa iedegās."
+    },
+    "homes": {
+      "title": "Apciemo pārējos mājokļus",
+      "body": "No ģimenes mājas dodies uz mājokli „{flat}”, uz mājiņu pie ezera un uz Evas studiju. Katrs ir atsevišķs mājoklis, un visi ir vienā lietotnē.",
+      "alt": "Mājokļi vienā lapā: pie katra ir tā tīkli, ierīces un ziņa, ka nekam nav jāpievērš uzmanība."
+    }
+  },
+  "about": {
+    "eyebrow": "Par demo",
+    "title": "Kas ir šis demo",
+    "lead": "Tā pati programma, kas vada mājas, palaista demo režīmā un ar vienas ģimenes mājokļiem.",
+    "build": {
+      "title": "Īstā jaunākā versija",
+      "body": "Demo darbina pati jaunākā {product} versija. Ko tu redzi, to programma arī dara."
+    },
+    "alive": {
+      "title": "Mājas, kas dzīvo tālāk",
+      "body": "Kamēr skaties, ierīces turpina ziņot un noteikumi turpina darboties. Katru nakti demo izveido no jauna, lai ģimenes diena vienmēr būtu šodiena."
+    },
+    "eyes": {
+      "title": "Cits cilvēks, cits skats",
+      "body": "Tu ienāc kā Eva, kas rūpējas par visiem mājokļiem. Vari paskatīties arī kā Mia, kā vecmāmiņa Vera vai kā Tom, kas uzkopj ceturtdienās, un redzēt, ko katrs no viņiem drīkst skatīt un darīt."
+    },
+    "switch": {
+      "title": "Ko drīksti pārslēgt",
+      "body": "Gaismas, žalūzijas, apkure, ventilatori, mūzika, ainas un robotputekļsūcējs tev klausa. Slēdzenes, signalizācija, iestatījumi un ziņas pasaka, ka demo tie ir izslēgti."
+    },
+    "made": {
+      "title": "Izdomāta ģimene",
+      "body": "Cilvēki, viņu mājokļi un viņu dienas ir izdomāti, un viņu attēli ir veidoti ar MI."
+    },
+    "out": {
+      "title": "Kā tajā nav",
+      "maps": "Karšu un lietus radara: demo nesasniedz neko ārpus sava datora.",
+      "market": "Iespējas kaut ko uzstādīt no kataloga.",
+      "radios": "Īstu radiomoduļu: ierīces ir daļa no stāsta.",
+      "homes": "Savienojumu ar mājokļiem citās centrālēs.",
+      "home": "Tavām ierīcēm vajag {product} tavās mājās: mazā centrālē vai datorā, kas tev jau ir.",
+      "download": "Palaist savās mājās"
+    }
+  }
+}

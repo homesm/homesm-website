@@ -1,0 +1,146 @@
+{
+  "meta": {
+    "title": "Integracijos ir prekyvietė",
+    "description": "Kaip HomeSM prijungia tavo įrenginius integracijomis, kurios jau yra jos viduje, kas yra prekyvietė, kaip iš jos ką nors įdiegti ir kaip pasidalyti tuo, ką sukūrei."
+  },
+  "hero": {
+    "eyebrow": "Prekyvietė",
+    "title": "Daug kas jau viduje, o durys atviros visiems.",
+    "lead": "Integracijos prijungia tavo įrenginius ir paslaugas. Jos yra HomeSM dalis, todėl nieko nereikia nei ieškoti, nei diegti. Prekyvietė atvira visiems: dalykis tuo, ką sukūrei, ir naudok tai, ką sukūrė kiti."
+  },
+  "parts": {
+    "eyebrow": "Dvi dalys",
+    "title": "Jau viduje arba iš prekyvietės.",
+    "questions": {
+      "what": "Kas tai",
+      "who": "Kas kuria",
+      "run": "Kaip veikia",
+      "get": "Kaip gauti",
+      "update": "Kaip atnaujinama"
+    },
+    "builtin": {
+      "title": "Įtaisytos integracijos",
+      "what": "HomeSM dalis, kuri kalbasi su vienos rūšies įrenginiais ar paslauga: belaidžiu standartu, pavyzdžiui, Bluetooth, vieno gamintojo šviestuvais ar internetiniu kalendoriumi.",
+      "who": "HomeSM projektas. Jos yra kiekvienoje versijoje.",
+      "run": "Kiekviena yra atskira maža programa ir veikia tik įjungta. Jei kuri sugenda, taisyklės ir programėlė veikia toliau.",
+      "get": "Jos jau yra. Pasirink, kokį įrenginį pridėti, ir HomeSM įjungs tai, ko reikia.",
+      "update": "Kartu su HomeSM."
+    },
+    "market": {
+      "title": "Prekyvietė",
+      "what": "Naudingi dalykai, sukurti kitiems: programėlė, įrenginio aprašas ar paruošta taisyklė.",
+      "who": "Kas tik nori. Prie kiekvieno įrašo parašyta, kas jį sukūrė ir ar jis iš HomeSM, ar iš bendruomenės.",
+      "run": "Aprašą ar receptą HomeSM perskaito, o visą darbą atlieka pati. Prekyvietės programėlė yra programa, kuri veikia greta HomeSM.",
+      "get": "Programėlėje atidaryk {path}, pasirink įrašą ir paspausk {install}.",
+      "update": "Programėlė pasiūlo naują versiją, o sprendi tu."
+    }
+  },
+  "builtin": {
+    "eyebrow": "Jau viduje",
+    "title": "Vienas standartas, daug gamintojų.",
+    "lead": "Įrenginiui, kuris kalba bendru standartu, pavyzdžiui, Matter, Zigbee, {zwave} ar MQTT, atskiros integracijos nereikia, kad ir kas jį pagamintų. Įrenginiai ir paslaugos, kurie kalba sava kalba, čia turi savo integraciją.",
+    "groups": {
+      "standards": "Standartai",
+      "home": "Namuose",
+      "media": "Muzika ir televizorius",
+      "energy": "Energija",
+      "network": "Tavo tinklas",
+      "services": "Paslaugos"
+    },
+    "kinds": {
+      "lights": "Šviestuvai ir LED juostos",
+      "plugs": "Lizdai ir jungikliai",
+      "sensors": "Jutikliai",
+      "cameras": "Kameros",
+      "infrared": "Infraraudonųjų spindulių pulteliai",
+      "speakers": "Garsiakalbiai",
+      "tvs": "Televizoriai",
+      "music": "Muzikos kolekcijos",
+      "solar": "Saulės elektrinių inverteriai",
+      "batteries": "Namų energijos kaupikliai",
+      "meters": "Išmanieji skaitikliai",
+      "chargers": "Elektromobilių įkrovimo stotelės",
+      "routers": "Maršrutizatoriai",
+      "servers": "Namų serveriai",
+      "printers": "Spausdintuvai",
+      "vpn": "VPN",
+      "presence": "Telefonai Wi-Fi tinkle",
+      "calendars": "Kalendoriai",
+      "weather": "Orai",
+      "prices": "Elektros kainos",
+      "messages": "Žinutės",
+      "radio": "Radijo stotys"
+    },
+    "more": "[Dokumentacijoje](docs) surašyti gamintojai ir modeliai ir paaiškinta, kaip kiekvieną prijungti.",
+    "later": "Dar kelios integracijos jau sukurtos ir atsivers vėliau: vienos laukia registracijos pas gamintoją, kitos – jo sąlygų patikros."
+  },
+  "market": {
+    "eyebrow": "Iš prekyvietės",
+    "title": "Išmokyk namus ko nors naujo.",
+    "lead": "Aprašai ir receptai yra informacija, kurią HomeSM perskaito. Prekyvietės programėlė yra kito žmogaus programa: įdiek ją tik tada, kai pasitiki jos kūrėju.",
+    "descriptions": {
+      "title": "Įrenginių aprašai",
+      "text": "Jie prideda įrenginį, kurio HomeSM dar nepažįsta. Apraše parašyta, kaip namų tinklu nuskaityti įrenginio duomenis ir jį valdyti.",
+      "example": "Pavyzdžiui: energijos skaitiklis elektros skydelyje."
+    },
+    "recipes": {
+      "title": "Receptai",
+      "text": "Receptas yra taisyklė su tuščiomis vietomis. Įrašyk savo šviestuvus, jutiklius ir laikus, ir ji veiks tavo namuose.",
+      "example": "Pavyzdžiui: šviesa, kai kas nors juda."
+    },
+    "code": {
+      "title": "Programėlės",
+      "text": "Kitų žmonių parašytos programos, kurios prideda įrenginių į tavo namus. Programėlė tavo kompiuteryje gali viską, ką gali HomeSM, ir HomeSM tai pasako dar prieš įdiegiant. Programėlės veikia 64 bitų Linux sistemoje, pavyzdžiui, SMHUB arba Raspberry Pi."
+    }
+  },
+  "how": {
+    "eyebrow": "Kaip tai veikia",
+    "title": "Iš vienų namų į visus.",
+    "lead": "Prekyvietė yra viešas sąrašas GitHub platformoje. Joje nėra mokėjimų, o diegti iš jos gali be paskyros.",
+    "make": {
+      "title": "Sukurti",
+      "text": "Aprašyk įrenginį arba sudaryk taisyklę programėlėje ir išbandyk namuose."
+    },
+    "share": {
+      "title": "Pasidalyti",
+      "text": "Paspausk {share}. Programėlė patikrins įrašą ir GitHub platformoje atidarys jau užpildytą formą. Pažymėk langelį ir išsiųsk formą."
+    },
+    "review": {
+      "title": "Patikrinti",
+      "text": "Sprendžia automatinė patikra. Jei kas nors negerai, po tavo forma ji parašo, ką pataisyti."
+    },
+    "publish": {
+      "title": "Paskelbti",
+      "text": "Įrašas atsiranda prekyvietėje su tavo vardu."
+    },
+    "install": {
+      "title": "Įdiegti",
+      "text": "Namų administratorius pasirenka jį programėlėje. Namai dar kartą patikrina failą ir jį prideda."
+    },
+    "repo": "Prekyvietės saugykla",
+    "hood": "Tavo namai atsisiunčia įrašo failą iš kataloge nurodyto adreso, neskaito daugiau, nei nurodytas dydis, ir nieko iš jo nenaudoja, jei SHA-256 ir ilgis nesutampa su katalogo. Archyvą jie skaito atmintyje ir niekada jo neišpakuoja. Aprašą tikrina aprašytų įrenginių modulis, kuris atmeta protokolus, kurių pats nepalaiko, pavyzdžiui, Zigbee ar Matter. Receptas pereina tą pačią patikrą kaip ir kiekviena taisyklė. Namai įsimena kiekvieną įdiegtą failą, todėl atnaujinant ar šalinant paliečiami tik jie, o tavo pakeitimai lieka tavo.",
+    "formats": "Kaip rašomas įrašas: [prekyvietės formatas](marketplace) ir [įrenginių aprašai](descriptions)."
+  },
+  "own": {
+    "eyebrow": "Savo rankomis",
+    "title": "Pridėk, ko trūksta.",
+    "lead": "Būdas yra kiekvienam: nuo trumpo failo užpildymo iki savo programos.",
+    "describe": {
+      "title": "Aprašyti įrenginį",
+      "text": "Be programavimo. Tinka tavo tinklo įrenginiui, kuris kalba HTTP, MQTT ar Modbus. Aprašu gali pasidalyti prekyvietėje."
+    },
+    "program": {
+      "title": "Prijungti savo programą",
+      "text": "Bet kuria programavimo kalba. Ji praneša apie savo įrenginius per MQTT, ir jie programėlėje atsiranda kaip visi kiti."
+    },
+    "module": {
+      "title": "Parašyti integraciją",
+      "text": "Naujai įrenginių šeimai, su mūsų modulių kūrimo rinkiniu. Naudok ją savo namuose arba pasidalyk ja prekyvietėje kaip programėle."
+    },
+    "api": {
+      "title": "Naudoti API",
+      "text": "Tavo scenarijus ar įrankis skaito namų duomenis ir valdo namus, turėdamas tik tas teises, kurias suteiki."
+    },
+    "guide": "Visi būdai, žingsnis po žingsnio"
+  }
+}

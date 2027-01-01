@@ -1,0 +1,245 @@
+{
+  "meta": {
+    "title": "Par projektu",
+    "description": "Stāsts par HomeSM, neatkarīgu atvērtā koda viedo māju projektu: kā tas sākās, kas par to rūpēsies, kas tam ir svarīgi un kā HomeSM Remote Link un šī vietne apietas ar taviem datiem."
+  },
+  "hero": {
+    "eyebrow": "Par projektu",
+    "title": "Viss sākās ar vienu mazu centrāli",
+    "lead": "{product} nozīmē {name}. Tā ir neatkarīga atvērtā koda viedo māju sistēma, un mājās to var lietot bez maksas."
+  },
+  "story": {
+    "eyebrow": "Mūsu stāsts",
+    "title": "Kā radās {product}",
+    "hub": {
+      "title": "Viena centrāle, viens pieticīgs plāns",
+      "first": "Sākumā bija maza viedo māju centrāle SMHUB un vienkārša vēlme: programmatūra, kas uz tās pati spētu vadīt mājas. Plāns bija pieticīgs: ieslēgt gaismas, nolasīt sensorus un ietilpt ļoti mazas plates atmiņā.",
+      "second": "Tieši šī pēdējā daļa noteica visu, kas nāca pēc tam. Kad atmiņas ir maz, par katru jaunu lietu padomā divreiz un jau pirmajā reizē izdari to kārtīgi."
+    },
+    "appetite": {
+      "title": "Viens veda pie nākamā",
+      "first": "Gaismas darbojās, un mums gribējās noteikumus, kas pasaka, kāpēc tie nostrādāja. Noteikumi darbojās, un mums gribējās stāva plānu, kurā tos redzēt. Pēc plāna nāca iepirkumu saraksti, tad kalendārs, jo mājām jāzina arī, kad sākas skola, tad čats ģimenei, bērniem veidots skats un lapa, kas rāda, kur paliek enerģija.",
+      "second": "Neviens to visu nebija plānojis. Katra lieta, kas darbojās, parādīja nākamo, kuras mums trūka."
+    },
+    "whole": {
+      "title": "Tas izauga no savas centrāles",
+      "first": "Kādu dienu tā vairs nebija programmatūra vienai centrālei. Tā darbojās arī datorā, sarunājās ar daudzu ražotāju ierīcēm un bija kļuvusi par veselu viedo māju sistēmu. Tāpēc tā dabūja pati savu vārdu: {product}."
+    }
+  },
+  "join": {
+    "eyebrow": "Pievienojies",
+    "title": "Durvis ir vaļā",
+    "lead": "Palīdzēt {product} var ikviens, no jebkuras vietas un ar to, ko prot. Nav jābūt programmētājam.",
+    "build": {
+      "title": "Būvē",
+      "body": "Raksti kodu, apraksti ierīci, ko {product} vēl nepazīst, vai izstrādā shēmas plati vai korpusu."
+    },
+    "shape": {
+      "title": "Veido",
+      "body": "Uzzīmē ekrānu, vienkāršo kādu teikumu vai palīdzi lietotnei skaidri runāt tavā valodā."
+    },
+    "try": {
+      "title": "Izmēģini",
+      "body": "Lieto to savās mājās un pastāsti mums, kas nogāja greizi un ko gribētu tava ģimene."
+    },
+    "share": {
+      "title": "Dalies",
+      "body": "Uzraksti pamācību, palīdzi kaimiņam ar pirmo lampu vai dalies ar to, ko zini par enerģiju, drošību vai kopīgu projektu vadīšanu."
+    },
+    "state": "Vai gribi palīdzēt, vai arī tev ir kāda ideja? Projekts mīt GitHub, un tieši tur par to var pastāstīt."
+  },
+  "values": {
+    "eyebrow": "Vērtības",
+    "title": "Kas tam ir svarīgi",
+    "lead": "{product} balstās uz vienu domu: lielas mājas, kas aizņem pavisam maz vietas. To īsteno sešas lietas.",
+    "lean": {
+      "title": "Tam nevajag gandrīz neko",
+      "body": "Veselām mājām pietiek ar mazāk nekā {memory} atmiņas. Vajag tikai mazu centrāli vai datoru, kas tev jau ir."
+    },
+    "own": {
+      "title": "Darbojas ar to, kas tev jau ir",
+      "body": "Klēpjdators, galddators, Raspberry Pi vai {smhub}, kā arī NAS ar {docker}. Viens rezerves kopijas fails pārnes māju telpas, noteikumus un vēsturi no vienas ierīces uz citu."
+    },
+    "friendly": {
+      "title": "Draudzīgs ikvienam mājās",
+      "body": "Pēc noklusējuma vienkāršs, un līdz katrai papildu iespējai ir tikai viens slēdzis. Sākuma ekrāns izveidojas pats, un noteikumus saliek no kartītēm vienkāršā valodā."
+    },
+    "more": {
+      "title": "Prot to, kam citi meklē apkārtceļus",
+      "body": "Vairāki {zigbee}, {zwave} un {thread} tīkli vienlaikus, daudzi mājokļi vienā lietotnē, noteikumi, ko pārbauda ar vakardienas datiem, un paskaidrojums katrai darbībai."
+    },
+    "ai": {
+      "title": "Jau no paša sākuma veidots darbam ar MI",
+      "body": "Katrai ierīcei un vērtībai ir tips, tāpēc MI modelis spēj izlasīt mājas. Asistentam ir tavas tiesības un nekas vairāk, un slēdzenēm, signalizācijai un garāžai vispirms vajag tavu apstiprinājumu. Arī pats projekts ir atvērts izstrādei ar MI."
+    },
+    "itself": {
+      "title": "Tiek galā pats",
+      "body": "Katra daļa ir atsevišķa programma un restartējas pati. Tas darbojas arī bez interneta, un nekas to neizslēdz: nav ne licences pārbaudes, ne konta. Tas pārbauda katru noteikumu, pirms to izpilda, un pirms katra atjauninājuma izveido rezerves kopiju."
+    }
+  },
+  "source": {
+    "eyebrow": "Kods",
+    "title": "Atvērtais kods",
+    "lead": "{product} kodols, tīmekļa lietotne un moduļu komplekts būs atvērtais kods ar {licence} licenci.",
+    "leadPublic": "{product} kodols, tīmekļa lietotne un moduļu komplekts ir atvērtais kods ar {licence} licenci.",
+    "code": {
+      "title": "Kodols, tīmekļa lietotne un moduļu komplekts",
+      "soon": "To repozitoriji kļūs pieejami līdz ar pirmo publisko versiju. Tad varēsi izlasīt katru rindiņu un visu uzbūvēt savām rokām.",
+      "public": "To repozitoriji ir publiski: izlasi katru rindiņu un uzbūvē visu savām rokām."
+    },
+    "market": {
+      "title": "Katalogs",
+      "body": "Saraksts ar lietotnēm, ierīču aprakstiem un receptēm, kas domātas {product}, publiskā repozitorijā. Kopīgot ar veidlapu varēs, kad katalogs tiks atvērts.",
+      "link": "Katalogs vietnē GitHub"
+    }
+  },
+  "association": {
+    "title": "Biedrība",
+    "first": "Mēs dibinām bezpeļņas biedrību, kas pārvaldīs {product} un līdzīgus projektus: {association} ({site}).",
+    "second": "Katrs Remote Link abonements palīdz projektam augt: viss, simt procentu apmērā, tiek ieguldīts tā izstrādē."
+  },
+  "remote": {
+    "eyebrow": "Attālā piekļuve",
+    "title": "Kas ir {link}",
+    "lead": "{product} vada tavas mājas arī bez tā, par velti un bez konta. Remote Link ir papildinājums laikam, kad esi prom.",
+    "first": "Tas ir savienojums ar tavām mājām no jebkuras vietas pasaulē, un to izveido ar vienu klikšķi. Nospied „Savienot šo mājokli”, apstiprini savu e-pastu, un tavas mājas dabū pašas savu adresi. Maršrutētājā nekas nav jāiestata.",
+    "second": "Savienojumu atver pašas mājas, un starpserveris to nodod tālāk, bet izlasīt nevar. Postkvantu atslēgu apmaiņa darbojas kopā ar klasisko. Mēs vēl strādājam pie Remote Link, bet to jau var izmēģināt.",
+    "more": "Kā darbojas Remote Link",
+    "date": "Šīs versijas datums: {date}.",
+    "privacy": {
+      "title": "Privātums",
+      "lead": "Vienā teikumā: tavas mājas paliek mājās, un mēs glabājam tikai to, kas vajadzīgs, lai tās savienotu.",
+      "home": {
+        "title": "Kas paliek tavās mājās",
+        "text": "Tavas ierīces, vēsture, noteikumi, tavu māju cilvēki un viņu paroles paliek tavā datorā vai centrālē. Nekas no tā nenonāk pie mums."
+      },
+      "keep": {
+        "title": "Ko glabājam mēs",
+        "text": "Tavu e-pasta adresi un par katru savienoto mājokli tā nosaukumu, datora vai centrāles modeli, {product} versiju, adresi, abonementu un mēnesī pārsūtīto datu apjomu. Ja maksā, tad arī norēķinu adreses valsti."
+      },
+      "relay": {
+        "title": "Ko redz starpserveris",
+        "text": "Kurš mājoklis tiek meklēts, cik daudz datu iet cauri un, kamēr savienojums ir atvērts, no kuras interneta adreses tas nāk. Saturs ir šifrēts visu ceļu līdz tavām mājām. Starpserveris to nevar ne izlasīt, ne mainīt. Tas saglabā tikai divus skaitļus: datu apjomu un savienojumu skaitu."
+      },
+      "helpers": {
+        "title": "Kas strādā mūsu labā",
+        "text": "{aws} uztur kontu pakalpojumu Vācijā un nosūta pierakstīšanās kodus; pieprasījums var iet arī caur kādu no tā atrašanās vietām citā valstī. {hetzner} uztur starpserverus Vācijā. {stripe} pieņem maksājumus, tāpēc tavas kartes dati nekad nenonāk pie mums."
+      },
+      "cookies": {
+        "title": "Sīkdatnes",
+        "text": "Konta lapas izmanto tikai tās sīkdatnes, kas vajadzīgas, lai pierakstītos un maksātu. Nevienam neseko, datus nepārdod, un reklāmu nav. Lai novērstu ļaunprātīgu izmantošanu, apmēram stundu skaitām pierakstīšanās mēģinājumus, bet tavu interneta adresi nesaglabājam."
+      },
+      "public": {
+        "title": "Ko var redzēt ikviens",
+        "text": "Tavu māju adrese ir nejaušs nosaukums ar sertifikātu, ko izdod {letsencrypt}. Tāpat kā katrs tīmekļa sertifikāts, tas ir publiskā sarakstā. Sarakstā redzama adrese, bet nekas par to, kas tur dzīvo."
+      },
+      "long": {
+        "title": "Cik ilgi to glabājam",
+        "text": "Līdz brīdim, kad izdzēs savu kontu: tad uzreiz pazūd tava e-pasta adrese un tavi mājokļi. Tehniskos žurnālus dzēšam pēc 30 dienām, rezerves kopijas pēc 35. Ieraksts par to, kas tika darīts, bez tavas e-pasta adreses, paliek divus gadus, bet noņemta mājokļa nejaušais nosaukums vienu gadu. {stripe} glabā rēķinus tik ilgi, cik prasa likums. Ja pierakstīšanās kodu tev neizdevās piegādāt vai ja tas tika atzīmēts kā mēstule, {aws} patur tavu e-pasta adresi sarakstā ar adresēm, uz kurām vairs neraksta."
+      },
+      "rights": {
+        "title": "Tavas tiesības",
+        "text": "Tu vari jautāt, kas par tevi tiek glabāts, lūgt to izlabot vai izdzēst, paņemt to līdzi vai iebilst pret tā izmantošanu. Vari arī iesniegt sūdzību savas dzīvesvietas valsts datu aizsardzības iestādē."
+      },
+      "who": {
+        "title": "Kas par to atbild",
+        "text": "Kamēr {product} projektam nav savas juridiskās formas, Remote Link piedāvājam ar partnera starpniecību. Par šiem datiem atbild šis partneris: {company}. Pasta adrese: {address}."
+      }
+    },
+    "terms": {
+      "title": "Lietošanas noteikumi",
+      "lead": "Šie noteikumi attiecas tikai uz Remote Link. Uz pašu {product} attiecas tā atvērtā koda licence.",
+      "what": {
+        "title": "Ko tu saņem",
+        "text": "Tavas mājas dabū pašas savu adresi, un tu tām piekļūsti no jebkuras vietas, kamēr tās darbojas un ir tiešsaistē. Remote Link pašlaik ir pieejams izmēģināšanai, tāpēc tas vēl var mainīties, uz laiku apstāties vai nedarboties."
+      },
+      "account": {
+        "title": "Tavs konts",
+        "text": "Tu pieraksties ar savu e-pasta adresi un kodu, ko uz to nosūtām. Sargā šo pastkasti: pierakstīties var ikviens, kas var to izlasīt. Savieno tikai tādus mājokļus, kas pieder tev vai kuru īpašnieks tam piekrīt, ne vairāk kā 20."
+      },
+      "price": {
+        "title": "Cik tas maksā",
+        "text": "Tu maksā par katru mājokli, reizi mēnesī vai reizi gadā. [Cena](price) ir Remote Link lapā, un pirms maksāšanas tu redzi visu summu ar nodokļiem. Abonements atjaunojas pats, līdz tu to atcel."
+      },
+      "cancel": {
+        "title": "Abonementa atcelšana",
+        "text": "Atcelt abonementu vari jebkurā laikā konta lapās. Tad Remote Link darbojas līdz apmaksātā perioda beigām, un nekas vairāk netiek iekasēts. Ja noņem mājokli vai izdzēs kontu, tas beidzas uzreiz un par atlikušo periodu naudu neatmaksājam, izņemot tālāk minētās 14 dienas. Pašas mājas turpina darboties kā līdz šim."
+      },
+      "withdraw": {
+        "title": "Ja pārdomā",
+        "text": "Patērētāji Eiropas Savienībā var atteikties no līguma 14 dienu laikā pēc abonēšanas, nenorādot iemeslu, un saņemt naudu atpakaļ. Ja lūdzi mums sākt uzreiz, maksā tikai par dienām līdz atteikumam. Pietiek ar vēstuli uz tālāk norādīto adresi."
+      },
+      "failed": {
+        "title": "Ja maksājums neizdodas",
+        "text": "Mēs mēģinām vēlreiz, un tavas mājas vēl 14 dienas paliek sasniedzamas. Pēc tam piekļuve no ārpuses apstājas, līdz maksājums izdodas."
+      },
+      "fair": {
+        "title": "Godīga lietošana",
+        "text": "Katram mājoklim mēnesī ir 50 GB datu. Ja tos pārsniedz, savienojums līdz mēneša beigām ir lēnāks, bet nekad netiek pārtraukts. Lūdzu, neuzbrūc pakalpojumam, nepārslogo to un neizmanto to nekam pretlikumīgam."
+      },
+      "promise": {
+        "title": "Ko nevaram apsolīt",
+        "text": "Remote Link darbībā var būt pārtraukumi. Nepaļaujies tikai uz to, ja runa ir par trauksmēm, medicīniskām vajadzībām vai jebko, kur kāds varētu ciest. Mēs pilnībā atbildam par kaitējumu, ko nodarām tīši vai rupjas neuzmanības dēļ, un visur, kur to nosaka likums. Citos gadījumos, ciktāl to atļauj likums, mēs neatbildam par vieglu neuzmanību, netiešiem zaudējumiem vai negūtu peļņu."
+      },
+      "changes": {
+        "title": "Ja šie noteikumi mainās",
+        "text": "Spēkā esošie noteikumi vienmēr ir šeit. Pirms noteikumu vai cenas izmaiņas skar tavu abonementu, mēs par tām paziņojam tik laikus, lai tu vēl varētu to atcelt. Jau apmaksātais periods paliek, kāds bija."
+      },
+      "law": {
+        "title": "Tava aizsardzība",
+        "text": "Vienmēr ir spēkā likumi, kas aizsargā patērētājus tavas dzīvesvietas valstī."
+      },
+      "who": {
+        "title": "Kas to nodrošina",
+        "text": "Kamēr {product} projektam nav savas juridiskās formas, Remote Link piedāvājam ar partnera starpniecību. Šo līgumu tu slēdz ar šo partneri: {company}, {address}."
+      }
+    }
+  },
+  "website": {
+    "eyebrow": "Šī vietne",
+    "title": "Tā par tevi neko nevāc",
+    "lead": "Nav konta, sīkdatņu un veidlapu, apmeklētājus neskaitām, un no citām vietnēm nekas netiek ielādēts, ja vien tu to nelūdz.",
+    "visit": {
+      "title": "Kas notiek, kad atnāc",
+      "choices": {
+        "title": "Tava izvēle paliek pie tevis",
+        "text": "To, ko šeit izvēlies, piemēram, gaišu vai tumšu izskatu vai valodu, atceras tavs pārlūks. Mums tas nekad netiek sūtīts."
+      },
+      "language": {
+        "title": "Tava pārlūka valoda",
+        "text": "Lapas atveras valodā, ko prasa tavs pārlūks, vai angļu valodā, ja tās mums nav. To izlemj tavs pārlūks: mēs šīs ziņas nevācam un neglabājam."
+      },
+      "host": {
+        "title": "Lapu piegāde",
+        "text": "Lapas piegādā {aws}, un tam vajag tavu interneta adresi, lai tev atbildētu, tāpat kā katrai vietnei. Apmeklējumu žurnālu mēs neglabājam."
+      },
+      "demo": {
+        "title": "Tiešsaistes demo",
+        "text": "Kamēr nenospied pogu, lai saņemtu šīs nedēļas paroli, nekas netiek pieprasīts. Tad tavs pārlūks to pieprasa demo serverim, un tam vajag tavu interneta adresi, lai tev atbildētu, tāpat kā katrai vietnei. Lapa paroli nekur nesaglabā."
+      },
+      "city": {
+        "title": "Tava pilsēta demo",
+        "text": "Demo darbība notiek Londonā, līdz tā pirmajā lapā izvēlies savu pilsētu. Demo serveris to sameklē savā sarakstā un nesaglabā. Izvēlēto pilsētu atceras tavs pārlūks."
+      },
+      "app": {
+        "title": "Pats {product}",
+        "text": "Bez Remote Link {product} mums neko nesūta. Atjauninājumi un kataloga saraksts ir faili, kurus tas ielādē no {github}, un tur redz interneta adresi, no kuras nāk pieprasījums. Konts nav vajadzīgs, un pieprasījumā nav nekā, kas nosauktu tevi vai tavas mājas."
+      }
+    },
+    "terms": {
+      "title": "Šīs vietnes lietošanas noteikumi",
+      "use": {
+        "title": "Lieto brīvi",
+        "text": "Lasi, liec saites, citē un dalies."
+      },
+      "care": {
+        "title": "Rakstīts rūpīgi",
+        "text": "Mēs gādājam, lai lapas būtu pareizas, bet kļūdas ir iespējamas, un {product} kopš lapas uzrakstīšanas var būt mainījies."
+      },
+      "others": {
+        "title": "Nosaukumi un saites",
+        "text": "Produktu nosaukumi pieder to īpašniekiem. Saites ved uz citu vietnēm, un tām ir savi noteikumi."
+      }
+    }
+  }
+}

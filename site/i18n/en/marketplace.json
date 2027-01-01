@@ -1,0 +1,146 @@
+{
+  "meta": {
+    "title": "Integrations and the marketplace",
+    "description": "How HomeSM connects your devices with the integrations built into it, what the marketplace is, how to install something from it, and how to share what you made."
+  },
+  "hero": {
+    "eyebrow": "Marketplace",
+    "title": "Built in, and open to everyone.",
+    "lead": "Integrations connect your devices and services. They are a part of HomeSM, so there is nothing to search for and nothing to install. The marketplace is open to everyone: share what you made, and use what others made."
+  },
+  "parts": {
+    "eyebrow": "Two parts",
+    "title": "Built in, or from the marketplace.",
+    "questions": {
+      "what": "What it is",
+      "who": "Who makes it",
+      "run": "How it runs",
+      "get": "How you get it",
+      "update": "How it is updated"
+    },
+    "builtin": {
+      "title": "Built-in integrations",
+      "what": "The part of HomeSM that talks to one kind of device or service: a wireless standard such as Bluetooth, the lights of one maker, or an online calendar.",
+      "who": "The HomeSM project. They come with every release.",
+      "run": "Each one is a small program of its own and runs only when it is turned on. If one fails, your rules and the app keep working.",
+      "get": "They are already there. Choose a device to add, and HomeSM turns on what it needs.",
+      "update": "Together with HomeSM."
+    },
+    "market": {
+      "title": "The marketplace",
+      "what": "Useful things made for others: an app, the description of a device or a ready-made rule.",
+      "who": "Anyone. Each item says who made it, and whether it comes from HomeSM or from the community.",
+      "run": "HomeSM reads a description or a recipe and does the work itself. An app is a program that runs beside HomeSM.",
+      "get": "In the app, open {path}, choose an item and press {install}.",
+      "update": "The app offers the new version, and you decide."
+    }
+  },
+  "builtin": {
+    "eyebrow": "Built in",
+    "title": "One standard, many makers.",
+    "lead": "A device that speaks a common standard, such as Matter, Zigbee, {zwave} or MQTT, does not need an integration of its own, whoever made it. Devices and services that speak their own language have an integration here.",
+    "groups": {
+      "standards": "Standards",
+      "home": "Around the home",
+      "media": "Music and TV",
+      "energy": "Energy",
+      "network": "Your network",
+      "services": "Services"
+    },
+    "kinds": {
+      "lights": "Lights and LED strips",
+      "plugs": "Plugs and switches",
+      "sensors": "Sensors",
+      "cameras": "Cameras",
+      "infrared": "Infrared remotes",
+      "speakers": "Speakers",
+      "tvs": "TVs",
+      "music": "Music collections",
+      "solar": "Solar inverters",
+      "batteries": "Home batteries",
+      "meters": "Smart meters",
+      "chargers": "EV chargers",
+      "routers": "Routers",
+      "servers": "Home servers",
+      "printers": "Printers",
+      "vpn": "VPN",
+      "presence": "Phones on the Wi-Fi",
+      "calendars": "Calendars",
+      "weather": "Weather",
+      "prices": "Electricity prices",
+      "messages": "Messages",
+      "radio": "Radio stations"
+    },
+    "more": "[The docs](docs) name the makers and models, and say how to connect each one.",
+    "later": "A few more are built and open later: some wait for a registration with the maker, some for a check of its terms."
+  },
+  "market": {
+    "eyebrow": "From the marketplace",
+    "title": "Teach your home something new.",
+    "lead": "Descriptions and recipes are information that HomeSM reads. An app is a program from someone else: install it only if you trust who made it.",
+    "descriptions": {
+      "title": "Device descriptions",
+      "text": "They add a device that HomeSM does not know yet. A description says how to read the device and control it over your home network.",
+      "example": "For example: an energy meter in the fuse box."
+    },
+    "recipes": {
+      "title": "Recipes",
+      "text": "A recipe is a rule with blanks. Fill in your own lights, sensors and times, and it works in your home.",
+      "example": "For example: light when somebody moves."
+    },
+    "code": {
+      "title": "Apps",
+      "text": "Programs written by others that add devices to your home. An app can do on your machine whatever HomeSM can, and HomeSM says so before you install it. Apps run on 64-bit Linux, such as an SMHUB or a Raspberry Pi."
+    }
+  },
+  "how": {
+    "eyebrow": "How it works",
+    "title": "From one home to every home.",
+    "lead": "The marketplace is a public list on GitHub. It has no payments, and you need no account to install from it.",
+    "make": {
+      "title": "Make",
+      "text": "Describe a device or build a rule in the app, and try it at home."
+    },
+    "share": {
+      "title": "Share",
+      "text": "Press {share}. The app checks it and opens a form on GitHub, already filled in. Tick the box and submit it."
+    },
+    "review": {
+      "title": "Check",
+      "text": "An automatic check decides. If something is wrong, it says under your form what to correct."
+    },
+    "publish": {
+      "title": "Publish",
+      "text": "It appears in the marketplace with your name on it."
+    },
+    "install": {
+      "title": "Install",
+      "text": "An administrator of a home chooses it in the app. The home checks the file once more and adds it."
+    },
+    "repo": "The marketplace repository",
+    "hood": "Your home fetches the item's file from the address the catalogue gives, reads no more than the size it names, and uses nothing of it unless its SHA-256 and its length are the catalogue's. It reads the archive in memory and never unpacks it. A description is checked by the module for described devices, which refuses a protocol it does not run, such as Zigbee or Matter. A recipe passes the check every rule passes. The home records each file it installed, so an update or a removal touches only those, and what you changed yourself stays yours.",
+    "formats": "How an item is written: [the marketplace format](marketplace) and [device descriptions](descriptions)."
+  },
+  "own": {
+    "eyebrow": "Make your own",
+    "title": "Add what is missing.",
+    "lead": "There is a way for everyone, from filling in a short file to writing a program.",
+    "describe": {
+      "title": "Describe a device",
+      "text": "No programming. For a device on your network that speaks HTTP, MQTT or Modbus. You can share the description in the marketplace."
+    },
+    "program": {
+      "title": "Connect your program",
+      "text": "In any programming language. It announces its devices over MQTT, and they appear in the app like any others."
+    },
+    "module": {
+      "title": "Write an integration",
+      "text": "For a new family of devices, with our module kit. Run it in your own home, or share it in the marketplace as an app."
+    },
+    "api": {
+      "title": "Use the API",
+      "text": "Your own script or tool reads and controls the home, with only the rights you give it."
+    },
+    "guide": "All the ways, step by step"
+  }
+}

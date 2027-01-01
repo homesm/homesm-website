@@ -1,0 +1,282 @@
+{
+  "platforms": {
+    "smhub": {
+      "name": "SMHUB",
+      "note": "De referentiehub. HomeSM is er een app op.",
+      "steps": [
+        "Zet je SMHUB aan.",
+        "Open Apps op zijn pagina en installeer HomeSM.",
+        "Open {address} en stel je huis in."
+      ],
+      "different": "HomeSM antwoordt op poort {port}, naast de eigen pagina's van de hub, en start mee met de hub. Draait zeesm of Zigbee2MQTT op de hub, zet het dan eerst uit in Apps: HomeSM gebruikt dezelfde Zigbee-radio."
+    },
+    "linux-x86-64": {
+      "name": "Linux, x86-64",
+      "note": "Eén archief, geen afhankelijkheden.",
+      "steps": [
+        "Pak het archief uit in /opt.",
+        "Voeg de systeemgebruiker homesm toe.",
+        "Kopieer de twee systemd-units en start ze.",
+        "Open {address}."
+      ],
+      "different": "De radioprogramma's zitten in het archief. Zonder systemd kan elke dienstbeheerder HomeSM starten. Wil je het alleen proberen, pak dan het archief uit en dubbelklik op homesm."
+    },
+    "windows-x64": {
+      "name": "Windows, x64",
+      "note": "Uitpakken en starten: één programma, geen installatieprogramma nodig.",
+      "steps": [
+        "Pak de zip uit.",
+        "Dubbelklik op homesm.exe.",
+        "Je browser opent {address}."
+      ],
+      "different": "In het begin antwoordt HomeSM alleen op deze pc. Start het met {command}, en telefoons en tablets thuis kunnen het ook openen. Het heeft geen eigen venster: het pictogram verschijnt naast de klok, met een menu om HomeSM te openen of te sluiten. Bij de eerste start vraagt het of het samen met Windows moet starten, zodat je huis er weer is nadat de pc opnieuw is opgestart. Het draait alleen zolang je bij Windows bent aangemeld. Er is geen installatieprogramma en geen dienst. Je huis wordt bewaard in de gegevensmap naast het programma, en modules draaien zonder geheugenlimiet. Thread, en Matter-apparaten instellen via Bluetooth, hebben Linux nodig."
+    },
+    "docker-x86-64": {
+      "name": "Docker",
+      "note": "Een minimale image voor x86-64 en ARM 64-bit, bij elke release gepubliceerd op GitHub.",
+      "steps": [
+        "Haal de image op uit de registry van GitHub zodra de eerste release uit is.",
+        "Start hem met een volume voor de gegevens van je huis.",
+        "Open {address}."
+      ],
+      "different": "De image bevat HomeSM en verder niets, zelfs geen shell, en draait als gewone gebruiker. Ook hier werk je HomeSM bij vanuit de app: de nieuwe versie wordt bewaard in het volume, samen met je huis. Achter een gepubliceerde poort hoort HomeSM geen apparaten die zichzelf aankondigen; op Linux lost host-netwerken dat op."
+    },
+    "linux-arm64": {
+      "name": "Linux, ARM 64-bit",
+      "note": "Eén archief voor 64-bit ARM, zoals een Raspberry Pi 3, 4 of 5, met de radioprogramma's."
+    },
+    "linux-armv7": {
+      "name": "Linux, ARM 32-bit",
+      "note": "Eén archief voor 32-bit ARM, zoals een oudere Raspberry Pi, met de radioprogramma's."
+    },
+    "riscv-generic": {
+      "name": "Linux, RISC-V",
+      "note": "Eén archief voor 64-bit RISC-V-borden, zoals een Milk-V Duo S, met de radioprogramma's."
+    },
+    "macos": {
+      "name": "macOS",
+      "note": "Een build voor Macs met Apple silicon en met Intel-processors. De radioprogramma's komen nog.",
+      "steps": [
+        "Pak het archief uit.",
+        "Sta het programma één keer toe in Terminal, zoals de README ervan zegt, en start homesm.",
+        "Je browser opent {address}."
+      ],
+      "different": "De Mac-build heeft nog geen Zigbee, Z-Wave, Matter, Thread, Tailscale of WireGuard; apparaten op je netwerk werken wel. macOS vraagt je de eerste keer om het programma toe te staan. Je huis wordt bewaard in de gegevensmap naast het programma, en één back-upbestand verhuist het naar elke andere machine."
+    },
+    "android-hub": {
+      "name": "Android-telefoon of -tablet",
+      "note": "De app HomeSM Server maakt van een Android-telefoon of -tablet de hub van je huis, ook van een oude, vanaf Android 8. De radio's ervan zitten op het netwerk, zoals een SLZB; USB-sticks en Bluetooth zijn niet bereikbaar."
+    },
+    "wall-panel": {
+      "name": "Een Android-tablet als wandpaneel",
+      "note": "In de browser van de tablet, met ?panel. Niets te installeren.",
+      "steps": [
+        "Log in op de tablet.",
+        "Open ‘Instellingen › Deze browser › Wandpaneel’ en tik op ‘Wandpaneel van maken’.",
+        "Of open het adres van je huis met ?panel aan het eind."
+      ],
+      "different": "Het paneel toont één pagina van het startscherm met grotere knoppen en zonder menu's. Het houdt het scherm aan en dimt het 's nachts. Om het te verlaten, houd je het slot in de hoek twee seconden vast."
+    }
+  },
+  "boards": {
+    "smhub-nano": { "note": "Eén radio ingebouwd. Dezelfde chip en hetzelfde systeem als de SMHUB Essentials." },
+    "smhub-essentials": { "note": "Zigbee- en Thread-radio's ingebouwd, en een slot voor Z-Wave." },
+    "milk-v-duo-s": {
+      "note": "Dezelfde chip als de SMHUB."
+    },
+    "luckfox-pico-ultra": {
+      "note": "Een piepklein bord met een 32-bit ARM-processor."
+    },
+    "laptop": {
+      "name": "Laptop",
+      "note": "Linux of Windows, 64-bit. Een die thuis aan blijft staan."
+    },
+    "pc": {
+      "name": "Pc",
+      "note": "Linux of Windows, 64-bit. Een desktop-pc die thuis aan blijft staan."
+    },
+    "mini-pc": {
+      "name": "Mini-pc",
+      "note": "Linux of Windows, 64-bit. Klein en stil, gemaakt om aan te blijven."
+    },
+    "single-board": {
+      "name": "Singleboardcomputer"
+    },
+    "android-tablet": {
+      "name": "Android-telefoon of -tablet",
+      "note": "HomeSM zelf op een Android-telefoon of -tablet, ook op een oude."
+    },
+    "macbook": {
+      "note": "macOS op Apple silicon."
+    }
+  },
+  "footprint": {
+    "core": { "label": "Kern" },
+    "zigbee": { "label": "Zigbee" },
+    "matter": { "label": "Matter" },
+    "zwave": { "label": "Z-Wave" },
+    "thread": { "label": "Thread" },
+    "tailscale": { "label": "Tailscale" },
+    "phones": { "label": "Telefoons" },
+    "all": { "label": "Alles hierboven" },
+    "values": {
+      "memory": "~{mb} MB"
+    }
+  },
+  "remote-access": {
+    "tailscale": {
+      "title": "Tailscale",
+      "what": "Zet het aan in Instellingen en keur de hub dan goed in je tailnet.",
+      "how": "HomeSM heeft een eigen Tailscale-client, dus er draait geen Tailscale-app op de hub. Op een SMHUB gebruikt die ongeveer {own} geheugen, waar de eigen app van Tailscale ongeveer {app} gebruikt{note}. Hij is gemaakt voor de controleserver van Tailscale en voor Headscale, en is getest met Headscale. Met apparaten met Tailscale 1.106 of nieuwer gebruikt hij de eigen postkwantum-handshake van Tailscale."
+    },
+    "remote-link": {
+      "title": "Remote Link",
+      "what": "Het alternatief voor de hulpmiddelen die je zelf instelt: een verbinding met één klik waar we aan werken. Daarmee bereik je je huis vanaf elke plek ter wereld, met postkwantum-beveiliging. Die is al beschikbaar om te testen.",
+      "how": "Druk op ‘Dit huis verbinden’, bevestig je e-mailadres, en je huis krijgt een eigen adres. De hub opent uitgaande tunnels naar een relay, die het verkeer doorgeeft en het niet kan lezen. Niets in te stellen op de router. De verbindingen gebruiken postkwantum-sleuteluitwisseling naast de klassieke."
+    },
+    "wireguard": {
+      "title": "WireGuard",
+      "what": "Verbind HomeSM met een eigen WireGuard-server, en open je huis vanaf elk apparaat dat erop zit.",
+      "how": "HomeSM maakt zelf verbinding met je server en houdt de tunnel open, dus er wordt niets opengezet op je router. De tunnel draait binnen HomeSM, naast elk VPN dat de machine al heeft, en standaard wordt er een pre-shared key voor gemaakt."
+    },
+    "ddns": {
+      "title": "Dynamische DNS",
+      "what": "Bereik je huis via een eigen naam, met een geopende poort op je router.",
+      "how": "Je huis houdt één naam, terwijl het adres dat je internetprovider geeft verandert: DuckDNS, Cloudflare, deSEC, No-IP, Dynu of een andere dienst. HomeSM versleutelt zijn pagina op deze manier niet, dus zet er een reverse proxy met een certificaat voor, of gebruik een van de andere manieren."
+    },
+    "own-vpn": {
+      "title": "Je eigen VPN",
+      "what": "Gebruik je al een VPN? HomeSM werkt erachter.",
+      "how": "HomeSM antwoordt op je thuisnetwerk, dus elk VPN dat je netwerk bereikt, bereikt HomeSM."
+    }
+  },
+  "networks": {
+    "zigbee": {
+      "name": "Zigbee",
+      "gets": "Lampen, stekkers, sensoren, knoppen, zonwering, thermostaten en radiatorkranen, sloten, ventilatoren en sirenes, van veel fabrikanten.",
+      "needs": "Een Zigbee-radio met een chip van Texas Instruments of Silicon Labs: die in een SMHUB, een USB-stick, of een netwerkcoördinator zoals een SLZB.",
+      "several": "Tot {networks} Zigbee-netwerken naast elkaar, één per radio, met in totaal tot {devices} apparaten."
+    },
+    "zwave": {
+      "name": "Z-Wave",
+      "gets": "Stekkers, schakelaars, dimmers, zonwering, thermostaten, sloten, sensoren en afstandsbedieningen, toegevoegd met hun QR-code.",
+      "needs": "Een Z-Wave-controller via USB, of een die een SLZB via het netwerk aanbiedt.",
+      "several": "Eén Z-Wave-netwerk per controller, meerdere naast elkaar."
+    },
+    "matter": {
+      "name": "Matter",
+      "gets": "Apparaten met het Matter-logo via wifi, ethernet en Thread, en apparaten gedeeld vanuit andere Matter-apps met hun instelcode. Met een code deel je die van jou ook met die apps.",
+      "needs": "Niets voor apparaten op wifi en ethernet. Een Bluetooth-adapter op Linux om nieuwe apparaten in te stellen, en een Thread-radio voor apparaten op Thread.",
+      "several": "Meerdere Matter-netwerken, elk met eigen sleutels."
+    },
+    "thread": {
+      "name": "Thread",
+      "gets": "HomeSM is je Thread-borderrouter, zodat Matter-apparaten op Thread bij je huis komen.",
+      "needs": "Een Thread-radio: die in een SMHUB, een SLZB die er een aanbiedt, of een USB-stick. Thread heeft Linux nodig.",
+      "several": "Tot {networks} Thread-netwerken, één per radio."
+    },
+    "bluetooth": {
+      "name": "Bluetooth",
+      "gets": "Sensoren en tags die uitzenden, zoals die van Xiaomi, Govee, Ruuvi en SwitchBot: thermometers, deur-, bewegings- en lekkagesensoren, knoppen, en tags die laten weten wie er in de buurt is.",
+      "needs": "Een Bluetooth-adapter op Linux, of Bluetooth-proxy's op het netwerk. De SMHUB heeft er zelf een."
+    },
+    "wifi": {
+      "name": "Wifi-apparaten",
+      "gets": "Shelly, WLED, ESPHome, Tasmota, TP-Link Kasa en Tapo, tv's, speakers en camera's op je wifi.",
+      "needs": "Niets. Ze moeten alleen op hetzelfde netwerk zitten."
+    },
+    "ethernet": {
+      "name": "Ethernet-apparaten",
+      "gets": "Hue Bridges, routers, UniFi-consoles, NAS en UPS, printers en andere apparaten aan een kabel.",
+      "needs": "Niets. Ze moeten alleen op hetzelfde netwerk zitten."
+    },
+    "mqtt": {
+      "name": "MQTT",
+      "gets": "De eigen MQTT-broker van HomeSM, en de apparaten die andere programma's via MQTT aankondigen, zoals Zigbee2MQTT-bridges.",
+      "needs": "Niets extra's. Gebruik de eigen broker van HomeSM of een die je al draait."
+    },
+    "infrared": {
+      "name": "Infrarood",
+      "gets": "Leer de knoppen van je afstandsbedieningen en verstuur ze vanuit de app en vanuit regels. Met een Broadlink ook radio-afstandsbedieningen op 433 en 315 MHz.",
+      "needs": "De infrarood van een SMHUB Essentials of Premium, of een universele Broadlink-afstandsbediening op het netwerk."
+    }
+  },
+  "integrations": {
+    "zigbee": { "summary": "Zigbee-lampen, -stekkers, -sensoren, -knoppen, -zonwering, -thermostaten, -sloten, -ventilatoren en -sirenes van veel fabrikanten." },
+    "zwave": { "summary": "Z-Wave-stekkers, -schakelaars, -dimmers, -zonwering, -thermostaten, -sloten, -sensoren en -afstandsbedieningen, met SmartStart." },
+    "matter": { "summary": "Matter-apparaten via wifi, ethernet en Thread." },
+    "thread": { "summary": "Een Thread-borderrouter op elke radio, voor Matter-apparaten op Thread." },
+    "bluetooth": { "summary": "Bluetooth-sensoren, -beacons en -tags die uitzenden, zoals die van Xiaomi, Govee, Ruuvi en SwitchBot, gehoord door de hub of door Bluetooth-proxy's." },
+    "mqttsm": { "summary": "De eigen MQTT-broker van HomeSM, waar apparaten, bridges en andere systemen samenkomen." },
+    "mqtt": { "summary": "Apparaten die Zigbee2MQTT, Z-Wave JS UI, OpenMQTTGateway, ebusd en andere programma's via MQTT aankondigen." },
+    "described": { "summary": "Eenvoudige HTTP-, MQTT- en Modbus TCP-apparaten, beschreven in een bestand, zonder code." },
+    "hub": { "summary": "De eigen lichtring, zoemer en knoppen van een SMHUB, infrarood op de Essentials en Premium, en sms-berichten waar een modem is ingebouwd." },
+    "smlight": { "summary": "SLZB-coördinatoren en SMHUB's: hun status, hun radio's en hun firmware." },
+    "wled": { "summary": "Lampen en ledstrips met WLED." },
+    "shelly": { "summary": "Shelly-apparaten van elke generatie, via hun lokale interfaces." },
+    "esphome": { "summary": "Apparaten met ESPHome-firmware, gewoon of versleuteld." },
+    "tasmota": { "summary": "Stekkers, schakelaars, lampen, energiemeters en sensoren met Tasmota-firmware." },
+    "hue": { "summary": "Philips Hue-lampen, -sensoren en -schakelaars via maximaal 8 Hue Bridges." },
+    "tplink": { "summary": "TP-Link Kasa- en Tapo-stekkers, -schakelaars, -lampen en -strips, op je eigen netwerk." },
+    "broadlink": { "summary": "Universele Broadlink-afstandsbedieningen: leer en verstuur infrarood- en radioknoppen." },
+    "camera": { "summary": "Reolink- en ONVIF-camera's, en elke camera via zijn adres: beweging, mensen en drukken op de deurbel voor je regels, en stilstaande beelden in meldingen. Geen livebeeld en geen opname." },
+    "fritz": { "summary": "De FRITZ!Box als router, en zijn FRITZ!SmartHome-apparaten." },
+    "unifi": { "summary": "UniFi Network en Protect: access points, PoE-poorten, aanwezigheid, camera's en sensoren." },
+    "servers": { "summary": "Een Synology-NAS, een UPS via Network UPS Tools, en AdGuard Home." },
+    "nettools": { "summary": "Of een machine antwoordt, Wake on LAN, en een internetsnelheidstest." },
+    "printer": { "summary": "Netwerkprinters: wat ze doen, inkt en toner, en geprinte pagina's." },
+    "phones": { "summary": "Wie er thuis is, aan de hand van de telefoons op je wifi, op Linux en op een SMHUB." },
+    "upnp": { "summary": "Sonos-, UPnP- en DLNA-spelers, Denon- en Marantz-receivers, de muziek op een NAS, Plex of Jellyfin, en routers met UPnP." },
+    "cast": { "summary": "Chromecasts, Google- en Nest-speakers en -displays, en speakergroepen." },
+    "tv": { "summary": "LG webOS, Samsung Tizen, en Android TV- en Google TV-apparaten." },
+    "spotify": { "summary": "Wat een Spotify-account afspeelt op zijn Spotify Connect-apparaten." },
+    "p1": {
+      "summary": "Slimme meters uitgelezen via hun P1-poort, met een USB-kabel, een netwerkbrug of een HomeWizard P1-meter, met de gas- en watermeters erachter."
+    },
+    "solar": {
+      "summary": "Zonne-omvormers, hybride omvormers en thuisbatterijen in je netwerk: SMA, SolarEdge, KOSTAL en andere via SunSpec, Fronius, Tesla Powerwall 2 en Powerwall+, Huawei en Sungrow."
+    },
+    "charging": { "summary": "Laadpalen die OCPP 1.6J spreken, en de laadmanager evcc." },
+    "cars": { "summary": "Auto's van Tesla, Volvo, Škoda, BMW en MINI, via de diensten van de fabrikanten." },
+    "influxdb": { "summary": "Kopieert de metingen en statistieken van je huis naar een eigen InfluxDB, versie 1, 2 of 3." },
+    "online": { "summary": "Weer, regenradar, zonneverwachting, CO2-intensiteit, stroomprijzen, radiozenders, een waarde van een webadres, een stem, en de AI-modellen Claude en Gemini." },
+    "calsync": {
+      "summary": "Agenda's die in beide richtingen gelijk blijven met elke CalDAV-server, zoals Nextcloud of iCloud, en agenda's gelezen via hun deellink."
+    },
+    "messages": { "summary": "Berichten naar Telegram, Slack, Teams, Element, e-mail, ntfy, Pushover, of een webadres zoals dat van Discord of Gotify." },
+    "alexa": { "summary": "Echo-speakers en -displays: aankondigingen, niet storen, wat ze afspelen." },
+    "tuya": { "summary": "Apparaten van de apps Smart Life en Tuya Smart." },
+    "smartthings": { "summary": "De apparaten van een SmartThings-huis." },
+    "homeconnect": { "summary": "Huishoudapparaten van de Home Connect-app, van Bosch, Siemens, Neff en anderen." },
+    "thinq": { "summary": "LG-huishoudapparaten die de LG ThinQ-app verbindt." },
+    "ring": { "summary": "Ring-deurbellen, -camera's en het Ring Alarm." },
+    "roborock": { "summary": "Roborock-robotstofzuigers, hun kamers en hun dweilen." },
+    "commands": { "summary": "Programma's op de machine als opdrachten, sensoren en schakelaars." },
+    "homes": { "summary": "Gekozen apparaten van je andere huizen, live in dit huis." },
+    "tailscale": { "summary": "Zet de hub op je tailnet, met Tailscale of Headscale." },
+    "wireguard": {
+      "summary": "Verbindt HomeSM met een eigen WireGuard-server, zodat de apparaten erop je huis overal vandaan openen."
+    },
+    "ddns": {
+      "summary": "Houdt een eigen naam gericht op je huis: DuckDNS, Cloudflare, deSEC, No-IP, Dynu en andere."
+    }
+  },
+  "catalogue": {
+    "kinds": {
+      "device_descriptions": "Apparaatbeschrijving",
+      "recipe": "Recept"
+    },
+    "levels": {
+      "official": "Officieel · gemaakt en onderhouden door HomeSM",
+      "community": "Community · door {author}"
+    }
+  },
+  "footnotes": {
+    "memory": "Gemeten op {date} op een {machine} ({board}) in een testhuis met {devices} apparaten: het residente geheugen van de kern, het telefoonprogramma en de programma's voor Zigbee, Z-Wave, Matter en Thread, {all}, in {product} {version}. Met alleen Zigbee is het {zigbee}. Het Tailscale-programma, voor toegang van buitenaf, voegt {outside} toe.",
+    "fresh": "Een nieuw huis zonder apparaten gebruikt {fresh}. Een programma wordt pas geladen als je het aanzet.",
+    "sizes": "De download is de grootte van het Linux-archief. De ruimte op schijf is een schatting op basis van de groottes van de programmabestanden, geen meting.",
+    "context": "Het gepubliceerde minimum van een veelgebruikt open domoticasysteem voor een Raspberry Pi of een virtuele machine: {gb}. Gelezen op {date}.",
+    "tailscale": "Gemeten op {date} op een {machine}: het residente geheugen van het Tailscale-programma van HomeSM en van de eigen app van Tailscale."
+  },
+  "appLanguages": { "line": "De app zelf spreekt meer dan {count} talen." }
+}

@@ -1,0 +1,908 @@
+/* The site's own drawings (site/components/art/), a part of the shared style
+   sheet, since several pages show them. Every colour and stroke of a drawing
+   is here, from the tokens; the drawings' markup holds none. Lines are
+   --ink-3 (the drawing's currentColor) or --line-strong, the thing that
+   matters is --accent, and what is alive (an LED, a lamp that is on, a
+   pulse) is --glow or --warm. Motion only where the visitor allows it; with
+   reduced motion every drawing is still and complete. A drawing with a
+   direction is mirrored on a right-to-left page; none holds a word. */
+
+/* Every icon and line drawing, and every drawing inside a diagram: lines in
+   the colour of the text around them, 1.5 wide, with round ends and corners,
+   and no fill unless a part asks for one. The parts inherit them. Of no
+   weight (:where), like the SVG attributes they stand for, so any rule of a
+   drawing wins. */
+:where(svg.icon, svg.art, svg.art-part) {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Every drawing. */
+.art {
+  margin: 0;
+  color: var(--ink-3);
+}
+
+svg.art,
+.hd-top,
+.hd-bottom,
+.mb-svg,
+.mc-bar {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+}
+
+/* Lines stay 1.5 px however large the drawing is drawn. */
+.art-ns :is(path, circle, rect, ellipse, line, polyline, polygon) {
+  vector-effect: non-scaling-stroke;
+}
+
+.art .a-2 {
+  stroke: var(--line-strong);
+}
+
+.art .a-acc {
+  stroke: var(--accent);
+}
+
+.art .a-glow {
+  stroke: var(--glow);
+}
+
+.art .a-warm {
+  stroke: var(--warm);
+}
+
+.art .a-fa,
+.art .a-fg,
+.art .a-fw {
+  stroke: none;
+}
+
+.art .a-fa {
+  fill: var(--accent);
+}
+
+.art .a-fg {
+  fill: var(--glow);
+}
+
+.art .a-fw {
+  fill: var(--warm);
+}
+
+.art .a-soft {
+  opacity: 0.4;
+}
+
+.art .a-pin {
+  stroke-width: 2.4;
+}
+
+.art .a-dash {
+  stroke-dasharray: 5 6;
+}
+
+:dir(rtl) :is(.art-signal, .hd-top, .hd-bottom, .mb-svg, .mc-bar) {
+  transform: scaleX(-1);
+}
+
+/* The glyphs: the size of the text around them unless a page says
+   otherwise (their width and height attributes are a fallback). */
+.art-icon {
+  flex: none;
+}
+
+/* The signal graph. As the hero's background: .art-cover fills the
+   positioned element it is in, cropping the sides on a narrow screen. Its
+   edges fade into the page. */
+.art-signal {
+  pointer-events: none;
+  -webkit-mask-image: radial-gradient(ellipse 56% 64% at 63% 50%, currentColor 40%, transparent 100%);
+  mask-image: radial-gradient(ellipse 56% 64% at 63% 50%, currentColor 40%, transparent 100%);
+}
+
+.art-cover {
+  position: absolute;
+  inset: 0;
+  block-size: 100%;
+}
+
+.art-signal .sg-halo {
+  fill: var(--glow);
+  stroke: none;
+  opacity: 0.022;
+}
+
+.art-signal :is(.sg-orbit, .sg-mesh, .sg-link, .sg-ring) {
+  stroke: var(--line-strong);
+}
+
+.art-signal .sg-orbit {
+  stroke-dasharray: 2 10;
+}
+
+.art-signal .sg-mesh {
+  stroke-dasharray: 1 7;
+}
+
+.art-signal .sg-hub {
+  stroke: var(--accent);
+}
+
+.art-signal .sg-on :is(.sg-ring, .sg-glyph) {
+  stroke: var(--warm);
+}
+
+.art-signal .sg-lamp-glow {
+  fill: var(--warm);
+  stroke: none;
+  opacity: 0.14;
+}
+
+/* A pulse is a short dash of light; pathLength="100" makes its length a
+   share of its line. Still, three stand half way along their lines. */
+.art-signal .sg-pulse {
+  stroke: var(--glow);
+  stroke-width: 2.5;
+  stroke-dasharray: 8 100;
+  stroke-dashoffset: 8;
+  opacity: 0;
+}
+
+.art-signal .sg-still {
+  stroke-dashoffset: -46;
+  opacity: 1;
+}
+
+/* The pulses run three rounds, one line after the other, about half a
+   minute, and then rest: nothing on the page moves for longer (WCAG 2.2.2).
+   At rest the last frame holds, every line quiet. */
+@media (prefers-reduced-motion: no-preference) {
+  /* Longhands, so the delays below are not reset. */
+  .art-signal :is(.sg-pulse, .sg-ring, .sg-lamp-glow) {
+    animation-duration: 12s;
+    animation-timing-function: ease-out;
+    animation-iteration-count: 3;
+    animation-fill-mode: both;
+  }
+
+  .art-signal .sg-pulse {
+    animation-name: sg-pulse;
+    animation-timing-function: cubic-bezier(0.45, 0, 0.25, 1);
+  }
+
+  .art-signal .sg-out:not(.sg-on) .sg-ring {
+    animation-name: sg-arrive;
+  }
+
+  .art-signal .sg-in .sg-ring {
+    animation-name: sg-depart;
+  }
+
+  .art-signal .sg-on .sg-lamp-glow {
+    animation-name: sg-lamp;
+  }
+
+  /* One line after the other, a second and a half apart. */
+  .art-signal :is(.d1, .d1 *) {
+    animation-delay: 0.4s;
+  }
+
+  .art-signal :is(.d2, .d2 *) {
+    animation-delay: 1.9s;
+  }
+
+  .art-signal :is(.d3, .d3 *) {
+    animation-delay: 3.4s;
+  }
+
+  .art-signal :is(.d4, .d4 *) {
+    animation-delay: 4.9s;
+  }
+
+  .art-signal :is(.d5, .d5 *) {
+    animation-delay: 6.4s;
+  }
+
+  .art-signal :is(.d6, .d6 *) {
+    animation-delay: 7.9s;
+  }
+
+  .art-signal :is(.d7, .d7 *) {
+    animation-delay: 9.4s;
+  }
+
+  .art-signal :is(.d8, .d8 *) {
+    animation-delay: 10.9s;
+  }
+}
+
+@keyframes sg-pulse {
+  0% {
+    stroke-dashoffset: 8;
+    opacity: 0;
+  }
+
+  1% {
+    opacity: 1;
+  }
+
+  14% {
+    stroke-dashoffset: -100;
+    opacity: 1;
+  }
+
+  15%,
+  100% {
+    stroke-dashoffset: -100;
+    opacity: 0;
+  }
+}
+
+@keyframes sg-arrive {
+  0%,
+  12% {
+    stroke: var(--line-strong);
+  }
+
+  15% {
+    stroke: var(--glow);
+  }
+
+  32%,
+  100% {
+    stroke: var(--line-strong);
+  }
+}
+
+@keyframes sg-depart {
+  0%,
+  100% {
+    stroke: var(--line-strong);
+  }
+
+  2% {
+    stroke: var(--glow);
+  }
+
+  16% {
+    stroke: var(--line-strong);
+  }
+}
+
+@keyframes sg-lamp {
+  0%,
+  13% {
+    opacity: 0.14;
+  }
+
+  17% {
+    opacity: 0.32;
+  }
+
+  40%,
+  100% {
+    opacity: 0.14;
+  }
+}
+
+/* The memory bar: a head over the used part, the bar, its scale, and the
+   legend of the slices. */
+.art-memory,
+.art-compare .mc-chart {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.art-memory .mb-chart {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.mb-head,
+.mc-label {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.15rem 0.6rem;
+  margin: 0;
+  color: var(--ink-2);
+  font-size: var(--fs-small);
+  line-height: 1.35;
+}
+
+.mb-head-value,
+.mc-value {
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.mb-head-value,
+.mc-row-ours .mc-value {
+  color: var(--accent-text);
+}
+
+.mb-bar {
+  display: grid;
+  block-size: clamp(2.75rem, 2rem + 2vw, 3.5rem);
+  overflow: hidden;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-1);
+  background: var(--sunken);
+}
+
+.mb-bar > * {
+  grid-area: 1 / 1;
+}
+
+.mb-svg {
+  block-size: 100%;
+}
+
+.mb-cut {
+  stroke: var(--sunken);
+  stroke-width: 1.5;
+}
+
+/* The slices: the accent in steps towards the glow, the core darkest. In
+   the dark the accent and the glow are near each other, so the steps start
+   from a deeper accent there. */
+.art-memory {
+  --mb-from: light-dark(var(--accent), color-mix(in oklab, var(--accent) 62%, var(--surface)));
+}
+
+.mb-1 {
+  --mb: var(--mb-from);
+}
+
+.mb-2 {
+  --mb: color-mix(in oklab, var(--mb-from) 80%, var(--glow));
+}
+
+.mb-3 {
+  --mb: color-mix(in oklab, var(--mb-from) 60%, var(--glow));
+}
+
+.mb-4 {
+  --mb: color-mix(in oklab, var(--mb-from) 40%, var(--glow));
+}
+
+.mb-5 {
+  --mb: color-mix(in oklab, var(--mb-from) 20%, var(--glow));
+}
+
+.mb-6 {
+  --mb: var(--glow);
+}
+
+.mb-svg :is(.mb-1, .mb-2, .mb-3, .mb-4, .mb-5, .mb-6) {
+  fill: var(--mb);
+}
+
+/* The shimmer: a soft band of light across the used part, once, when the
+   bar comes into view (site.js marks it data-seen). */
+.mb-shine-edge,
+.mb-shine-mid {
+  stop-color: light-dark(var(--surface), var(--ink));
+  stop-opacity: 0;
+}
+
+.mb-shine-mid {
+  stop-opacity: 0.4;
+}
+
+.mb-shine {
+  opacity: 0;
+  transform-box: fill-box;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .art-memory[data-seen] .mb-svg .mb-shine {
+    animation: mb-shine 2.4s cubic-bezier(0.45, 0, 0.25, 1) 0.3s 1 both;
+  }
+}
+
+@keyframes mb-shine {
+  0% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+
+  96% {
+    opacity: 1;
+    transform: translateX(300%);
+  }
+
+  100% {
+    opacity: 0;
+    transform: translateX(300%);
+  }
+}
+
+/* The scale under a bar: 0 at the start, the whole at the end. Each mark
+   is a span in the page's direction (a bdi inside holds the number), so
+   its logical place is the page's: 0 at the right on a page written right
+   to left, where the mirrored bar begins. */
+.mb-scale {
+  position: relative;
+  block-size: 1.25rem;
+  color: var(--ink-3);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.25rem;
+}
+
+.mb-scale > * {
+  position: absolute;
+  inset-block-start: 0;
+  white-space: nowrap;
+}
+
+.mb-q0 {
+  inset-inline-start: 0;
+}
+
+.mb-q1,
+.mb-q2,
+.mb-q3 {
+  translate: -50%;
+}
+
+:dir(rtl) :is(.mb-q1, .mb-q2, .mb-q3) {
+  translate: 50%;
+}
+
+.mb-q1 {
+  inset-inline-start: 25%;
+}
+
+.mb-q2 {
+  inset-inline-start: 50%;
+}
+
+.mb-q3 {
+  inset-inline-start: 75%;
+}
+
+.mb-q4 {
+  inset-inline-end: 0;
+}
+
+/* A narrow scale keeps its start, its middle and its end. */
+.mb-chart,
+.mc-chart {
+  container-type: inline-size;
+}
+
+@container (width < 28rem) {
+  .mb-q1,
+  .mb-q3 {
+    display: none;
+  }
+}
+
+.mb-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-5);
+  margin: 0;
+  padding: 0;
+  color: var(--ink-2);
+  font-size: var(--fs-small);
+  list-style: none;
+}
+
+.mb-legend li {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.mb-swatch {
+  flex: none;
+  inline-size: 0.75rem;
+  block-size: 0.75rem;
+  border-radius: 3px;
+  background: var(--mb);
+}
+
+.mb-key-value {
+  color: var(--ink-3);
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.mb-added {
+  margin: var(--space-4) 0 var(--space-2);
+  color: var(--ink-3);
+  font-size: var(--fs-small);
+}
+
+.mb-legend-added li {
+  padding: 0.2rem 0.7rem;
+  border: 1px dashed var(--ink-3);
+  border-radius: var(--radius-pill);
+}
+
+.mb-legend-added {
+  gap: var(--space-2);
+}
+
+/* HomeSM beside what other servers recommend. */
+.mc-row {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.mc-bar {
+  block-size: 0.875rem;
+  overflow: hidden;
+  border-radius: var(--radius-pill);
+}
+
+.mc-track {
+  fill: color-mix(in srgb, var(--line-strong) 30%, var(--surface));
+}
+
+.mc-ours {
+  fill: var(--accent);
+}
+
+.mc-theirs {
+  fill: color-mix(in srgb, var(--ink-3) 55%, var(--sunken));
+}
+
+/* Many homes: the drawing, and rows of words whose columns are the
+   drawing's columns. */
+.art-homes {
+  container: art-homes / inline-size;
+}
+
+.hd-app,
+.hd-names,
+.hd-nets {
+  margin: 0;
+  color: var(--ink);
+  font-size: var(--fs-small);
+  font-weight: 600;
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.hd-app {
+  margin-block-end: var(--space-2);
+}
+
+.hd-names {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  margin-block: var(--space-2);
+}
+
+.hd-nets {
+  display: grid;
+  grid-template-columns: 30fr 100fr 100fr 100fr 390fr;
+  margin-block-start: var(--space-2);
+  color: var(--ink-2);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 400;
+}
+
+.hd-names > span,
+.hd-nets > span {
+  min-inline-size: 0;
+  padding-inline: 0.2rem;
+}
+
+/* The names of the networks stand under narrow columns: they keep to one
+   line and may reach a little past their column, centred under it. On a
+   narrow drawing the number goes under the name ("Zigbee" over "1"), so
+   neighbours never touch. */
+.hd-nets > span {
+  white-space: nowrap;
+}
+
+@container art-homes (width < 30rem) {
+  .hd-names {
+    font-size: 0.75rem;
+  }
+
+  .hd-nets {
+    font-family: var(--font-sans);
+    font-size: 0.6875rem;
+    line-height: 1.2;
+  }
+
+  .hd-nets > span {
+    padding-inline: 0;
+  }
+
+  .hd-nets > span > span {
+    display: block;
+  }
+}
+
+/* How HomeSM is built: boxes joined by hairlines. Wide, the modules hang
+   from one line under the core; narrow, they sit in two columns on either
+   side of a spine. */
+.art-arch {
+  --ad-gap: var(--space-3);
+  --ad-drop: 1.5rem;
+  --ad-wire: var(--line-strong);
+  container: art-arch / inline-size;
+  font-size: var(--fs-small);
+}
+
+:where(.art-arch) ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ad-box {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+  min-inline-size: 0;
+  padding: var(--space-3);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-2);
+  background: var(--surface);
+  color: var(--ink);
+  line-height: 1.35;
+}
+
+.ad-box > .icon {
+  inline-size: 1.25rem;
+  block-size: 1.25rem;
+  color: var(--ink-3);
+}
+
+.ad-text {
+  display: grid;
+  gap: 0.1rem;
+  min-inline-size: 0;
+}
+
+.ad-name {
+  font-weight: 600;
+}
+
+.ad-note {
+  color: var(--ink-3);
+  font-size: 0.8125rem;
+}
+
+.ad-clients {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--ad-gap);
+  margin-block-end: var(--ad-drop);
+}
+
+.ad-clients > li::after,
+.ad-modules > li::before,
+.ad-modules > li::after,
+.ad-contract::before {
+  content: "";
+  position: absolute;
+  background: var(--ad-wire);
+}
+
+.ad-clients > li::after {
+  inset-block-start: 100%;
+  inset-inline-start: calc(50% - 0.75px);
+  inline-size: 1.5px;
+  block-size: calc(var(--ad-drop) + 1px);
+}
+
+.ad-core {
+  padding: var(--space-4);
+  border: 1.5px solid var(--accent);
+  border-radius: var(--radius-3);
+  background: color-mix(in srgb, var(--accent) 6%, var(--surface));
+  text-align: center;
+}
+
+.ad-core-name {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  margin: 0 0 var(--space-3);
+  color: var(--ink);
+  font-size: var(--fs-card);
+  font-weight: 650;
+  line-height: 1.2;
+}
+
+.ad-core-name > .icon {
+  color: var(--accent);
+}
+
+.ad-core-parts {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-2);
+}
+
+.ad-core-parts > li {
+  padding-block: 0.15rem;
+  padding-inline: 0.7rem;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  color: var(--ink-2);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+}
+
+.ad-contract {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  min-block-size: 3rem;
+  margin: 0;
+  color: var(--ink-3);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  line-height: 1.3;
+}
+
+.ad-contract::before {
+  inset-block: 0;
+  inset-inline-start: calc(50% - 0.75px);
+  inline-size: 1.5px;
+}
+
+.ad-contract > span {
+  grid-column: 2;
+  padding-block: var(--space-2);
+  padding-inline-start: var(--space-3);
+}
+
+.ad-modules > li {
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.ad-modules .ad-text {
+  justify-items: center;
+}
+
+.ad-restarting {
+  border-style: dashed;
+  border-color: var(--glow);
+}
+
+.ad-restarting .ad-note {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.ad-restart {
+  inline-size: 1rem;
+  block-size: 1rem;
+  color: var(--glow);
+}
+
+.ad-more {
+  border-style: dashed;
+  background: none;
+}
+
+.ad-more .ad-name {
+  color: var(--ink-2);
+  font-weight: 400;
+}
+
+/* The three dots of "and more" are drawn heavier, so they read as dots. */
+.ad-dots {
+  stroke-width: 2.5;
+}
+
+.ad-caption {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  margin-block-start: var(--space-5);
+  color: var(--ink-2);
+  text-align: center;
+}
+
+.ad-caption > .icon {
+  color: var(--glow);
+}
+
+@container art-arch (width >= 40rem) {
+  .ad-modules {
+    display: grid;
+    grid-auto-columns: minmax(0, 1fr);
+    grid-auto-flow: column;
+    gap: var(--ad-gap);
+  }
+
+  .ad-modules > li {
+    margin-block-start: var(--ad-drop);
+  }
+
+  /* The drop from the line to each module. (A box's own lines are placed
+     from inside its 1 px border, hence the pixels added.) */
+  .ad-modules > li::before {
+    inset-block-start: calc(-1 * var(--ad-drop) - 1px);
+    inset-inline-start: calc(50% - 0.75px);
+    inline-size: 1.5px;
+    block-size: calc(var(--ad-drop) + 1px);
+  }
+
+  /* The line, one piece above each module, joined across the gaps. */
+  .ad-modules > li::after {
+    inset-block-start: calc(-1 * var(--ad-drop) - 1px);
+    inset-inline: calc(var(--ad-gap) / -2 - 1px);
+    block-size: 1.5px;
+  }
+
+  .ad-modules > li:first-child::after {
+    inset-inline-start: calc(50% - 0.75px);
+  }
+
+  .ad-modules > li:last-child::after {
+    inset-inline-end: calc(50% - 0.75px);
+  }
+}
+
+@container art-arch (width < 40rem) {
+  .ad-clients > li {
+    flex-direction: column;
+  }
+
+  .ad-modules {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-3) 2.5rem;
+    padding-block-start: var(--space-3);
+  }
+
+  /* A stub from each module to the spine. */
+  .ad-modules > li::before {
+    inset-block-start: calc(50% - 0.75px);
+    inset-inline-start: calc(100% + 1px);
+    inline-size: 1.25rem;
+    block-size: 1.5px;
+  }
+
+  .ad-modules > li:nth-child(even)::before {
+    inset-inline: auto calc(100% + 1px);
+  }
+
+  /* The spine, drawn beside each module of the first column. */
+  .ad-modules > li:nth-child(even)::after {
+    display: none;
+  }
+
+  .ad-modules > li:nth-child(odd)::after {
+    inset-block: calc(-1 * var(--space-3) - 1px) -1px;
+    inset-inline-start: calc(100% + 1px + 1.25rem - 0.75px);
+    inline-size: 1.5px;
+  }
+
+  .ad-modules > li:nth-child(odd):nth-last-child(-n + 2)::after {
+    inset-block-end: calc(50% - 0.75px);
+  }
+}

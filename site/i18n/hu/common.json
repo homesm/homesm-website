@@ -1,0 +1,132 @@
+{
+  "site": {
+    "skip": "Ugrás a tartalomra",
+    "title": "{page} · {product}",
+    "meaning": "A {product} a {name} rövidítése."
+  },
+  "nav": {
+    "label": "Főmenü",
+    "menu": "Menü",
+    "home": "Kezdőlap",
+    "features": "Funkciók",
+    "download": "Letöltés",
+    "marketplace": "Piactér",
+    "demo": "Élő demó",
+    "docs": "Dokumentáció",
+    "github": "A HomeSM a GitHubon",
+    "close": "Menü bezárása"
+  },
+  "language": {
+    "menu": "Nyelv",
+    "offer": "Ez az oldal magyarul is olvasható.",
+    "offerLink": "Olvasd magyarul",
+    "dismiss": "Nem, köszönöm"
+  },
+  "theme": {
+    "dark": "Sötét téma"
+  },
+  "depth": {
+    "simple": "Egyszerű",
+    "technical": "Technikai",
+    "show": "Nézet:"
+  },
+  "status": {
+    "available": "Elérhető",
+    "ready": "Kész",
+    "testing": "Egyelőre tesztelésre",
+    "soon": "Hamarosan",
+    "planned": "Tervezett"
+  },
+  "stage": {
+    "production": "Éles üzem",
+    "candidate": "Kiadásra jelölt",
+    "dev": "Fejlesztői build"
+  },
+  "release": {
+    "ready": "A HomeSM az első kiadásával nyílik meg a nyilvánosság előtt. A Kész jelölés azt mutatja, ami már elkészült hozzá."
+  },
+  "cta": {
+    "tour": "Nézd meg a bemutatót",
+    "demo": "Próbáld ki az élő demót",
+    "download": "Letöltés",
+    "docs": "Dokumentáció"
+  },
+  "close": {
+    "eyebrow": "Kezdj bele",
+    "title": "Kevesebb hardver. Több otthon.",
+    "lead": {
+      "soon": "Nézd meg most az alkalmazás bemutatóját. Az élő demó és a letöltés az első nyilvános kiadással nyílik meg.",
+      "demo": "Kattints végig egy otthonon az élő demóban. A letöltés az első nyilvános kiadással nyílik meg.",
+      "release": "Nézd meg az alkalmazás bemutatóját, vagy telepítsd a HomeSM-et egy számítógépre, ami már megvan.",
+      "both": "Kattints végig egy otthonon az élő demóban, vagy telepítsd a HomeSM-et egy számítógépre, ami már megvan."
+    },
+    "story": "A HomeSM története"
+  },
+  "hood": {
+    "label": "A motorháztető alatt"
+  },
+  "copy": {
+    "copy": "Másolás",
+    "copied": "Másolva",
+    "failed": "Nem sikerült"
+  },
+  "figure": {
+    "note": "{mark}. lábjegyzet",
+    "about": "kb. {value}",
+    "under": "{value} alatt",
+    "plus": "{value}+"
+  },
+  "footer": {
+    "tagline": "Takarékos otthonautomatizálás, a HomeSM-től.",
+    "product": "Termék",
+    "explore": "Felfedezés",
+    "project": "Projekt",
+    "features": "Funkciók",
+    "download": "Letöltés",
+    "install": "Telepítési útmutató",
+    "releases": "Kiadási megjegyzések",
+    "demo": "Élő demó",
+    "marketplace": "Piactér",
+    "docs": "Dokumentáció",
+    "remoteLink": "Remote Link",
+    "about": "Rólunk",
+    "github": "GitHub",
+    "provided": "A {product} független, nyílt forráskódú projekt.",
+    "trademarks": "A terméknevek a tulajdonosaik védjegyei. A HomeSM nem áll kapcsolatban velük, és nem élvezi a támogatásukat."
+  },
+  "art": {
+    "memory": {
+      "label": "A HomeSM programjainak memóriája egymás mellett: összesen nagyjából {total} MB.",
+      "added": "Csak akkor töltődnek be, ha bekapcsolod őket",
+      "running": "a fő programjaival együtt",
+      "mb": "{mb} MB"
+    },
+    "compare": {
+      "label": "A HomeSM a fő programjaival együtt nagyjából {ours} MB-ot használ. Egy széles körben használt nyílt otthonautomatizálási rendszer legalább {gb} GB memóriájú gépet kér.",
+      "theirs": "A gép, amelyet egy széles körben használt nyílt otthonautomatizálási rendszer kér",
+      "theirsValue": "legalább {gb} GB"
+    },
+    "homes": {
+      "label": "Egy alkalmazás két otthont és egy társasházat ér el. Az első otthonban két Zigbee-hálózat és egy Z-Wave-hálózat fut egymás mellett.",
+      "app": "Egy alkalmazás",
+      "home": "Otthon",
+      "second": "Második otthon",
+      "building": "Társasház"
+    },
+    "arch": {
+      "label": "Így épül fel a HomeSM: a mag tartja a modellt, a szabályokat és a jogosultságokat. A webes alkalmazás, az API és a webhookok ezzel beszélnek. Minden eszközcsalád külön modul, amelyet helyi socketen át JSON-RPC köt a maghoz, és az összeomlott modul magától újraindul.",
+      "ui": "Webes alkalmazás",
+      "uiNote": "minden képernyőn",
+      "api": "API",
+      "webhooks": "bármely szolgáltatás elindíthat egy szabályt",
+      "core": "Mag",
+      "model": "Modell",
+      "rules": "Szabályok",
+      "permissions": "Jogosultságok",
+      "contract": "JSON-RPC helyi socketen",
+      "restarting": "újraindul",
+      "more": "További modulok",
+      "restart": "Egy összeomlás csak azt a részt indítja újra, sosem az egész otthont."
+    }
+  }
+}

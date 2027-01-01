@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "title": "Pobierz",
+    "description": "Gdzie działa HomeSM, co pobierasz, jakiego sprzętu potrzebuje i jak sprawdzić pobrany plik."
+  },
+  "hero": {
+    "eyebrow": "Pobierz",
+    "title": "Działa na tym, co już masz",
+    "lead": "Jedno archiwum zawiera cały HomeSM: program, jego programy radiowe i aplikację webową, bez innego oprogramowania do instalowania. Zainstaluj go na centralce albo na komputerze, który już masz, i otwórz swój dom w przeglądarce. Nie potrzebujesz konta. Na Macu programy radiowe są jeszcze przed nami.",
+    "version": "Wersja {version}",
+    "released": "Wydano {date}",
+    "notes": "Informacje o wydaniu",
+    "notYet": "Pierwsze publiczne wydanie jest w przygotowaniu. [Instrukcja instalacji](install) pokazuje, jak będzie się je instalować."
+  },
+  "platforms": {
+    "eyebrow": "Platformy",
+    "title": "Wybierz platformę",
+    "lead": "Wybierz jedną, aby zobaczyć, co pobierasz, jakie są kroki i co się na niej różni.",
+    "elsewhere": "Na telefonie? Otwórz swój dom w przeglądarce telefonu. Sam HomeSM działa na każdej platformie oznaczonej tu jako {ready}, także na starym telefonie z Androidem.",
+    "label": "Platformy",
+    "yours": "Twój system",
+    "get": "Co pobierasz",
+    "file": "Plik",
+    "size": "Rozmiar",
+    "checksum": "Suma kontrolna",
+    "download": "Pobierz",
+    "github": "Pobierz z {github}",
+    "sizes": "Rozmiary plików zbudowanych {date}; opublikowane pliki mogą się różnić.",
+    "steps": "Kroki",
+    "different": "Co się tu różni",
+    "guide": "Wszystkie polecenia w instrukcji instalacji",
+    "docs": "Więcej w „Running HomeSM”",
+    "image": "Minimalny obraz dla x86-64 i 64-bitowego ARM, w publicznym rejestrze GitHuba z każdym wydaniem.",
+    "imageLink": "Zobacz polecenie",
+    "nothing": "Nic do pobrania. Panel ścienny to aplikacja webowa otwarta w przeglądarce tabletu.",
+    "later": "Więcej platform"
+  },
+  "docker": {
+    "eyebrow": "Kontenery",
+    "title": "Uruchom go w Dockerze",
+    "lead": "Minimalny obraz: HomeSM i jego aplikacja webowa, nic więcej, nawet powłoki. Działa jako zwykły użytkownik i przechowuje twój dom w wolumenie.",
+    "registry": "Każde wydanie publikuje obraz w publicznym rejestrze GitHuba, począwszy od pierwszego. Do pobrania nie potrzebujesz konta.",
+    "label": "Polecenie Dockera",
+    "image": "{image} to najnowszy stabilny obraz. Twój dom jest przechowywany w wolumenie {volume}, który przetrwa kontener.",
+    "network": "Za opublikowanym portem HomeSM nie słyszy urządzeń, które same się ogłaszają. Na komputerze z Linuksem rozwiązuje to {host} zamiast {port}.",
+    "more": "HomeSM w Dockerze"
+  },
+  "hardware": {
+    "eyebrow": "Sprzęt",
+    "title": "Na czym działa",
+    "lead": "Wystarczy mała centralka, komputer albo stary telefon, który już masz.",
+    "caption": "Urządzenia, na których działa HomeSM",
+    "machine": "Urządzenie",
+    "chip": "Układ",
+    "memory": "Pamięć",
+    "none": "Brak danych",
+    "radios": "Czego potrzebuje radio",
+    "radiosLead": "HomeSM łączy się z urządzeniami przez radio: wbudowane w centralkę, na stick USB albo przez koordynator w twojej sieci. Na Androidzie zawsze jest to radio w twojej sieci. Urządzenia w Wi-Fi i Ethernecie nie potrzebują niczego więcej.",
+    "linux": "Thread oraz konfiguracja urządzeń Matter przez Bluetooth wymagają Linuksa."
+  },
+  "box": {
+    "eyebrow": "W zestawie",
+    "title": "Co jest w zestawie",
+    "lead": "Jedno archiwum zawiera wszystko. Bez konta i bez chmury.",
+    "core": {
+      "title": "Rdzeń",
+      "text": "Jeden program przechowuje twój dom: urządzenia, pomieszczenia, reguły, osoby i ich uprawnienia, historię i kopie zapasowe."
+    },
+    "app": {
+      "title": "Aplikacja webowa",
+      "text": "Aplikacja na każdy ekran, serwowana przez rdzeń. Otwórz ją w przeglądarce telefonu, tabletu lub komputera."
+    },
+    "radios": {
+      "title": "Programy radiowe",
+      "text": "Zigbee, Z-Wave, Matter i Thread oraz Tailscale i WireGuard do łączenia się z domem z daleka. Każdy działa jako osobny program, a ten, który się zatrzyma, jest uruchamiany ponownie. Wersja dla Maca jeszcze ich nie ma."
+    },
+    "account": {
+      "title": "Bez konta",
+      "text": "Konfigurujesz dom na własnym urządzeniu. Pierwsza osoba, którą utworzysz, zostaje jego administratorem."
+    },
+    "cloud": {
+      "title": "Bez chmury",
+      "text": "Twój dom działa na twoim urządzeniu i nie przestaje działać bez internetu."
+    },
+    "updates": {
+      "title": "Aktualizacje",
+      "text": "HomeSM informuje cię o nowej wersji: co nowego, ile trzeba pobrać i ile to mniej więcej potrwa. Nic się nie instaluje, dopóki nie naciśniesz „Aktualizuj”. Wtedy HomeSM robi kopię zapasową twojego domu, instaluje wersję i uruchamia się ponownie. Na Androidzie pobierana jest nowa aplikacja, a Android pyta cię przed jej instalacją."
+    }
+  },
+  "verify": {
+    "eyebrow": "Sumy kontrolne",
+    "title": "Sprawdź pobrany plik",
+    "lead": "Każde wydanie podaje sumę kontrolną każdego swojego pliku w {sums}, obok plików. W folderze z pobranym plikiem uruchom:",
+    "label": "Sprawdź sumy kontrolne",
+    "ok": "Przy każdym pasującym pliku wypisuje {ok}.",
+    "windows": "W systemie Windows sumę kontrolną pliku pokaże PowerShell. Porównaj ją z wierszem tego pliku w {sums}.",
+    "windowsLabel": "Suma kontrolna pliku w systemie Windows",
+    "origin": "GitHub zapisuje też, gdzie zbudowano każdy plik. Własnym narzędziem GitHuba do wiersza poleceń możesz sprawdzić, czy plik powstał z kodu źródłowego HomeSM, w jego workflow wydań:",
+    "originLabel": "Sprawdź, gdzie zbudowano plik",
+    "updates": "Gdy HomeSM sam instaluje aktualizację, nic z tego nie jest potrzebne: bierze plik tylko z własnego repozytorium na GitHubie, sprawdza jego sumę kontrolną SHA-512 i nie instaluje niczego, co się nie zgadza."
+  },
+  "needs": {
+    "eyebrow": "Wymagania",
+    "title": "Ile potrzebuje pamięci i miejsca",
+    "lead": "Cały dom zajmuje mniej niż {memory} pamięci, a program, którego nie używasz, nie jest ładowany. Popularny otwarty system automatyki domowej wymaga komputera z co najmniej {gb}{note}.",
+    "memory": "Pamięć całego domu, gdy włączone są wszystkie programy radiowe",
+    "disk": "Miejsce na dysku, ze wszystkimi programami radiowymi",
+    "download": "Plik do pobrania, razem z programami radiowymi"
+  }
+}

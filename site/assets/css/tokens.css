@@ -1,0 +1,137 @@
+/* The site's tokens. Colours are those of requirements 6.2, each with its
+   light and its dark value. The page follows the system's setting until the
+   visitor uses the switch, which sets data-theme on <html>. Type, space and
+   radii are those of 6.3. Every text colour keeps 4.5 to 1 on --bg,
+   --surface, --surface-2 and --sunken, and --line-strong, the border of a
+   control, 3 to 1 on the page; --glow, --warm and --hard are never text.
+   tools/check.mjs proves the ratios. */
+
+:root {
+  color-scheme: light dark;
+
+  --bg: light-dark(#f4f7f5, #080d0b);
+  --surface: light-dark(#ffffff, #0f1613);
+  --surface-2: light-dark(#ffffff, #141d19);
+  /* In dark, a step lighter than the page, so a band, a well and the code
+     read as a panel of their own and not as a hole in the black. */
+  --sunken: light-dark(#e9efec, #0c1411);
+  --ink: light-dark(#0f1a15, #e8f0ec);
+  --ink-2: light-dark(#46534c, #a9b8b0);
+  --ink-3: light-dark(#5f6c65, #8c9b93);
+  --line: light-dark(#dbe3df, #1f2a25);
+  --line-strong: light-dark(#829089, #5d6c65);
+  --brand: light-dark(#19764a, #19764a);
+  --accent: light-dark(#19764a, #4cc38a);
+  --accent-ink: light-dark(#ffffff, #04140b);
+  --accent-text: light-dark(#11603a, #74d4a6);
+  --glow: light-dark(#2fbf7f, #5ee6a8);
+  --warm: light-dark(#f2b632, #f5c451);
+  --warm-text: light-dark(#6b4800, #f7d27a);
+  --info-text: light-dark(#1d55ad, #7aa7ff);
+  /* The far end of a scale that begins at --glow; never text. */
+  --hard: light-dark(#ee7414, #f58a3c);
+
+  /* Surfaces and light, made from the colours above. --glass is the
+     translucent header, --glow-soft and --glow-faint the light around a
+     living thing, --accent-line a border that leans to the accent. */
+  --glass: color-mix(in srgb, var(--surface) 74%, transparent);
+  --glow-soft: color-mix(in srgb, var(--glow) 24%, transparent);
+  --glow-faint: color-mix(in srgb, var(--glow) 10%, transparent);
+  --accent-line: color-mix(in srgb, var(--accent) 40%, var(--line));
+  --highlight: light-dark(rgb(255 255 255 / 0.22), rgb(255 255 255 / 0.28));
+
+  /* Depth. In light a soft shadow; in dark a hairline of light and a faint
+     glow, because a shadow does not show on a dark page. Each layer is
+     transparent in the theme it does not belong to. */
+  --shadow-1:
+    0 1px 2px light-dark(rgb(16 28 22 / 0.06), transparent),
+    0 0 0 1px light-dark(transparent, rgb(232 240 236 / 0.02));
+  --shadow-2:
+    0 1px 2px light-dark(rgb(16 28 22 / 0.05), transparent),
+    0 8px 24px -8px light-dark(rgb(16 28 22 / 0.14), transparent),
+    0 0 0 1px light-dark(transparent, rgb(232 240 236 / 0.04)),
+    0 12px 40px -16px light-dark(transparent, var(--glow-faint));
+  --shadow-3:
+    0 1px 2px light-dark(rgb(16 28 22 / 0.06), transparent),
+    0 16px 40px -12px light-dark(rgb(16 28 22 / 0.16), transparent),
+    0 48px 96px -32px light-dark(rgb(16 28 22 / 0.24), rgb(0 0 0 / 0.7)),
+    0 0 0 1px light-dark(transparent, rgb(232 240 236 / 0.05)),
+    0 0 96px -24px light-dark(transparent, var(--glow-soft));
+
+  /* Focus: a 2 px ring in the accent, 3 px off the control. */
+  --ring-width: 2px;
+  --ring-offset: 3px;
+
+  /* Type: the system's own faces, no font file. The last three write Thai (Windows, Apple, Android and
+     Linux): left to itself, Chrome on Windows takes a bold face that sets some marks beside their letters. */
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", Ubuntu, Cantarell, "Helvetica Neue", Arial, sans-serif, "Leelawadee UI", Thonburi, "Noto Sans Thai";
+  --font-mono: ui-monospace, "SF Mono", "Cascadia Mono", "Segoe UI Mono", Menlo, Consolas, "Liberation Mono", monospace, "Leelawadee UI", Thonburi, "Noto Sans Thai";
+  --fs-display: clamp(2.6rem, 1rem + 6.2vw, 5.5rem);
+  --fw-display: 650;
+  --tracking-display: -0.035em;
+  --lh-display: 1.02;
+  --fs-headline: clamp(1.9rem, 1rem + 3vw, 3.2rem);
+  --fw-headline: 650;
+  --tracking-headline: -0.025em;
+  --lh-headline: 1.08;
+  --fs-card: 1.25rem;
+  --fs-lead: clamp(1.125rem, 1.02rem + 0.5vw, 1.3rem);
+  --lh-lead: 1.5;
+  --fs-text: 1.0625rem;
+  --lh-text: 1.6;
+  --fs-small: 0.875rem;
+  --fs-mono-small: 0.75rem;
+  --fs-eyebrow: 0.8125rem;
+  --tracking-eyebrow: 0.08em;
+  --fs-figure: clamp(2.5rem, 1.6rem + 3vw, 4rem);
+  --measure: 46rem;
+
+  /* Space: an 8 px grid with a 4 px step below it. */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --content: 76rem;
+  --gutter: clamp(1rem, 4vw, 2.5rem);
+  --section-gap: clamp(4rem, 10vw, 8rem);
+  --header-height: 4rem;
+
+  /* Radii: controls, wells and frames, cards, the phone, pills. */
+  --radius-1: 8px;
+  --radius-2: 12px;
+  --radius-3: 16px;
+  --radius-4: 24px;
+  --radius-card: 24px;
+  --radius-phone: 44px;
+  --radius-pill: 999px;
+
+  /* Motion (requirements 6.5): quiet and short. */
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-1: 200ms;
+  --duration-2: 400ms;
+  --duration-3: 600ms;
+}
+
+/* Thai sets marks above and below its letters, two high at times: large type
+   needs taller lines, and no letter is moved towards or away from another.
+   Its letters stand larger than Latin ones of the same size. */
+:root:lang(th) {
+  --fs-display: clamp(2.3rem, 0.9rem + 5.6vw, 4.8rem);
+  --lh-display: 1.3;
+  --lh-headline: 1.35;
+  --tracking-display: 0;
+  --tracking-headline: 0;
+  --tracking-eyebrow: 0;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+}

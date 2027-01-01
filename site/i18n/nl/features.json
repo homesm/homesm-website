@@ -1,0 +1,416 @@
+{
+  "meta": {
+    "title": "Functies",
+    "description": "Wat HomeSM in een huis doet: zien en bedienen, automatiseren, een AI-assistent erover vragen, de dag van het gezin delen, zien waar de energie heen gaat, en het overal bereiken."
+  },
+  "hero": {
+    "eyebrow": "Functies",
+    "title": "Wat een huis nodig heeft, zonder rommel.",
+    "lead": "Zie en bedien elke kamer, automatiseer met regels die je kunt lezen, en vraag je AI-assistent erover. Deel de agenda, de lijsten en de chat met iedereen die er woont, en zie waar je energie heen gaat.",
+    "alt": "Een kamer in HomeSM: de sferen, lampen die de zon volgen, en de apparaten als kaarten."
+  },
+  "nav": {
+    "label": "Groepen functies"
+  },
+  "see": {
+    "name": "Zien en bedienen",
+    "title": "Je hele huis op één rustig scherm.",
+    "lead": "Kamers en apparaten verschijnen zodra ze erbij komen, op dezelfde eenvoudige manier ingedeeld op een laptop, een telefoon of een tablet aan de muur. Elke optie is één schakelaar verderop.",
+    "alt": "Het startscherm van HomeSM op een telefoon, op een foto van een meer: wie er thuis is, de camera bij de voordeur, een lamp, het slot en de muziek.",
+    "items": {
+      "home": {
+        "name": "Een startscherm dat zichzelf opbouwt",
+        "text": "Kamers en apparaten vinden zelf hun plek. Zet vast wat je het meest gebruikt en verberg wat je nooit aanraakt.",
+        "tech": "Het scherm wordt afgeleid uit het huis; elke persoon bewaart alleen de eigen wijzigingen, per soort scherm: telefoon, breed scherm en wandpaneel. Een schakelaar voor meer opties toont elke instelling en verandert niets aan wat iemand mag doen."
+      },
+      "look": {
+        "name": "Je eigen stijl",
+        "text": "Kies een thema en zet een foto achter je startscherm. Zet lampen en zonwering op een foto van de kamer waarin ze zijn.",
+        "tech": "Iedereen kiest een kant-en-klaar thema, een accentkleur, licht of donker, en een foto achter het startscherm of een pagina. Een fotokaart heeft apparaten, waarden en knoppen op de plek waar jij ze zet. De browser maakt elke foto kleiner, en je huis bewaart hem."
+      },
+      "attention": {
+        "name": "Eerst wat jou nodig heeft",
+        "text": "Water, rook, een bijna lege batterij of een sensor die stil is gevallen: het staat bovenaan het startscherm.",
+        "tech": "Een strook boven het startscherm, die er alleen is zolang er iets mis is: alarmmeldingen voor een alarm, water, rook en koolmonoxide; waarschuwingen voor stille apparaten, bijna lege batterijen en regels die mislukten."
+      },
+      "rooms": {
+        "name": "Kamers en apparaten",
+        "text": "Elke kamer verzamelt haar lampen, zonwering en klimaat. Elk apparaat toont wat het kan, op dezelfde manier voor elke fabrikant.",
+        "tech": "Elk apparaat wordt beschreven met getypeerde mogelijkheden die de betekenissen van Matter volgen. Een waarde draagt haar eenheid, haar tijd en haar kwaliteit."
+      },
+      "plan": {
+        "name": "Een plattegrond",
+        "text": "Teken je verdiepingen één keer. Lampen gloeien op de plattegrond, en deuren, ramen en zonwering bewegen mee met de echte.",
+        "tech": "Verdiepingen worden in de browser getekend en in je huis bewaard. Een weergave van de netwerken op de plattegrond laat zien hoe Zigbee-, Z-Wave-, Thread-, Bluetooth- en wifi-apparaten elkaar bereiken. Met een radarsensor toont de plattegrond waar iemand in de kamer is, alleen live."
+      },
+      "weather": {
+        "name": "Het weer, en de regen die komt",
+        "text": "De verwachting staat op het startscherm, en een kaart toont de regen rond je huis waar een weerdienst die aanbiedt.",
+        "tech": "De verwachting komt van MET Norway. De regenradar is die van een nationale weerdienst zelf, waaronder die van Duitsland, Slovenië, de VS en Canada; een regel kan gebruiken of het regent en hoe ver weg de dichtstbijzijnde regen is."
+      },
+      "panel": {
+        "name": "Een tablet aan de muur",
+        "text": "Elke tablet wordt een wandpaneel in zijn browser: grotere knoppen, geen menu's, en een pagina die 's nachts dimt. In de keuken kan hij de gezinsagenda tonen. Zolang niemand hem aanraakt, kan hij de foto's van je huis tonen.",
+        "tech": "Open het adres van je huis met {code} aan het eind, of kies ‘Wandpaneel van maken’ in de instellingen van die browser. Het start op het startscherm, een pagina, de plattegrond, de gezinsagenda, de Kinderweergave of Energie. Stel de tablet zelf zo in dat het scherm aan blijft. Om het te verlaten, houd je het slot in de hoek twee seconden vast."
+      },
+      "phone": {
+        "name": "Gemaakt voor de telefoon",
+        "text": "Elk scherm werkt eerst op een telefoon, in de browser die je al hebt. De app voor Android opent je huis zonder wachtwoord, zodra je een code hebt gescand.",
+        "tech": "De web-app is eerst voor kleine schermen ingedeeld, licht of donker zoals je apparaat, met grote aanraakvlakken, ook voor een toetsenbord en een schermlezer, en blijft stil als je apparaat om minder beweging vraagt."
+      }
+    }
+  },
+  "automate": {
+    "name": "Automatiseren",
+    "title": "Regels die je kunt lezen, en vertrouwen voordat ze draaien.",
+    "lead": "Zeg wat er moet gebeuren met kaarten in gewone taal. HomeSM controleert elke regel als je hem opslaat, laat je hem uitproberen op gisteren, en vertelt je waarom elke uitvoering deed wat ze deed.",
+    "tabs": {
+      "label": "Eén regel, twee weergaven",
+      "cards": "Kaarten",
+      "flow": "Flow"
+    },
+    "alt": {
+      "cards": "Een regel in de eenvoudige weergave van de editor: als de bewegingssensor in de hal iemand ziet, zet de lamp in de hal op 70 procent.",
+      "flow": "Dezelfde regel als flow: de trigger en de stap verbonden door een lijn, met de stappen die je kunt toevoegen ernaast."
+    },
+    "items": {
+      "cards": {
+        "name": "Regels met kaarten in gewone taal",
+        "text": "Als er iets gebeurt, alleen als het past, doe dan dit. Geen code en geen scripttaal om te leren.",
+        "tech": "Een regel is een getypeerd document van triggers, voorwaarden, stappen en een modus, beschreven door een JSON Schema. De editor toont dezelfde regel op vier manieren: eenvoudig, geavanceerd, als tekst en als flow. Een webverzoek van een andere dienst kan ook een regel starten."
+      },
+      "checked": {
+        "name": "Gecontroleerd bij het opslaan",
+        "text": "Een regel die niet kan werken wordt geweigerd voordat hij ooit draait, en je ziet elk probleem in één keer.",
+        "tech": "Expressies worden bij het opslaan gecontroleerd op hun typen en eenheden; het antwoord noemt elk probleem, niet alleen het eerste."
+      },
+      "replay": {
+        "name": "Uitgeprobeerd op gisteren",
+        "text": "Probeer een regel met fictieve waarden, of speel hem opnieuw af op eerdere dagen, voordat je hem vertrouwt.",
+        "tech": "Een proefrun neemt fictieve waarden en uitkomsten en verstuurt niets; een herhaling draait de regel op de opgenomen geschiedenis."
+      },
+      "why": {
+        "name": "Elke uitvoering uitgelegd",
+        "text": "Elke uitvoering toont wat haar startte en hoe elk apparaat antwoordde. Vraag elk apparaat waarom het veranderde.",
+        "tech": "Elke uitvoering bewaart een spoor, en elke verandering in het huis draagt haar oorzaak mee, zodat de activiteit van het huis het waarom kan beantwoorden."
+      },
+      "hunches": {
+        "name": "Regels die het voorstelt",
+        "text": "HomeSM merkt wat je elke avond doet, en biedt aan er een regel van te maken.",
+        "tech": "Eén keer per nacht thuis berekend, door te tellen wat er de afgelopen twee weken gebeurde: geen AI, en niets verlaat de hub. Een voorstel doet niets totdat jij er een regel van maakt."
+      },
+      "health": {
+        "name": "Regels die een blik nodig hebben",
+        "text": "HomeSM laat het je weten als een regel niet meer werkt, of als twee regels om één lamp vechten.",
+        "tech": "Een lijst noemt elke regel met een probleem en wat het is: een apparaat dat er niet meer is, uitvoeringen die mislukken, een regel die zichzelf start, twee regels die één apparaat tegen elkaar in zetten."
+      },
+      "scenes": {
+        "name": "Scènes, modi en licht dat de zon volgt",
+        "text": "Eén tik voor filmavond. De modi Thuis, Afwezig, Nacht en Vakantie. Licht dat de zon volgt, en stille uren 's nachts.",
+        "tech": "Scènes en kamersferen; één huismodus die elke regel kan lezen, afgeleid uit wie er thuis is; Adaptive Lighting, en licht op beweging en helderheid; stille uren die 's nachts dimmen en verzachten wat regels doen. Hulpmiddelen voor timers, tellers, weekschema's, formules, statistieken, en werkdagen met feestdagen."
+      },
+      "speak": {
+        "name": "Muziek, radio en een stem",
+        "text": "Speel een radiozender of de muziek op je NAS, en laat een speaker zeggen dat de was klaar is.",
+        "tech": "Radiozenders en mediabibliotheken via UPnP (een NAS, Plex, Jellyfin) op Sonos, Chromecast en andere spelers. Een stap van een regel spreekt een zin uit op je speakers, met een stem van ElevenLabs en je eigen sleutel."
+      }
+    }
+  },
+  "ai": {
+    "name": "Met AI",
+    "title": "Vanaf het begin gebouwd voor AI.",
+    "lead": "Vraag over je huis in je eigen woorden, via AI-assistenten zoals {claude}. Ze handelen met jouw rechten en niets meer, via een lokale MCP-server in HomeSM, in je eigen huis. De server is nu in de testfase.",
+    "items": {
+      "rights": {
+        "name": "Jouw woorden, jouw rechten",
+        "text": "De assistent ziet en doet alleen wat jij mag zien en doen. De assistent van een gast krijgt het huis van een gast.",
+        "tech": "De MCP-server is lokaal: hij is een onderdeel van HomeSM en antwoordt op je thuisnetwerk, over {transport} op {code}, met een token dat in Instellingen is gemaakt. Hij staat niet open voor het internet. Alles wat een assistent doet wordt vastgelegd als van de assistent, namens de persoon, die de toegang op elk moment kan intrekken. De tools staan in het [MCP-contract](mcp)."
+      },
+      "confirm": {
+        "name": "Sloten, alarmen en de garage vragen om jouw bevestiging",
+        "text": "Een assistent kan geen deur ontgrendelen, het alarm uitschakelen of de garagedeur bewegen totdat jij het bevestigt.",
+        "tech": "Opdrachten aan de beschermde soorten (sloten, alarmen, garagedeuren en hekken) vragen om bevestiging van de persoon. Een assistent die niet kan vragen wordt geweigerd, net als een opdracht die de persoon niet mag sturen."
+      },
+      "drafts": {
+        "name": "Regels als concept, ter goedkeuring",
+        "text": "Een assistent kan een concept maken van een regel, een routine of een scène. Het doet niets totdat een mens het goedkeurt.",
+        "tech": "Een concept wordt gecontroleerd zoals elke regel en wacht in de editor. Alleen een mens zet het aan."
+      },
+      "step": {
+        "name": "AI als stap in een regel",
+        "text": "Een regel kan een AI-model, Claude of Gemini, een vraag stellen als een van zijn stappen, met je eigen sleutel.",
+        "tech": "De stap stuurt de vraag en de waarden die je kiest naar het model, met je eigen sleutel."
+      },
+      "typed": {
+        "name": "Een huis dat een model begrijpt",
+        "text": "Elk apparaat, elke kamer en elke waarde heeft een type, zodat een model je huis leest aan de hand van de typen, niet alleen van namen.",
+        "tech": "Apparaten worden beschreven door hun mogelijkheden en soorten, en het formaat van regels is een tool die een assistent leest. Programma's krijgen hetzelfde via het OpenAPI-contract."
+      },
+      "develop": {
+        "name": "Open voor ontwikkeling met AI",
+        "text": "HomeSM zelf staat open voor ontwikkeling met AI: een AI-programmeertool vindt duidelijke contracten, documenten en controles om mee te werken.",
+        "tech": "Elke interface heeft een machineleesbaar contract met gecontroleerde voorbeelden, de repository vertelt een programmeerassistent de regels van het project, en één opdracht voert alle controles uit voordat een wijziging wordt samengevoegd."
+      }
+    }
+  },
+  "family": {
+    "name": "Gezinsleven",
+    "title": "De dag van je gezin, in één app.",
+    "lead": "Een agenda voor iedereen, gedeelde lijsten, chat en een weergave voor kinderen, naast de lampen en de verwarming. Iedereen ziet de eigen dingen.",
+    "alt": "De week van het gezin in de agenda: elke agenda in een eigen kleur, en elke afspraak met de persoon erbij.",
+    "items": {
+      "calendar": {
+        "name": "Een gezinsagenda",
+        "text": "Ieders afspraken op één plek, van dag tot maand, ook in de eigen agenda-app van je telefoon. Zie wanneer twee afspraken van één persoon botsen, en het weer waar een afspraak plaatsvindt.",
+        "tech": "Dag, Week, Maand en Binnenkort, en sets zoals Gezin of Ik. Typ een afspraak in één regel, zoals Zwemmen @Amy vr 17:00 wekelijks. Agenda's in HomeSM, die een iPhone, een Mac, Thunderbird en Android met DAVx5 in hun eigen apps tonen en wijzigen; agenda's die in beide richtingen gelijk blijven met elke CalDAV-server, en gelezen via hun deellink; feestdagen en schoolvakanties; herinneringen. Op een wandpaneel is het een gezinsbord: tot zeven dagen, met de klusjes van vandaag. Een botsing wordt gemarkeerd en gemeld, nooit tegengehouden. Het weer komt van MET Norway voor ongeveer negen dagen vooruit: alleen de plaats, afgerond op ongeveer een kilometer, verlaat het huis. Een regel start bij een afspraak of voegt er een toe."
+      },
+      "kids": {
+        "name": "Een weergave voor kinderen",
+        "text": "Grote plaatjes en weinig woorden: de dag als een weg, wat er nu en straks is, taakjes met sterren, en hoe vaak nog slapen tot een verjaardag.",
+        "tech": "De Kinderweergave start standaard voor een kind, en een wandpaneel kan erop starten: de afspraak van nu in een ring die volloopt, wat je mee moet nemen naar waar die is, de week als dagbellen, klusjes uit de lijsten met sterren, vier wensen, en Voorlezen via de browser of een speaker van het huis."
+      },
+      "chat": {
+        "name": "Chatten met het gezin, en met het huis",
+        "text": "Praat met iedereen thuis en deel foto's. Zeg welterusten tegen het huis, en het doet wat jij hebt gekozen en antwoordt.",
+        "tech": "Gesprekken van het gezin, van groepen en met z'n tweeën, bewaard op je eigen hub; zelfs een beheerder kan er geen openen waar die niet in zit. Een regel hoort wat er tegen het huis wordt gezegd en beantwoordt het, met knoppen en wachten op het antwoord."
+      },
+      "lists": {
+        "name": "Gedeelde lijsten",
+        "text": "Boodschappen-, to-do- en klusjeslijsten voor het hele huis. Zeg dat je boodschappen gaat doen, en het gezin voegt toe wat jullie nodig hebben terwijl jij er bent.",
+        "tech": "Typ Melk, 2 l en de hoeveelheid staat goed. Secties in de volgorde van je winkel, foto's, sjablonen, beurten, herhalingen, herinneringen en beloningen, en wie wat heeft toegevoegd."
+      },
+      "alarm": {
+        "name": "Een wekker die je dag kent",
+        "text": "Hij maakt je eerder wakker als je eerste afspraak vroeg is, en slaat feestdagen en vakanties over. Het huis kan met je mee wakker worden: de lampen gaan langzaam aan en de rolluiken gaan open.",
+        "tech": "Tijden per weekdag; eerder bij vroege afspraken, standaard 45 minuten voor de eerste en nooit voor 05:30; hij slaat feestdagen, vrije dagen en vakanties over. De wekker is een melding met Sluimeren en Stoppen op de telefoon, de open browsers en het wandpaneel van de persoon, en stille uren houden hem nooit tegen. De kant-en-klare regel ‘Wakker worden met het huis’ laat de lampen langzaam opkomen vanuit warm wit, opent de rolluiken, begroet je via een speaker en verwarmt vooraf."
+      }
+    }
+  },
+  "energy": {
+    "name": "Energie",
+    "title": "Zie waar je energie heen gaat.",
+    "lead": "Stroom, gas en water, met de zon en de batterij als je die hebt: wat elke kamer en elk apparaat verbruikte, wat altijd aan staat, en de beste uren voor de wasmachine.",
+    "alt": "De pagina Energie: waar de energie van een dag vandaan kwam en waar die heen ging.",
+    "items": {
+      "flow": {
+        "name": "Waar het vandaan kwam, waar het heen ging",
+        "text": "Een beeld van de dag: binnen van het net, de zon en de batterij, naar buiten naar de kamers en de apparaten.",
+        "tech": "De pagina Energie heeft een Overzicht en tabbladen voor Stroom, Kamers, Gas, Water en Nu, per dag, week, maand, jaar of afrekenperiode, vergeleken met de periode ervoor en met vorig jaar. Een samenvatting van elke dag wordt voor altijd bewaard, met het koolstofarme aandeel van het net. Een wandpaneel kan erop starten."
+      },
+      "prices": {
+        "name": "Tegen je eigen prijzen",
+        "text": "Wat elk apparaat en elke kamer verbruikte, en wat het kostte tegen je tarief.",
+        "tech": "Tarieven per huis, voor stroom, teruglevering, gas, water en warmte: vast, per tijd van de dag, of prijzen per kwartier met voorinstellingen per land, vaste leveringskosten en capaciteitstarieven. Meters wordt één keer gevraagd wat ze meten. Lees het bestand van je leverancier in, controleer een stroomrekening, en bewaar elke periode als CSV."
+      },
+      "solar": {
+        "name": "Zon en batterij",
+        "text": "Zonnepanelen en een thuisbatterij in hetzelfde beeld, met het aandeel zon in wat elk apparaat verbruikte.",
+        "tech": "Omvormers en batterijen: SMA, SolarEdge, KOSTAL en andere via SunSpec, Fronius, Tesla Powerwall 2 en Powerwall+, Huawei en Sungrow; balkonpanelen via OpenDTU, slimme meters via hun P1-poort, en meters op Shelly, ESPHome, MQTT, Z-Wave en Matter. De mix van de batterij wordt over dagen heen bijgehouden, zodat opgeslagen zon zon blijft. Een overschotbeheerder, en de COP van een warmtepomp."
+      },
+      "alerts": {
+        "name": "Op tijd gewaarschuwd",
+        "text": "Een melding als iets aan blijft staan, een meter stil valt, water blijft lopen of een dag ver boven normaal ligt.",
+        "tech": "Het Energie-apparaat van het huis heeft kant-en-klare meldingen, elk aan als jij hem kiest: blijft aan, meter stil, ver boven normaal, prijs, water loopt, budget, capaciteit en fasen. Sluipverbruik en constant vermogen worden vanzelf gevonden."
+      },
+      "family": {
+        "name": "Het hele gezin helpt mee",
+        "text": "Het plan voor vanavond noemt de beste uren voor de wasmachine, de vaatwasser en de droger, en kinderen jagen op wat altijd aan staat, voor sterren.",
+        "tech": "Een wekelijkse regel en een maandelijkse brief; doelen en budgetten met een duwtje eens per periode; de stroomjacht met de sterren van het team; een uur stroom uit voor het huishouden; gedeelde zonnestroom in een gebouw, verdeeld volgens een vastgelegde sleutel."
+      }
+    }
+  },
+  "remember": {
+    "name": "Onthouden",
+    "title": "Wat er gebeurde, en wat het verbruikte.",
+    "lead": "HomeSM bewaart het verhaal van je huis: elke meting als grafiek, en een overzicht van elke wijziging, met een weg terug.",
+    "alt": "De pagina van een klimaatsensor: de temperatuur en luchtvochtigheid nu, en een dag temperatuur als grafiek.",
+    "items": {
+      "history": {
+        "name": "Geschiedenis en grafieken",
+        "text": "Bekijk elke meting over een dag, een week of een maand, als duidelijke grafiek.",
+        "tech": "Losse metingen en statistieken per vijf minuten worden tien dagen bewaard, statistieken per uur zonder limiet. Metingen kunnen ook naar een eigen InfluxDB worden gekopieerd, versie 1, 2 of 3, voor tools zoals Grafana."
+      },
+      "undo": {
+        "name": "Wijzigingen die je ongedaan kunt maken",
+        "text": "De meeste wijzigingen in je instellingen kunnen ongedaan worden gemaakt, zodat je een stap terug kunt zetten als iets niet klopt.",
+        "tech": "De configuratie heeft versies: een jaar aan wijzigingen, elk met één tik ongedaan gemaakt. Een apparaat of een persoon die is verwijderd, komt op deze manier niet terug. Regels bewaren hun opgeslagen versies."
+      }
+    }
+  },
+  "together": {
+    "name": "Samenleven",
+    "title": "Gemaakt voor iedereen die er woont.",
+    "lead": "Elke persoon ziet het huis zoals het hoort. Een gast krijgt één kamer, een kind kan de voordeur niet openen, en ieder heeft een eigen menu.",
+    "alt": "De pagina van een persoon: thuis sinds de tag in een schooltas werd gehoord, hoe HomeSM dat weet, wie het mag zien, en de groepen.",
+    "items": {
+      "people": {
+        "name": "Mensen, groepen en gasten",
+        "text": "Geef elke persoon, groep of gast rechten per kamer en per apparaat, voor de uren die je kiest.",
+        "tech": "Rechten per kamer en apparaat op het ene opdrachtpad; groepen binnen groepen; de uren waarop rechten gelden; alleen het thuisnetwerk; inloggen met een tweede stap via een authenticator-app."
+      },
+      "presence": {
+        "name": "Wie er thuis is, en waar",
+        "text": "HomeSM weet wie er thuis is via telefoons en tags, en elke persoon beslist zelf of het die volgt. Ieder kan vanaf de telefoon delen waar die is, en de kaart toont hen met plaatsen zoals werk of school.",
+        "tech": "Aanwezigheid via telefoons op de wifi (op Linux en op een SMHUB), Bluetooth-tags en de apparaten die een router ziet. Wie het voor zichzelf uitzet, is de enige die het weer aan kan zetten. Als een regel de deur ontgrendelt wanneer je aankomt, vraagt je telefoon het je eerst. Zones zijn cirkels rond plaatsen, en alleen de laatste plaats wordt bewaard, in het geheugen: HomeSM bewaart nooit een plaats op een kaart. Een telefoon deelt zijn plaats alleen via het beveiligde adres van het huis, zoals dat van Remote Link."
+      },
+      "menu": {
+        "name": "Een eigen menu",
+        "text": "Zet bovenaan wat je het meest gebruikt, met een eigen menu voor de telefoon, de tablet en de computer.",
+        "tech": "De volgorde en keuze van onderdelen van elke persoon gaan mee naar elke browser. Beheerders kiezen wat elk menu mag bevatten, voor iedereen of voor één persoon; rechten blijven in People, en een pagina die niet in een menu staat, opent nog steeds via haar adres."
+      },
+      "notify": {
+        "name": "Meldingen",
+        "text": "Meldingen in de geopende app, de app voor Android, een chat-app of e-mail, voor de juiste persoon, met een foto als dat helpt.",
+        "tech": "De browser zolang HomeSM erin open is, de app voor Android met knoppen om te antwoorden, Telegram met eigen woorden die routines starten, Slack, Microsoft Teams, Element, e-mail, ntfy, Pushover, een webverzoek, en sms-berichten waar een SMHUB een modem heeft, gekozen per persoon."
+      }
+    }
+  },
+  "connect": {
+    "name": "Verbinden",
+    "title": "Je apparaten, welke taal ze ook spreken.",
+    "lead": "Radionetwerken, wifi, kabels en MQTT draaien naast elkaar in één huis. Een tweede netwerk van dezelfde soort voeg je op dezelfde manier toe als het eerste, op een eigen radio.",
+    "items": {
+      "several": {
+        "name": "Meerdere netwerken van één soort",
+        "tech": "Elk netwerk heeft een eigen radio, kanaal, sleutels en back-up."
+      },
+      "bring": {
+        "name": "Neem je Zigbee-netwerk mee",
+        "text": "Kom je van Zigbee2MQTT, of heb je een radio die al een netwerk heeft? HomeSM neemt het netwerk over, en je apparaten blijven gekoppeld.",
+        "tech": "Van de radio zelf, of uit de coordinator_backup.json van Zigbee2MQTT. Voeg daarna lampen toe via Touchlink of apparaten via een installatiecode, koppel een afstandsbediening rechtstreeks aan een lamp, maak groepen, vind het beste kanaal en controleer het netwerk."
+      },
+      "replace": {
+        "name": "Vervang een kapot apparaat",
+        "text": "Een nieuwe stekker of sensor neemt de plaats van het oude apparaat in, zelfs als het een andere soort is: naam, kamer, regels en geschiedenis blijven.",
+        "tech": "Voor het vervangen toont een lijst alles wat het oude apparaat gebruikt, en of het nieuwe dat ook kan. Een apparaat dat alleen stil is gevallen, wordt stap voor stap teruggehaald, met alles wat het had."
+      },
+      "guide": {
+        "name": "Stap voor stap begeleid",
+        "text": "Zeg hoe een apparaat verbinding maakt, en HomeSM zoekt het op je netwerk of opent het koppelen, en leidt je door de rest.",
+        "tech": "Elke integratie heeft een eigen begeleide installatie in de app. Een apparaat dat erbij komt krijgt een naam en een kamer, en verschijnt op het startscherm."
+      },
+      "described": {
+        "name": "Apparaten beschreven zonder code",
+        "text": "Voeg een eenvoudig apparaat toe dat HTTP, MQTT of Modbus TCP spreekt, door het in een bestand te beschrijven.",
+        "tech": "Een beschrijving koppelt de waarden en opdrachten van het apparaat aan mogelijkheden, en de app heeft er een editor en een tester voor."
+      },
+      "integrations": {
+        "name": "Veel integraties ingebouwd",
+        "text": "Apparaatmerken, media, netwerktools en onlinediensten, allemaal in die ene download.",
+        "tech": "Elke integratie is een module van HomeSM, onderhouden en bijgewerkt samen met HomeSM."
+      }
+    }
+  },
+  "homes": {
+    "name": "Veel huizen",
+    "title": "Eén app voor elk huis waar je voor zorgt.",
+    "lead": "Een huis met een tuinappartement, een vakantiehuis, het appartement van je ouders of een heel gebouw: HomeSM houdt elk huis apart en laat je ze allemaal vanaf één plek bereiken.",
+    "items": {
+      "several": {
+        "name": "Meerdere huizen in één installatie",
+        "text": "Tot {homes} huizen delen één HomeSM en zijn radio's, elk met eigen kamers, regels, mensen en tijdzone.",
+        "tech": "Huizen worden binnen één kern apart gehouden. Een apparaat kan van het ene huis naar het andere verhuizen, en een netwerk bedient elk huis of de huizen die je kiest."
+      },
+      "building": {
+        "name": "Een appartementengebouw",
+        "text": "Eén systeem voor een heel gebouw. Elk appartement blijft privé, en de ingang en de garage zijn gedeeld.",
+        "tech": "Een installatie met appartementen en gemeenschappelijke ruimtes, met leden per appartement, codes om in te trekken, en een vertrek dat het appartement doorgeeft."
+      },
+      "linked": {
+        "name": "Gekoppelde huizen",
+        "text": "Zorg voor het appartement van je ouders vanuit de app van je eigen huis. Je ziet en bedient wat zij delen, en niets meer.",
+        "tech": "Een koppeling wordt gemaakt met een eenmalige code van het andere huis, en een huis heeft tot {links} koppelingen. Gekozen apparaten van dat huis verschijnen dan live in het jouwe, voor regels, scènes en kaarten.",
+        "lan": "Via je netwerk of een VPN",
+        "relay": "Via Remote Link"
+      }
+    }
+  },
+  "remote": {
+    "name": "Overal",
+    "title": "Bereik je huis van buitenaf.",
+    "lead": "Gebruik Tailscale, ingebouwd in HomeSM, een eigen WireGuard-server of het VPN dat je al gebruikt. Of probeer Remote Link, de verbinding met één klik waar we aan werken en die al beschikbaar is om te testen. Geen van deze heeft een wijziging op je router nodig. Dynamische DNS, voor een eigen naam, heeft een open poort nodig.",
+    "more": "Over Remote Link"
+  },
+  "trust": {
+    "name": "Vertrouwen",
+    "title": "Het blijft zelf doorgaan.",
+    "lead": "Je huis draait op je eigen hardware, zonder internet en zonder account. Een onderdeel dat faalt start vanzelf opnieuw, en één bestand brengt je huis terug.",
+    "items": {
+      "offline": {
+        "name": "Werkt offline",
+        "text": "Lampen, regels en de app blijven werken zonder internet. Geen account nodig.",
+        "tech": "Lokaal eerst: HomeSM gebruikt het internet alleen voor de dingen die het noemt, zoals updates en de kaart, en elke regel zegt of hij het internet nodig heeft."
+      },
+      "restart": {
+        "name": "Een onderdeel dat faalt herstart vanzelf",
+        "text": "Elke soort apparaat is een eigen programma. Als er een stopt, start het opnieuw, en de rest van je huis gaat door.",
+        "tech": "Elke module heeft een eigen geheugenlimiet (niet op Windows) en herstart na een pauze die steeds langer wordt; een module die blijft falen wordt gestopt en genoemd op de modulepagina. De kern start in veilige modus als hij niet normaal kan starten."
+      },
+      "backup": {
+        "name": "Back-ups met de radionetwerken",
+        "text": "Eén bestand bevat je huis, het Zigbee-netwerk inbegrepen. Zet het terug op een machine van dezelfde soort, met een Zigbee-radio van hetzelfde type, en je apparaten volgen zonder opnieuw te koppelen.",
+        "tech": "Een consistente kopie van elke database en van de gegevens van elke module, met een SHA-256-manifest. Voor elke update wordt een back-up gemaakt. Eén huis van meerdere kan apart worden teruggezet of verhuisd. Na het terugzetten moeten Remote Link en gekoppelde telefoons opnieuw worden verbonden; op een andere machine ook een VPN en gekoppelde agenda-accounts."
+      },
+      "path": {
+        "name": "Eén pad voor elke opdracht",
+        "text": "Een tik, een regel, een assistent of een ander programma: elke opdracht doorstaat dezelfde controle van wie wat mag doen.",
+        "tech": "Rechten, beschermde soorten en stille uren zitten op het ene opdrachtpad, en elke opdracht onthoudt wie of wat haar stuurde."
+      },
+      "updates": {
+        "name": "Updates wanneer jij het zegt",
+        "text": "HomeSM zegt het je als er een nieuwe versie is: wat er nieuw is, hoeveel er wordt gedownload en hoelang het ongeveer duurt. Er wordt niets geïnstalleerd tot je op ‘Bijwerken’ drukt.",
+        "tech": "HomeSM kijkt 24 uur na de vorige keer weer in zijn eigen lijst van versies op GitHub en laat het de beheerders weten als er een nieuwe is. Na een druk op ‘Bijwerken’ haalt HomeSM het bestand alleen uit zijn eigen repository, controleert de SHA-512 ervan, maakt een back-up van het huis, installeert de nieuwe versie en start opnieuw. Zo gaat het op Linux, in Docker, op de SMHUB, op Windows en op macOS; op Android wordt de app gedownload en vraagt Android het voordat die wordt geïnstalleerd. Het is gebouwd en begint met de eerste publieke release."
+      },
+      "pq": {
+        "name": "Postkwantum-beveiligingsmaatregelen",
+        "text": "Waar HomeSM beide kanten van een verbinding in handen heeft, beschermen een klassieke en een postkwantummethode haar samen, zodat een aanvaller ze allebei zou moeten breken.",
+        "tech": "Hybride sleuteluitwisseling, X25519 met ML-KEM-768 (FIPS 203), tussen het huis en Remote Link en tussen de HomeSM-app en het huis; via Remote Link krijgt een browser die het aanbiedt het ook. Instellingen toont voor elk ingelogd apparaat of zijn verbindingen van buitenaf postkwantum-beveiligd waren, en één schakelaar kan het verplichten. Je browser controleert het certificaat van je huis nog steeds op de klassieke manier, apparaten houden hun eigen beveiliging, en nog niemand buiten HomeSM heeft dit ontwerp beoordeeld."
+      }
+    }
+  },
+  "build": {
+    "name": "Erop bouwen",
+    "title": "Open voor de programma's die je schrijft.",
+    "lead": "Alles wat de app doet, kan een programma ook. Met de modulekit kan een eigen module de apparaten toevoegen die HomeSM nog niet kent.",
+    "items": {
+      "api": {
+        "name": "De API",
+        "text": "REST en live events via WebSocket, zodat je eigen programma's het huis kunnen lezen en bedienen.",
+        "tech": "Het [OpenAPI-contract](api) is de bron van waarheid: de typen van de web-app worden ervan gemaakt, en elk antwoord van de kern wordt ertegen getest. Met een webhook kan elke dienst een regel starten."
+      },
+      "kit": {
+        "name": "De modulekit",
+        "text": "Schrijf in Rust een module voor een nieuwe apparaatfamilie, vanuit een sjabloon met een werkend voorbeeld en de tests ervan.",
+        "tech": "Een module praat met de kern via een geversioneerd [JSON-RPC-contract](modules) op een lokale socket, en draait als eigen programma."
+      },
+      "market": {
+        "name": "De marketplace",
+        "text": "Apps, apparaatbeschrijvingen en regelrecepten, van HomeSM en van de community, geïnstalleerd vanuit de instellingen van de app.",
+        "tech": "Apparaatbeschrijvingen en recepten zijn gegevens, nooit code. Een app uit de marketplace is een programma uit de eigen GitHub-repository van de maker en draait als apart proces, met de rechten die HomeSM op de machine heeft. Delen kan zodra de marketplace opengaat: via een formulier, en een automatische controle beslist."
+      }
+    },
+    "licence": {
+      "closed": "De kern, de web-app en de modulekit worden met de eerste publieke release als open source gepubliceerd onder de {licence}-licentie.",
+      "open": "De kern, de web-app en de modulekit zijn open source onder de {licence}-licentie."
+    }
+  },
+  "status": {
+    "eyebrow": "Status",
+    "title": "Hoe het ervoor staat",
+    "lead": "HomeSM is bij versie {version}. Niet elk onderdeel is even ver, dus hier staat wat je van elk kunt verwachten.",
+    "part": {
+      "label": "De onderdelen van HomeSM en hoe ver elk ervan is",
+      "name": "Onderdeel",
+      "stage": "Fase",
+      "means": "Wat je kunt verwachten",
+      "via": "{network} via de app {app}",
+      "core": "De kern: de app, kamers, regels, mensen, geschiedenis en back-ups"
+    },
+    "means": {
+      "production": "Klaar voor dagelijks gebruik.",
+      "candidate": "Compleet, en in de laatste tests voordat het als productieklaar geldt. Apparaatmodellen die nog niemand heeft geprobeerd, hebben misschien nog werk nodig.",
+      "dev": "Werkt, en is er om uit te proberen. Het kan nog veranderen en falen."
+    },
+    "unreleased": "De eerste publieke release wordt voorbereid."
+  }
+}

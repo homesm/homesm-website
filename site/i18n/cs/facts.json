@@ -1,0 +1,390 @@
+{
+  "platforms": {
+    "smhub": {
+      "name": "SMHUB",
+      "note": "Referenční hub. HomeSM je na něm aplikací.",
+      "steps": [
+        "Zapněte svůj SMHUB.",
+        "Na jeho stránce otevřete Aplikace a nainstalujte HomeSM.",
+        "Otevřete {address} a nastavte svůj domov."
+      ],
+      "different": "HomeSM odpovídá na portu {port}, vedle vlastních stránek hubu, a spouští se spolu s hubem. Pokud na hubu běží zeesm nebo Zigbee2MQTT, nejdřív ho v Aplikacích vypněte: HomeSM používá stejné rádio Zigbee."
+    },
+    "linux-x86-64": {
+      "name": "Linux, x86-64",
+      "note": "Jeden archiv, žádné závislosti.",
+      "steps": [
+        "Rozbalte archiv do /opt.",
+        "Přidejte systémového uživatele homesm.",
+        "Zkopírujte dvě jednotky systemd a spusťte je.",
+        "Otevřete {address}."
+      ],
+      "different": "Rádiové programy jsou v archivu. Bez systemd může HomeSM spouštět jakýkoli správce služeb. Jen na zkoušku stačí rozbalit archiv a dvakrát kliknout na homesm."
+    },
+    "windows-x64": {
+      "name": "Windows, x64",
+      "note": "Rozbalte a spusťte: jeden program, bez instalátoru.",
+      "steps": [
+        "Rozbalte zip.",
+        "Dvakrát klikněte na homesm.exe.",
+        "Prohlížeč otevře {address}."
+      ],
+      "different": "Zpočátku HomeSM odpovídá jen na tomto PC. Spusťte ho pomocí {command} a otevřou ho i telefony a tablety u vás doma. Nemá vlastní okno: vedle hodin se objeví jeho ikona s nabídkou, kterou HomeSM otevřete nebo zavřete. Při prvním spuštění se zeptá, jestli se má spouštět s Windows, aby byl váš domov po restartu PC zase k dispozici. Běží, jen když jste přihlášeni do Windows. Není tu instalátor ani služba. Váš domov je uložen ve složce s daty vedle programu a moduly běží bez limitů paměti. Thread a nastavování zařízení Matter přes Bluetooth vyžadují Linux."
+    },
+    "docker-x86-64": {
+      "name": "Docker",
+      "note": "Minimální obraz pro x86-64 a 64bitový ARM, zveřejňovaný na GitHubu s každým vydáním.",
+      "steps": [
+        "Stáhněte obraz z registru GitHubu, jakmile vyjde první vydání.",
+        "Spusťte ho se svazkem pro data vašeho domova.",
+        "Otevřete {address}."
+      ],
+      "different": "Obraz obsahuje HomeSM a nic jiného, ani shell, a běží jako běžný uživatel. HomeSM aktualizujete z aplikace i tady: nová verze je uložena ve svazku spolu s vaším domovem. Za publikovaným portem HomeSM neslyší zařízení, která se sama ohlašují; na Linuxu to vyřeší síťový režim host."
+    },
+    "linux-arm64": {
+      "name": "Linux, ARM 64bit",
+      "note": "Jeden archiv pro 64bitový ARM, například Raspberry Pi 3, 4 nebo 5, s rádiovými programy."
+    },
+    "linux-armv7": {
+      "name": "Linux, ARM 32bit",
+      "note": "Jeden archiv pro 32bitový ARM, například starší Raspberry Pi, s rádiovými programy."
+    },
+    "riscv-generic": {
+      "name": "Linux, RISC-V",
+      "note": "Jeden archiv pro 64bitové desky RISC-V, například Milk-V Duo S, i s rádiovými programy."
+    },
+    "macos": {
+      "name": "macOS",
+      "note": "Sestavení pro Macy s čipem Apple Silicon i s procesory Intel. Rádiové programy teprve přijdou.",
+      "steps": [
+        "Rozbalte archiv.",
+        "Jednou povolte program v Terminálu, jak popisuje jeho README, a spusťte homesm.",
+        "Prohlížeč otevře {address}."
+      ],
+      "different": "Sestavení pro Mac zatím nemá Zigbee, Z-Wave, Matter, Thread, Tailscale ani WireGuard; zařízení ve vaší síti fungují. macOS vás poprvé požádá, abyste program povolili. Váš domov je uložen ve složce s daty vedle programu a jeden soubor zálohy ho přenese na jakýkoli jiný počítač."
+    },
+    "android-hub": {
+      "name": "Telefon nebo tablet s Androidem",
+      "note": "Aplikace HomeSM Server udělá z telefonu nebo tabletu s Androidem hub vašeho domova, i ze starého, od Androidu 8. Jeho rádia jsou v síti, například SLZB; k USB adaptérům a Bluetooth se nedostane."
+    },
+    "wall-panel": {
+      "name": "Tablet s Androidem jako nástěnný panel",
+      "note": "V prohlížeči tabletu, s ?panel. Nic k instalaci.",
+      "steps": [
+        "Přihlaste se na tabletu.",
+        "Otevřete „Nastavení › Tento prohlížeč › Nástěnný panel“ a klepněte na „Použít jako nástěnný panel“.",
+        "Nebo otevřete adresu svého domova s ?panel na konci."
+      ],
+      "different": "Panel ukazuje jednu stránku domovské obrazovky s většími tlačítky a bez nabídek. Udržuje obrazovku zapnutou a v noci ji ztlumí. Pro odchod podržte zámek v rohu dvě sekundy."
+    }
+  },
+  "boards": {
+    "smhub-nano": {
+      "note": "Jedno vestavěné rádio. Stejný čip a systém jako SMHUB Essentials."
+    },
+    "smhub-essentials": {
+      "note": "Vestavěná rádia Zigbee a Thread a slot pro Z-Wave."
+    },
+    "milk-v-duo-s": {
+      "note": "Stejný čip jako SMHUB."
+    },
+    "luckfox-pico-ultra": {
+      "note": "Malinká deska s 32bitovým procesorem ARM."
+    },
+    "laptop": {
+      "name": "Notebook",
+      "note": "Linux nebo Windows, 64bit. Takový, který zůstává doma zapnutý."
+    },
+    "pc": {
+      "name": "PC",
+      "note": "Linux nebo Windows, 64bit. Stolní PC, které zůstává doma zapnuté."
+    },
+    "mini-pc": {
+      "name": "Mini PC",
+      "note": "Linux nebo Windows, 64bit. Malé a tiché, stavěné na nepřetržitý provoz."
+    },
+    "single-board": {
+      "name": "Jednodeskový počítač"
+    },
+    "android-tablet": {
+      "name": "Telefon nebo tablet s Androidem",
+      "note": "Samotný HomeSM na telefonu nebo tabletu s Androidem, i na starém."
+    },
+    "macbook": {
+      "note": "macOS na čipu Apple Silicon."
+    }
+  },
+  "footprint": {
+    "core": {
+      "label": "Jádro"
+    },
+    "zigbee": {
+      "label": "Zigbee"
+    },
+    "matter": {
+      "label": "Matter"
+    },
+    "zwave": {
+      "label": "Z-Wave"
+    },
+    "thread": {
+      "label": "Thread"
+    },
+    "tailscale": {
+      "label": "Tailscale"
+    },
+    "phones": {
+      "label": "Telefony"
+    },
+    "all": {
+      "label": "Vše výše uvedené"
+    },
+    "values": {
+      "memory": "~{mb} MB"
+    }
+  },
+  "remote-access": {
+    "tailscale": {
+      "title": "Tailscale",
+      "what": "Zapněte ho v nastavení a pak schvalte hub ve svém tailnetu.",
+      "how": "HomeSM má vlastního klienta Tailscale, takže na hubu neběží žádná aplikace Tailscale. Na SMHUBu zabírá asi {own} paměti, zatímco vlastní aplikace Tailscale zabírá asi {app}{note}. Je určen pro řídicí server Tailscale i pro Headscale a byl vyzkoušen s Headscale. Se zařízeními s Tailscale 1.106 nebo novějším používá vlastní postkvantové navázání spojení Tailscale."
+    },
+    "remote-link": {
+      "title": "Remote Link",
+      "what": "Alternativa k nástrojům, které si nastavujete sami: připojení jedním kliknutím, na kterém pracujeme. Dostanete se s ním ke svému domovu odkudkoli na světě, s postkvantovým zabezpečením. Už je dostupné k testování.",
+      "how": "Stiskněte „Připojit tento domov“, potvrďte svůj e-mail a váš domov dostane vlastní adresu. Hub otevírá odchozí tunely k přenosovému serveru, který provoz předává, ale nemůže ho číst. Na routeru není co nastavovat. Spojení používají vedle klasické výměny klíčů i postkvantovou."
+    },
+    "wireguard": {
+      "title": "WireGuard",
+      "what": "Připojte HomeSM k vlastnímu serveru WireGuard a otevírejte domov z každého zařízení, které je k němu připojené.",
+      "how": "HomeSM se k vašemu serveru připojí sám a drží tunel otevřený, takže na routeru se nic neotevírá. Tunel běží uvnitř HomeSM, vedle jakékoli VPN, kterou už počítač má, a ve výchozím stavu se pro něj vytvoří předsdílený klíč."
+    },
+    "ddns": {
+      "title": "Dynamická DNS",
+      "what": "Připojte se k domovu přes vlastní jméno, s otevřeným portem na routeru.",
+      "how": "Váš domov si drží jedno jméno, i když se adresa, kterou mu přiděluje poskytovatel internetu, mění: DuckDNS, Cloudflare, deSEC, No-IP, Dynu nebo jiná služba. Na této cestě HomeSM svou stránku nešifruje, proto před ni postavte reverzní proxy s certifikátem, nebo použijte některý z ostatních způsobů."
+    },
+    "own-vpn": {
+      "title": "Vlastní VPN",
+      "what": "Už provozujete VPN? HomeSM za ní funguje.",
+      "how": "HomeSM odpovídá ve vaší domácí síti, takže každá VPN, která dosáhne do vaší sítě, dosáhne i na HomeSM."
+    }
+  },
+  "networks": {
+    "zigbee": {
+      "name": "Zigbee",
+      "gets": "Světla, zásuvky, senzory, tlačítka, žaluzie, termostaty a termostatické hlavice, zámky, ventilátory a sirény od mnoha výrobců.",
+      "needs": "Rádio Zigbee s čipem od Texas Instruments nebo Silicon Labs: to v SMHUBu, USB adaptér nebo síťový koordinátor, například SLZB.",
+      "several": "Sítě Zigbee vedle sebe, až {networks}, jedna na každé rádio, celkem až {devices} zařízení."
+    },
+    "zwave": {
+      "name": "Z-Wave",
+      "gets": "Zásuvky, spínače, stmívače, žaluzie, termostaty, zámky, senzory a dálkové ovladače, přidávané pomocí QR kódu.",
+      "needs": "Ovladač Z-Wave na USB nebo ovladač, který po síti zpřístupňuje SLZB.",
+      "several": "Jedna síť Z-Wave na každý ovladač, několik vedle sebe."
+    },
+    "matter": {
+      "name": "Matter",
+      "gets": "Zařízení s logem Matter přes Wi-Fi, Ethernet a Thread a zařízení sdílená z jiných aplikací Matter pomocí jejich párovacího kódu. Kódem s nimi sdílíte i ta svá.",
+      "needs": "Pro zařízení na Wi-Fi a Ethernetu nic. Adaptér Bluetooth na Linuxu pro nastavení nových zařízení a rádio Thread pro zařízení v síti Thread.",
+      "several": "Několik sítí Matter, každá s vlastními klíči."
+    },
+    "thread": {
+      "name": "Thread",
+      "gets": "HomeSM je váš hraniční směrovač Thread (border router), takže se k vašemu domovu připojí zařízení Matter v síti Thread.",
+      "needs": "Rádio Thread: v SMHUBu, v SLZB, které ho zpřístupňuje, nebo USB adaptér. Thread vyžaduje Linux.",
+      "several": "Sítě Thread, až {networks}, jedna na každé rádio."
+    },
+    "bluetooth": {
+      "name": "Bluetooth",
+      "gets": "Senzory a přívěsky, které vysílají, například od značek Xiaomi, Govee, Ruuvi a SwitchBot: teploměry, senzory dveří, pohybu a úniku vody, tlačítka a přívěsky, které prozradí, kdo je poblíž.",
+      "needs": "Adaptér Bluetooth na Linuxu nebo proxy Bluetooth v síti. SMHUB má vlastní."
+    },
+    "wifi": {
+      "name": "Zařízení na Wi-Fi",
+      "gets": "Shelly, WLED, ESPHome, Tasmota, TP-Link Kasa a Tapo, televize, reproduktory a kamery na vaší Wi-Fi.",
+      "needs": "Nic. Stačí, aby byla ve stejné síti."
+    },
+    "ethernet": {
+      "name": "Zařízení na Ethernetu",
+      "gets": "Hue Bridge, routery, konzole UniFi, NAS a UPS, tiskárny a další zařízení na kabelu.",
+      "needs": "Nic. Stačí, aby byla ve stejné síti."
+    },
+    "mqtt": {
+      "name": "MQTT",
+      "gets": "Vlastní broker MQTT od HomeSM a zařízení, která přes MQTT ohlašují jiné programy, například mosty Zigbee2MQTT.",
+      "needs": "Nic navíc. Použijte vlastní broker HomeSM nebo ten, který už provozujete."
+    },
+    "infrared": {
+      "name": "Infračervené ovládání",
+      "gets": "Naučte HomeSM tlačítka svých dálkových ovladačů a posílejte je z aplikace i z pravidel. S Broadlinkem i rádiové ovladače 433 a 315 MHz.",
+      "needs": "Infračervený vysílač SMHUBu Essentials nebo Premium, nebo univerzální ovladač Broadlink v síti."
+    }
+  },
+  "integrations": {
+    "zigbee": {
+      "summary": "Světla, zásuvky, senzory, tlačítka, žaluzie, termostaty, zámky, ventilátory a sirény Zigbee od mnoha výrobců."
+    },
+    "zwave": {
+      "summary": "Zásuvky, spínače, stmívače, žaluzie, termostaty, zámky, senzory a ovladače Z-Wave, se SmartStart."
+    },
+    "matter": {
+      "summary": "Zařízení Matter přes Wi-Fi, Ethernet a Thread."
+    },
+    "thread": {
+      "summary": "Hraniční směrovač Thread na každém rádiu pro zařízení Matter v síti Thread."
+    },
+    "bluetooth": {
+      "summary": "Vysílající senzory, majáky a přívěsky Bluetooth, například od značek Xiaomi, Govee, Ruuvi a SwitchBot, zachycené hubem nebo proxy Bluetooth."
+    },
+    "mqttsm": {
+      "summary": "Vlastní broker MQTT od HomeSM, kde se setkávají zařízení, mosty a další systémy."
+    },
+    "mqtt": {
+      "summary": "Zařízení, která přes MQTT ohlašují Zigbee2MQTT, Z-Wave JS UI, OpenMQTTGateway, ebusd a další programy."
+    },
+    "described": {
+      "summary": "Jednoduchá zařízení HTTP, MQTT a Modbus TCP popsaná v souboru, bez kódu."
+    },
+    "hub": {
+      "summary": "Vlastní světelný prstenec, bzučák a tlačítka SMHUBu, infračervený vysílač u modelů Essentials a Premium a SMS zprávy tam, kde je osazený modem."
+    },
+    "smlight": {
+      "summary": "Koordinátory SLZB a huby SMHUB: jejich stav, rádia a firmware."
+    },
+    "wled": {
+      "summary": "Světla a LED pásky s WLED."
+    },
+    "shelly": {
+      "summary": "Zařízení Shelly všech generací přes jejich místní rozhraní."
+    },
+    "esphome": {
+      "summary": "Zařízení s firmwarem ESPHome, nešifrovaná i šifrovaná."
+    },
+    "tasmota": {
+      "summary": "Zásuvky, spínače, světla, elektroměry a senzory s firmwarem Tasmota."
+    },
+    "hue": {
+      "summary": "Světla, senzory a spínače Philips Hue přes až 8 můstků Hue Bridge."
+    },
+    "tplink": {
+      "summary": "Zásuvky, spínače, žárovky a pásky TP-Link Kasa a Tapo ve vaší vlastní síti."
+    },
+    "broadlink": {
+      "summary": "Univerzální ovladače Broadlink: učení a odesílání infračervených a rádiových tlačítek."
+    },
+    "camera": {
+      "summary": "Kamery Reolink a ONVIF a jakákoli kamera podle její adresy: pohyb, osoby a zazvonění u dveří pro vaše pravidla a statické snímky v oznámeních. Žádný živý obraz a žádný záznam."
+    },
+    "fritz": {
+      "summary": "FRITZ!Box jako router a jeho zařízení FRITZ!SmartHome."
+    },
+    "unifi": {
+      "summary": "UniFi Network a Protect: přístupové body, porty PoE, přítomnost, kamery a senzory."
+    },
+    "servers": {
+      "summary": "NAS Synology, UPS přes Network UPS Tools a AdGuard Home."
+    },
+    "nettools": {
+      "summary": "Zda počítač odpovídá, Wake on LAN a test rychlosti internetu."
+    },
+    "printer": {
+      "summary": "Síťové tiskárny: co právě dělají, inkoust a toner a vytištěné stránky."
+    },
+    "phones": {
+      "summary": "Kdo je doma, podle telefonů na vaší Wi-Fi, v Linuxu a na SMHUBu."
+    },
+    "upnp": {
+      "summary": "Přehrávače Sonos, UPnP a DLNA, receivery Denon a Marantz, hudba na NASu, v Plexu nebo Jellyfinu a routery s UPnP."
+    },
+    "cast": {
+      "summary": "Chromecasty, reproduktory a displeje Google a Nest a skupiny reproduktorů."
+    },
+    "tv": {
+      "summary": "LG webOS, Samsung Tizen a zařízení s Android TV a Google TV."
+    },
+    "spotify": {
+      "summary": "Co účet Spotify přehrává na svých zařízeních Spotify Connect."
+    },
+    "p1": {
+      "summary": "Chytré elektroměry čtené přes port P1, kabelem USB, síťovým můstkem nebo měřičem HomeWizard P1, spolu s měřiči plynu a vody, které jsou za nimi."
+    },
+    "solar": {
+      "summary": "Solární střídače, hybridní střídače a domácí baterie ve vaší síti: SMA, SolarEdge, KOSTAL a další přes SunSpec, Fronius, Tesla Powerwall 2 a Powerwall+, Huawei a Sungrow."
+    },
+    "charging": {
+      "summary": "Wallboxy s protokolem OCPP 1.6J a správce nabíjení evcc."
+    },
+    "cars": {
+      "summary": "Auta Tesla, Volvo, Škoda, BMW a MINI přes služby výrobců."
+    },
+    "influxdb": {
+      "summary": "Kopíruje měření a statistiky vašeho domova do vaší vlastní InfluxDB, verze 1, 2 nebo 3."
+    },
+    "online": {
+      "summary": "Počasí, srážkový radar, předpověď solární výroby, uhlíková náročnost, ceny elektřiny, rozhlasové stanice, hodnota z webové adresy, hlas a modely AI Claude a Gemini."
+    },
+    "calsync": {
+      "summary": "Kalendáře synchronizované oběma směry s jakýmkoli serverem CalDAV, například Nextcloud nebo iCloud, a kalendáře čtené z jejich sdíleného odkazu."
+    },
+    "messages": {
+      "summary": "Zprávy do Telegramu, Slacku, Teams, Elementu, e-mailu, ntfy, Pushoveru nebo na webovou adresu, například od Discordu nebo Gotify."
+    },
+    "alexa": {
+      "summary": "Reproduktory a displeje Echo: hlášení, režim Nerušit a co přehrávají."
+    },
+    "tuya": {
+      "summary": "Zařízení z aplikací Smart Life a Tuya Smart."
+    },
+    "smartthings": {
+      "summary": "Zařízení domova SmartThings."
+    },
+    "homeconnect": {
+      "summary": "Spotřebiče z aplikace Home Connect od značek Bosch, Siemens, Neff a dalších."
+    },
+    "thinq": {
+      "summary": "Spotřebiče LG, které propojuje aplikace LG ThinQ."
+    },
+    "ring": {
+      "summary": "Zvonky a kamery Ring a Ring Alarm."
+    },
+    "roborock": {
+      "summary": "Robotické vysavače Roborock, jejich místnosti a mopování."
+    },
+    "commands": {
+      "summary": "Programy na počítači jako příkazy, senzory a spínače."
+    },
+    "homes": {
+      "summary": "Vybraná zařízení vašich dalších domovů, živě v tomto."
+    },
+    "tailscale": {
+      "summary": "Připojí hub do vašeho tailnetu, s Tailscale nebo Headscale."
+    },
+    "wireguard": {
+      "summary": "Připojí HomeSM k vašemu vlastnímu serveru WireGuard, aby zařízení na něm otevírala váš domov odkudkoli."
+    },
+    "ddns": {
+      "summary": "Udržuje vlastní jméno, které ukazuje na váš domov: DuckDNS, Cloudflare, deSEC, No-IP, Dynu a další."
+    }
+  },
+  "catalogue": {
+    "kinds": {
+      "device_descriptions": "Popis zařízení",
+      "recipe": "Recept"
+    },
+    "levels": {
+      "official": "Oficiální · vytváří a udržuje HomeSM",
+      "community": "Komunita · autor: {author}"
+    }
+  },
+  "footnotes": {
+    "memory": "Změřeno {date} na {machine} ({board}) v testovací domácnosti s {devices} zařízeními: rezidentní paměť jádra, programu pro telefony a programů Zigbee, Z-Wave, Matter a Thread, {all}, ve verzi {product} {version}. Se samotným Zigbee je to {zigbee}. Program Tailscale, který slouží k přístupu zvenčí, přidá {outside}.",
+    "fresh": "Nový domov bez zařízení zabere {fresh}. Program se načte, teprve když ho zapnete.",
+    "sizes": "Stažený soubor má velikost archivu pro Linux. Místo na disku je odhad z velikostí souborů programu, nikoli měření.",
+    "context": "Zveřejněné minimum rozšířeného otevřeného systému pro automatizaci domácnosti pro Raspberry Pi nebo virtuální počítač: {gb}. Zjištěno {date}.",
+    "tailscale": "Změřeno {date} na {machine}: rezidentní paměť programu Tailscale od HomeSM a rezidentní paměť vlastní aplikace Tailscale."
+  },
+  "appLanguages": {
+    "line": "Samotná aplikace umí více než {count} jazyků."
+  }
+}

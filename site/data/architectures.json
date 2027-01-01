@@ -1,0 +1,6 @@
+{
+  "x86_64": "x86-64",
+  "aarch64": "ARM 64-bit",
+  "riscv64": "RISC-V 64-bit",
+  "armv7": "ARM 32-bit"
+}

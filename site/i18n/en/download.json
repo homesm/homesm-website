@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "title": "Download",
+    "description": "Where HomeSM runs, what you download, the hardware it needs and how to check a download."
+  },
+  "hero": {
+    "eyebrow": "Download",
+    "title": "Runs on what you already own",
+    "lead": "One archive holds all of HomeSM: the program, its radio programs and the web app, with no other software to install. Put it on a hub or on a computer you already have, and open your home in the browser. You need no account. On a Mac the radio programs are still to come.",
+    "version": "Version {version}",
+    "released": "Released {date}",
+    "notes": "Release notes",
+    "notYet": "The first public release is being prepared. The [install guide](install) shows how it will be installed."
+  },
+  "platforms": {
+    "eyebrow": "Platforms",
+    "title": "Pick your platform",
+    "lead": "Choose one to see what you download, the steps, and what is different there.",
+    "elsewhere": "On a phone? Open your home in the phone's browser. HomeSM itself runs on every platform marked {ready} here, an old Android phone included.",
+    "label": "Platforms",
+    "yours": "Your system",
+    "get": "What you download",
+    "file": "File",
+    "size": "Size",
+    "checksum": "Checksum",
+    "download": "Download",
+    "github": "Download from {github}",
+    "sizes": "Sizes of the files built on {date}; the published files may differ.",
+    "steps": "Steps",
+    "different": "What is different here",
+    "guide": "Every command in the install guide",
+    "docs": "More in Running HomeSM",
+    "image": "A minimal image for x86-64 and ARM 64-bit, in GitHub's public registry with every release.",
+    "imageLink": "See the command",
+    "nothing": "Nothing to download. The wall panel is the web app, open in the tablet's browser.",
+    "later": "More platforms"
+  },
+  "docker": {
+    "eyebrow": "Containers",
+    "title": "Run it in Docker",
+    "lead": "A minimal image: HomeSM and its web app, and nothing else, not even a shell. It runs as an ordinary user and keeps your home in a volume.",
+    "registry": "Every release publishes the image in GitHub's public registry, beginning with the first one. You need no account to download it.",
+    "label": "The Docker command",
+    "image": "{image} is the newest stable image. Your home is kept in the volume {volume}, which outlives the container.",
+    "network": "Behind a published port HomeSM does not hear devices that announce themselves. On a Linux machine, {host} in place of {port} solves that.",
+    "more": "Running HomeSM in Docker"
+  },
+  "hardware": {
+    "eyebrow": "Hardware",
+    "title": "The machines it runs on",
+    "lead": "A small hub, a computer or an old phone you already have is enough.",
+    "caption": "The machines HomeSM runs on",
+    "machine": "Machine",
+    "chip": "Chip",
+    "memory": "Memory",
+    "none": "Not given",
+    "radios": "What a radio needs",
+    "radiosLead": "HomeSM reaches devices through a radio: one built into the hub, a USB stick, or a coordinator on your network. On Android it is always the one on your network. Devices on Wi-Fi and Ethernet need nothing extra.",
+    "linux": "Thread, and setting up Matter devices over Bluetooth, need Linux."
+  },
+  "box": {
+    "eyebrow": "In the box",
+    "title": "What is in the box",
+    "lead": "One archive holds all of it. No account, and no cloud.",
+    "core": {
+      "title": "The core",
+      "text": "One program holds your home: devices, rooms, rules, people and their rights, history and backups."
+    },
+    "app": {
+      "title": "The web app",
+      "text": "The app for every screen, served by the core. Open it in the browser of your phone, tablet or computer."
+    },
+    "radios": {
+      "title": "The radio programs",
+      "text": "Zigbee, Z-Wave, Matter and Thread, and Tailscale and WireGuard to reach your home from away. Each runs as its own program, and one that stops is started again. The Mac build does not have them yet."
+    },
+    "account": {
+      "title": "No account",
+      "text": "You set up your home on your own machine. The first person you create is its administrator."
+    },
+    "cloud": {
+      "title": "No cloud",
+      "text": "Your home runs on your machine and keeps working with the internet unplugged."
+    },
+    "updates": {
+      "title": "Updates",
+      "text": "HomeSM tells you of a new version: what is new, how much it downloads and about how long it takes. Nothing is installed until you press Update. HomeSM then backs up your home, installs the version and restarts. On Android the new app is downloaded, and Android asks you before it installs it."
+    }
+  },
+  "verify": {
+    "eyebrow": "Checksums",
+    "title": "Check your download",
+    "lead": "Every release lists the checksum of each of its files in {sums}, beside the files. In the folder of your download, run:",
+    "label": "Check the checksums",
+    "ok": "It writes {ok} beside each file that matches.",
+    "windows": "On Windows, PowerShell shows the checksum of a file. Compare it with the file's line in {sums}.",
+    "windowsLabel": "The checksum of a file on Windows",
+    "origin": "GitHub also records where each file was built. With GitHub's own command-line tool you can check that a file was made from HomeSM's source, by its release workflow:",
+    "originLabel": "Check where a file was built",
+    "updates": "When HomeSM installs an update itself, you need none of this: it takes the file only from its own repository on GitHub, checks the SHA-512 checksum and installs nothing that does not match."
+  },
+  "needs": {
+    "eyebrow": "Requirements",
+    "title": "Memory and space it needs",
+    "lead": "A whole home takes under {memory} of memory, and a program you do not use is not loaded. A widely used open home automation system asks for a machine with {gb} or more{note}.",
+    "memory": "The memory of a whole home, with every radio program on",
+    "disk": "The space on disk, with every radio program",
+    "download": "The download, radio programs included"
+  }
+}

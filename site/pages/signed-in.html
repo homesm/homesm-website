@@ -1,0 +1,33 @@
+<!--
+title: Finish the sign-in · HomeSM
+description: Where a sign-in with a device maker ends when HomeSM started it. The page shows the code to paste into HomeSM.
+script: signed-in.js
+-->
+<div class="wrap prose">
+<h1>Finish the sign-in in HomeSM</h1>
+
+<div id="si-address">
+<p class="lead">One step is left. Copy this page's whole address from the browser's address bar, go back to HomeSM and paste it into the set-up step that sent you here.</p>
+<p class="actions" id="si-address-actions" hidden><button type="button" class="button" id="si-address-copy">Copy the address</button></p>
+<p id="si-address-status" role="status" data-copied="Copied. Go back to HomeSM and paste it." data-failed="Copying did not work in this browser. Copy the address from the address bar."></p>
+<p class="aside">Paste it only into your own HomeSM: nobody else needs it, whoever asks for it. This page sends nothing anywhere, and only the home that started the sign-in can use what the address holds.</p>
+</div>
+
+<div id="si-code" hidden>
+<p class="lead">One step is left. Copy this code, go back to HomeSM and paste it into the set-up step that sent you here.</p>
+<p class="code-box"><code id="si-code-text"></code></p>
+<p class="actions" id="si-code-actions" hidden><button type="button" class="button" id="si-code-copy">Copy the code</button></p>
+<p id="si-code-status" role="status" data-copied="Copied. Go back to HomeSM and paste it." data-failed="Copying did not work in this browser. The code is selected: copy it by hand."></p>
+<p class="aside">Paste it only into your own HomeSM: nobody else needs it, whoever asks for it. Pasting this page's whole address works too. This page sends the code nowhere, and only the home that started the sign-in can use it.</p>
+</div>
+
+<div id="si-error" hidden>
+<p class="notice"><strong>The sign-in was not finished.</strong> <span id="si-denied" hidden>The service says that access was not allowed. Go back to HomeSM, start the sign-in again from the set-up step and allow access.</span><span id="si-refused" hidden>The service did not sign you in. Go back to HomeSM and start the sign-in again from the set-up step.</span></p>
+<p id="si-said" hidden>The service answered <code id="si-said-error"></code>.</p>
+</div>
+
+<div id="si-empty" hidden>
+<p class="lead">There is nothing to copy: this address holds no code.</p>
+<p>A sign-in with a device maker ends on this page when a set-up step in HomeSM started it. To sign in, start from that step.</p>
+</div>
+</div>

@@ -1,0 +1,35 @@
+{
+  "origin": "https://home-sm.com",
+  "index": "closed",
+  "release": {
+    "published": false
+  },
+  "demo": {
+    "status": "soon",
+    "url": "https://demo.home-sm.com",
+    "password": true
+  },
+  "source": {
+    "public": true,
+    "url": "https://github.com/homesm"
+  },
+  "marketplace": {
+    "liveRefresh": false,
+    "catalogueUrl": "https://raw.githubusercontent.com/homesm/homesm-marketplace/published/catalogue.json",
+    "repoUrl": "https://github.com/homesm/homesm-marketplace"
+  },
+  "release_index": "https://raw.githubusercontent.com/homesm/homesm/updates/stable.json",
+  "association": {
+    "name": "Open Sovereign Computing Association",
+    "address": "opensovereigncomputing.com"
+  },
+  "company": {
+    "name": "Shenzhen Baishi Video Technology Co., Ltd.",
+    "address": [
+      "Shenzhen Baishi Video Technology Co., Ltd.",
+      "Building 4, Cangqian Jinfuyuan, Nanxin Road",
+      "Nanshan District, Shenzhen"
+    ],
+    "country": "CN"
+  }
+}

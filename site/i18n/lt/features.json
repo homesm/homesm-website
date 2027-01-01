@@ -1,0 +1,416 @@
+{
+  "meta": {
+    "title": "Funkcijos",
+    "description": "Ką HomeSM veikia namuose: leidžia juos matyti ir valdyti, automatizuoti, klausti apie juos DI asistento, dalytis šeimos diena, matyti, kur keliauja energija, ir pasiekti namus iš bet kur."
+  },
+  "hero": {
+    "eyebrow": "Funkcijos",
+    "title": "Ko reikia namams, ir nieko nereikalingo.",
+    "lead": "Matyk ir valdyk kiekvieną kambarį, automatizuok jį taisyklėmis, kurias gali perskaityti, ir klausk apie namus savo DI asistento. Dalykis kalendoriumi, sąrašais ir pokalbiais su visais, kurie čia gyvena, ir žiūrėk, kur keliauja energija.",
+    "alt": "Kambarys programėlėje HomeSM: jo nuotaikos, šviesa, kuri seka saulę, ir įrenginiai kortelėse."
+  },
+  "nav": {
+    "label": "Funkcijų grupės"
+  },
+  "see": {
+    "name": "Matyti ir valdyti",
+    "title": "Visi namai viename ramiame ekrane.",
+    "lead": "Kambariai ir įrenginiai atsiranda, kai tik prisijungia, ir išdėstomi taip pat paprastai nešiojamajame kompiuteryje, telefone ar planšetėje ant sienos. Visos parinktys atsiveria vienu jungikliu.",
+    "alt": "HomeSM pradžios ekranas telefone ant ežero nuotraukos: kas namie, lauko durų kamera, lempa, spyna ir muzika.",
+    "items": {
+      "home": {
+        "name": "Pradžios ekranas, kuris susidėlioja pats",
+        "text": "Kambariai ir įrenginiai patys randa savo vietą. Prisek tai, ką naudoji dažniausiai, ir paslėpk tai, ko niekada nelieti.",
+        "tech": "Ekranas sudaromas pagal namus; kiekvienas žmogus saugo tik savo pakeitimus, atskirai kiekvienos rūšies ekranui: telefonui, plačiam ekranui ir sieniniam ekranui. Papildomų parinkčių jungiklis parodo visus nustatymus ir nekeičia to, ką žmogus gali daryti."
+      },
+      "look": {
+        "name": "Tavo stilius",
+        "text": "Pasirink temą ir uždėk nuotrauką už pradžios ekrano. Išdėstyk lempas ir žaliuzes ant kambario, kuriame jos yra, nuotraukos.",
+        "tech": "Kiekvienas pasirenka paruoštą temą, akcento spalvą, šviesų ar tamsų režimą ir paveikslėlį už pradžios ekrano ar puslapio. Paveikslėlio kortelėje įrenginiai, rodmenys ir mygtukai yra ten, kur juos padedi. Naršyklė kiekvieną paveikslėlį sumažina, o tavo namai jį saugo."
+      },
+      "attention": {
+        "name": "Pirmiausia tai, kam reikia tavęs",
+        "text": "Vanduo, dūmai, senkanti baterija ar nutilęs jutiklis rodomi pradžios ekrano viršuje.",
+        "tech": "Juosta virš pradžios ekrano, matoma tik tada, kai kas nors negerai: pavojaus pranešimai apie signalizaciją, vandenį, dūmus ir smalkes; įspėjimai apie tylinčius įrenginius, senkančias baterijas ir nepavykusias taisykles."
+      },
+      "rooms": {
+        "name": "Kambariai ir įrenginiai",
+        "text": "Kiekviename kambaryje kartu rodoma jo šviesa, žaliuzės ir klimatas. Kiekvienas įrenginys rodo, ką moka, vienodai, kad ir koks būtų gamintojas.",
+        "tech": "Kiekvienas įrenginys aprašytas tipizuotomis galimybėmis, kurių prasmė atitinka Matter. Reikšmė turi savo vienetą, laiką ir kokybę."
+      },
+      "plan": {
+        "name": "Namų planas",
+        "text": "Nubraižyk aukštus vieną kartą. Lempos plane šviečia, o durys, langai ir žaliuzės juda kartu su tikraisiais.",
+        "tech": "Aukštai braižomi naršyklėje ir saugomi tavo namuose. Tinklų rodinys plane parodo, kaip Zigbee, Z-Wave, Thread, Bluetooth ir Wi-Fi įrenginiai pasiekia vienas kitą. Su radaro jutikliu planas rodo, kurioje kambario vietoje kas nors yra, tik tuo metu, be įrašų."
+      },
+      "weather": {
+        "name": "Orai ir artėjantis lietus",
+        "text": "Prognozė rodoma pradžios ekrane, o žemėlapis rodo lietų aplink tavo namus ten, kur orų tarnyba tai siūlo.",
+        "tech": "Prognozė gaunama iš MET Norway. Lietaus radaras yra nacionalinės orų tarnybos, pavyzdžiui, Vokietijos, Slovėnijos, JAV ar Kanados; taisyklė gali atsižvelgti į tai, ar lyja ir kaip toli artimiausias lietus."
+      },
+      "panel": {
+        "name": "Planšetė ant sienos",
+        "text": "Bet kuri planšetė savo naršyklėje tampa sieniniu ekranu: didesni mygtukai, jokių meniu ir puslapis, kuris naktį pritemsta. Virtuvėje ji gali rodyti šeimos kalendorių. Kai jo niekas neliečia, gali rodyti tavo namų nuotraukas.",
+        "tech": "Atidaryk savo namų adresą su {code} gale arba tos naršyklės nustatymuose pasirink „Paversti sieniniu ekranu“. Sieninis ekranas gali prasidėti pradžios ekranu, puslapiu, planu, šeimos kalendoriumi, vaikų rodiniu arba energija. Pačioje planšetėje nustatyk, kad ekranas neužgestų. Kad išeitum, dvi sekundes palaikyk spyną kampe."
+      },
+      "phone": {
+        "name": "Sukurta telefonui",
+        "text": "Kiekvienas ekranas pirmiausia pritaikytas telefonui, naršyklėje, kurią jau turi. Android programėlė atidaro tavo namus be slaptažodžio, kai vieną kartą nuskaitai kodą.",
+        "tech": "Žiniatinklio programėlė pirmiausia kuriama mažiems ekranams, šviesi arba tamsi kaip tavo įrenginys, su dideliais lietimo laukais, tinka ir klaviatūrai bei ekrano skaitytuvui, o kai įrenginys prašo mažiau judesio, ji nejuda."
+      }
+    }
+  },
+  "automate": {
+    "name": "Automatizuoti",
+    "title": "Taisyklės, kurias gali perskaityti ir kuriomis gali pasitikėti dar prieš joms suveikiant.",
+    "lead": "Kortelėmis paprasta kalba pasakyk, kas turi vykti. HomeSM patikrina kiekvieną taisyklę, kai ją išsaugai, leidžia ją išbandyti su vakarykšte diena ir paaiškina, kodėl kiekvienas paleidimas padarė tai, ką padarė.",
+    "tabs": {
+      "label": "Viena taisyklė, du rodiniai",
+      "cards": "Kortelės",
+      "flow": "Eiga"
+    },
+    "alt": {
+      "cards": "Taisyklė paprastame rengyklės rodinyje: kai koridoriaus judesio jutiklis ką nors pastebi, nustatyti koridoriaus lempą į 70 procentų.",
+      "flow": "Ta pati taisyklė kaip eiga: paleidiklis ir žingsnis sujungti linija, o šalia išvardyti žingsniai, kuriuos galima pridėti."
+    },
+    "items": {
+      "cards": {
+        "name": "Taisyklės iš kortelių paprasta kalba",
+        "text": "Kai kas nors įvyksta, tik jei tenkinama sąlyga, tada padaryk štai ką. Jokio kodo ir jokios programavimo kalbos, kurią reikėtų mokytis.",
+        "tech": "Taisyklė yra tipizuotas dokumentas iš paleidiklių, sąlygų, žingsnių ir režimo, aprašytas JSON Schema. Rengyklė tą pačią taisyklę rodo keturiais būdais: paprastai, išplėstai, kaip tekstą ir kaip eigą. Taisyklę gali paleisti ir kitos paslaugos žiniatinklio užklausa."
+      },
+      "checked": {
+        "name": "Patikrinama išsaugant",
+        "text": "Taisyklė, kuri negali veikti, atmetama dar prieš pirmą paleidimą, o visas problemas matai iš karto.",
+        "tech": "Išsaugant taisyklę patikrinami reiškinių tipai ir vienetai; atsakyme įvardijama kiekviena problema, ne tik pirmoji."
+      },
+      "replay": {
+        "name": "Išbandoma su vakarykšte diena",
+        "text": "Išbandyk taisyklę su tariamomis reikšmėmis arba pakartok ją su praėjusiomis dienomis, dar prieš ja pasikliaujant.",
+        "tech": "Bandomasis paleidimas naudoja tariamas reikšmes bei baigtis ir nieko nesiunčia; pakartojimas paleidžia taisyklę su įrašyta istorija."
+      },
+      "why": {
+        "name": "Kiekvienas paleidimas paaiškintas",
+        "text": "Kiekvienas paleidimas rodo, kas jį pradėjo ir kaip atsakė kiekvienas įrenginys. Paklausk bet kurio įrenginio, kodėl jis pasikeitė.",
+        "tech": "Kiekvienas paleidimas palieka pėdsaką, o kiekvienas pokytis namuose turi savo priežastį, todėl namų veikla gali atsakyti, kodėl taip įvyko."
+      },
+      "hunches": {
+        "name": "Taisyklės, kurias pasiūlo HomeSM",
+        "text": "HomeSM pastebi, ką darai kiekvieną vakarą, ir pasiūlo iš to padaryti taisyklę.",
+        "tech": "Apskaičiuojama namuose kartą per naktį, suskaičiuojant, kas vyko per pastarąsias dvi savaites: jokio DI, ir niekas neišeina iš valdiklio. Pasiūlymas nieko nedaro, kol nepadarai iš jo taisyklės."
+      },
+      "health": {
+        "name": "Taisyklės, į kurias verta pažvelgti",
+        "text": "HomeSM praneša, kai taisyklė nustoja veikti arba kai dvi taisyklės kovoja dėl vienos lempos.",
+        "tech": "Sąraše įvardijama kiekviena taisyklė su problema ir pati problema: įrenginio nebėra, paleidimai nepavyksta, taisyklė paleidžia pati save, dvi taisyklės tą patį įrenginį nustato priešingai."
+      },
+      "scenes": {
+        "name": "Scenos, režimai ir šviesa, kuri seka saulę",
+        "text": "Vienas palietimas – ir filmų vakaras. Režimai „Namie“, „Ne namie“, „Naktis“ ir „Atostogos“. Šviesa, kuri seka saulę, ir tylos valandos naktį.",
+        "tech": "Scenos ir kambarių nuotaikos; vienas namų režimas, kurį gali skaityti kiekviena taisyklė, nustatomas pagal tai, kas namie; Adaptive Lighting ir šviesa pagal judesį bei apšvietimą; tylos valandos, kurios naktį pritemdo ir sušvelnina tai, ką daro taisyklės. Pagalbininkai laikmačiams, skaitikliams, savaitės tvarkaraščiams, formulėms, statistikai ir darbo dienoms su šventinėmis dienomis."
+      },
+      "speak": {
+        "name": "Muzika, radijas ir balsas",
+        "text": "Paleisk radijo stotį ar muziką iš savo NAS, o garsiakalbis tegul pasako, kad skalbiniai išskalbti.",
+        "tech": "Radijo stotys ir medijos bibliotekos per UPnP (NAS, Plex, Jellyfin) Sonos, Chromecast ir kituose grotuvuose. Taisyklės žingsnis ištaria sakinį per tavo garsiakalbius ElevenLabs balsu, su tavo raktu."
+      }
+    }
+  },
+  "ai": {
+    "name": "Su DI",
+    "title": "Nuo pat pradžių sukurta dirbti su DI.",
+    "lead": "Klausk apie savo namus savais žodžiais per DI asistentus, tokius kaip {claude}. Jie turi tavo teises ir nieko daugiau, o veikia per vietinį MCP serverį pačioje HomeSM, tavo namuose. Dabar tai bandoma.",
+    "items": {
+      "rights": {
+        "name": "Tavo žodžiai, tavo teisės",
+        "text": "Asistentas mato ir daro tik tai, ką gali matyti ir daryti tu. Svečio asistentas mato tik tai, ką mato svečias.",
+        "tech": "MCP serveris yra vietinis: jis yra HomeSM dalis ir atsako tavo namų tinkle per {transport} adresu {code}, su nustatymuose sukurtu prieigos raktu. Iš interneto jis nepasiekiamas. Viskas, ką daro asistentas, įrašoma kaip asistento veiksmas to žmogaus vardu, o žmogus bet kada gali atšaukti jo prieigą. Įrankiai aprašyti [MCP sutartyje](mcp)."
+      },
+      "confirm": {
+        "name": "Spynoms, signalizacijai ir garažui reikia tavo patvirtinimo",
+        "text": "Asistentas negali atrakinti durų, išjungti apsaugos ar pajudinti garažo vartų, kol to nepatvirtini.",
+        "tech": "Saugomų rūšių komandoms (spynoms, signalizacijai, garažo ir kiemo vartams) reikia žmogaus patvirtinimo. Asistentas, kuris negali paklausti, atmetamas, kaip ir komanda, kurios žmogus neturi teisės siųsti."
+      },
+      "drafts": {
+        "name": "Taisyklių juodraščiai, kuriuos patvirtini tu",
+        "text": "Asistentas gali parengti taisyklės, rutinos ar scenos juodraštį. Jis nieko nedaro, kol žmogus jo nepatvirtina.",
+        "tech": "Juodraštis tikrinamas kaip bet kuri taisyklė ir laukia rengyklėje. Įjungti jį gali tik žmogus."
+      },
+      "step": {
+        "name": "DI kaip taisyklės žingsnis",
+        "text": "Viename iš savo žingsnių taisyklė gali užduoti klausimą DI modeliui, Claude arba Gemini, su tavo raktu.",
+        "tech": "Žingsnis siunčia modeliui klausimą ir tavo pasirinktas reikšmes, su tavo raktu."
+      },
+      "typed": {
+        "name": "Namai, kuriuos modelis supranta",
+        "text": "Kiekvienas įrenginys, kambarys ir reikšmė turi tipą, todėl modelis supranta tavo namus iš tipų, ne vien iš pavadinimų.",
+        "tech": "Įrenginiai aprašyti pagal galimybes ir rūšis, o taisyklių formatas yra įrankis, kurį asistentas perskaito. Programos tą patį gauna per OpenAPI sutartį."
+      },
+      "develop": {
+        "name": "Atvira kūrimui su DI",
+        "text": "Pati HomeSM atvira kūrimui su DI: DI programavimo įrankis čia randa aiškias sutartis, dokumentus ir patikras, su kuriomis gali dirbti.",
+        "tech": "Kiekviena sąsaja turi mašinai suprantamą sutartį su patikrintais pavyzdžiais, saugykla programavimo asistentui pasako projekto taisykles, o viena komanda paleidžia visas patikras prieš sujungiant pakeitimą."
+      }
+    }
+  },
+  "family": {
+    "name": "Šeimos gyvenimas",
+    "title": "Tavo šeimos diena vienoje programėlėje.",
+    "lead": "Kalendorius visiems, bendri sąrašai, pokalbiai ir vaikams sukurtas rodinys, greta šviesos ir šildymo. Kiekvienas mato tai, kas jam skirta.",
+    "alt": "Šeimos savaitė kalendoriuje: kiekvienas kalendorius savos spalvos, o prie kiekvieno įvykio – jo žmogus.",
+    "items": {
+      "calendar": {
+        "name": "Šeimos kalendorius",
+        "text": "Visų įvykiai vienoje vietoje, nuo dienos iki mėnesio, taip pat ir tavo telefono kalendoriaus programėlėje. Matyk, kada du vieno žmogaus įvykiai susikerta, ir koks oras bus ten, kur vyks įvykis.",
+        "tech": "Diena, savaitė, mėnuo ir artimiausi įvykiai, taip pat rinkiniai, tokie kaip „Šeima“ ar „Aš“. Įrašyk įvykį viena eilute, pavyzdžiui: Plaukimas @Amy pn 17:00 kas savaitę. HomeSM saugomi kalendoriai, kuriuos iPhone, Mac, Thunderbird ir Android su DAVx5 rodo ir keičia savo programėlėse; kalendoriai, abiem kryptimis sinchronizuojami su bet kuriuo CalDAV serveriu arba skaitomi iš bendrinamos nuorodos; šventinės dienos ir mokinių atostogos; priminimai. Sieniniame ekrane tai šeimos lenta: iki septynių dienų, su šiandienos namų ruošos darbais. Susikertantys įvykiai pažymimi ir apie juos įspėjama, bet jie niekada neblokuojami. Orai gaunami iš MET Norway maždaug devynioms dienoms į priekį: iš namų išeina tik vieta, suapvalinta maždaug iki kilometro. Įvykis gali paleisti taisyklę, o taisyklė – pridėti įvykį."
+      },
+      "kids": {
+        "name": "Vaikams sukurtas rodinys",
+        "text": "Dideli paveikslėliai ir mažai žodžių: diena kaip kelias, kas vyksta dabar ir kas bus toliau, darbai su žvaigždutėmis ir kiek naktų liko miegoti iki gimtadienio.",
+        "tech": "Vaikui pagal numatytuosius nustatymus atsidaro vaikų rodinys, juo gali prasidėti ir sieninis ekranas: dabartinis įvykis besipildančiame žiede, ką į jį pasiimti, savaitė kaip dienų burbulai, namų ruošos darbai iš sąrašų su žvaigždutėmis, keturi norai ir „Perskaityk man“ per naršyklę arba namų garsiakalbį."
+      },
+      "chat": {
+        "name": "Pokalbiai su šeima ir su namais",
+        "text": "Kalbėkis su visais namie ir dalykis nuotraukomis. Pasakyk namams labanakt, ir jie padarys tai, ką pasirinkai, ir atsakys.",
+        "tech": "Šeimos, grupių ir dviejų žmonių pokalbiai saugomi tavo valdiklyje; net administratorius negali atidaryti pokalbio, kuriame nedalyvauja. Taisyklė išgirsta, kas pasakoma namams, ir į tai atsako, su mygtukais ir atsakymo laukimu."
+      },
+      "lists": {
+        "name": "Bendri sąrašai",
+        "text": "Pirkinių, užduočių ir namų ruošos sąrašai visiems namams. Pasakyk, kad eini apsipirkti, ir šeima papildys sąrašą, kol būsi parduotuvėje.",
+        "tech": "Įrašyk „Pienas, 2 l“, ir kiekis nustatytas. Skyriai tavo parduotuvės tvarka, nuotraukos, šablonai, eilės tvarka, pasikartojimai, priminimai ir apdovanojimai, taip pat matyti, kas ką pridėjo."
+      },
+      "alarm": {
+        "name": "Žadintuvas, kuris žino tavo dieną",
+        "text": "Jis pažadina anksčiau, kai pirmasis įvykis ankstyvas, ir praleidžia šventes bei atostogas. Namai gali pabusti kartu su tavimi: šviesa pamažu ryškėja, o žaliuzės atsidaro.",
+        "tech": "Laikas kiekvienai savaitės dienai; anksčiau dėl ankstyvų įvykių, pagal numatytuosius nustatymus 45 minutės prieš pirmąjį ir niekada anksčiau nei 05:30; praleidžia šventines dienas, laisvadienius ir atostogas. Žadintuvas yra įspėjimas su mygtukais „Atidėti“ ir „Išjungti“ žmogaus telefone, atidarytose naršyklėse ir sieniniame ekrane, o tylos valandos jo niekada nesulaiko. Paruošta taisyklė „Pabusti kartu su namais“ pamažu didina šviesą nuo šiltos baltos, atidaro žaliuzes, pasisveikina per garsiakalbį ir iš anksto pašildo."
+      }
+    }
+  },
+  "energy": {
+    "name": "Energija",
+    "title": "Pamatyk, kur keliauja energija.",
+    "lead": "Elektra, dujos ir vanduo, o jei turi – ir saulė bei kaupiklis: ką suvartojo kiekvienas kambarys ir įrenginys, kas nuolat veikia ir kada geriausia skalbti.",
+    "alt": "Energijos puslapis: iš kur atėjo dienos energija ir kur ji nukeliavo.",
+    "items": {
+      "flow": {
+        "name": "Iš kur atėjo ir kur nukeliavo",
+        "text": "Dienos vaizdas: iš elektros tinklo, saulės ir kaupiklio – į kambarius ir įrenginius.",
+        "tech": "Energijos puslapyje yra apžvalga ir skirtukai „Elektra“, „Kambariai“, „Dujos“, „Vanduo“ ir „Dabar“, pagal dieną, savaitę, mėnesį, metus arba atsiskaitymo laikotarpį, palyginti su ankstesniu laikotarpiu ir praėjusiais metais. Kiekvienos dienos suvestinė saugoma visam laikui, su mažataršės energijos dalimi elektros tinkle. Šiuo puslapiu gali prasidėti ir sieninis ekranas."
+      },
+      "prices": {
+        "name": "Tavo kainomis",
+        "text": "Ką suvartojo kiekvienas įrenginys ir kambarys ir kiek tai kainavo pagal tavo tarifą.",
+        "tech": "Tarifai kiekvieniems namams: elektrai, elektros atidavimui į tinklą, dujoms, vandeniui ir šilumai. Jie gali būti pastovūs, pagal paros laiką arba kas ketvirtį valandos, su paruoštais šalių nustatymais, abonentiniais mokesčiais ir mokesčiais už galią. Apie skaitiklius vieną kartą paklausiama, ką jie matuoja. Įkelk savo tiekėjo failą, patikrink elektros sąskaitą ir išsaugok bet kurį laikotarpį kaip CSV."
+      },
+      "solar": {
+        "name": "Saulė ir kaupiklis",
+        "text": "Saulės elektrinė ir namų kaupiklis tame pačiame vaizde, su saulės dalimi kiekvieno įrenginio suvartojime.",
+        "tech": "Saulės inverteriai ir kaupikliai: SMA, SolarEdge, KOSTAL ir kiti per SunSpec, Fronius, Tesla Powerwall 2 ir Powerwall+, Huawei ir Sungrow; balkono saulės elektrinės per OpenDTU, išmanieji skaitikliai per P1 prievadą ir skaitikliai per Shelly, ESPHome, MQTT, Z-Wave ir Matter. Kaupiklio energijos sudėtis išlaikoma iš dienos į dieną, todėl sukaupta saulė lieka saule. Taip pat pertekliaus tvarkyklė ir šilumos siurblio COP."
+      },
+      "alerts": {
+        "name": "Pranešama laiku",
+        "text": "Pranešimas, kai kas nors paliekama įjungta, nutyla skaitiklis, nesustoja bėgti vanduo arba dienos suvartojimas gerokai didesnis nei įprastai.",
+        "tech": "Namų energijos įrenginys turi paruoštus įspėjimus, kiekvieną įjungi pagal poreikį: palikta įjungta, skaitiklis tyli, gerokai daugiau nei įprastai, kaina, bėga vanduo, biudžetas, galios riba ir fazės. Nuolatinis suvartojimas ir pastovi galia randami automatiškai."
+      },
+      "family": {
+        "name": "Padeda visa šeima",
+        "text": "Šio vakaro planas nurodo geriausias valandas skalbyklei, indaplovei ir džiovyklei, o vaikai už žvaigždutes medžioja tai, kas nuolat veikia.",
+        "tech": "Savaitės eilutė ir mėnesio laiškas; tikslai ir biudžetai su vienu paraginimu per laikotarpį; elektros medžioklė su komandos žvaigždutėmis; taupymo valanda visiems namams; bendra pastato saulės elektrinė, dalijama pagal nurodytą raktą."
+      }
+    }
+  },
+  "remember": {
+    "name": "Prisiminti",
+    "title": "Kas įvyko ir kiek suvartota.",
+    "lead": "HomeSM saugo tavo namų istoriją: kiekvieną rodmenį kaip diagramą ir kiekvieno pakeitimo įrašą, su galimybe grįžti atgal.",
+    "alt": "Klimato jutiklio puslapis: dabartinė temperatūra ir drėgmė bei dienos temperatūra diagramoje.",
+    "items": {
+      "history": {
+        "name": "Istorija ir diagramos",
+        "text": "Žiūrėk bet kurį dienos, savaitės ar mėnesio rodmenį aiškioje diagramoje.",
+        "tech": "Matavimai ir penkių minučių statistika saugomi dešimt dienų, valandų statistika – be apribojimų. Rodmenis galima kopijuoti ir į savo InfluxDB, 1, 2 arba 3 versijos, tokiems įrankiams kaip Grafana."
+      },
+      "undo": {
+        "name": "Pakeitimai, kuriuos gali anuliuoti",
+        "text": "Daugumą sąrankos pakeitimų galima anuliuoti, todėl gali žengti žingsnį atgal, kai kas nors ne taip.",
+        "tech": "Saugomos konfigūracijos versijos: vienų metų pakeitimai, kiekvienas anuliuojamas vienu palietimu. Pašalintas įrenginys ar žmogus šiuo būdu negrįžta. Išsaugotos taisyklių versijos lieka."
+      }
+    }
+  },
+  "together": {
+    "name": "Gyventi kartu",
+    "title": "Sukurta visiems, kurie čia gyvena.",
+    "lead": "Kiekvienas mato namus taip, kaip turėtų. Svečias gauna vieną kambarį, vaikas negali atidaryti lauko durų, o kiekvieno meniu yra savas.",
+    "alt": "Žmogaus puslapis: namie nuo tada, kai išgirstas žymeklis kuprinėje, iš kur HomeSM tai žino, kas gali tai matyti, ir grupės.",
+    "items": {
+      "people": {
+        "name": "Žmonės, grupės ir svečiai",
+        "text": "Suteik kiekvienam žmogui, grupei ar svečiui teises pagal kambarį ir įrenginį, tavo pasirinktomis valandomis.",
+        "tech": "Teisės pagal kambarį ir įrenginį viename komandų kelyje; grupės grupėse; valandos, kuriomis teisės galioja; tik namų tinklas; prisijungimas su antruoju žingsniu iš autentifikavimo programėlės."
+      },
+      "presence": {
+        "name": "Kas namie ir kur",
+        "text": "HomeSM žino, kas namie, iš telefonų ir žymeklių, o kiekvienas pats nusprendžia, ar leisti tai sekti. Kiekvienas gali iš telefono bendrinti, kur yra, o žemėlapis rodo jį kartu su vietomis, tokiomis kaip darbas ar mokykla.",
+        "tech": "Buvimas namie nustatomas pagal telefonus Wi-Fi tinkle (Linux ir SMHUB), Bluetooth žymeklius ir įrenginius, kuriuos mato maršrutizatorius. Kas tai sau išjungia, tas vienintelis gali vėl įjungti. Kai taisyklė tau grįžtant atrakina duris, telefonas pirmiausia paklausia tavęs. Zonos yra apskritimai aplink vietas, o saugoma tik naujausia vieta, atmintyje: HomeSM niekada nesaugo vietos žemėlapyje. Telefonas bendrina savo vietą tik per saugų namų adresą, pavyzdžiui, Remote Link."
+      },
+      "menu": {
+        "name": "Tavo asmeninis meniu",
+        "text": "Į pradžią dėk tai, ką naudoji dažniausiai, su atskiru meniu telefonui, planšetei ir kompiuteriui.",
+        "tech": "Kiekvieno žmogaus pasirinkti punktai ir jų tvarka keliauja su juo į kiekvieną naršyklę. Administratoriai pasirenka, kas gali būti kiekviename meniu, visiems arba vienam žmogui; teisės lieka skiltyje „Žmonės“, o į meniu neįtrauktas puslapis vis tiek atsidaro savo adresu."
+      },
+      "notify": {
+        "name": "Pranešimai",
+        "text": "Įspėjimai atidarytoje programėlėje, Android programėlėje, pokalbių programėlėje arba el. paštu, reikiamam žmogui, su nuotrauka, kai ji padeda.",
+        "tech": "Naršyklė, kol joje atidaryta HomeSM, Android programėlė su atsakymo mygtukais, Telegram su tavo žodžiais, kurie paleidžia rutinas, Slack, Microsoft Teams, Element, el. paštas, ntfy, Pushover, žiniatinklio užklausa ir SMS žinutės, kai SMHUB turi modemą; pasirenkama kiekvienam žmogui."
+      }
+    }
+  },
+  "connect": {
+    "name": "Prijungti",
+    "title": "Tavo įrenginiai, kad ir kokia kalba jie kalbėtų.",
+    "lead": "Radijo tinklai, Wi-Fi, kabeliai ir MQTT veikia greta vienuose namuose. Antras tos pačios rūšies tinklas pridedamas taip pat kaip pirmasis, su savo radijo adapteriu.",
+    "items": {
+      "several": {
+        "name": "Keli vienos rūšies tinklai",
+        "tech": "Kiekvienas tinklas turi savo radijo adapterį, kanalą, raktus ir atsarginę kopiją."
+      },
+      "bring": {
+        "name": "Atsinešk savo Zigbee tinklą",
+        "text": "Pereini iš Zigbee2MQTT arba turi radijo adapterį, kuriame jau yra tinklas? HomeSM perima tinklą, ir tavo įrenginiai lieka susieti.",
+        "tech": "Iš paties radijo adapterio arba iš Zigbee2MQTT failo coordinator_backup.json. Tada prijunk lempas per Touchlink arba įrenginius diegimo kodu, susiek pultelį tiesiai su lempa, kurk grupes, rask geriausią kanalą ir patikrink tinklą."
+      },
+      "replace": {
+        "name": "Pakeisk sugedusį įrenginį",
+        "text": "Naujas lizdas ar jutiklis užima senojo vietą, net jei yra kitos rūšies: pavadinimas, kambarys, taisyklės ir istorija lieka.",
+        "tech": "Prieš keitimą sąraše parodoma viskas, kas naudoja senąjį įrenginį, ir ar naujasis taip pat tai moka. Įrenginys, kuris tik nutilo, grąžinamas žingsnis po žingsnio, su viskuo, ką turėjo."
+      },
+      "guide": {
+        "name": "Pagalba žingsnis po žingsnio",
+        "text": "Pasakyk, kaip įrenginys jungiasi, ir HomeSM paieškos jo tavo tinkle arba įjungs susiejimo režimą ir padės atlikti visa kita.",
+        "tech": "Kiekviena integracija programėlėje turi savo sąranką su paaiškinimais. Prisijungęs įrenginys gauna pavadinimą, priskiriamas kambariui ir rodomas pradžios ekrane."
+      },
+      "described": {
+        "name": "Įrenginiai, aprašyti be kodo",
+        "text": "Pridėk paprastą įrenginį, kuris kalba HTTP, MQTT arba Modbus TCP: užtenka jį aprašyti faile.",
+        "tech": "Aprašas susieja įrenginio reikšmes ir komandas su galimybėmis, o programėlėje tam yra rengyklė ir bandymo įrankis."
+      },
+      "integrations": {
+        "name": "Daug įtaisytų integracijų",
+        "text": "Įrenginių gamintojai, medija, tinklo įrankiai ir internetinės paslaugos – viskas viename atsisiuntime.",
+        "tech": "Kiekviena integracija yra HomeSM modulis, prižiūrimas ir atnaujinamas kartu su ja."
+      }
+    }
+  },
+  "homes": {
+    "name": "Daug namų",
+    "title": "Viena programėlė visiems namams, kuriais rūpiniesi.",
+    "lead": "Namas su nameliu sode, atostogų namai, tėvų butas ar visas pastatas: HomeSM kiekvienus namus laiko atskirai ir leidžia juos visus pasiekti iš vienos vietos.",
+    "items": {
+      "several": {
+        "name": "Keli namai vienoje sistemoje",
+        "text": "Iki {homes} namų dalijasi viena HomeSM ir jos radijo adapteriais, kiekvieni su savo kambariais, taisyklėmis, žmonėmis ir laiko juosta.",
+        "tech": "Namai atskirti viename branduolyje. Įrenginį galima perkelti iš vienų namų į kitus, o tinklas aptarnauja visus namus arba tuos, kuriuos pasirenki."
+      },
+      "building": {
+        "name": "Daugia\u00adbutis",
+        "text": "Viena sistema visam pastatui. Kiekvienas butas lieka privatus, o įėjimas ir garažas yra bendri.",
+        "tech": "Sistema su butais ir bendromis erdvėmis, su kiekvieno buto nariais, įsikėlimo kodais ir išsikėlimu, kuris perduoda butą toliau."
+      },
+      "linked": {
+        "name": "Susieti namai",
+        "text": "Rūpinkis tėvų butu iš savo namų programėlės. Matai ir valdai tai, kuo jie dalijasi, ir nieko daugiau.",
+        "tech": "Ryšys sukuriamas vienkartiniu kodu iš kitų namų, o vieni namai gali turėti iki {links} ryšių. Tada pasirinkti tų namų įrenginiai tiesiogiai rodomi tavo namuose, taisyklėms, scenoms ir kortelėms.",
+        "lan": "Per tavo tinklą arba VPN",
+        "relay": "Per Remote Link"
+      }
+    }
+  },
+  "remote": {
+    "name": "Iš bet kur",
+    "title": "Pasiek savo namus iš toli.",
+    "lead": "Naudok į HomeSM įtaisytą Tailscale, savo WireGuard serverį arba jau turimą VPN. Arba išbandyk Remote Link – ryšį vienu paspaudimu, kurį kuriame ir kurį jau galima bandyti. Nė vienam iš jų nereikia keisti maršrutizatoriaus nustatymų. Dinaminiam DNS, kad turėtum savo vardą, reikia atviro prievado.",
+    "more": "Apie Remote Link"
+  },
+  "trust": {
+    "name": "Pasitikėjimas",
+    "title": "Veikia toliau pati.",
+    "lead": "Tavo namai veikia tavo įrangoje, be interneto ir be paskyros. Sugedusi dalis pati pasileidžia iš naujo, o vienas failas sugrąžina tavo namus.",
+    "items": {
+      "offline": {
+        "name": "Veikia be interneto",
+        "text": "Šviesa, taisyklės ir programėlė veikia ir be interneto. Paskyros nereikia.",
+        "tech": "Pirmiausia vietoje: HomeSM jungiasi prie interneto tik dėl to, ką įvardija, pavyzdžiui, naujinių ir žemėlapio, o prie kiekvienos taisyklės parašyta, ar jai reikia interneto."
+      },
+      "restart": {
+        "name": "Sugedusi dalis pasileidžia iš naujo viena",
+        "text": "Kiekviena įrenginių rūšis yra atskira programa. Jei viena sustoja, ji pasileidžia iš naujo, o likę namai veikia toliau.",
+        "tech": "Kiekvienas modulis turi savo atminties ribą (tik ne sistemoje Windows) ir pasileidžia iš naujo po vis ilgesnės pauzės; tas, kuris vis genda, sustabdomas ir įvardijamas modulių puslapyje. Jei branduolys negali pasileisti įprastai, jis pasileidžia saugiuoju režimu."
+      },
+      "backup": {
+        "name": "Atsarginės kopijos su radijo tinklais",
+        "text": "Viename faile telpa visi tavo namai, kartu su Zigbee tinklu. Atkurk jį tos pačios rūšies kompiuteryje su to paties tipo Zigbee radijo adapteriu, ir įrenginiai prisijungs be naujo susiejimo.",
+        "tech": "Vientisa visų duomenų bazių ir kiekvieno modulio duomenų kopija su SHA-256 aprašu. Atsarginė kopija daroma prieš kiekvieną naujinį. Vienus iš kelių namų galima atkurti ar perkelti atskirai. Po atkūrimo reikia iš naujo prijungti Remote Link ir susietus telefonus; kitame kompiuteryje – ir VPN bei susietas kalendorių paskyras."
+      },
+      "path": {
+        "name": "Vienas kelias kiekvienai komandai",
+        "text": "Palietimas, taisyklė, asistentas ar kita programa: kiekviena komanda pereina tą pačią patikrą, kas ką gali daryti.",
+        "tech": "Teisės, saugomos rūšys ir tylos valandos yra viename komandų kelyje, o prie kiekvienos komandos lieka įrašyta, kas ją išsiuntė."
+      },
+      "updates": {
+        "name": "Naujiniai, kai tu pasakai",
+        "text": "HomeSM praneša, kai yra nauja versija: kas naujo, kiek reikės atsisiųsti ir kiek maždaug tai užtruks. Niekas neįdiegiama, kol nepaspaudi „Atnaujinti“.",
+        "tech": "HomeSM pažiūri į savo versijų sąrašą GitHub praėjus 24 valandoms po paskutinio karto ir praneša administratoriams apie naują versiją. Paspaudus „Atnaujinti“, failą ji ima tik iš pačios HomeSM saugyklos, patikrina jo SHA-512, padaro namų atsarginę kopiją, įdiegia naują versiją ir pasileidžia iš naujo. Taip yra Linux, Docker, SMHUB, Windows ir macOS; Android įrenginyje atsisiunčiama programėlė, o prieš ją įdiegiant Android paklausia. Tai jau sukurta, o pradės veikti nuo pirmosios versijos."
+      },
+      "pq": {
+        "name": "Postkvantinės saugumo priemonės",
+        "text": "Kur HomeSM valdo abu ryšio galus, jį kartu saugo klasikinis ir postkvantinis metodai, todėl užpuolikui tektų įveikti abu.",
+        "tech": "Hibridinis apsikeitimas raktais, X25519 su ML-KEM-768 (FIPS 203), tarp namų ir Remote Link bei tarp HomeSM programėlės ir namų; per Remote Link jį gauna ir naršyklė, kuri jį siūlo. Nustatymuose prie kiekvieno prisijungusio įrenginio matyti, ar jo ryšiai iš išorės buvo apsaugoti postkvantiniu būdu, o vienu jungikliu galima to reikalauti. Naršyklė tavo namų sertifikatą vis dar tikrina klasikiniu būdu, įrenginiai lieka su savo apsauga, o šio sprendimo dar neperžiūrėjo niekas už HomeSM ribų."
+      }
+    }
+  },
+  "build": {
+    "name": "Kurti su HomeSM",
+    "title": "Atvira tavo rašomoms programoms.",
+    "lead": "Viską, ką daro programėlė, gali daryti ir programa. Su modulių kūrimo rinkiniu tavo modulis gali prijungti įrenginius, kurių HomeSM dar nepažįsta.",
+    "items": {
+      "api": {
+        "name": "API",
+        "text": "REST ir tiesioginiai įvykiai per WebSocket, kad tavo programos galėtų skaityti ir valdyti namus.",
+        "tech": "[OpenAPI sutartis](api) yra tiesos šaltinis: iš jos sudaromi žiniatinklio programėlės tipai, ir pagal ją tikrinamas kiekvienas branduolio atsakymas. Per webhook taisyklę gali paleisti bet kuri paslauga."
+      },
+      "kit": {
+        "name": "Modulių kūrimo rinkinys",
+        "text": "Parašyk modulį naujai įrenginių šeimai Rust kalba, pagal šabloną su veikiančiu pavyzdžiu ir jo testais.",
+        "tech": "Modulis su branduoliu kalbasi pagal versijuojamą [JSON-RPC sutartį](modules) per vietinį lizdą (socket) ir veikia kaip atskira programa."
+      },
+      "market": {
+        "name": "Prekyvietė",
+        "text": "Programėlės, įrenginių aprašai ir taisyklių receptai, iš HomeSM ir bendruomenės, įdiegiami HomeSM nustatymuose.",
+        "tech": "Įrenginių aprašai ir receptai yra duomenys, niekada ne kodas. Prekyvietės programėlė yra programa iš paties autoriaus GitHub saugyklos. Ji veikia kaip atskiras procesas ir kompiuteryje turi tas pačias teises kaip HomeSM. Dalytis bus galima, kai atsidarys prekyvietė: užpildai formą, o sprendžia automatinė patikra."
+      }
+    },
+    "licence": {
+      "closed": "Branduolys, žiniatinklio programėlė ir modulių kūrimo rinkinys bus paskelbti kaip atvirojo kodo programinė įranga pagal {licence} licenciją kartu su pirmąja vieša versija.",
+      "open": "Branduolys, žiniatinklio programėlė ir modulių kūrimo rinkinys yra atvirojo kodo programinė įranga pagal {licence} licenciją."
+    }
+  },
+  "status": {
+    "eyebrow": "Būklė",
+    "title": "Kiek pažengta",
+    "lead": "HomeSM versija dabar yra {version}. Ne visos dalys vienodai pažengusios, todėl čia parašyta, ko tikėtis iš kiekvienos.",
+    "part": {
+      "label": "HomeSM dalys ir kiek kiekviena pažengusi",
+      "name": "Dalis",
+      "stage": "Etapas",
+      "means": "Ko tikėtis",
+      "via": "{network} per programėlę {app}",
+      "core": "Branduolys: programėlė, kambariai, taisyklės, žmonės, istorija ir atsarginės kopijos"
+    },
+    "means": {
+      "production": "Tinka kasdieniam naudojimui.",
+      "candidate": "Baigta ir paskutinį kartą bandoma, prieš laikant ją tinkama kasdieniam naudojimui. Su įrenginių modeliais, kurių dar niekas neišbandė, gali tekti padirbėti.",
+      "dev": "Veikia ir skirta išbandyti. Dar gali keistis ir sugesti."
+    },
+    "unreleased": "Pirmoji vieša versija dar ruošiama."
+  }
+}

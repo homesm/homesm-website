@@ -1,0 +1,282 @@
+{
+  "platforms": {
+    "smhub": {
+      "name": "SMHUB",
+      "note": "Referansehuben. HomeSM er en app på den.",
+      "steps": [
+        "Slå på SMHUB-en din.",
+        "Åpne Apper på siden til SMHUB-en og installer HomeSM.",
+        "Åpne {address} og sett opp hjemmet ditt."
+      ],
+      "different": "HomeSM svarer på port {port}, ved siden av hubens egne sider, og starter sammen med huben. Hvis zeesm eller Zigbee2MQTT kjører på huben, må du slå det av i Apper først: HomeSM bruker den samme Zigbee-radioen."
+    },
+    "linux-x86-64": {
+      "name": "Linux, x86-64",
+      "note": "Ett arkiv, ingen avhengigheter.",
+      "steps": [
+        "Pakk ut arkivet i /opt.",
+        "Legg til systembrukeren homesm.",
+        "Kopier de to systemd-enhetene og start dem.",
+        "Åpne {address}."
+      ],
+      "different": "Radioprogrammene ligger i arkivet. Uten systemd kan hvilken som helst tjenestebehandler starte HomeSM. Vil du bare prøve det, pakk ut arkivet og dobbeltklikk på homesm."
+    },
+    "windows-x64": {
+      "name": "Windows, x64",
+      "note": "Pakk ut og kjør: ett program, uten installasjonsprogram.",
+      "steps": [
+        "Pakk ut zip-filen.",
+        "Dobbeltklikk på homesm.exe.",
+        "Nettleseren din åpner {address}."
+      ],
+      "different": "Til å begynne med svarer HomeSM bare på denne PC-en. Start det med {command}, så kan mobiler og nettbrett hjemme også åpne det. Det har ikke noe eget vindu: Ikonet vises ved siden av klokken, med en meny der du åpner eller lukker HomeSM. Ved første oppstart spør det om det skal starte sammen med Windows, slik at hjemmet ditt er der igjen etter at PC-en har startet på nytt. Det kjører bare mens du er logget på Windows. Det finnes ikke noe installasjonsprogram og ingen tjeneste. Hjemmet ditt ligger i datamappen ved siden av programmet, og modulene kjører uten minnegrenser. Thread, og oppsett av Matter-enheter over Bluetooth, krever Linux."
+    },
+    "docker-x86-64": {
+      "name": "Docker",
+      "note": "Et minimalt image for x86-64 og ARM 64-bit, publisert på GitHub med hver utgivelse.",
+      "steps": [
+        "Hent imaget fra registeret til GitHub når den første utgivelsen er ute.",
+        "Kjør det med et volum for dataene til hjemmet ditt.",
+        "Åpne {address}."
+      ],
+      "different": "Imaget inneholder HomeSM og ingenting annet, ikke engang et skall, og kjører som en vanlig bruker. Også her oppdaterer du HomeSM fra appen: den nye versjonen ligger i volumet sammen med hjemmet ditt. Bak en publisert port hører ikke HomeSM enheter som melder seg selv; på Linux løser vertsnettverk (host networking) det."
+    },
+    "linux-arm64": {
+      "name": "Linux, ARM 64-bit",
+      "note": "Ett arkiv for 64-bit ARM, for eksempel en Raspberry Pi 3, 4 eller 5, med radioprogrammene."
+    },
+    "linux-armv7": {
+      "name": "Linux, ARM 32-bit",
+      "note": "Ett arkiv for 32-bit ARM, for eksempel en eldre Raspberry Pi, med radioprogrammene."
+    },
+    "riscv-generic": {
+      "name": "Linux, RISC-V",
+      "note": "Ett arkiv for 64-bit RISC-V-kort, for eksempel et Milk-V Duo S, med radioprogrammene."
+    },
+    "macos": {
+      "name": "macOS",
+      "note": "En versjon for Mac med Apple silicon og med Intel-prosessor. Radioprogrammene kommer senere.",
+      "steps": [
+        "Pakk ut arkivet.",
+        "Tillat programmet én gang i Terminal, slik README-filen forklarer, og start homesm.",
+        "Nettleseren din åpner {address}."
+      ],
+      "different": "Mac-versjonen har ikke Zigbee, Z-Wave, Matter, Thread, Tailscale eller WireGuard ennå; enheter på nettverket ditt virker. macOS ber deg tillate programmet første gang. Hjemmet ditt ligger i datamappen ved siden av programmet, og én sikkerhetskopifil flytter det til en hvilken som helst annen maskin."
+    },
+    "android-hub": {
+      "name": "Android-mobil eller -nettbrett",
+      "note": "Appen HomeSM Server gjør en Android-mobil eller et Android-nettbrett til huben i hjemmet ditt, også en gammel enhet, fra Android 8. Radioene er på nettverket, for eksempel en SLZB; USB-pinner og Bluetooth nås ikke."
+    },
+    "wall-panel": {
+      "name": "Et Android-nettbrett som veggskjerm",
+      "note": "I nettbrettets nettleser, med ?panel. Ingenting å installere.",
+      "steps": [
+        "Logg inn på nettbrettet.",
+        "Åpne «Innstillinger › Denne nettleseren › Veggskjerm» og trykk på «Gjør dette til en veggskjerm».",
+        "Eller åpne adressen til hjemmet ditt med ?panel på slutten."
+      ],
+      "different": "Panelet viser én side av startskjermen med større knapper og uten menyer. Det holder skjermen på og demper den om natten. For å gå ut holder du inne låsen i hjørnet i to sekunder."
+    }
+  },
+  "boards": {
+    "smhub-nano": { "note": "Én innebygd radio. Samme brikke og system som SMHUB Essentials." },
+    "smhub-essentials": { "note": "Innebygde Zigbee- og Thread-radioer, og en plass til Z-Wave." },
+    "milk-v-duo-s": {
+      "note": "Samme brikke som SMHUB."
+    },
+    "luckfox-pico-ultra": {
+      "note": "Et bitte lite kort med en 32-bit ARM-prosessor."
+    },
+    "laptop": {
+      "name": "Bærbar PC",
+      "note": "Linux eller Windows, 64-bit. En som står på hjemme."
+    },
+    "pc": {
+      "name": "PC",
+      "note": "Linux eller Windows, 64-bit. En stasjonær PC som står på hjemme."
+    },
+    "mini-pc": {
+      "name": "Mini-PC",
+      "note": "Linux eller Windows, 64-bit. Liten og stillegående, laget for å stå på."
+    },
+    "single-board": {
+      "name": "Enkortsdatamaskin"
+    },
+    "android-tablet": {
+      "name": "Android-mobil eller -nettbrett",
+      "note": "Selve HomeSM på en Android-mobil eller et Android-nettbrett, også på en gammel enhet."
+    },
+    "macbook": {
+      "note": "macOS på Apple silicon."
+    }
+  },
+  "footprint": {
+    "core": { "label": "Kjerne" },
+    "zigbee": { "label": "Zigbee" },
+    "matter": { "label": "Matter" },
+    "zwave": { "label": "Z-Wave" },
+    "thread": { "label": "Thread" },
+    "tailscale": { "label": "Tailscale" },
+    "phones": { "label": "Mobiler" },
+    "all": { "label": "Alt det ovenfor" },
+    "values": {
+      "memory": "~{mb} MB"
+    }
+  },
+  "remote-access": {
+    "tailscale": {
+      "title": "Tailscale",
+      "what": "Slå det på i Innstillinger, og godkjenn så huben i tailnettet ditt.",
+      "how": "HomeSM har sin egen Tailscale-klient, så ingen Tailscale-app kjører på huben. På en SMHUB bruker den omtrent {own} minne, der Tailscales egen app bruker omtrent {app}{note}. Den er laget for Tailscales kontrollserver og for Headscale, og er testet med Headscale. Med enheter med Tailscale 1.106 eller nyere bruker den Tailscales eget postkvante-håndtrykk."
+    },
+    "remote-link": {
+      "title": "Remote Link",
+      "what": "Alternativet til verktøyene du setter opp selv: en tilkobling med ett klikk som vi arbeider med. Med den når du hjemmet ditt uansett hvor i verden du er, med postkvante-sikkerhet. Den er allerede tilgjengelig for testing.",
+      "how": "Trykk på «Koble til dette hjemmet», bekreft e-postadressen din, så får hjemmet ditt sin egen adresse. Huben åpner utgående tunneler til et relé, som sender trafikken videre og ikke kan lese den. Ingenting å stille inn på ruteren. Forbindelsene bruker postkvante-nøkkelutveksling ved siden av den klassiske."
+    },
+    "wireguard": {
+      "title": "WireGuard",
+      "what": "Koble HomeSM til din egen WireGuard-server, og åpne hjemmet ditt fra hver enhet som er koblet til den.",
+      "how": "HomeSM kobler seg selv til serveren din og holder tunnelen åpen, så ingenting åpnes på ruteren din. Tunnelen kjører inne i HomeSM, ved siden av en hvilken som helst VPN maskinen allerede har, og en forhåndsdelt nøkkel lages for den som standard."
+    },
+    "ddns": {
+      "title": "Dynamisk DNS",
+      "what": "Nå hjemmet ditt med et eget navn, med en åpnet port på ruteren.",
+      "how": "Hjemmet ditt beholder ett navn mens adressen internettleverandøren gir det, endrer seg: DuckDNS, Cloudflare, deSEC, No-IP, Dynu eller en annen tjeneste. HomeSM krypterer ikke siden sin på denne veien, så sett en omvendt proxy med et sertifikat foran den, eller bruk en av de andre veiene."
+    },
+    "own-vpn": {
+      "title": "Din egen VPN",
+      "what": "Har du allerede en VPN? HomeSM virker bak den.",
+      "how": "HomeSM svarer på hjemmenettverket ditt, så enhver VPN som når nettverket ditt, når HomeSM."
+    }
+  },
+  "networks": {
+    "zigbee": {
+      "name": "Zigbee",
+      "gets": "Lys, stikkontakter, sensorer, knapper, persienner, termostater og radiatorventiler, låser, vifter og sirener, fra mange produsenter.",
+      "needs": "En Zigbee-radio med en brikke fra Texas Instruments eller Silicon Labs: den i en SMHUB, en USB-pinne eller en nettverkskoordinator som en SLZB.",
+      "several": "Opptil {networks} Zigbee-nettverk side om side, ett per radio, med opptil {devices} enheter til sammen."
+    },
+    "zwave": {
+      "name": "Z-Wave",
+      "gets": "Stikkontakter, brytere, dimmere, persienner, termostater, låser, sensorer og fjernkontroller, lagt til med QR-koden sin.",
+      "needs": "En Z-Wave-kontroller på USB, eller en som en SLZB gjør tilgjengelig over nettverket.",
+      "several": "Ett Z-Wave-nettverk per kontroller, flere side om side."
+    },
+    "matter": {
+      "name": "Matter",
+      "gets": "Enheter med Matter-logoen over Wi-Fi, Ethernet og Thread, og enheter delt fra andre Matter-apper med oppsettskoden sin. En kode deler også dine med dem.",
+      "needs": "Ingenting for Wi-Fi- og Ethernet-enheter. En Bluetooth-adapter på Linux for å sette opp nye enheter, og en Thread-radio for enheter på Thread.",
+      "several": "Flere Matter-nettverk, hvert med sine egne nøkler."
+    },
+    "thread": {
+      "name": "Thread",
+      "gets": "HomeSM er Thread-grenseruteren din, så Matter-enheter på Thread blir med i hjemmet ditt.",
+      "needs": "En Thread-radio: en i en SMHUB, en SLZB som gjør en tilgjengelig, eller en USB-pinne. Thread krever Linux.",
+      "several": "Opptil {networks} Thread-nettverk, ett per radio."
+    },
+    "bluetooth": {
+      "name": "Bluetooth",
+      "gets": "Sensorer og brikker som sender ut signaler, for eksempel fra Xiaomi, Govee, Ruuvi og SwitchBot: termometre, dør-, bevegelses- og lekkasjesensorer, knapper, og brikker som viser hvem som er i nærheten.",
+      "needs": "En Bluetooth-adapter på Linux, eller Bluetooth-proxyer i nettverket. SMHUB har sin egen."
+    },
+    "wifi": {
+      "name": "Wi-Fi-enheter",
+      "gets": "Shelly, WLED, ESPHome, Tasmota, TP-Link Kasa og Tapo, TV-er, høyttalere og kameraer på Wi-Fi-en din.",
+      "needs": "Ingenting. De må bare være på det samme nettverket."
+    },
+    "ethernet": {
+      "name": "Ethernet-enheter",
+      "gets": "Hue Bridges, rutere, UniFi-konsoller, NAS og UPS, skrivere og andre enheter med kabel.",
+      "needs": "Ingenting. De må bare være på det samme nettverket."
+    },
+    "mqtt": {
+      "name": "MQTT",
+      "gets": "HomeSMs egen MQTT-broker, og enhetene som andre programmer melder over MQTT, som Zigbee2MQTT-broer.",
+      "needs": "Ingenting ekstra. Bruk HomeSMs egen broker eller en du allerede kjører."
+    },
+    "infrared": {
+      "name": "Infrarødt",
+      "gets": "Lær inn knappene på fjernkontrollene dine og send dem fra appen og fra regler. Med en Broadlink også radiofjernkontroller på 433 og 315 MHz.",
+      "needs": "Den infrarøde senderen i en SMHUB Essentials eller Premium, eller en Broadlink universalfjernkontroll i nettverket."
+    }
+  },
+  "integrations": {
+    "zigbee": { "summary": "Zigbee-lys, stikkontakter, sensorer, knapper, persienner, termostater, låser, vifter og sirener fra mange produsenter." },
+    "zwave": { "summary": "Z-Wave-stikkontakter, brytere, dimmere, persienner, termostater, låser, sensorer og fjernkontroller, med SmartStart." },
+    "matter": { "summary": "Matter-enheter over Wi-Fi, Ethernet og Thread." },
+    "thread": { "summary": "En Thread-grenseruter på hver radio, for Matter-enheter på Thread." },
+    "bluetooth": { "summary": "Bluetooth-sensorer, -beacons og -brikker som sender ut signaler, for eksempel fra Xiaomi, Govee, Ruuvi og SwitchBot, fanget opp av huben eller av Bluetooth-proxyer." },
+    "mqttsm": { "summary": "HomeSMs egen MQTT-broker, der enheter, broer og andre systemer møtes." },
+    "mqtt": { "summary": "Enheter som Zigbee2MQTT, Z-Wave JS UI, OpenMQTTGateway, ebusd og andre programmer melder over MQTT." },
+    "described": { "summary": "Enkle HTTP-, MQTT- og Modbus TCP-enheter, beskrevet i en fil, uten kode." },
+    "hub": { "summary": "SMHUBs egen lysring, summer og knapper, infrarødt på Essentials og Premium, og tekstmeldinger der et modem er montert." },
+    "smlight": { "summary": "SLZB-koordinatorer og SMHUB-er: tilstanden deres, radioene og fastvaren." },
+    "wled": { "summary": "Lys og LED-lister som kjører WLED." },
+    "shelly": { "summary": "Shelly-enheter av alle generasjoner, over de lokale grensesnittene deres." },
+    "esphome": { "summary": "Enheter med ESPHome-fastvare, ukryptert eller kryptert." },
+    "tasmota": { "summary": "Stikkontakter, brytere, lys, energimålere og sensorer med Tasmota-fastvare." },
+    "hue": { "summary": "Philips Hue-lys, -sensorer og -brytere gjennom opptil 8 Hue Bridges." },
+    "tplink": { "summary": "TP-Link Kasa- og Tapo-stikkontakter, -brytere, -pærer og -lister, på ditt eget nettverk." },
+    "broadlink": { "summary": "Broadlink universalfjernkontroller: lær inn og send infrarøde knapper og radioknapper." },
+    "camera": { "summary": "Reolink- og ONVIF-kameraer, og alle kameraer via adressen sin: bevegelse, personer og trykk på dørklokken for reglene dine, og stillbilder i varsler. Ingen direktevisning og ingen opptak." },
+    "fritz": { "summary": "FRITZ!Box som ruter, og FRITZ!SmartHome-enhetene den har." },
+    "unifi": { "summary": "UniFi Network og Protect: tilgangspunkter, PoE-porter, tilstedeværelse, kameraer og sensorer." },
+    "servers": { "summary": "En Synology NAS, en UPS via Network UPS Tools, og AdGuard Home." },
+    "nettools": { "summary": "Om en maskin svarer, Wake on LAN og en hastighetstest av internett." },
+    "printer": { "summary": "Nettverksskrivere: hva de gjør, blekk og toner, og utskrevne sider." },
+    "phones": { "summary": "Hvem som er hjemme, ut fra mobilene på Wi-Fi-en din, på Linux og på en SMHUB." },
+    "upnp": { "summary": "Sonos-, UPnP- og DLNA-spillere, Denon- og Marantz-receivere, musikken på en NAS, Plex eller Jellyfin, og rutere med UPnP." },
+    "cast": { "summary": "Chromecast, Google- og Nest-høyttalere og -skjermer, og høyttalergrupper." },
+    "tv": { "summary": "LG webOS, Samsung Tizen, og Android TV- og Google TV-enheter." },
+    "spotify": { "summary": "Hva en Spotify-konto spiller på Spotify Connect-enhetene sine." },
+    "p1": {
+      "summary": "Smarte strømmålere lest av via P1-porten sin, med en USB-kabel, en nettverksbro eller en HomeWizard P1-måler, med gass- og vannmålerne bak dem."
+    },
+    "solar": {
+      "summary": "Solvekselrettere, hybridvekselrettere og hjemmebatterier på nettverket ditt: SMA, SolarEdge, KOSTAL og andre over SunSpec, Fronius, Tesla Powerwall 2 og Powerwall+, Huawei og Sungrow."
+    },
+    "charging": { "summary": "Ladebokser som snakker OCPP 1.6J, og ladestyringen evcc." },
+    "cars": { "summary": "Biler fra Tesla, Volvo, Škoda, BMW og MINI, via produsentenes tjenester." },
+    "influxdb": { "summary": "Kopierer målingene og statistikken fra hjemmet ditt til din egen InfluxDB, versjon 1, 2 eller 3." },
+    "online": { "summary": "Vær, regnradar, solprognose, karbonintensitet, strømpriser, radiostasjoner, en verdi fra en nettadresse, en stemme, og KI-modellene Claude og Gemini." },
+    "calsync": {
+      "summary": "Kalendere som holdes i takt begge veier med en hvilken som helst CalDAV-server, for eksempel Nextcloud eller iCloud, og kalendere lest fra den delte lenken sin."
+    },
+    "messages": { "summary": "Meldinger til Telegram, Slack, Teams, Element, e-post, ntfy, Pushover eller en nettadresse, for eksempel hos Discord eller Gotify." },
+    "alexa": { "summary": "Echo-høyttalere og -skjermer: kunngjøringer, ikke forstyrr, hva de spiller." },
+    "tuya": { "summary": "Enheter fra appene Smart Life og Tuya Smart." },
+    "smartthings": { "summary": "Enhetene i et SmartThings-hjem." },
+    "homeconnect": { "summary": "Hvitevarer fra Home Connect-appen, fra Bosch, Siemens, Neff og andre." },
+    "thinq": { "summary": "LG-hvitevarer som LG ThinQ-appen kobler til." },
+    "ring": { "summary": "Ring-dørklokker, -kameraer og Ring Alarm." },
+    "roborock": { "summary": "Roborock-robotstøvsugere, rommene deres og moppingen." },
+    "commands": { "summary": "Programmer på maskinen som kommandoer, sensorer og brytere." },
+    "homes": { "summary": "Utvalgte enheter fra de andre hjemmene dine, direkte i dette." },
+    "tailscale": { "summary": "Setter huben på tailnettet ditt, med Tailscale eller Headscale." },
+    "wireguard": {
+      "summary": "Kobler HomeSM til din egen WireGuard-server, så enhetene på den åpner hjemmet ditt fra hvor som helst."
+    },
+    "ddns": {
+      "summary": "Holder ditt eget navn pekt mot hjemmet ditt: DuckDNS, Cloudflare, deSEC, No-IP, Dynu og andre."
+    }
+  },
+  "catalogue": {
+    "kinds": {
+      "device_descriptions": "Enhetsbeskrivelse",
+      "recipe": "Oppskrift"
+    },
+    "levels": {
+      "official": "Offisiell · laget og vedlikeholdt av HomeSM",
+      "community": "Fellesskap · av {author}"
+    }
+  },
+  "footnotes": {
+    "memory": "Målt {date} på en {machine} ({board}) i et testhjem med {devices} enheter: residentminnet til kjernen, mobilprogrammet og programmene for Zigbee, Z-Wave, Matter og Thread, {all}, i {product} {version}. Med bare Zigbee er det {zigbee}. Tailscale-programmet, en vei inn utenfra, legger til {outside}.",
+    "fresh": "Et nytt hjem uten enheter bruker {fresh}. Et program lastes først inn når du slår det på.",
+    "sizes": "Nedlastingen er størrelsen på Linux-arkivet. Plassen på disken er et anslag ut fra størrelsen på programfilene, ikke en måling.",
+    "context": "Det publiserte minstekravet til et mye brukt åpent system for hjemmeautomasjon på en Raspberry Pi eller en virtuell maskin: {gb}. Lest {date}.",
+    "tailscale": "Målt {date} på en {machine}: residentminnet til Tailscale-programmet i HomeSM og til Tailscales egen app."
+  },
+  "appLanguages": { "line": "Selve appen snakker mer enn {count} språk." }
+}

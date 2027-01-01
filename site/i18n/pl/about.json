@@ -1,0 +1,245 @@
+{
+  "meta": {
+    "title": "O nas",
+    "description": "Historia HomeSM, niezależnego projektu open source dla inteligentnego domu: jak się zaczął, kto będzie się nim opiekować, co jest dla niego ważne oraz jak HomeSM Remote Link i ta strona obchodzą się z twoimi danymi."
+  },
+  "hero": {
+    "eyebrow": "O nas",
+    "title": "Zaczęło się od jednej małej centralki",
+    "lead": "{product} to skrót od {name}. To niezależny system open source dla inteligentnego domu, bezpłatny do użytku w domu."
+  },
+  "story": {
+    "eyebrow": "Nasza historia",
+    "title": "Jak powstał {product}",
+    "hub": {
+      "title": "Jedna centralka, jeden skromny plan",
+      "first": "Zaczęło się od małej centralki do inteligentnego domu, SMHUB, i prostego życzenia: oprogramowania, które potrafiłoby na niej samo prowadzić dom. Plan był skromny: włączać światła, odczytywać czujniki i zmieścić się w pamięci bardzo małej płytki.",
+      "second": "Ten ostatni punkt ukształtował wszystko, co było potem. Gdy pamięci jest mało, dwa razy zastanawiasz się nad każdą rzeczą, którą dodajesz, i od razu robisz ją porządnie."
+    },
+    "appetite": {
+      "title": "Jedno pociągnęło za sobą drugie",
+      "first": "Potem światła działały i chcieliśmy reguł, które mówią, dlaczego się uruchomiły. Reguły działały i chcieliśmy planu piętra, na którym je widać. Po planie przyszły listy zakupów, potem kalendarz, bo dom też musi wiedzieć, kiedy zaczyna się szkoła, czat dla rodziny, widok stworzony dla dzieci i strona, która pokazuje, dokąd idzie energia.",
+      "second": "Nikt tego wszystkiego nie planował. Każda rzecz, która zadziałała, pokazywała nam następną, której nam brakowało."
+    },
+    "whole": {
+      "title": "Wyrósł ze swojej centralki",
+      "first": "Pewnego dnia nie było to już oprogramowanie dla jednej centralki. Działało też na komputerze, rozmawiało z urządzeniami wielu producentów i stało się pełnym systemem inteligentnego domu. Dostało więc własne imię: {product}."
+    }
+  },
+  "join": {
+    "eyebrow": "Dołącz",
+    "title": "Drzwi są otwarte",
+    "lead": "Każdy może pomóc {product} iść naprzód, z dowolnego miejsca, z umiejętnościami, które ma. Nie trzeba umieć programować.",
+    "build": {
+      "title": "Twórz",
+      "body": "Napisz kod, opisz urządzenie, którego {product} jeszcze nie zna, albo zaprojektuj płytkę drukowaną lub obudowę."
+    },
+    "shape": {
+      "title": "Kształtuj",
+      "body": "Narysuj ekran, uprość zdanie albo spraw, by aplikacja była jasna w twoim języku."
+    },
+    "try": {
+      "title": "Wypróbuj",
+      "body": "Używaj go w swoim domu, powiedz nam, co poszło nie tak i co chciałaby mieć twoja rodzina."
+    },
+    "share": {
+      "title": "Dziel się",
+      "body": "Napisz poradnik, pomóż sąsiadom przy pierwszej lampie albo wnieś to, co wiesz o energii, bezpieczeństwie czy wspólnym prowadzeniu projektu."
+    },
+    "state": "Chcesz pomóc albo masz pomysł? Projekt mieszka na GitHubie i to właśnie tam najlepiej o tym napisać."
+  },
+  "values": {
+    "eyebrow": "Wartości",
+    "title": "Co jest dla nas ważne",
+    "lead": "{product} opiera się na jednej idei: duży dom przy minimalnych zasobach. Urzeczywistnia ją sześć rzeczy.",
+    "lean": {
+      "title": "Działa niemal na niczym",
+      "body": "Cały dom w mniej niż {memory} pamięci. Wystarczy mała centralka albo komputer, który już masz."
+    },
+    "own": {
+      "title": "Działa na tym, co już masz",
+      "body": "Laptop, komputer, Raspberry Pi lub {smhub} oraz NAS z {docker}. Jeden plik kopii zapasowej przenosi pomieszczenia, reguły i historię domu z jednego na drugie."
+    },
+    "friendly": {
+      "title": "Przyjazny dla wszystkich domowników",
+      "body": "Domyślnie prosty, a każda opcja jest o jeden przełącznik dalej. Ekran główny układa się sam, a reguły tworzysz z kart opisanych zwykłymi słowami."
+    },
+    "more": {
+      "title": "Robi to, co inni obchodzą bokiem",
+      "body": "Kilka sieci {zigbee}, {zwave} i {thread} naraz, wiele domów w jednej aplikacji, reguły sprawdzane na wczorajszym dniu i wyjaśnienie każdej akcji."
+    },
+    "ai": {
+      "title": "Od początku zbudowany z myślą o AI",
+      "body": "Każde urządzenie i każda wartość ma typ, więc model AI może odczytać dom. Asystent ma twoje uprawnienia i nic więcej, a zamki, alarmy i brama garażowa najpierw wymagają twojego potwierdzenia. Sam projekt jest otwarty na programowanie z AI."
+    },
+    "itself": {
+      "title": "Dba o siebie sam",
+      "body": "Każda część to osobny program, który sam się ponownie uruchamia. Działa bez internetu i nic go nie wyłączy: żadnej kontroli licencji, żadnego konta. Sprawdza każdą regułę, zanim ją uruchomi, i robi kopię zapasową przed każdą aktualizacją."
+    }
+  },
+  "source": {
+    "eyebrow": "Kod",
+    "title": "Open source",
+    "lead": "Rdzeń, aplikacja webowa i zestaw do tworzenia modułów {product} będą udostępnione jako open source na licencji {licence}.",
+    "leadPublic": "Rdzeń, aplikacja webowa i zestaw do tworzenia modułów {product} są open source na licencji {licence}.",
+    "code": {
+      "title": "Rdzeń, aplikacja webowa i zestaw do tworzenia modułów",
+      "soon": "Ich repozytoria zostaną otwarte wraz z pierwszym publicznym wydaniem. Wtedy przeczytasz każdą linijkę i samodzielnie to zbudujesz.",
+      "public": "Ich repozytoria są publiczne: przeczytaj każdą linijkę i zbuduj to samodzielnie."
+    },
+    "market": {
+      "title": "Marketplace",
+      "body": "Lista aplikacji, opisów urządzeń i przepisów dla {product} w publicznym repozytorium. Udostępnianie przez formularz ruszy wraz z otwarciem Marketplace.",
+      "link": "Marketplace na GitHubie"
+    }
+  },
+  "association": {
+    "title": "Stowarzyszenie",
+    "first": "Zakładamy stowarzyszenie nienastawione na zysk, które będzie zarządzać {product} i podobnymi projektami: {association} ({site}).",
+    "second": "Każda subskrypcja Remote Link pomaga projektowi rosnąć: w całości, w stu procentach, idzie na jego rozwój."
+  },
+  "remote": {
+    "eyebrow": "Dostęp zdalny",
+    "title": "Czym jest {link}",
+    "lead": "{product} prowadzi twój dom także bez niego, za darmo i bez konta. Remote Link to dodatek na czas, gdy nie ma cię w domu.",
+    "first": "To połączenie z twoim domem jednym kliknięciem, z każdego miejsca na świecie. Naciskasz „Połącz ten dom”, potwierdzasz e-mail, a twój dom dostaje własny adres. Na routerze nie trzeba nic ustawiać.",
+    "second": "Twój dom sam otwiera połączenie, a przekaźnik podaje je dalej i nie może go odczytać. Postkwantowa wymiana kluczy działa obok klasycznej. Wciąż pracujemy nad Remote Link, a już jest dostępny do testów.",
+    "more": "Jak działa Remote Link",
+    "date": "Wersja z {date}.",
+    "privacy": {
+      "title": "Prywatność",
+      "lead": "W jednym zdaniu: twój dom zostaje w domu, a my przechowujemy tylko to, co jest potrzebne, żeby go podłączyć.",
+      "home": {
+        "title": "Co zostaje w twoim domu",
+        "text": "Twoje urządzenia, twoja historia, twoje reguły, dane domowników i ich hasła zostają na twoim własnym sprzęcie. Nic z tego do nas nie trafia."
+      },
+      "keep": {
+        "title": "Co przechowujemy",
+        "text": "Twój adres e-mail, a dla każdego podłączonego domu jego nazwę, model urządzenia, na którym działa, wersję {product}, adres, subskrypcję i to, ile ruchu zużył w ciągu miesiąca. Gdy płacisz, także kraj z twojego adresu rozliczeniowego."
+      },
+      "relay": {
+        "title": "Co widzi przekaźnik",
+        "text": "Z którym domem ktoś chce się połączyć, ile danych przechodzi i, dopóki trwa połączenie, adres IP, z którego ono przychodzi. Treść jest zaszyfrowana na całej drodze do twojego domu. Przekaźnik nie może jej odczytać ani zmienić. Zachowuje tylko dwie liczby: ilość danych i liczbę połączeń."
+      },
+      "helpers": {
+        "title": "Kto dla nas pracuje",
+        "text": "{aws} prowadzi usługę kont w Niemczech i wysyła kody logowania; zapytanie może przejść przez jedną z lokalizacji tej firmy w innym kraju. {hetzner} prowadzi przekaźniki w Niemczech. {stripe} przyjmuje płatności, więc dane twojej karty nigdy do nas nie trafiają."
+      },
+      "cookies": {
+        "title": "Pliki cookie",
+        "text": "Strony konta zapisują tylko te pliki cookie, które są potrzebne do logowania i płatności. Nikt nie jest śledzony, żadne dane nie są sprzedawane i nie ma reklam. Aby chronić przed nadużyciami, przez około godzinę liczymy próby logowania, nie zapisując twojego adresu IP."
+      },
+      "public": {
+        "title": "Co może zobaczyć każdy",
+        "text": "Adres twojego domu to losowa nazwa z certyfikatem, który wystawia {letsencrypt}. Jak każdy certyfikat w internecie, jest on na publicznej liście. Lista pokazuje adres i nic o tym, kto tam mieszka."
+      },
+      "long": {
+        "title": "Jak długo to przechowujemy",
+        "text": "Dopóki nie usuniesz konta: wtedy twój adres e-mail i twoje domy są usuwane od razu. Dzienniki techniczne znikają po 30 dniach, a kopie zapasowe po 35. Zapis wykonanych działań, bez twojego adresu e-mail, zostaje przez dwa lata, a losowa nazwa usuniętego domu przez rok. {stripe} przechowuje faktury tak długo, jak wymaga tego prawo. Jeśli kodu logowania nie udało się do ciebie dostarczyć albo oznaczysz go jako spam, {aws} zachowuje twój adres e-mail na swojej liście adresów, na które już nie pisze."
+      },
+      "rights": {
+        "title": "Twoje prawa",
+        "text": "Możesz zapytać, jakie dane o tobie są przechowywane, zażądać ich poprawienia lub usunięcia, zabrać je ze sobą albo sprzeciwić się ich wykorzystywaniu. Możesz też złożyć skargę do organu ochrony danych w kraju, w którym mieszkasz."
+      },
+      "who": {
+        "title": "Kto za to odpowiada",
+        "text": "Dopóki projekt {product} nie ma własnej formy prawnej, oferujemy Remote Link przez naszego partnera. Ten partner, firma {company}, odpowiada za te dane. Adres pocztowy: {address}."
+      }
+    },
+    "terms": {
+      "title": "Regulamin",
+      "lead": "Ten regulamin dotyczy wyłącznie Remote Link. Sam {product} jest udostępniany na własnej licencji open source.",
+      "what": {
+        "title": "Co dostajesz",
+        "text": "Twój dom dostaje własny adres i łączysz się z nim z dowolnego miejsca, dopóki dom działa i jest online. Remote Link jest teraz do testów, więc może się jeszcze zmieniać, mieć przerwy albo zawodzić."
+      },
+      "account": {
+        "title": "Twoje konto",
+        "text": "Logujesz się swoim adresem e-mail i kodem, który na niego przychodzi. Pilnuj tej skrzynki: kto może ją czytać, może się też zalogować. Podłączaj tylko domy, które należą do ciebie albo których właściciel się na to zgadza, najwyżej 20."
+      },
+      "price": {
+        "title": "Ile to kosztuje",
+        "text": "Płacisz za każdy dom, miesięcznie albo rocznie. [Cena](price) jest na stronie Remote Link, a pełną kwotę z podatkiem widzisz przed zapłatą. Subskrypcja odnawia się sama, dopóki jej nie anulujesz."
+      },
+      "cancel": {
+        "title": "Anulowanie",
+        "text": "Subskrypcję możesz anulować w każdej chwili na stronach konta. Remote Link działa wtedy do końca opłaconego okresu i nic więcej nie jest pobierane. Jeśli usuniesz dom lub konto, usługa kończy się od razu, a pieniądze za resztę okresu nie są zwracane, z wyjątkiem 14 dni, o których mowa niżej. Sam twój dom działa dalej tak jak wcześniej."
+      },
+      "withdraw": {
+        "title": "Gdy zmienisz zdanie",
+        "text": "Konsumenci w Unii Europejskiej mogą odstąpić od umowy w ciągu 14 dni od wykupienia subskrypcji, bez podawania przyczyny, i odzyskać pieniądze. Jeśli na twoją prośbę zaczęliśmy od razu, płacisz tylko za dni do odstąpienia. Wystarczy list na adres podany niżej."
+      },
+      "failed": {
+        "title": "Gdy płatność się nie uda",
+        "text": "Próba płatności jest powtarzana, a twój dom pozostaje dostępny przez 14 dni. Potem dostęp spoza domu zostaje wstrzymany, dopóki płatność się nie powiedzie."
+      },
+      "fair": {
+        "title": "Uczciwe korzystanie",
+        "text": "Każdy dom ma 50 GB ruchu miesięcznie. Powyżej tego połączenie jest wolniejsze do końca miesiąca, ale nigdy nie jest odcinane. Prosimy nie atakować ani nie przeciążać usługi i nie używać jej do niczego, co jest niezgodne z prawem."
+      },
+      "promise": {
+        "title": "Czego nie możemy obiecać",
+        "text": "Remote Link może mieć przerwy w działaniu. Nie polegaj wyłącznie na nim, jeśli chodzi o alarmy, potrzeby medyczne albo cokolwiek, przy czym komuś mogłaby się stać krzywda. Ponosimy pełną odpowiedzialność za szkody, które wyrządzimy umyślnie lub przez rażące niedbalstwo, oraz wszędzie tam, gdzie tak stanowi prawo. Poza tym, w zakresie, na jaki pozwala prawo, nie odpowiadamy za lekkie niedbalstwo, szkody pośrednie ani utracone zyski."
+      },
+      "changes": {
+        "title": "Gdy ten regulamin się zmieni",
+        "text": "Aktualny regulamin jest zawsze tutaj. Zanim zmiana regulaminu lub ceny obejmie twoją subskrypcję, powiadomimy cię na tyle wcześnie, żeby można było ją anulować. Opłacony okres pozostaje taki, jaki był."
+      },
+      "law": {
+        "title": "Twoja ochrona",
+        "text": "Przepisy, które chronią konsumentów w kraju, w którym mieszkasz, obowiązują zawsze."
+      },
+      "who": {
+        "title": "Kto świadczy usługę",
+        "text": "Dopóki projekt {product} nie ma własnej formy prawnej, oferujemy Remote Link przez naszego partnera. Tę umowę zawierasz z tym partnerem: {company}, {address}."
+      }
+    }
+  },
+  "website": {
+    "eyebrow": "Ta strona internetowa",
+    "title": "Nic o tobie nie zbiera",
+    "lead": "Bez konta, bez plików cookie, bez formularzy, bez liczenia odwiedzających i bez wczytywania czegokolwiek z innych stron, chyba że o to poprosisz.",
+    "visit": {
+      "title": "Co się dzieje, gdy tu zaglądasz",
+      "choices": {
+        "title": "Twoje wybory zostają u ciebie",
+        "text": "To, co tu wybierzesz, na przykład jasny lub ciemny motyw albo język, zapamiętuje twoja własna przeglądarka. Nigdy nie jest to do nas wysyłane."
+      },
+      "language": {
+        "title": "Język twojej przeglądarki",
+        "text": "Strony otwierają się w języku, o który prosi twoja przeglądarka, albo po angielsku, jeśli tego języka nie mamy. Decyduje się to w twojej przeglądarce: my tej informacji nie zbieramy ani nie przechowujemy."
+      },
+      "host": {
+        "title": "Jak strony do ciebie trafiają",
+        "text": "Strony wysyła {aws} i, jak każda strona internetowa, potrzebuje twojego adresu IP, żeby ci odpowiedzieć. Nie prowadzimy dziennika odwiedzin."
+      },
+      "demo": {
+        "title": "Demo na żywo",
+        "text": "Dopóki nie naciśniesz przycisku, żeby dostać hasło na ten tydzień, twoja przeglądarka o nic nie pyta serwera demo. Dopiero potem prosi go o hasło, a serwer, jak każda strona internetowa, potrzebuje twojego adresu IP, żeby ci odpowiedzieć. Strona nigdzie nie zapisuje hasła."
+      },
+      "city": {
+        "title": "Twoje miasto w demo",
+        "text": "Akcja demo toczy się w Londynie, dopóki na jego pierwszej stronie nie wybierzesz swojego miasta. Serwer demo wyszukuje je na swojej liście i go nie zapisuje. Wybrane miasto pamięta twoja przeglądarka."
+      },
+      "app": {
+        "title": "Sam {product}",
+        "text": "Bez Remote Link {product} nic nam nie wysyła. Jego aktualizacje i lista Marketplace to pliki, które pobiera z serwisu {github}, a ten widzi adres IP, z którego przychodzi zapytanie. Konto nie jest potrzebne i nic w zapytaniu nie wymienia ciebie ani twojego domu."
+      }
+    },
+    "terms": {
+      "title": "Regulamin tej strony internetowej",
+      "use": {
+        "title": "Korzystaj swobodnie",
+        "text": "Czytaj ją, linkuj do niej, cytuj ją i udostępniaj."
+      },
+      "care": {
+        "title": "Napisane z dbałością",
+        "text": "Dbamy o to, żeby strony były poprawne, ale mogą zdarzyć się błędy, a {product} mógł się zmienić od czasu, gdy dana strona powstała."
+      },
+      "others": {
+        "title": "Nazwy i linki",
+        "text": "Nazwy produktów należą do ich właścicieli. Linki prowadzą do cudzych stron, które mają własne zasady."
+      }
+    }
+  }
+}

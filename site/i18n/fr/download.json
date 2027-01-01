@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "title": "Télécharger",
+    "description": "Où HomeSM fonctionne, ce que vous téléchargez, le matériel nécessaire et comment vérifier un téléchargement."
+  },
+  "hero": {
+    "eyebrow": "Télécharger",
+    "title": "Tourne sur ce que vous avez déjà",
+    "lead": "Une seule archive contient tout HomeSM : le programme, ses programmes radio et l'app web, sans aucun autre logiciel à installer. Mettez-la sur un hub ou sur un ordinateur que vous avez déjà, et ouvrez votre maison dans le navigateur. Aucun compte n'est nécessaire. Sur Mac, les programmes radio restent à venir.",
+    "version": "Version {version}",
+    "released": "Publiée le {date}",
+    "notes": "Notes de version",
+    "notYet": "La première version publique est en préparation. Le [guide d'installation](install) montre comment elle s'installera."
+  },
+  "platforms": {
+    "eyebrow": "Plateformes",
+    "title": "Choisissez votre plateforme",
+    "lead": "Choisissez-en une pour voir ce que vous téléchargez, les étapes et ce qui y est différent.",
+    "elsewhere": "Sur un téléphone ? Ouvrez votre maison dans le navigateur du téléphone. HomeSM lui-même tourne sur chaque plateforme marquée {ready} ici, y compris sur un vieux téléphone Android.",
+    "label": "Plateformes",
+    "yours": "Votre système",
+    "get": "Ce que vous téléchargez",
+    "file": "Fichier",
+    "size": "Taille",
+    "checksum": "Somme de contrôle",
+    "download": "Télécharger",
+    "github": "Télécharger depuis {github}",
+    "sizes": "Tailles des fichiers compilés le {date} ; les fichiers publiés peuvent différer.",
+    "steps": "Étapes",
+    "different": "Ce qui est différent ici",
+    "guide": "Toutes les commandes dans le guide d'installation",
+    "docs": "Plus dans Running HomeSM",
+    "image": "Une image minimale pour x86-64 et ARM 64 bits, dans le registre public de GitHub avec chaque version.",
+    "imageLink": "Voir la commande",
+    "nothing": "Rien à télécharger. Le panneau mural, c'est l'app web, ouverte dans le navigateur de la tablette.",
+    "later": "Autres plateformes"
+  },
+  "docker": {
+    "eyebrow": "Conteneurs",
+    "title": "L'exécuter dans Docker",
+    "lead": "Une image minimale : HomeSM et son app web, rien d'autre, pas même un shell. Elle tourne en utilisateur ordinaire et garde votre maison dans un volume.",
+    "registry": "Chaque version publie l'image dans le registre public de GitHub, à commencer par la première. Aucun compte n'est nécessaire pour la télécharger.",
+    "label": "La commande Docker",
+    "image": "{image} est l'image stable la plus récente. Votre maison est gardée dans le volume {volume}, qui survit au conteneur.",
+    "network": "Derrière un port publié, HomeSM n'entend pas les appareils qui s'annoncent. Sur une machine Linux, {host} à la place de {port} règle cela.",
+    "more": "Exécuter HomeSM dans Docker"
+  },
+  "hardware": {
+    "eyebrow": "Matériel",
+    "title": "Les machines sur lesquelles il tourne",
+    "lead": "Un petit hub, un ordinateur ou un vieux téléphone que vous avez déjà suffit.",
+    "caption": "Les machines sur lesquelles HomeSM tourne",
+    "machine": "Machine",
+    "chip": "Puce",
+    "memory": "Mémoire",
+    "none": "Non indiqué",
+    "radios": "Ce qu'il faut pour une radio",
+    "radiosLead": "HomeSM atteint les appareils par une radio : celle intégrée au hub, une clé USB ou un coordinateur sur votre réseau. Sous Android, c'est toujours celle de votre réseau. Les appareils en Wi-Fi et Ethernet n'ont besoin de rien de plus.",
+    "linux": "Thread, et la configuration d'appareils Matter par Bluetooth, nécessitent Linux."
+  },
+  "box": {
+    "eyebrow": "Dans la boîte",
+    "title": "Ce qu'il y a dans la boîte",
+    "lead": "Une seule archive contient tout. Pas de compte, et pas de cloud.",
+    "core": {
+      "title": "Le cœur",
+      "text": "Un seul programme contient votre maison : appareils, pièces, règles, personnes et leurs droits, historique et sauvegardes."
+    },
+    "app": {
+      "title": "L'app web",
+      "text": "L'app pour tous les écrans, servie par le cœur. Ouvrez-la dans le navigateur de votre téléphone, de votre tablette ou de votre ordinateur."
+    },
+    "radios": {
+      "title": "Les programmes radio",
+      "text": "Zigbee, Z-Wave, Matter et Thread, et Tailscale et WireGuard pour joindre votre maison à distance. Chacun tourne comme un programme à part, et un programme qui s'arrête est relancé. La version Mac ne les a pas encore."
+    },
+    "account": {
+      "title": "Pas de compte",
+      "text": "Vous configurez votre maison sur votre propre machine. La première personne que vous créez en est l'administrateur."
+    },
+    "cloud": {
+      "title": "Pas de cloud",
+      "text": "Votre maison tourne sur votre machine et continue de fonctionner sans internet."
+    },
+    "updates": {
+      "title": "Mises à jour",
+      "text": "HomeSM vous signale une nouvelle version : ce qui est nouveau, la taille du téléchargement et le temps qu'il faut environ. Rien ne s'installe tant que vous n'appuyez pas sur « Mettre à jour ». HomeSM fait alors une sauvegarde de votre maison, installe la version et redémarre. Sur Android, la nouvelle app est téléchargée, et Android vous demande votre accord avant de l'installer."
+    }
+  },
+  "verify": {
+    "eyebrow": "Sommes de contrôle",
+    "title": "Vérifiez votre téléchargement",
+    "lead": "Chaque version liste la somme de contrôle de chacun de ses fichiers dans {sums}, à côté des fichiers. Dans le dossier de votre téléchargement, lancez :",
+    "label": "Vérifier les sommes de contrôle",
+    "ok": "Elle écrit {ok} à côté de chaque fichier qui correspond.",
+    "windows": "Sous Windows, PowerShell affiche la somme de contrôle d'un fichier. Comparez-la avec la ligne du fichier dans {sums}.",
+    "windowsLabel": "La somme de contrôle d'un fichier sous Windows",
+    "origin": "GitHub enregistre aussi où chaque fichier a été compilé. Avec l'outil en ligne de commande de GitHub, vous pouvez vérifier qu'un fichier a été produit à partir du code source de HomeSM, par son workflow de publication :",
+    "originLabel": "Vérifier où un fichier a été compilé",
+    "updates": "Quand HomeSM installe lui-même une mise à jour, vous n'avez besoin de rien de tout cela : il prend le fichier uniquement dans son propre dépôt sur GitHub, vérifie sa somme de contrôle SHA-512 et n'installe rien qui ne corresponde pas."
+  },
+  "needs": {
+    "eyebrow": "Configuration requise",
+    "title": "La mémoire et l'espace nécessaires",
+    "lead": "Une maison entière occupe moins de {memory} de mémoire, et un programme que vous n'utilisez pas n'est pas chargé. Un système domotique ouvert très répandu demande une machine de {gb} ou plus{note}.",
+    "memory": "La mémoire d'une maison entière, avec tous les programmes radio en marche",
+    "disk": "L'espace disque, avec tous les programmes radio",
+    "download": "Le téléchargement, programmes radio compris"
+  }
+}

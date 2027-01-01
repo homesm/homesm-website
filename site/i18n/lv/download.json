@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "title": "Lejupielāde",
+    "description": "Kur HomeSM darbojas, ko tu lejupielādē, kāda aparatūra tam vajadzīga un kā pārbaudīt lejupielādēto failu."
+  },
+  "hero": {
+    "eyebrow": "Lejupielāde",
+    "title": "Darbojas ar to, kas tev jau ir",
+    "lead": "Vienā arhīvā ir viss HomeSM: pati programma, radiosakaru programmas un tīmekļa lietotne, un nekas cits nav jāuzstāda. Ieliec to centrālē vai datorā, kas tev jau ir, un atver savas mājas pārlūkā. Konts nav vajadzīgs. Mac datoriem radiosakaru programmas vēl tikai būs.",
+    "version": "Versija {version}",
+    "released": "Izdota: {date}",
+    "notes": "Versijas jaunumi",
+    "notYet": "Pirmā publiskā versija vēl top. Kā to uzstādīs, rāda [uzstādīšanas pamācība](install)."
+  },
+  "platforms": {
+    "eyebrow": "Platformas",
+    "title": "Izvēlies savu platformu",
+    "lead": "Izvēlies vienu, lai redzētu, ko lejupielādēt, kādi ir soļi un kas tur ir citādi.",
+    "elsewhere": "Lasi tālrunī? Atver savas mājas tālruņa pārlūkā. Pats HomeSM darbojas katrā platformā, pie kuras šeit ir {ready}, arī vecā Android tālrunī.",
+    "label": "Platformas",
+    "yours": "Tava sistēma",
+    "get": "Ko tu lejupielādē",
+    "file": "Fails",
+    "size": "Lielums",
+    "checksum": "Kontrolsumma",
+    "download": "Lejupielādēt",
+    "github": "Lejupielādēt no {github}",
+    "sizes": "Norādīts būvēto failu lielums ({date}); publicētie faili var atšķirties.",
+    "steps": "Soļi",
+    "different": "Kas šeit ir citādi",
+    "guide": "Visas komandas uzstādīšanas pamācībā",
+    "docs": "Vairāk lapā „Running HomeSM”",
+    "image": "Minimāls attēls x86-64 un 64 bitu ARM procesoriem GitHub publiskajā reģistrā, ar katru versiju.",
+    "imageLink": "Skatīt komandu",
+    "nothing": "Nekas nav jālejupielādē. Sienas panelis ir tīmekļa lietotne, atvērta planšetes pārlūkā.",
+    "later": "Citas platformas"
+  },
+  "docker": {
+    "eyebrow": "Konteineri",
+    "title": "Palaid to ar Docker",
+    "lead": "Minimāls attēls: HomeSM un tā tīmekļa lietotne, un nekā cita, pat ne komandrindas čaulas. Tas darbojas kā parasts lietotājs un glabā tavas mājas sējumā.",
+    "registry": "Katrai versijai, sākot ar pirmo, attēls tiek publicēts GitHub publiskajā reģistrā. Lai to lejupielādētu, konts nav vajadzīgs.",
+    "label": "Docker komanda",
+    "image": "{image} ir jaunākais stabilais attēls. Tavas mājas glabājas sējumā {volume}, un tas paliek arī tad, kad konteinera vairs nav.",
+    "network": "Aiz publicēta porta HomeSM nedzird ierīces, kas piesakās pašas. Linux datorā to atrisina {host}, ja to raksta {port} vietā.",
+    "more": "Kā palaist HomeSM ar Docker"
+  },
+  "hardware": {
+    "eyebrow": "Aparatūra",
+    "title": "Uz kā tas darbojas",
+    "lead": "Pietiek ar mazu centrāli, datoru vai vecu tālruni, kas tev jau ir.",
+    "caption": "Datori un centrāles, uz kurām HomeSM darbojas",
+    "machine": "Dators vai centrāle",
+    "chip": "Mikroshēma",
+    "memory": "Atmiņa",
+    "none": "Nav norādīts",
+    "radios": "Kas vajadzīgs radiosakariem",
+    "radiosLead": "HomeSM sasniedz ierīces ar radiomoduli: tas var būt iebūvēts centrālē, vai arī tas ir USB radioadapteris vai koordinators tavā tīklā. Ar Android tas vienmēr ir koordinators tīklā. Wi-Fi un Ethernet ierīcēm nekas papildus nav vajadzīgs.",
+    "linux": "Lai lietotu Thread un pievienotu Matter ierīces ar Bluetooth, vajag Linux."
+  },
+  "box": {
+    "eyebrow": "Komplektā",
+    "title": "Kas ir komplektā",
+    "lead": "Viss ir vienā arhīvā. Bez konta un bez mākoņa.",
+    "core": {
+      "title": "Kodols",
+      "text": "Viena programma glabā tavas mājas: ierīces, telpas, noteikumus, cilvēkus un viņu tiesības, vēsturi un rezerves kopijas."
+    },
+    "app": {
+      "title": "Tīmekļa lietotne",
+      "text": "Lietotne katram ekrānam, un to piegādā kodols. Atver to sava tālruņa, planšetes vai datora pārlūkā."
+    },
+    "radios": {
+      "title": "Radiosakaru programmas",
+      "text": "Zigbee, Z-Wave, Matter un Thread, kā arī Tailscale un WireGuard, lai piekļūtu mājām no ārpuses. Katra darbojas kā atsevišķa programma, un, ja kāda apstājas, to palaiž no jauna. Mac versijā to vēl nav."
+    },
+    "account": {
+      "title": "Bez konta",
+      "text": "Savas mājas tu iekārto savā datorā vai centrālē. Pirmais cilvēks, ko izveido, ir to administrators."
+    },
+    "cloud": {
+      "title": "Bez mākoņa",
+      "text": "Tavas mājas darbojas tavā datorā vai centrālē un turpina darboties arī bez interneta."
+    },
+    "updates": {
+      "title": "Atjauninājumi",
+      "text": "HomeSM pasaka, ka ir jauna versija: kas jauns, cik daudz jālejupielādē un cik ilgi tas aptuveni prasīs. Nekas netiek uzstādīts, kamēr tu nenospied „Atjaunināt”. Tad HomeSM izveido tavu māju rezerves kopiju, uzstāda versiju un restartējas. Android ierīcē tiek lejupielādēta jaunā lietotne, un pirms tās uzstādīšanas Android tev pajautā."
+    }
+  },
+  "verify": {
+    "eyebrow": "Kontrolsummas",
+    "title": "Pārbaudi lejupielādēto",
+    "lead": "Katrai versijai blakus failiem ir {sums} ar katra faila kontrolsummu. Mapē, kurā ir lejupielādētais fails, palaid:",
+    "label": "Pārbaudīt kontrolsummas",
+    "ok": "Pie katra faila, kas sakrīt, parādās {ok}.",
+    "windows": "Windows datorā faila kontrolsummu parāda PowerShell. Salīdzini to ar šī faila rindu sarakstā {sums}.",
+    "windowsLabel": "Faila kontrolsumma Windows datorā",
+    "origin": "GitHub arī reģistrē, kur katrs fails ir būvēts. Ar GitHub komandrindas rīku vari pārbaudīt, vai failu no HomeSM pirmkoda izveidoja tā laidienu darbplūsma:",
+    "originLabel": "Pārbaudīt, kur fails ir būvēts",
+    "updates": "Kad HomeSM atjauninājumu uzstāda pats, nekas no tā nav vajadzīgs: tas ņem failu tikai no sava repozitorija vietnē GitHub, pārbauda tā SHA-512 kontrolsummu un neuzstāda neko, kas nesakrīt."
+  },
+  "needs": {
+    "eyebrow": "Prasības",
+    "title": "Cik atmiņas un vietas tam vajag",
+    "lead": "Veselām mājām pietiek ar mazāk nekā {memory} atmiņas, un programma, ko nelieto, netiek ielādēta. Kāda plaši lietota atvērta mājas automatizācijas sistēma prasa datoru ar {gb} vai vairāk{note}.",
+    "memory": "Visu māju atmiņa, kad ieslēgtas visas radiosakaru programmas",
+    "disk": "Vieta diskā ar visām radiosakaru programmām",
+    "download": "Lejupielāde kopā ar radiosakaru programmām"
+  }
+}

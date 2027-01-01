@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "title": "Live demo",
+    "description": "De live demo van HomeSM: de echte app met de huizen van een gezin, waar elke bezoeker doorheen mag klikken. Zonder account, en niets wat je verandert blijft bewaard.",
+    "descriptionSoon": "De live demo van HomeSM gaat open met de eerste publieke release. Tot dan een rondleiding langs de schermen."
+  },
+  "hero": {
+    "eyebrow": "Live demo",
+    "title": "Kijk rond in de huizen van een gezin",
+    "lead": "De echte app met {homes} huizen van één gezin, {rooms} kamers en {devices} apparaten, en een heel jaar geschiedenis. Open elke pagina, kijk door de camera's, doe de lampen aan en uit, lees de chat van het gezin. Een paar minuten later zet het huis alles vanzelf terug.",
+    "leadSoon": "Zodra de live demo opengaat, draait die de echte app met {homes} huizen van één gezin: {rooms} kamers, {devices} apparaten en een heel jaar geschiedenis."
+  },
+  "launch": {
+    "soon": "De live demo gaat open met de eerste publieke release. Tot dan laat [de rondleiding hieronder](try) hem scherm voor scherm zien.",
+    "open": "Open de live demo",
+    "why": "Hij gaat open met het wachtwoord van deze week, en dat krijg je hier.",
+    "script": "De live demo heeft JavaScript nodig. Zet het aan in deze browser en laad de pagina opnieuw.",
+    "alt": "Het startscherm van de demo: de plattegrond van de begane grond, de camera's bij de voordeur en in de tuin, het weer, en wie er thuis is."
+  },
+  "password": {
+    "wait": "Een moment geduld",
+    "title": "Het wachtwoord van deze week",
+    "use": "De demo vraagt erom op de volgende pagina. Het verandert elke maandag.",
+    "go": "Naar de demo",
+    "silent": "De demo antwoordt nu even niet. Hij wordt elke nacht opnieuw opgebouwd, en dat duurt ongeveer een minuut.",
+    "busy": "Er vragen nu veel mensen tegelijk om het wachtwoord. Wacht even en probeer het dan opnieuw.",
+    "again": "Probeer opnieuw"
+  },
+  "try": {
+    "eyebrow": "De rondleiding",
+    "title": "Dingen om te proberen",
+    "leadSoon": "Kleine opdrachten voor als de demo opengaat, elk met het scherm waarop ze begint en wat je daar vindt.",
+    "leadOpen": "Kleine opdrachten, elk met het scherm waarop ze begint en wat je daar vindt. In de demo leidt de knop {look} je ook rond.",
+    "startsOn": "Begint op {screen}",
+    "room": {
+      "title": "Doe een lamp aan of uit",
+      "body": "Open {room} en tik op een lamp, of kies een sfeer zoals {mood}. Het licht reageert meteen. Een paar minuten later zet het huis alles vanzelf terug.",
+      "alt": "De woonkamer in de sfeer Zonsondergang: twee lampen aan in de kleuren van die sfeer, de verwarming, de muziek en de rolluiken."
+    },
+    "plan": {
+      "title": "Bekijk het huis van boven",
+      "body": "Elke verdieping en de tuin zijn getekend zoals ze gebouwd zijn. Tik op een lamp op de plattegrond om die aan of uit te doen, of houd een apparaat ingedrukt om het te openen.",
+      "alt": "De plattegrond van de begane grond met de kamers, meubels en apparaten, en de garage ernaast."
+    },
+    "energy": {
+      "title": "Volg de energie",
+      "body": "Zie hoe de energie van vandaag van de zon, de batterij en het net kwam, en waar die heen ging. {year} toont de maanden ervoor, {now} precies dit moment.",
+      "alt": "De energie van de dag getekend als stromen: van het net, de zon en de batterij het huis in, en verder naar de auto, de warmtepomp en de andere apparaten."
+    },
+    "kids": {
+      "title": "Bekijk de dag zoals een kind",
+      "body": "Kies achter de drie puntjes {kids}: wat er nu is en wat er daarna komt, in plaatjes, voor wie nog niet kan lezen. {read} leest het hardop voor.",
+      "alt": "De agenda in de weergave voor kinderen op een telefoon: een begroeting, het weer met de tip om een jas mee te nemen, en wat er nu is."
+    },
+    "chat": {
+      "title": "Lees de chat van het gezin",
+      "body": "In {family} schrijven ze elkaar. In {ask} antwoordt het huis zelf, met wat de apparaten melden.",
+      "alt": "De chat van het gezin op een telefoon: Eva is terug van het zwembad, Mia wil noedels, en Leo heeft de banen geteld."
+    },
+    "mia": {
+      "title": "Kijk door de ogen van een kind",
+      "body": "Druk op {look} en kies {mia} onder {as}. Ze is negen: ze ziet haar taakjes en haar sterren, haar kamer en haar lamp, en geen slot of alarm luistert naar haar.",
+      "alt": "Het startscherm zoals Mia het ziet: de taakjes van de kinderen, wat er daarna komt, hoe warm het in haar kamer is, en haar lamp."
+    },
+    "flow": {
+      "title": "Lees een regel als plaatje",
+      "body": "Open {rule} en kies {flow}: als de nacht voorbij is, gaan de rolluiken open, gaat het licht in de keuken aan en wordt de woonkamer warm.",
+      "alt": "Een regel in de weergave Flow. Als het huis 's ochtends wakker wordt, gaat het langs drie paden verder: de rolluiken gaan open, het licht in de keuken gaat aan en de verwarming wordt ingesteld."
+    },
+    "why": {
+      "title": "Vraag waarom het licht aanging",
+      "body": "De klok naast {rule} toont elke keer dat de regel is uitgevoerd: wat hem startte, wat hij controleerde en hoe de lamp antwoordde.",
+      "alt": "De uitvoeringen van een regel: de schakelaar in de hal werd ingedrukt, het was donker buiten, en de lamp in de hal ging aan."
+    },
+    "homes": {
+      "title": "Bezoek de andere huizen",
+      "body": "Ga van het huis van het gezin naar {flat}, naar het huisje aan het meer en naar de studio van Eva. Elk is een eigen thuis, en ze zitten allemaal in één app.",
+      "alt": "De huizen op één pagina, elk met zijn netwerken, zijn apparaten en de melding dat niets aandacht nodig heeft."
+    }
+  },
+  "about": {
+    "eyebrow": "Over de demo",
+    "title": "Wat de demo is",
+    "lead": "Hetzelfde programma dat een huis draait, gestart in demomodus, met de huizen van een gezin erin.",
+    "build": {
+      "title": "De echte nieuwste build",
+      "body": "De demo draait de nieuwste build van {product}. Wat je ziet is wat het programma doet."
+    },
+    "alive": {
+      "title": "Huizen die blijven draaien",
+      "body": "De apparaten blijven melden en de regels blijven draaien terwijl je rondkijkt. Elke nacht wordt de demo opnieuw opgebouwd, zodat de dag van het gezin altijd vandaag is."
+    },
+    "eyes": {
+      "title": "Een andere persoon, een andere weergave",
+      "body": "Je komt binnen als Eva, die voor alle huizen zorgt. Je kunt ook rondkijken als Mia, als oma Vera of als Tom, die op donderdag schoonmaakt, en zien wat ieder van hen mag zien en doen."
+    },
+    "switch": {
+      "title": "Wat je mag bedienen",
+      "body": "Lampen, zonwering, verwarming, ventilatoren, muziek, scènes en de robotstofzuiger luisteren naar je. Sloten, het alarm, instellingen en berichten melden dat ze in de demo uit staan."
+    },
+    "made": {
+      "title": "Een verzonnen gezin",
+      "body": "De mensen, hun huizen en hun dagen zijn verzonnen, en de afbeeldingen van hen zijn met AI gemaakt."
+    },
+    "out": {
+      "title": "Wat er niet in zit",
+      "maps": "Kaarten en de regenradar: de demo bereikt niets buiten zijn eigen machine.",
+      "market": "Iets installeren uit de marketplace.",
+      "radios": "Echte radio's: de apparaten horen bij het verhaal.",
+      "homes": "Koppelingen met huizen op andere hubs.",
+      "home": "Voor je eigen apparaten heb je {product} bij je thuis nodig: op een kleine hub of een computer die je al hebt.",
+      "download": "Draai het thuis"
+    }
+  }
+}

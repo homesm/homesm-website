@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "title": "Demo",
+    "description": "HomeSM-i demo: päris rakendus ühe pere kodudega, kus iga külastaja saab ringi klõpsida. Kontot pole vaja ja sinu muudatused ei jää alles.",
+    "descriptionSoon": "HomeSM-i demo avaneb koos esimese avaliku väljalaskega. Seni saad teha ringkäigu selle kuvadel."
+  },
+  "hero": {
+    "eyebrow": "Demo",
+    "title": "Vaata ühe pere kodudes ringi",
+    "lead": "Päris rakendus, milles on ühe pere {homes} kodu, {rooms} ruumi ja {devices} seadet ning terve aasta ajalugu. Ava iga leht, vaata läbi kaamerate, lülita tulesid, loe pere vestlust. Mõne minuti pärast seab kodu end ise endiseks.",
+    "leadSoon": "Kui demo avaneb, näed selles päris rakendust, milles on ühe pere {homes} kodu: {rooms} ruumi, {devices} seadet ja terve aasta ajalugu."
+  },
+  "launch": {
+    "soon": "Demo avaneb koos esimese avaliku väljalaskega. Seni näitab seda kuva kuva haaval [ringkäik allpool](try).",
+    "open": "Ava demo",
+    "why": "See avaneb selle nädala parooliga, mille saad siit.",
+    "script": "Demo vajab JavaScripti. Lülita see selles brauseris sisse ja laadi leht uuesti.",
+    "alt": "Demo avakuva: esimese korruse plaan, kaamerad välisukse juures ja aias, ilm ning see, kes on kodus."
+  },
+  "password": {
+    "wait": "Üks hetk, palun",
+    "title": "Selle nädala parool",
+    "use": "Demo küsib seda järgmisel lehel. Parool vahetub igal esmaspäeval.",
+    "go": "Mine demosse",
+    "silent": "Demo praegu ei vasta. See tehakse igal ööl uuesti ja selleks kulub umbes minut.",
+    "busy": "Praegu küsivad parooli paljud. Oota natuke ja proovi siis uuesti.",
+    "again": "Proovi uuesti"
+  },
+  "try": {
+    "eyebrow": "Ringkäik",
+    "title": "Mida proovida",
+    "leadSoon": "Väikesed ülesanded ajaks, mil demo avaneb. Iga juures on kuva, kust see algab, ja see, mida sealt leiad.",
+    "leadOpen": "Väikesed ülesanded, iga juures kuva, kust see algab, ja see, mida sealt leiad. Demos juhatab sind ringi ka nupp {look}.",
+    "startsOn": "Algab kuvalt {screen}",
+    "room": {
+      "title": "Lülita tuld",
+      "body": "Ava ruum {room} ja puuduta lampi või vali mõni meeleolu, näiteks {mood}. Lamp vastab kohe. Mõne minuti pärast seab kodu end ise endiseks.",
+      "alt": "Elutuba päikeseloojangu meeleolus: kaks lampi põlevad selle värvides, lisaks küte, muusika ja rulood."
+    },
+    "plan": {
+      "title": "Vaata maja ülalt",
+      "body": "Iga korrus ja aed on joonistatud nii, nagu need on ehitatud. Puuduta plaanil lampi, et seda lülitada, või hoia sõrme mis tahes seadmel, et see avada.",
+      "alt": "Esimese korruse plaan ruumide, mööbli ja seadmetega, kõrval garaaž."
+    },
+    "energy": {
+      "title": "Jälgi energia teed",
+      "body": "Vaata, kuidas päeva energia tuli päikesest, akust ja elektrivõrgust ning kuhu see läks. {year} näitab varasemaid kuid, {now} just seda hetke.",
+      "alt": "Päeva energia voogudena: elektrivõrgust, päikesest ja akust majja ning sealt edasi autosse, soojuspumpa ja teistesse seadmetesse."
+    },
+    "kids": {
+      "title": "Vaata päeva nagu laps",
+      "body": "Vali kolme punkti alt {kids}: mis on praegu ja mis tuleb järgmisena, piltidena neile, kes veel ei loe. {read} ütleb selle valjusti ette.",
+      "alt": "Kalendri lastevaade telefonis: tervitus, ilm koos jakiga, mis tasub kaasa võtta, ja see, mis on praegu."
+    },
+    "chat": {
+      "title": "Loe pere vestlust",
+      "body": "Vestluses {family} kirjutavad nad üksteisele. Vestluses {ask} vastab kodu ise selle põhjal, mida seadmed ütlevad.",
+      "alt": "Pere vestlus telefonis: Eva on ujulast tagasi, Mia tahab nuudleid ja Leo on ujumisradu lugenud."
+    },
+    "mia": {
+      "title": "Vaata lapse silmadega",
+      "body": "Vajuta nuppu {look} ja vali jaotisest {as} nimi {mia}. Ta on üheksane: ta näeb oma toimetusi ja tähekesi, oma tuba ja oma lampi, aga ükski lukk ega valve tema sõna ei kuula.",
+      "alt": "Avakuva, nagu Mia seda näeb: laste toimetused, mis tuleb järgmisena, kui soe on tema toas, ja tema lamp."
+    },
+    "flow": {
+      "title": "Loe reeglit nagu pilti",
+      "body": "Ava reegel {rule} ja vali {flow}: kui öö on läbi, avanevad välisrulood, köögis süttib tuli ja elutuba läheb soojaks.",
+      "alt": "Reegel skeemina: kui kodu hommikul ärkab, avab üks haru välisrulood, teine süütab köögis tule ja kolmas seab kütte paika."
+    },
+    "why": {
+      "title": "Küsi, miks tuli süttis",
+      "body": "Kell reegli {rule} kõrval näitab iga korda, kui reegel käivitus: mis selle käivitas, mida see kontrollis ja kuidas lamp vastas.",
+      "alt": "Ühe reegli käivitused: esikus vajutati lülitit, õues oli pime ja esiku lamp süttis."
+    },
+    "homes": {
+      "title": "Käi ka teistes kodudes",
+      "body": "Mine pere majast edasi: seal on veel {flat}, suvila järve ääres ja Eva stuudio. Igaüks on omaette kodu, kõik ühes rakenduses.",
+      "alt": "Kodud ühel lehel, igaühe juures selle võrgud, seadmed ja teade, et kõik on korras."
+    }
+  },
+  "about": {
+    "eyebrow": "Demost",
+    "title": "Mis see demo on",
+    "lead": "Seesama programm, mis juhib päris kodu, käivitatud demorežiimis ja ühe pere kodudega.",
+    "build": {
+      "title": "Päris rakendus, kõige uuem",
+      "body": "Demos töötab rakenduse {product} kõige uuem versioon. Mida näed, seda programm ka teeb."
+    },
+    "alive": {
+      "title": "Kodud, mis elavad edasi",
+      "body": "Seadmed saadavad andmeid ja reeglid käivituvad ka siis, kui sina ringi vaatad. Igal ööl tehakse demo uuesti, et pere päev oleks alati tänane."
+    },
+    "eyes": {
+      "title": "Teine inimene, teine vaade",
+      "body": "Sisened Evana, kes hoolitseb kõigi kodude eest. Võid ringi vaadata ka Miana, vanaema Verana või Tomina, kes käib neljapäeviti koristamas, ja näha, mida igaüks neist näha ja teha saab."
+    },
+    "switch": {
+      "title": "Mida saad lülitada",
+      "body": "Tuled, rulood, küte, ventilaatorid, muusika, stseenid ja robottolmuimeja kuulavad sinu sõna. Lukud, valve, seaded ja sõnumid ütlevad, et need on demos välja lülitatud."
+    },
+    "made": {
+      "title": "Väljamõeldud pere",
+      "body": "Inimesed, nende kodud ja päevad on välja mõeldud ning pildid neist on tehtud AI abiga."
+    },
+    "out": {
+      "title": "Mida demos pole",
+      "maps": "Kaardid ja vihmaradar: demo ei võta väljaspool oma arvutit millegagi ühendust.",
+      "market": "Paigaldamine turuplatsilt.",
+      "radios": "Päris raadiod: seadmed on osa loost.",
+      "homes": "Ühendused teiste keskseadmete kodudega.",
+      "home": "Sinu enda seadmete jaoks peab {product} töötama sinu kodus: väikeses keskseadmes või arvutis, mis sul juba on.",
+      "download": "Kasuta oma kodus"
+    }
+  }
+}

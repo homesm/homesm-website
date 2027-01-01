@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "title": "Canlı demo",
+    "description": "HomeSM'in canlı demosu: Her ziyaretçinin gezebileceği, bir ailenin evleriyle dolu gerçek uygulama. Hesap gerekmez ve değiştirdiğiniz hiçbir şey kaydedilmez.",
+    "descriptionSoon": "HomeSM'in canlı demosu ilk herkese açık sürümle açılıyor. O zamana kadar ekranlarında bir tur."
+  },
+  "hero": {
+    "eyebrow": "Canlı demo",
+    "title": "Bir ailenin evlerini gezin",
+    "lead": "Bir ailenin {homes} evi, {rooms} odası ve {devices} cihazıyla, üstelik koca bir yıllık geçmişiyle gerçek uygulama. Her sayfayı açın, kameralardan bakın, ışıkları açıp kapatın, ailenin sohbetini okuyun. Birkaç dakika sonra ev kendiliğinden eski hâline döner.",
+    "leadSoon": "Canlı demo açıldığında gerçek uygulamayı bir ailenin {homes} eviyle çalıştıracak: {rooms} oda, {devices} cihaz ve koca bir yıllık geçmiş."
+  },
+  "launch": {
+    "soon": "Canlı demo ilk herkese açık sürümle açılıyor. O zamana kadar [aşağıdaki tur](try) onu ekran ekran gösteriyor.",
+    "open": "Canlı demoyu açın",
+    "why": "Bu haftanın şifresiyle açılır; şifreyi buradan alırsınız.",
+    "script": "Canlı demo için JavaScript gerekir. Bu tarayıcıda JavaScript'i açın, sonra sayfayı yeniden yükleyin.",
+    "alt": "Demonun ana ekranı: Zemin katın planı, ön kapıdaki ve bahçedeki kameralar, hava durumu ve evde kimin olduğu."
+  },
+  "password": {
+    "wait": "Bir saniye lütfen",
+    "title": "Bu haftanın şifresi",
+    "use": "Demo, sonraki sayfada bu şifreyi sorar. Şifre her pazartesi değişir.",
+    "go": "Demoya gidin",
+    "silent": "Demo şu anda yanıt vermiyor. Her gece baştan kurulur ve bu yaklaşık bir dakika sürer.",
+    "busy": "Şu anda çok sayıda kişi şifre istiyor. Lütfen biraz bekleyin, sonra yeniden deneyin.",
+    "again": "Yeniden deneyin"
+  },
+  "try": {
+    "eyebrow": "Tur",
+    "title": "Deneyebilecekleriniz",
+    "leadSoon": "Demo açıldığında yapabileceğiniz küçük görevler; her biri başladığı ekran ve orada bulacaklarınızla.",
+    "leadOpen": "Küçük görevler; her biri başladığı ekran ve orada bulacaklarınızla. Demoda {look} düğmesi de size etrafı gezdirir.",
+    "startsOn": "Başladığı ekran: {screen}",
+    "room": {
+      "title": "Bir ışığı açıp kapatın",
+      "body": "{room} sayfasını açıp bir lambaya dokunun ya da {mood} gibi bir atmosfer seçin. Işık hemen yanıt verir. Birkaç dakika sonra ev kendiliğinden eski hâline döner.",
+      "alt": "Gün Batımı atmosferinde oturma odası: Bu atmosferin renklerinde yanan iki lamba, ısıtma, müzik ve perdeler."
+    },
+    "plan": {
+      "title": "Eve yukarıdan bakın",
+      "body": "Bütün katlar ve bahçe, yapıldıkları gibi çizilmiştir. Yakıp söndürmek için plandaki bir lambaya dokunun ya da ayrıntılarını açmak için herhangi bir cihaza basılı tutun.",
+      "alt": "Odaları, mobilyaları ve cihazlarıyla zemin katın planı ve yanındaki garaj."
+    },
+    "energy": {
+      "title": "Enerjinin izini sürün",
+      "body": "Günün enerjisinin güneşten, bataryadan ve şebekeden nasıl geldiğini ve nereye gittiğini görün. {year} önceki ayları, {now} ise tam bu anı gösterir.",
+      "alt": "Akışlar hâlinde çizilmiş günün enerjisi: Şebekeden, güneşten ve bataryadan eve, oradan da arabaya, ısı pompasına ve diğer cihazlara."
+    },
+    "kids": {
+      "title": "Güne bir çocuk gibi bakın",
+      "body": "Üç noktanın arkasından {kids} görünümünü seçin: Şimdi ne olduğu ve sırada ne olduğu, henüz okuyamayanlar için resimlerle. {read} düğmesi bunları sesli okur.",
+      "alt": "Telefonda takvimin çocuklar için görünümü: Bir selam, yanınıza ceket almanızı öneren hava durumu ve şimdi ne olduğu."
+    },
+    "chat": {
+      "title": "Ailenin sohbetini okuyun",
+      "body": "{family} sohbetinde birbirlerine yazarlar. {ask} sohbetinde ise evin kendisi, cihazlarının bildirdiklerine göre yanıt verir.",
+      "alt": "Telefonda ailenin sohbeti: Eva havuzdan dönmüş, Mia erişte istiyor, Leo da kulvarları saymış."
+    },
+    "mia": {
+      "title": "Bir çocuğun gözünden bakın",
+      "body": "{look} düğmesine basın ve {as} altında {mia} adını seçin. Mia dokuz yaşında: Görevlerini ve yıldızlarını, odasını ve lambasını görür; hiçbir kilit ya da alarm onun sözünü dinlemez.",
+      "alt": "Mia'nın gördüğü hâliyle ana ekran: Çocukların görevleri, sırada ne olduğu, odasının sıcaklığı ve lambası."
+    },
+    "flow": {
+      "title": "Bir kuralı resim gibi okuyun",
+      "body": "{rule} kuralını açın ve {flow} görünümünü seçin: Gece bittiğinde panjurlar açılır, mutfağın ışığı yanar ve oturma odası ısınır.",
+      "alt": "Flow görünümünde bir kural: Ev sabah uyandığında üç ayrı yol panjurları açar, mutfağın ışığını yakar ve ısıtmayı ayarlar."
+    },
+    "why": {
+      "title": "Işığın neden yandığını sorun",
+      "body": "{rule} kuralının yanındaki saat, kuralın her çalışmasını gösterir: Kuralı neyin başlattığını, kuralın neyi denetlediğini ve lambanın nasıl yanıt verdiğini.",
+      "alt": "Bir kuralın çalışmaları: Holdeki anahtara basılmış, dışarısı karanlıkmış ve hol lambası yanmış."
+    },
+    "homes": {
+      "title": "Diğer evleri ziyaret edin",
+      "body": "Ailenin evinden {flat} dairesine, göl kenarındaki kulübeye ve Eva'nın stüdyosuna geçin. Her biri ayrı bir ev, hepsi tek uygulamada.",
+      "alt": "Tek sayfada evler; her biri ağları, cihazları ve ilgilenilmesi gereken bir şey olmadığı bilgisiyle."
+    }
+  },
+  "about": {
+    "eyebrow": "Demo hakkında",
+    "title": "Demo nedir",
+    "lead": "Bir evi çalıştıran programın aynısı; demo modunda başlatılmış, içinde bir ailenin evleriyle.",
+    "build": {
+      "title": "Gerçek, en son derleme",
+      "body": "Demo, {product} uygulamasının en yeni derlemesini çalıştırır. Gördüğünüz, programın yaptığıdır."
+    },
+    "alive": {
+      "title": "Çalışmaya devam eden evler",
+      "body": "Siz bakarken cihazlar bildirmeye, kurallar da çalışmaya devam eder. Demo her gece baştan kurulur; böylece ailenin günü hep bugündür."
+    },
+    "eyes": {
+      "title": "Başka kişi, başka görünüm",
+      "body": "İçeriye, bütün evlerle ilgilenen Eva olarak girersiniz. Mia, Vera anneanne ya da perşembeleri temizlik yapan Tom olarak da bakabilir, her birinin neleri görüp neleri yapabildiğini görebilirsiniz."
+    },
+    "switch": {
+      "title": "Neleri kontrol edebilirsiniz",
+      "body": "Işıklar, perdeler, ısıtma, vantilatörler, müzik, sahneler ve robot süpürge sözünüzü dinler. Kilitler, alarm, ayarlar ve mesajlar ise demoda kapalı olduklarını söyler."
+    },
+    "made": {
+      "title": "Kurmaca bir aile",
+      "body": "Kişiler, evleri ve günleri hayal ürünüdür; resimleri de yapay zekâ ile yapılmıştır."
+    },
+    "out": {
+      "title": "Neleri dışarıda bırakır",
+      "maps": "Haritalar ve yağmur radarı: Demo kendi makinesinin dışında hiçbir şeye ulaşmaz.",
+      "market": "Pazar yerinden bir şey kurmak.",
+      "radios": "Gerçek radyolar: Cihazlar hikâyenin parçasıdır.",
+      "homes": "Başka hub'lardaki evlere bağlantılar.",
+      "home": "Kendi cihazlarınız için evinizde {product} gerekir: Küçük bir hub'da ya da zaten sahip olduğunuz bir bilgisayarda.",
+      "download": "Evde çalıştırın"
+    }
+  }
+}

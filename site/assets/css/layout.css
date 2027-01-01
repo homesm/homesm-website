@@ -1,0 +1,725 @@
+/* The page's frame: its width and grids, the skip link, the header with its
+   menus, the language offer and the footer. Sections and the hero are in
+   components.css. */
+
+.wrap {
+  max-inline-size: var(--content);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+/* Grids of cards. .grid fills a row with cards of at least 17rem; .grid-2,
+   .grid-3 and .grid-4 hold that many, fewer on a narrow screen. */
+.grid,
+.grid-2,
+.grid-3,
+.grid-4 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: var(--space-4);
+  margin-block-end: var(--space-5);
+}
+
+@media (min-width: 40rem) {
+  .grid-2,
+  .grid-3,
+  .grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-5);
+  }
+}
+
+@media (min-width: 64rem) {
+  .grid-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .grid-4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+/* The twelve-column grid of requirements 6.3. One column on a phone, where
+   eleven gaps would be wider than the screen; from 48rem twelve, and a child
+   spans the whole row unless it says less. */
+.grid-12 {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-5);
+}
+
+@media (min-width: 48rem) {
+  .grid-12 {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+  }
+
+  .grid-12 > * {
+    grid-column: span 12;
+  }
+
+  .grid-12 > .span-3 {
+    grid-column: span 3;
+  }
+
+  .grid-12 > .span-4 {
+    grid-column: span 4;
+  }
+
+  .grid-12 > .span-5 {
+    grid-column: span 5;
+  }
+
+  .grid-12 > .span-6 {
+    grid-column: span 6;
+  }
+
+  .grid-12 > .span-7 {
+    grid-column: span 7;
+  }
+
+  .grid-12 > .span-8 {
+    grid-column: span 8;
+  }
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+  margin-block: var(--space-6) var(--space-4);
+}
+
+/* The skip link: off the page until it has the focus. */
+.skip {
+  position: absolute;
+  inset-inline-start: var(--space-2);
+  inset-block-start: -4rem;
+  z-index: 30;
+  padding-block: var(--space-2);
+  padding-inline: var(--space-4);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  color: var(--ink);
+}
+
+.skip:focus {
+  inset-block-start: var(--space-2);
+}
+
+/* The header: sticky, 64 px, a sheet of frosted glass with a hairline. */
+.site-header {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 20;
+  border-block-end: 1px solid color-mix(in srgb, var(--line) 80%, transparent);
+  background: var(--glass);
+  -webkit-backdrop-filter: saturate(1.8) blur(16px);
+  backdrop-filter: saturate(1.8) blur(16px);
+}
+
+.header-bar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  block-size: var(--header-height);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-block-size: 2.75rem;
+  color: var(--ink);
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+}
+
+.header-bar > .brand {
+  margin-inline-end: auto;
+}
+
+.logo-mark {
+  flex: none;
+  inline-size: 1.75rem;
+  block-size: 1.75rem;
+}
+
+.brand-sm {
+  color: var(--accent-text);
+}
+
+.header-tools {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.header-download {
+  margin-inline-start: var(--space-2);
+}
+
+/* A control that is an icon: a round ghost button, 40 px, 44 px where it
+   is touched. Its name is its aria-label; it has no tooltip. */
+.icon-button {
+  display: inline-grid;
+  place-items: center;
+  inline-size: 2.5rem;
+  block-size: 2.5rem;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--ink-2);
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color var(--duration-1) var(--ease), color var(--duration-1) var(--ease);
+}
+
+.icon-button:hover {
+  background: color-mix(in srgb, var(--ink) 7%, transparent);
+  color: var(--ink);
+}
+
+.icon-button .icon {
+  inline-size: 1.25rem;
+  block-size: 1.25rem;
+}
+
+@media (pointer: coarse) {
+  .icon-button {
+    inline-size: 2.75rem;
+    block-size: 2.75rem;
+  }
+}
+
+/* The theme switch shows the theme it leads to. */
+.theme-toggle .icon-sun,
+.theme-toggle[aria-pressed="true"] .icon-moon {
+  display: none;
+}
+
+.theme-toggle[aria-pressed="true"] .icon-sun {
+  display: block;
+}
+
+.site-menu ul,
+.lang-menu ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* The languages, written once on a page: a popover that the header's globe,
+   the sheet's language button and the footer's language button all open.
+   It stands beside the button that opened it, below it or above it where
+   there is room, where the browser anchors a popover to its button (anchor
+   positioning); elsewhere it stands under the header, at its end. */
+.lang-menu[popover] {
+  position: fixed;
+  inset-block: calc(var(--header-height) + var(--space-1)) auto;
+  inset-inline: auto var(--gutter);
+  min-inline-size: 13rem;
+  max-inline-size: calc(100vw - 2 * var(--gutter));
+  max-block-size: min(34rem, calc(100dvh - 2 * var(--space-4)));
+  margin: 0;
+  padding: var(--space-2);
+  overflow: auto;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-3);
+  background: var(--surface-2);
+  color: var(--ink);
+  box-shadow: var(--shadow-3);
+}
+
+@supports (position-area: block-end) {
+  .lang-menu[popover] {
+    inset: auto;
+    margin-block: var(--space-2);
+    position-area: block-end span-inline-start;
+    position-try-fallbacks: flip-block, flip-inline, flip-block flip-inline;
+  }
+}
+
+/* Many languages stand in columns. */
+.lang-menu ul:has(> li:nth-child(9)) {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr));
+  inline-size: min(31rem, calc(100vw - 2 * var(--gutter) - 2 * var(--space-2) - 2px));
+}
+
+/* Every name stands at the start of the list's line; each keeps its own
+   direction and language on the span inside its link, so a name written
+   right to left does not pull its line to the other side. */
+.lang-menu a {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  min-block-size: 2.5rem;
+  padding-inline: var(--space-3);
+  border-radius: var(--radius-1);
+  color: var(--ink);
+  text-align: start;
+  text-decoration: none;
+}
+
+.lang-menu a > span {
+  unicode-bidi: isolate;
+}
+
+/* The name in itself, and under it, small and quiet, its name in English;
+   each line stands at the start, whatever its own direction. */
+.lang-names {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-block: var(--space-1);
+}
+
+.lang-names > span {
+  unicode-bidi: isolate;
+}
+
+.lang-english {
+  color: var(--ink-3);
+  font-size: 0.75rem;
+  font-weight: 400;
+  line-height: 1.3;
+}
+
+@media (pointer: coarse) {
+  .lang-menu a {
+    min-block-size: 2.75rem;
+  }
+}
+
+.lang-menu a:hover {
+  background: color-mix(in srgb, var(--ink) 6%, transparent);
+}
+
+.lang-menu a[aria-current] {
+  color: var(--accent-text);
+  font-weight: 600;
+}
+
+.lang-menu a[aria-current]::after {
+  content: "";
+  inline-size: 6px;
+  block-size: 6px;
+  margin-inline-start: auto;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+/* The buttons that open the languages in the sheet and in the footer: the
+   globe, the word, and the page's language by its own name. */
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-block-size: 2.75rem;
+  padding-inline: var(--space-4);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-pill);
+  background: none;
+  color: var(--ink-2);
+  font: inherit;
+  cursor: pointer;
+  transition: border-color var(--duration-1) var(--ease), color var(--duration-1) var(--ease);
+}
+
+.lang-switch:hover {
+  border-color: var(--line-strong);
+  color: var(--ink);
+}
+
+.lang-switch .icon {
+  inline-size: 1.125rem;
+  block-size: 1.125rem;
+}
+
+.lang-current {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+/* The main links. Folded, they are a sheet that slides from the top: the
+   popover #site-menu, with its own head (the name and a close button) and
+   the languages under the links. They fold below 1100 px, and earlier where
+   site.js finds that the links of a long language would not fit beside the
+   name and the tools (it sets data-nav-fold on the header). While the sheet
+   is open, site.js makes the page behind it inert. */
+.site-menu[popover] {
+  position: fixed;
+  inset-block: 0 auto;
+  inset-inline: 0;
+  inline-size: auto;
+  max-inline-size: none;
+  max-block-size: 100dvh;
+  margin: 0;
+  padding-block: 0 var(--space-6);
+  padding-inline: var(--gutter);
+  overflow: auto;
+  border: 0;
+  border-block-end: 1px solid var(--line);
+  border-end-start-radius: var(--radius-4);
+  border-end-end-radius: var(--radius-4);
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: var(--shadow-3);
+}
+
+/* The sheet slides in from the top and out again. */
+.site-menu[popover] {
+  transition:
+    translate var(--duration-2) var(--ease),
+    opacity var(--duration-1) var(--ease),
+    overlay var(--duration-2) allow-discrete,
+    display var(--duration-2) allow-discrete;
+}
+
+.site-menu[popover]:not(:popover-open) {
+  translate: 0 -1.5rem;
+  opacity: 0;
+}
+
+@starting-style {
+  .site-menu[popover]:popover-open {
+    translate: 0 -1.5rem;
+    opacity: 0;
+  }
+}
+
+.site-menu[popover]::backdrop {
+  background: color-mix(in srgb, var(--bg) 55%, transparent);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+}
+
+.menu-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  block-size: var(--header-height);
+}
+
+.site-nav a {
+  display: flex;
+  align-items: center;
+  min-block-size: 3.25rem;
+  border-block-end: 1px solid var(--line);
+  color: var(--ink);
+  font-size: 1.375rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  text-decoration: none;
+}
+
+.site-nav a[aria-current="page"],
+.site-nav a.in-section {
+  color: var(--accent-text);
+}
+
+/* The highlighted link (the live demo): the accent's colour and the small
+   glowing dot of what is ready. */
+.site-nav .nav-lit a {
+  gap: 0.5rem;
+  color: var(--accent-text);
+}
+
+.site-nav .nav-lit a::before {
+  content: "";
+  flex: none;
+  inline-size: 0.4375rem;
+  block-size: 0.4375rem;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 2px var(--glow-faint), 0 0 6px var(--glow-soft);
+}
+
+.menu-lang {
+  margin-block-start: var(--space-6);
+}
+
+/* Folded, the sheet has its own language button, so the header's globe
+   goes. */
+.lang-button {
+  display: none;
+}
+
+/* From 1100 px, unless site.js folded them, the main links stand in the
+   header's line: the name and the tools take what they need, the links the
+   rest, centred in it, so the three never overlap. The menu button, the
+   sheet's head and its languages go, and the popover is an ordinary part of
+   the page. */
+@media (min-width: 1100px) {
+  .site-header:not([data-nav-fold]) .header-bar {
+    display: grid;
+    grid-template-columns: max-content minmax(0, 1fr) max-content;
+    gap: var(--space-4);
+  }
+
+  .site-header:not([data-nav-fold]) .header-bar > .brand {
+    margin-inline-end: 0;
+  }
+
+  .site-header:not([data-nav-fold]) :is(.menu-button, .menu-head, .menu-lang) {
+    display: none;
+  }
+
+  .site-header:not([data-nav-fold]) .lang-button {
+    display: inline-grid;
+  }
+
+  .site-header:not([data-nav-fold]) .site-menu[popover] {
+    display: block;
+    position: static;
+    justify-self: center;
+    inset: auto;
+    inline-size: auto;
+    max-block-size: none;
+    margin: 0;
+    padding: 0;
+    overflow: visible;
+    border: 0;
+    border-radius: 0;
+    background: none;
+    box-shadow: none;
+    translate: none;
+    opacity: 1;
+    transition: none;
+  }
+
+  .site-header:not([data-nav-fold]) .site-nav ul {
+    display: flex;
+    gap: var(--space-1);
+  }
+
+  .site-header:not([data-nav-fold]) .site-nav a {
+    position: relative;
+    min-block-size: 2.5rem;
+    padding-inline: var(--space-3);
+    border: 0;
+    border-radius: var(--radius-pill);
+    color: var(--ink-2);
+    font-size: 0.9375rem;
+    font-weight: 500;
+    letter-spacing: 0;
+    white-space: nowrap;
+    transition: color var(--duration-1) var(--ease);
+  }
+
+  .site-header:not([data-nav-fold]) .site-nav a:hover {
+    color: var(--ink);
+  }
+
+  /* The page being read: its link in the ink, a small accent dot under it. */
+  .site-header:not([data-nav-fold]) :is(.site-nav a[aria-current="page"], .site-nav a.in-section) {
+    color: var(--ink);
+  }
+
+  .site-header:not([data-nav-fold]) :is(.site-nav a[aria-current="page"], .site-nav a.in-section)::after {
+    content: "";
+    position: absolute;
+    inset-block-end: 0.15rem;
+    inset-inline: 0;
+    inline-size: 4px;
+    block-size: 4px;
+    margin-inline: auto;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 8px var(--glow-soft);
+  }
+
+  /* The highlighted link is a tinted pill; on its own page, or under the
+     pointer, the tint is stronger and it needs no dot under it. */
+  .site-header:not([data-nav-fold]) .site-nav .nav-lit {
+    align-self: center;
+    margin-inline: var(--space-1);
+  }
+
+  .site-header:not([data-nav-fold]) .site-nav .nav-lit a {
+    min-block-size: 2.25rem;
+    background: color-mix(in srgb, var(--accent) 11%, transparent);
+    box-shadow: inset 0 0 0 1px var(--accent-line);
+    color: var(--accent-text);
+    font-weight: 600;
+    transition: background-color var(--duration-1) var(--ease);
+  }
+
+  .site-header:not([data-nav-fold]) .site-nav .nav-lit a:is(:hover, [aria-current="page"], .in-section) {
+    background: color-mix(in srgb, var(--accent) 20%, transparent);
+    color: var(--accent-text);
+  }
+
+  .site-header:not([data-nav-fold]) .site-nav .nav-lit a::after {
+    content: none;
+  }
+}
+
+@media (max-width: 30rem) {
+  .header-tools .header-download {
+    display: none;
+  }
+}
+
+/* The line that offers the visitor's own language: a card that floats at
+   the foot of the window, so it moves nothing on the page when site.js
+   shows it after the first paint. */
+.lang-offer {
+  position: fixed;
+  inset-block-end: var(--space-4);
+  inset-inline: var(--gutter);
+  z-index: 25;
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.lang-offer-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-3);
+  max-inline-size: 40rem;
+  margin: 0;
+  padding-block: var(--space-2);
+  padding-inline: var(--space-5) var(--space-2);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-4);
+  background: var(--surface-2);
+  font-size: var(--fs-small);
+  box-shadow: var(--shadow-3);
+  pointer-events: auto;
+}
+
+/* The footer: under a hairline, on the surface in light and on the page's
+   own black in dark, so the sunken band before it (the closing call on the
+   first page) stands apart from it in both. */
+.site-footer {
+  margin-block-start: var(--section-gap);
+  padding-block: var(--space-8) var(--space-6);
+  border-block-start: 1px solid var(--line);
+  background: light-dark(var(--surface), var(--bg));
+  color: var(--ink-2);
+  font-size: var(--fs-small);
+}
+
+.footer-top {
+  display: grid;
+  gap: var(--space-7);
+  padding-block-end: var(--space-7);
+}
+
+@media (min-width: 64rem) {
+  .footer-top {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  }
+}
+
+.footer-tagline {
+  max-inline-size: 18rem;
+  margin-block: var(--space-3) 0;
+  color: var(--ink);
+  font-size: 1.375rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+  text-wrap: balance;
+}
+
+.footer-name {
+  margin-block: var(--space-3) 0;
+}
+
+.footer-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-6) var(--space-5);
+}
+
+@media (min-width: 40rem) {
+  .footer-columns {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.footer-heading {
+  margin-block: 0 var(--space-2);
+  color: var(--ink-3);
+  font-family: var(--font-mono);
+  font-size: var(--fs-mono-small);
+  font-weight: 500;
+  letter-spacing: var(--tracking-eyebrow);
+  text-transform: uppercase;
+}
+
+.site-footer ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.footer-column a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 2.25rem;
+  color: var(--ink-2);
+  font-size: 0.9375rem;
+  text-decoration: none;
+}
+
+@media (pointer: coarse) {
+  .footer-column a {
+    min-block-size: 2.75rem;
+    min-inline-size: 2.75rem;
+  }
+}
+
+.footer-column a:hover,
+.site-footer a[aria-current] {
+  color: var(--ink);
+}
+
+.footer-bottom {
+  display: grid;
+  gap: var(--space-4);
+  padding-block-start: var(--space-5);
+  border-block-start: 1px solid var(--line);
+  color: var(--ink-3);
+}
+
+.footer-languages {
+  margin: 0;
+}
+
+.footer-lang {
+  min-block-size: 2.25rem;
+  padding-inline: var(--space-3);
+  font-size: 0.9375rem;
+}
+
+@media (pointer: coarse) {
+  .footer-lang {
+    min-block-size: 2.75rem;
+  }
+}
+
+.footer-lines p {
+  max-inline-size: 52rem;
+  margin-block: 0 var(--space-1);
+  font-size: 0.8125rem;
+}
+
+@media print {
+  .site-header,
+  .site-footer,
+  .docs-nav,
+  .skip,
+  .lang-offer {
+    display: none;
+  }
+}

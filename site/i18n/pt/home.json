@@ -1,0 +1,783 @@
+{
+  "meta": {
+    "title": "{product} · Uma casa inteligente que todos em casa podem usar",
+    "description": "O {product} reúne as suas luzes, sensores e dispositivos em um só app simples. Ele roda em um hub pequeno ou em um PC que você já tem, continua funcionando quando a internet cai e foi feito para IA desde o início."
+  },
+  "hero": {
+    "eyebrow": "Uma casa inteligente para todos",
+    "eyebrowTech": "Automação residencial leve",
+    "title": "Uma casa inteligente que todos em casa podem usar",
+    "titleTech": "Uma casa inteligente inteira com menos de {memory}",
+    "lead": "O {product} reúne as suas luzes, sensores e dispositivos em um só app simples. Ele roda em um PC que você já tem ou em um hub pequeno, e continua funcionando quando a internet cai.",
+    "leadTech": "Fique com o seu PC atual: não precisa de servidor. O {product} roda sem tela e abre em qualquer navegador, nesse PC ou em um Mac, um Raspberry Pi, um hub pequeno e até no celular Android antigo que está na sua gaveta. Ele é escrito em Rust e fica pronto em cerca de um segundo, sem nuvem e sem conta.",
+    "pause": "Pausar a animação",
+    "tags": {
+      "hub": "Hub",
+      "car": "Carro chegando",
+      "garage": "Portão da garagem · abrindo",
+      "porch": "Luz da varanda · acesa",
+      "post": "Chegou correspondência",
+      "you": "Você",
+      "door": "Porta da frente · aberta",
+      "hall": "Luz da entrada · acesa",
+      "evening": "Cena da noite",
+      "blinds": "Persianas · fechando",
+      "heating": "Aquecimento · {warm}",
+      "vacuum": "Aspirador · voltando à base",
+      "livingRoom": "Sala de estar · {warm}",
+      "kitchen": "Cozinha",
+      "hallRoom": "Entrada",
+      "bedroom": "Quarto · {cool}",
+      "bathroom": "Banheiro",
+      "garageRoom": "Garagem"
+    }
+  },
+  "film": {
+    "eyebrow": "O filme",
+    "title": "Um dia em casa com o {product}",
+    "titleTech": "O {product} para quem o constrói e o mantém",
+    "lead": "Um filme curto sem som: uma família, a sua casa e o único app que ela compartilha.",
+    "leadTech": "Um filme curto sem som: o app real, os seus números e como ele é feito.",
+    "alt": "Uma casa clara sem a parede da frente, com a família nos seus cômodos.",
+    "altTech": "Uma casa inteligente inteira com menos de {memory}, ao lado da tela inicial do app.",
+    "controls": {
+      "play": "Reproduzir o filme",
+      "pause": "Pausar",
+      "replay": "Ver de novo",
+      "time": "Tempo do filme"
+    },
+    "story": "O que o filme mostra",
+    "family": [
+      "A casa se monta sozinha e a família aparece; luzes, listas, calendário, chat, crianças e energia respondem por vez.",
+      "Um notebook o instala em três passos, e ele roda no que você já tem.",
+      "Um toque no celular acende a luminária; uma regra leva três toques.",
+      "O calendário, a lista de compras e o chat da família, iguais em cada tela.",
+      "A Mia tem a sua própria visão: o seu dia, as suas tarefas e estrelas, a sua luminária de estrela. As fechaduras ficam com os adultos.",
+      "O tablet na parede mostra para onde foi a energia do dia: do sol, da rede e da bateria para o fogão, o frigorífico e o resto.",
+      "Dispositivos de muitos tipos, depois outras casas, tudo em um só app.",
+      "Um assistente de IA confere as luzes e tranca a porta depois de perguntar.",
+      "A noite chega, a casa continua iluminada, nenhuma nuvem é necessária, e as medidas de segurança pós-quânticas estão integradas."
+    ],
+    "tech": [
+      "Uma casa inteligente inteira com menos de {memory}, de código aberto, em casa.",
+      "Os computadores, sistemas e processadores em que ele roda.",
+      "A sua memória, programa por programa.",
+      "A rapidez com que inicia e responde, e o download.",
+      "O app em cada tela: tela inicial, planta, painel de parede.",
+      "Para onde vai a energia: o fluxo, a potência agora, um ano mês a mês e contadores questionados uma vez sobre o que são.",
+      "Calendário e listas que as regras podem usar.",
+      "Chat com a família e com a casa.",
+      "O calendário próprio de uma criança.",
+      "Direitos por grupo.",
+      "Muitas casas em uma só instalação.",
+      "Várias redes de cada tipo.",
+      "Uma regra em quatro visões.",
+      "Testar uma regra antes de ela rodar.",
+      "O que cada execução fez.",
+      "Um núcleo com módulos em volta.",
+      "Medidas de segurança pós-quânticas, integradas: troca de chaves híbrida nas próprias ligações e um botão que a exige de fora.",
+      "Escrito em Rust, e contado.",
+      "Menos hardware. Mais casa."
+    ]
+  },
+  "numbers": {
+    "title": "Como ele precisa de pouco",
+    "simple": {
+      "title": "Fácil para todos em casa",
+      "oneApp": {
+        "title": "Um só app para tudo",
+        "text": "Luzes, sensores e dispositivos de muitas marcas, juntos em um só lugar."
+      },
+      "noCode": {
+        "title": "Regras sem código",
+        "text": "Monte o que a sua casa faz com cartões em linguagem simples."
+      },
+      "anyScreen": {
+        "title": "Em qualquer tela",
+        "text": "O seu celular, um tablet na parede ou um computador, direto no navegador."
+      },
+      "offline": {
+        "title": "Funciona sem internet",
+        "text": "A sua casa continua funcionando quando a conexão cai."
+      }
+    },
+    "memory": "A memória de uma casa inteira, com todos os programas de rádio ligados",
+    "download": "O download, incluindo os programas de rádio",
+    "latency": "Do aviso de um sensor ao comando de uma regra",
+    "start": "O tempo que ele leva para iniciar",
+    "note": "Medido em {date} em um {machine} ({board}), em uma casa de teste com {devices} dispositivos: a memória residente do núcleo, do programa de celulares e dos programas Zigbee, Z-Wave, Matter e Thread, {all}, no {product} {version}. Só com o Zigbee, são {zigbee}. O programa Tailscale, um acesso de fora de casa, acrescenta {outside}. O download é o tamanho do arquivo compactado para Linux. O tempo entre um aviso e um comando é a mediana dentro do {product}. A inicialização é a do núcleo, do lançamento até a primeira resposta, quando ele inicia de novo."
+  },
+  "hardware": {
+    "eyebrow": "Hardware",
+    "title": "Roda com quase nada",
+    "lead": "As placas em que ele roda, e o notebook, PC, mini PC, celular ou tablet que você talvez já tenha. O chip e a memória de cada um estão na [página de Download](download).",
+    "examples": "{first}, {second} e outros",
+    "pause": "Pausar a fileira giratória de placas",
+    "simple": {
+      "title": "Basta uma caixinha",
+      "lead": "Coloque um hub pequeno em uma prateleira ou use um notebook ou PC que você já tem.",
+      "hub": {
+        "title": "Um hub pequeno",
+        "text": "Um SMHUB já tem embutidos os rádios para as suas luzes e sensores. Coloque-o em uma prateleira e deixe-o ligado."
+      },
+      "pc": {
+        "title": "Um computador que você já tem",
+        "text": "Um notebook ou PC que fica ligado em casa também pode rodar a sua casa, com Linux, Windows ou macOS."
+      }
+    },
+    "built": "O {product} é escrito em Rust. Estas são as suas versões, sem nenhum outro software para instalar:",
+    "start": {
+      "title": "O jeito mais rápido de começar",
+      "pause": "Pausar a alternância entre as duas opções",
+      "pc": {
+        "tab": "O seu PC atual",
+        "title": "Rode no seu PC atual",
+        "get": "Baixe o {product} para Windows, Linux ou macOS e descompacte.",
+        "run": "Clique duas vezes, e a sua casa abre no navegador.",
+        "radios": "Dispositivos em Wi-Fi e Ethernet não precisam de nada a mais. Para dispositivos Zigbee, Z-Wave e Thread, adicione um adaptador de rádio USB.",
+        "note": "Os adaptadores USB funcionam no Windows e no Linux, ainda não no Mac. O Thread precisa de Linux."
+      },
+      "smhub": {
+        "title": "Tenha um SMHUB e comece",
+        "radios": "Tudo para uma casa inteligente completa em uma caixinha: Zigbee, Thread, infravermelho, Z-Wave e até 4G.",
+        "note": "O infravermelho e o espaço para um rádio Z-Wave e um modem 4G estão no Essentials e no Premium. O Nano tem um rádio, para Zigbee ou Thread.",
+        "models": "Ver os modelos de SMHUB"
+      },
+      "on": "Ligue o seu SMHUB.",
+      "install": "Abra {apps} e instale o {product}.",
+      "word": {
+        "apps": "Apps",
+        "install": "Instalar",
+        "start": "Iniciar"
+      },
+      "kind": "Casa inteligente"
+    }
+  },
+  "footprint": {
+    "eyebrow": "Consumo",
+    "title": "A memória ficou cara. O {product} quase não usa.",
+    "lead": "Os preços de memória subiram muito em {year}{n1}, e um sistema aberto de automação residencial muito usado pede uma máquina com {gb} ou mais{n2}. O {product} roda uma casa inteira com menos de {memory}{n3}, então basta uma máquina pequena ou antiga.",
+    "prices": "{source}, comunicado de imprensa sobre os preços contratuais de DRAM para PC, {date}.",
+    "timing": "Inicialização: o núcleo, do lançamento até a primeira resposta, quando ele inicia de novo com os seus dados já no lugar; a primeira inicialização de todas leva {first}. Processador: só o núcleo, ao longo de {minutes} minutos, em uma casa de teste com {devices} dispositivos. Ambos com uma versão de release do {product} {version} em {date}.",
+    "caption": "Medido em um {machine}{n4}",
+    "start": "Inicialização, do lançamento até responder",
+    "startValue": "{seconds} s",
+    "cpu": "Uso de processador do núcleo em uma casa típica",
+    "cpuValue": "{percent}% de um núcleo",
+    "installed": "Instalado, incluindo todos os programas de rádio",
+    "installedValue": "~{mb} MB",
+    "download": "O download, o arquivo compactado para Linux",
+    "downloadValue": "~{mb} MB",
+    "simple": {
+      "eyebrow": "Seu, em casa",
+      "title": "A sua casa continua sendo sua",
+      "lead": "Tudo roda na sua casa, no seu próprio hub ou computador.",
+      "offline": {
+        "title": "Funciona quando a internet cai",
+        "text": "As luzes, o aquecimento e as suas regras continuam funcionando sem internet."
+      },
+      "private": {
+        "title": "Os seus dados ficam em casa",
+        "text": "O que acontece em casa fica guardado no seu próprio hub ou computador."
+      },
+      "account": {
+        "title": "Não precisa de conta",
+        "text": "Nada pode desligá-lo de fora: sem verificação de licença e sem conta."
+      },
+      "quick": {
+        "title": "Responde na hora",
+        "text": "Luzes e regras respondem imediatamente, porque nada fica esperando um servidor distante."
+      }
+    }
+  },
+  "platforms": {
+    "eyebrow": "Plataformas",
+    "title": "Roda no que você já tem",
+    "lead": "Cada versão é um só arquivo compactado, sem mais nada para instalar. Cada plataforma abaixo com o seu processador e a sua versão; um só arquivo de backup leva os seus cômodos, regras, pessoas e histórico de uma para outra.",
+    "arch": "{arch}, versão {build}",
+    "noBuild": "{arch}, ainda sem versão",
+    "simple": {
+      "title": "Use em todas as telas que você tem",
+      "lead": "Rode uma vez em casa e depois abra a sua casa no celular, em um tablet na parede ou em qualquer computador.",
+      "phone": {
+        "title": "O seu celular",
+        "text": "Abra a sua casa no navegador do seu celular. Nada para instalar."
+      },
+      "wall": {
+        "title": "Um tablet na parede",
+        "text": "Qualquer tablet vira uma tela na parede para a família toda. Nada para instalar."
+      },
+      "browser": {
+        "title": "Qualquer computador da casa",
+        "text": "Abra a sua casa no navegador, em qualquer computador da casa."
+      },
+      "move": {
+        "title": "Mude quando quiser",
+        "text": "Comece no seu notebook ou PC e passe para um hub pequeno depois. Um só arquivo de backup leva os seus cômodos, regras, pessoas e histórico."
+      }
+    },
+    "yours": "O seu sistema",
+    "more": "Escolha a sua plataforma",
+    "releases": "Todas as versões no GitHub"
+  },
+  "screens": {
+    "eyebrow": "No dia a dia",
+    "title": "Fácil para todos em casa",
+    "lead": "Simples por padrão. Cada opção a um botão de distância.",
+    "label": "Telas do HomeSM",
+    "tabs": {
+      "home": {
+        "tab": "Início",
+        "title": "A sua casa inteira em uma só tela.",
+        "text": "A planta da casa, as câmeras, a temperatura e onde cada um está, sobre uma imagem que você escolhe.",
+        "alt": "A tela inicial sobre a foto de um lago: a planta do térreo, um mapa com a família, as câmeras do jardim e da porta da frente, um termostato e uma lâmpada."
+      },
+      "garden": {
+        "tab": "Em uma foto",
+        "title": "Controle cada coisa bem onde ela está.",
+        "text": "Tire uma foto de um cômodo ou do jardim e coloque nela as lâmpadas, as persianas e os valores.",
+        "alt": "A foto de uma casa e do seu jardim com botões redondos: as lâmpadas, o toldo, a caixa de som, a irrigação e a temperatura lá fora."
+      },
+      "look": {
+        "tab": "O seu próprio estilo",
+        "title": "Cada um deixa do seu jeito.",
+        "text": "Cada pessoa escolhe as cores, a imagem atrás da tela e os cartões.",
+        "alt": "A tela inicial de uma criança em violeta, sobre um desenho de dinossauro com giz de cera: as tarefas de casa, o que vem a seguir, o quarto e as suas lâmpadas."
+      },
+      "rule": {
+        "tab": "Uma regra",
+        "title": "Regras a partir de cartões em linguagem simples.",
+        "text": "Quando isto acontecer, só se aquilo for verdade, então faça isto. Nenhum código para escrever.",
+        "alt": "Uma regra na visão simples: quando, só se, então."
+      },
+      "flow": {
+        "tab": "Como fluxo",
+        "title": "A mesma regra como fluxo.",
+        "text": "Cada passo e aonde ele leva, com os passos que você pode adicionar ao lado.",
+        "alt": "A mesma regra como fluxo, com os passos para adicionar ao lado."
+      },
+      "history": {
+        "tab": "Histórico",
+        "title": "Cada dispositivo se lembra.",
+        "text": "Os valores dele agora, e como mudaram ao longo do último dia.",
+        "alt": "Um sensor de clima com os seus valores e 24 horas de temperatura."
+      },
+      "phone": {
+        "tab": "No celular",
+        "title": "Feito primeiro para o celular.",
+        "text": "A mesma casa no seu bolso, em qualquer navegador.",
+        "alt": "A sala de estar em um celular: os seus ambientes, a sua luz e os seus dispositivos."
+      }
+    },
+    "points": {
+      "builds": {
+        "title": "A tela inicial se monta sozinha",
+        "text": "A sua casa aparece cômodo por cômodo. Nada para organizar antes."
+      },
+      "rules": {
+        "title": "Regras a partir de cartões em linguagem simples, sem código",
+        "text": "Escolha quando, só se e então. O HomeSM verifica a regra quando você a salva."
+      },
+      "people": {
+        "title": "Cada um com os seus próprios direitos",
+        "text": "Um convidado recebe um cômodo. Uma criança não consegue abrir a porta."
+      }
+    },
+    "pointsTech": {
+      "builds": {
+        "title": "Montada a partir dos cômodos e dos dispositivos",
+        "text": "A tela inicial organiza cada cômodo a partir dos dispositivos que ele tem. Cada pessoa guarda um layout próprio para o celular, para uma tela larga e para o painel de parede."
+      },
+      "rules": {
+        "title": "Regras verificadas quando você as salva",
+        "text": "Uma regra que não tem como funcionar é recusada antes de rodar, com cada problema apontado. A mesma regra abre em quatro visões: simples, avançada, texto e fluxo."
+      },
+      "people": {
+        "title": "Direitos para cada pessoa, cômodo por cômodo",
+        "text": "Convidados, crianças e administradores recebem cada um os seus próprios direitos, e cada mudança registra a regra, a pessoa ou o botão por trás dela."
+      }
+    },
+    "plan": {
+      "title": "A sua casa vista de cima",
+      "lead": "Desenhe cada andar uma vez. A partir daí, a planta mostra a sua casa como ela está agora.",
+      "label": "Hora do dia na planta",
+      "day": {
+        "tab": "Dia",
+        "text": "De dia, o sol entra pelas janelas voltadas para ele.",
+        "alt": "A planta de uma casa de dia: a garagem separada, ao lado da casa, com um carro dentro, a cozinha, a sala de estar e a entrada, a luz do sol pelas janelas, a porta do terraço aberta, todas as luminárias apagadas e a caixa de correio junto à rua aberta."
+      },
+      "night": {
+        "tab": "Noite",
+        "text": "À noite, cada luminária acesa ilumina o chão em volta dela com a sua própria cor.",
+        "alt": "O mesmo andar à noite: as luminárias acesas em branco quente, laranja, violeta e turquesa, a veneziana da sala de estar abaixada, a janela da cozinha aberta, o portão da garagem fechado e a caixa de correio fechada."
+      },
+      "points": {
+        "tap": {
+          "title": "Toque em uma luminária para acendê-la",
+          "text": "Toque em uma luminária na planta para acendê-la ou apagá-la. Segure qualquer dispositivo para ver o que ele informa."
+        },
+        "state": {
+          "title": "Portas e janelas como estão",
+          "text": "Portas, janelas, persianas e o portão da garagem mostram o seu estado real: aberto ou fechado, quanto abaixado, trancado ou não. Um sensor na caixa de correio mostra quando chegou correspondência."
+        },
+        "sun": {
+          "title": "O sol onde ele realmente está",
+          "text": "Defina para que lado fica o norte, e o sol entra pelas janelas certas, de acordo com a localização da sua casa e a hora do dia. A partir do anoitecer, a planta vai escurecendo, para que as luminárias acesas se destaquem."
+        }
+      },
+      "hood": {
+        "rooms": "Todos os cômodos de um andar ficam em uma única planta: você vê todos de uma vez e controla qualquer um deles dali.",
+        "drawn": "Todas as telas e todos os backups têm a mesma planta.",
+        "place": "Para posicionar um dispositivo, arraste-o da lista de dispositivos que ainda não estão na planta. Cômodos, paredes, portas, janelas, móveis e textos são desenhados sobre uma grade.",
+        "network": "O cartão de um dispositivo pode mostrar a rede dele na planta: uma linha de onde a rede começa até cada um dos seus dispositivos, na cor do seu sinal. Isso funciona para {zigbee}, {zwave}, {thread}, {bluetooth} e {wifi}.",
+        "floors": "Desenhe quantos andares a sua casa tiver, cada um com a sua própria planta."
+      }
+    },
+    "wall": {
+      "title": "Qualquer tablet vira um painel de parede",
+      "lead": "Coloque um tablet na parede, e ele mostra uma página da sua tela inicial e nada mais. Um visitante pode acender as luzes, mas não chega às configurações.",
+      "label": "Onde a tela inicial aparece",
+      "app": {
+        "tab": "No app",
+        "text": "No app, a tela inicial tem o menu ao lado, e cada parte da sua casa está a um toque.",
+        "alt": "A tela inicial em um navegador: o menu ao lado, e a planta, o mapa, as câmeras e uma lâmpada sobre a foto de um lago."
+      },
+      "wall": {
+        "tab": "Na parede",
+        "text": "Na parede, a tela inicial ocupa o tablet inteiro, com uma disposição própria, botões maiores e sem menus. O cadeado no canto é a saída.",
+        "alt": "O painel de parede em um tablet: a hora, o tempo, a planta, o que vem a seguir hoje e duas lâmpadas, sem menu, e um cadeado no canto inferior."
+      },
+      "idle": {
+        "caption": "Enquanto ninguém toca nele",
+        "alt": "O painel de parede enquanto ninguém toca nele: a foto de uma cabana à beira de um lago, com a hora e a data no canto."
+      },
+      "how": "Como usar",
+      "steps": {
+        "start": "No tablet, faça login e abra {settings} › {browser} › {panel}. Escolha o que ele mostra, {home} ou uma página sua, e toque em {make}. Ou abra o endereço da sua casa com {code} no final.",
+        "startSimple": "No tablet, faça login e abra {settings} › {browser} › {panel}. Escolha o que ele mostra, {home} ou uma página sua, e toque em {make}.",
+        "use": "Ele ocupa a tela inteira no primeiro toque e a mantém ligada. Cartões e botões ficam maiores, e não há menus. Depois de dois minutos sem toque, ele mostra a hora e a data em tamanho grande ou, de dia, as fotos da sua casa, uma após a outra. Entre o pôr do sol e o nascer do sol, ele fica com a tela escurecida, e um toque a clareia por um minuto.",
+        "leave": "Para sair, segure o cadeado no canto inferior por dois segundos e faça login. Ou digite o PIN que um administrador deu ao painel."
+      },
+      "hood": {
+        "address": "Abra {home} para um painel da tela inicial, ou {page} para uma página sua. As configurações mostram o endereço exato.",
+        "home": "http://<máquina>:{port}/?panel",
+        "page": "http://<máquina>:{port}/?panel=<página>",
+        "known": "Um administrador pode torná-lo um painel que o hub conhece, com um nome, um layout próprio e um PIN de 4 a 8 dígitos. Ele pode começar na tela inicial, em uma página ou na planta, e o relógio pode ser desligado.",
+        "layouts": "No editor da tela inicial, cada tipo de tela pode ter um layout próprio: {phone}, {wide} e {panel}.",
+        "app": "O painel é o mesmo app web, em qualquer navegador moderno. Não há um app separado para instalar."
+      }
+    }
+  },
+  "family": {
+    "eyebrow": "Vida em família",
+    "title": "O dia da sua família, em um só app",
+    "lead": "O calendário, a lista de compras e o chat da família ficam ao lado das luzes e do aquecimento. Cada um vê o que é seu.",
+    "leadTech": "Calendários, listas e chat ficam guardados na própria casa, no seu próprio hub, e as regras podem usá-los.",
+    "label": "Telas do dia da família",
+    "tabs": {
+      "calendar": {
+        "tab": "Calendário",
+        "text": "A semana da família: cada calendário na sua própria cor, cada evento com a sua pessoa.",
+        "alt": "A semana do calendário: a escola, uma consulta no dentista, uma reunião de equipe, o piano, a natação e o futebol, cada calendário na sua própria cor e cada evento com a sua pessoa."
+      },
+      "kids": {
+        "tab": "Crianças",
+        "text": "A visão própria de uma criança: o dia como uma estrada, tarefas e estrelas.",
+        "alt": "A visão da Mia do seu dia: o que está acontecendo agora e depois, o dia dela como uma estrada e as tarefas dela com estrelas."
+      },
+      "chat": {
+        "tab": "Chat",
+        "text": "A família conversa, e a casa também pode responder.",
+        "alt": "A conversa da família no chat do app, com reações às mensagens."
+      },
+      "lists": {
+        "tab": "Listas",
+        "text": "Uma lista de compras para todos, organizada em seções.",
+        "alt": "A lista de compras, organizada em seções como frutas e verduras, com a quantidade de cada item."
+      }
+    },
+    "points": {
+      "calendar": {
+        "title": "Um calendário para a família toda",
+        "text": "Os eventos de todos em um só lugar. Vincule os calendários que você já usa, e veja quando dois eventos se sobrepõem antes que isso aconteça."
+      },
+      "kids": {
+        "title": "Uma visão feita para crianças",
+        "text": "Figuras grandes e poucas palavras: o que está acontecendo agora e depois, tarefas com estrelas, e quantos soninhos faltam para um aniversário."
+      },
+      "chat": {
+        "title": "Chat com a família, e com a casa",
+        "text": "Converse com todos em casa. Dê boa-noite à casa, e ela faz o que você escolheu e responde."
+      },
+      "alarm": {
+        "title": "Um despertador que conhece o seu dia",
+        "text": "Ele acorda você mais cedo quando o seu primeiro evento é cedo: o seu celular mostra o alarme, e as luzes acendem devagar."
+      }
+    },
+    "pointsTech": {
+      "calendar": {
+        "title": "Calendários em casa, sincronizados",
+        "text": "Dia, Semana, Mês e Próximos. Qualquer servidor CalDAV nos dois sentidos, o app de calendário do seu celular, calendários por link compartilhado, feriados e férias escolares, sobreposições marcadas, e a previsão do tempo no local de um evento."
+      },
+      "kids": {
+        "title": "A visão Crianças",
+        "text": "Ela abre para uma criança, e um painel de parede pode abrir nela: agora e depois em um anel que vai se enchendo, afazeres das listas com estrelas, e “Ler para mim” em um alto-falante da casa."
+      },
+      "chat": {
+        "title": "Chat que as regras podem responder",
+        "text": "Conversas da família, de grupos e a dois, guardadas no seu hub. Uma regra ouve uma mensagem para a casa e responde, com botões e uma espera pela resposta."
+      },
+      "alarm": {
+        "title": "Um despertador com uma regra pronta",
+        "text": "Um alerta com Adiar e Parar, mais cedo para eventos cedo, feriados e férias pulados, nunca segurado pelo horário de silêncio. Acordar com a casa acende as luzes aos poucos, abre as persianas e aquece com antecedência."
+      }
+    }
+  },
+  "energy": {
+    "eyebrow": "Energia",
+    "title": "Veja para onde vai a sua energia",
+    "lead": "Eletricidade, gás e água, dia a dia, com o sol e a bateria se você os tiver.",
+    "leadTech": "Cada medidor é questionado uma vez sobre o que mede, e um resumo de cada dia fica guardado para sempre na casa: por dispositivo, por cômodo e por fonte, pela sua própria tarifa.",
+    "alt": "A página Energia: a energia de um dia, entrando da rede, do sol e da bateria, e saindo para os dispositivos.",
+    "points": {
+      "where": {
+        "title": "Para onde foi",
+        "text": "Uma imagem do dia: entrando da rede, do sol e da bateria, saindo para os cômodos e os dispositivos."
+      },
+      "most": {
+        "title": "O que mais usou",
+        "text": "Os dispositivos e cômodos que mais usaram, o que fica sempre ligado, e um aviso quando algo fica ligado."
+      },
+      "sun": {
+        "title": "O sol e a bateria",
+        "text": "Quanto da sua energia veio do seu próprio telhado, e o que a bateria guardou para a noite."
+      },
+      "hours": {
+        "title": "Horários melhores",
+        "text": "O plano desta noite indica os melhores horários para a máquina de lavar, a lava-louças e a secadora."
+      }
+    },
+    "pointsTech": {
+      "where": {
+        "title": "O fluxo e os totais",
+        "text": "Visão geral, Eletricidade, Cômodos, Gás, Água e Agora, por dia, semana, mês, ano ou ciclo de faturamento, comparados com o ano passado, com a parcela de baixo carbono da rede."
+      },
+      "most": {
+        "title": "Alertas e consumo sempre ligado",
+        "text": "Alertas prontos, cada um ligado quando você o escolhe: deixado ligado, medidor em silêncio, muito acima do normal, água correndo, orçamento, demanda e fases. O consumo sempre ligado é encontrado sozinho."
+      },
+      "sun": {
+        "title": "Solar, baterias e medidores",
+        "text": "SMA, SolarEdge, KOSTAL e outros via SunSpec, Fronius, Tesla Powerwall 2 e Powerwall+, Huawei e Sungrow, OpenDTU, medidores inteligentes P1, e medidores em Shelly, ESPHome, MQTT, Z-Wave e Matter."
+      },
+      "hours": {
+        "title": "Tarifas e planos",
+        "text": "Fixas, por horário do dia ou por quarto de hora, com taxas de demanda; os melhores horários para os eletrodomésticos, metas e orçamentos, e uma caça ao consumo para as crianças."
+      }
+    }
+  },
+  "editors": {
+    "eyebrow": "Editores",
+    "title": "Deixe do seu jeito",
+    "lead": "Cada editor mostra tudo o que você pode adicionar, a um toque.",
+    "label": "Editores do HomeSM",
+    "home": {
+      "tab": "Tela inicial",
+      "text": "A tela inicial no modo de edição, com {add} aberto.",
+      "alt": "A tela inicial no modo de edição com a galeria de cartões aberta: tarefas de casa, um radar de chuva, um mapa da família, o que vem a seguir, a imagem de uma câmera, um andar da planta, uma imagem com controles, uma página da web e cartões feitos por outras pessoas.",
+      "figure": "Tipos de cartão para adicionar",
+      "note": "Contado no código-fonte do {product} em {date}: os tipos de cartão da galeria, o cartão de chat, que aparece enquanto o chat está ativado, e o cartão de filtro, que {more} acrescenta.",
+      "points": {
+        "cards": {
+          "title": "Um cartão para cada coisa",
+          "text": "Dispositivos, cômodos, câmeras, um mapa, a planta, uma foto com controles, a previsão do tempo, energia, listas e mais."
+        },
+        "pages": {
+          "title": "Páginas e favoritos seus",
+          "text": "Adicione uma página para cada parte do seu dia e marque com estrela os cartões que você quer no topo."
+        },
+        "own": {
+          "title": "Cada um organiza a sua",
+          "text": "Cada pessoa guarda a sua própria tela, com um layout para o celular, uma tela larga e o painel de parede."
+        }
+      }
+    },
+    "rules": {
+      "tab": "Regras",
+      "text": "Uma regra na visão {flow}, com todos os tipos de passo para adicionar ao lado.",
+      "textSimple": "Uma regra desenhada como uma imagem dos seus passos, com todos os tipos de passo que você pode adicionar ao lado.",
+      "alt": "Uma regra na visão Fluxo: ao pôr do sol, se houver alguém em casa, diminuir as luminárias da sala de estar, esperar 10 minutos, depois fechar as venezianas e avisar todos em casa. Os passos para adicionar estão listados à esquerda.",
+      "figure": "Tipos de gatilho, condição e passo",
+      "note": "Contado no código-fonte do {product} em {date}: o que o editor de regras oferece para adicionar, incluindo os tipos avançados.",
+      "points": {
+        "views": {
+          "title": "Quatro visões de uma regra",
+          "text": "Alterne uma regra entre quatro visões: {simple}, {advanced}, {text} e {flow}."
+        },
+        "viewsSimple": {
+          "title": "Simples primeiro, mais quando você quiser",
+          "text": "Comece com uma visão simples da regra. Passe para mais detalhes, ou para uma imagem dos seus passos, quando quiser."
+        },
+        "blocks": {
+          "title": "Blocos prontos",
+          "text": "Comece com uma regra pronta, como uma luz que segue o movimento, e preencha as lacunas."
+        },
+        "checked": {
+          "title": "Verificada enquanto você monta",
+          "text": "O HomeSM verifica a regra enquanto você a monta e aponta cada problema antes de ela rodar."
+        }
+      }
+    },
+    "plan": {
+      "tab": "Planta baixa",
+      "text": "A planta depois de {edit}: as ferramentas de desenho e os móveis para posicionar.",
+      "alt": "O editor da planta: as ferramentas para desenhar cômodos, paredes, portas, janelas, móveis, textos e áreas hachuradas, os móveis para posicionar, como uma cama, um sofá, um carro e uma caixa de correio, o térreo da casa e os dispositivos que ainda não estão na planta.",
+      "figure": "Peças de mobília",
+      "note": "Contado no código-fonte do {product} em {date}: os móveis que o editor da planta oferece.",
+      "points": {
+        "draw": {
+          "title": "Desenhe com precisão de centímetro",
+          "text": "Desenhe cômodos e paredes sobre uma grade em centímetros. Cada cômodo mostra a sua área enquanto você desenha."
+        },
+        "drawSimple": {
+          "title": "Desenhe a sua casa",
+          "text": "Desenhe os cômodos, as paredes, as portas e as janelas de cada andar. Cada cômodo mostra o seu tamanho enquanto você desenha."
+        },
+        "follow": {
+          "title": "Portas e janelas que acompanham",
+          "text": "Ligue uma porta ou uma janela ao seu sensor, e uma persiana, uma veneziana ou o portão da garagem ao seu motor."
+        },
+        "followSimple": {
+          "title": "Portas e janelas como estão",
+          "text": "Associe uma porta ou uma janela ao seu sensor, e uma persiana ou o portão da garagem ao seu motor, e a planta os mostra abertos ou fechados."
+        },
+        "drag": {
+          "title": "Arraste os dispositivos para ela",
+          "text": "Os dispositivos que ainda não estão na planta esperam em uma lista ao lado. Arraste cada um para onde ele está."
+        }
+      }
+    }
+  },
+  "unique": {
+    "eyebrow": "Além do comum",
+    "title": "Faz o que outros contornam",
+    "networks": {
+      "title": "Várias redes de cada tipo ao mesmo tempo",
+      "text": "Até {networks} redes Zigbee, uma por rádio, com até {devices} dispositivos no total; até {thread} redes Thread; uma rede Z-Wave por controlador, várias lado a lado; várias redes Matter, cada uma com as suas próprias chaves."
+    },
+    "homes": {
+      "title": "Muitas casas em um só app",
+      "text": "Até {homes} casas em uma só instalação, cada uma privada, como os apartamentos de um prédio. Uma casa se liga a casas que rodam em outras máquinas, até {links} ligações."
+    },
+    "diagram": "Um só app alcança duas casas e um prédio de apartamentos. Na primeira casa, várias redes de dispositivos funcionam lado a lado.",
+    "pause": "Pausar a animação de muitas casas",
+    "drawing": {
+      "hub": "Hub",
+      "title": "Casas",
+      "home": "Casa",
+      "cabin": "Cabana de férias",
+      "parents": "Apto. dos pais",
+      "office": "Escritório",
+      "building": "Prédio",
+      "buildingTag_one": "Prédio com {count} apartamento",
+      "buildingTag_many": "Prédio com {count} de apartamentos",
+      "buildingTag_other": "Prédio com {count} apartamentos",
+      "evening": "Cena da noite",
+      "heating": "Aquecendo a {temp}",
+      "lightsOn": "Luzes acesas",
+      "lightsOff": "Luzes apagadas",
+      "flats_one": "{count} apartamento",
+      "flats_many": "{count} de apartamentos",
+      "flats_other": "{count} apartamentos"
+    },
+    "simple": {
+      "title": "Cresce com a sua casa e a sua família",
+      "homes": {
+        "title": "Todas as suas casas em um só app",
+        "text": "A sua casa, o apartamento dos seus pais e uma cabana de férias, cada um no seu próprio hub, lado a lado em um só app."
+      },
+      "devices": {
+        "title": "Espaço para todos os dispositivos",
+        "text": "Adicione luminárias, sensores e interruptores à medida que a sua casa cresce. Um prédio de apartamentos também cabe, cada apartamento privado."
+      },
+      "replay": {
+        "title": "Teste uma regra com o dia de ontem",
+        "text": "Veja o que uma regra nova teria feito ontem, antes de deixá-la rodar."
+      },
+      "explain": {
+        "title": "Pergunte por quê",
+        "text": "Pergunte a qualquer luz por que ela acendeu, e veja a regra, a pessoa ou o botão por trás disso."
+      }
+    },
+    "replay": {
+      "title": "Teste uma regra com o dia de ontem",
+      "text": "Reproduza uma regra nova sobre o que realmente aconteceu e veja o que ela teria feito antes de confiar nela."
+    },
+    "explain": {
+      "title": "Cada ação explicada",
+      "text": "Pergunte a qualquer dispositivo por que ele mudou. O HomeSM mostra a regra, a pessoa ou o botão por trás disso."
+    },
+    "linked": "Ligue uma casa que roda em outra máquina, como o apartamento dos seus pais. Você vê e controla o que ela compartilha, e os dispositivos dela podem participar das suas regras.",
+    "lan": "Pela rede da sua casa ou pela sua própria VPN",
+    "relay": "Pelo HomeSM Remote Link"
+  },
+  "ai": {
+    "eyebrow": "IA em primeiro lugar",
+    "title": "Feito para IA desde o início",
+    "lead": "O {product} tem um servidor MCP local integrado: um assistente de IA na rede da sua casa trabalha com ela por meio de {count} ferramentas, com os seus direitos e nada mais. Ele está em fase de testes agora.",
+    "simple": {
+      "title": "Fale com a sua casa com as suas palavras",
+      "lead": "Converse com um assistente de IA sobre a sua casa, como faria com uma pessoa. Ele faz só o que você pode fazer, e pergunta antes de destrancar uma porta ou abrir a garagem. Isso está em fase de testes agora.",
+      "words": {
+        "title": "Só o que você pode",
+        "text": "O assistente vê e faz só o que você pode, e você pode retirar o acesso dele a qualquer momento."
+      },
+      "ask": {
+        "title": "Ele pergunta antes de abrir",
+        "text": "Ele pergunta a você antes de destrancar uma porta, desligar o alarme ou abrir a garagem."
+      },
+      "drafts": {
+        "title": "Ideias esperam o seu sim",
+        "text": "Ele pode sugerir uma regra nova para você. Nada acontece até você aprovar."
+      },
+      "step": {
+        "title": "Regras que podem perguntar a uma IA",
+        "text": "Uma regra pode fazer uma pergunta a uma IA como um dos seus passos, com a sua própria conta de IA."
+      }
+    },
+    "chat": {
+      "label": "Um exemplo de conversa sobre a casa com um assistente de IA",
+      "head": "Um exemplo com o seu assistente de IA",
+      "you": "Você",
+      "assistant": "Assistente",
+      "tools": "Ferramentas usadas",
+      "q1": "Ainda tem alguma coisa ligada lá embaixo?",
+      "a1": "Duas coisas ainda estão ligadas lá embaixo: a luz da cozinha e a TV. Quer que eu desligue?",
+      "q2": "Abra a garagem.",
+      "a2": "Abrir a garagem precisa da sua confirmação. O HomeSM está perguntando a você agora.",
+      "confirm": "Abrir o portão da garagem?",
+      "yes": "Confirmar",
+      "no": "Cancelar"
+    },
+    "words": {
+      "title": "Os seus direitos, registrados como do assistente",
+      "text": "Um assistente age com os direitos da pessoa que o conectou, por um token criado em Configurações. Tudo o que ele faz é registrado como sendo do assistente, em nome daquela pessoa, e o acesso dele pode ser retirado a qualquer momento."
+    },
+    "ask": {
+      "title": "Fechaduras e alarmes esperam por você",
+      "text": "Comandos para fechaduras, alarmes, portas de garagem e portões esperam a confirmação da pessoa. Um assistente que não consegue pedir é recusado."
+    },
+    "drafts": {
+      "title": "Rascunhos esperam aprovação",
+      "text": "Um assistente rascunha uma regra, uma rotina ou uma cena. Um rascunho não faz nada até uma pessoa aprová-lo."
+    },
+    "step": {
+      "title": "Um passo de IA em uma regra",
+      "text": "Um passo de uma regra faz uma pergunta a um modelo de IA, com a sua própria chave."
+    },
+    "protocol": "O servidor MCP é local: ele faz parte do {product} na sua própria máquina e responde a assistentes de IA na rede da sua casa, cada um com um token criado em Configurações. Ele não é aberto à internet. O MCP é o protocolo aberto que assistentes de IA como o {claude} usam; aqui ele funciona por {transport} em {endpoint}.",
+    "tools_one": "{count} ferramenta:",
+    "tools_many": "{count} de ferramentas:",
+    "tools_other": "{count} ferramentas:",
+    "typed": "Cada dispositivo é tipado pelas suas capacidades e pelo seu tipo, então um modelo lê a sua casa pelos tipos, não só pelos nomes.",
+    "contracts": "Outros programas usam a mesma casa pela API, documentada como um [contrato OpenAPI](api). O [contrato MCP](mcp) traz os detalhes."
+  },
+  "runs": {
+    "eyebrow": "Arquitetura de 2027",
+    "title": "Cuida de si mesmo",
+    "lead": "Cada parte do HomeSM reinicia sozinha, e cada mudança é verificada antes de ser integrada.",
+    "simple": {
+      "eyebrow": "Sem preocupação",
+      "title": "Ele cuida de si mesmo",
+      "lead": "Ele reinicia o que para, guarda a sua casa em um só arquivo de backup e pega os erros antes que causem problemas.",
+      "restart": {
+        "title": "Se algo para, inicia de novo",
+        "text": "Cada parte cuida de si mesma. Se uma para, ela inicia de novo sozinha, e o resto da sua casa continua funcionando."
+      },
+      "checked": {
+        "title": "Erros pegos cedo",
+        "text": "Uma regra que não tem como funcionar é recusada antes de rodar, com cada problema apontado."
+      },
+      "backup": {
+        "title": "Um só arquivo guarda tudo",
+        "text": "Os seus cômodos, regras, pessoas e histórico em um só arquivo de backup, pronto para restaurar."
+      },
+      "updates": {
+        "title": "Você decide sobre as atualizações",
+        "text": "O HomeSM diz quando há uma nova versão. Quando você toca em “Atualizar”, ele primeiro faz um backup da sua casa e depois instala a nova versão."
+      }
+    },
+    "restart": {
+      "title": "Uma falha reinicia uma só parte",
+      "text": "Cada família de dispositivos é um programa próprio. Se uma falha, aquela parte reinicia, nunca a casa."
+    },
+    "offline": {
+      "title": "Funciona com a internet desligada",
+      "text": "Tudo roda na sua casa. Nada o desliga: sem verificação de licença, sem conta."
+    },
+    "backup": {
+      "title": "Um só arquivo faz backup da sua casa",
+      "text": "Inclusive as redes de rádio. Restaure-o em uma máquina do mesmo tipo, com um rádio Zigbee do mesmo modelo, e os seus dispositivos continuam pareados. O Remote Link, os celulares e a VPN precisam ser vinculados de novo."
+    },
+    "updates": {
+      "title": "Nada é atualizado sem você",
+      "text": "O HomeSM diz o que há de novo, quanto será baixado e quanto tempo leva mais ou menos. Quando você toca em “Atualizar”, ele verifica o download, faz um backup da casa e reinicia com a nova versão."
+    },
+    "pq": {
+      "title": "Medidas de segurança pós-quânticas",
+      "text": "As próprias ligações do HomeSM usam juntas uma troca de chaves clássica e uma pós-quântica. A tela Configurações mostra, para cada dispositivo com login feito, se as conexões dele vindas de fora tiveram proteção pós-quântica, e um botão pode exigi-la."
+    },
+    "aidev": {
+      "title": "Aberto ao desenvolvimento com IA",
+      "text": "Contratos, documentos e verificações são escritos tanto para pessoas quanto para ferramentas de programação com IA, para que ambas possam construir sobre o HomeSM."
+    },
+    "figures": {
+      "tests": "Testes automatizados",
+      "contracts": "Contratos verificados por máquina",
+      "apiPaths": "Caminhos da API",
+      "crates": "Crates Rust"
+    },
+    "band": "Escrito em Rust. Cada mudança passa pelos testes e pelos contratos antes de ser integrada.",
+    "open": "O núcleo, o app web e o kit de módulos serão publicados como código aberto sob a {licence} com a primeira versão pública.",
+    "openPublic": "O núcleo, o app web e o kit de módulos são de código aberto sob a {licence}.",
+    "doc": "Leia [como o HomeSM é construído](architecture).",
+    "note": "Contado no código-fonte do {product} em {date}: {tests} funções de teste nos seus crates Rust, as linhas da sua tabela de contratos, que a sua verificação completa comprova, os caminhos do seu contrato OpenAPI e os crates do seu workspace."
+  },
+  "networks": {
+    "eyebrow": "Redes",
+    "title": "Fala todas as línguas dos seus dispositivos",
+    "count": "Muitas integrações incluídas",
+    "several": "Várias redes lado a lado",
+    "simple": {
+      "count": "Muitas famílias de dispositivos e serviços incluídos",
+      "title": "Funciona com os dispositivos que você tem",
+      "lead": "Luzes, sensores e interruptores de muitos fabricantes funcionam juntos em um só app.",
+      "kinds": {
+        "lights": "Luzes e tomadas",
+        "heating": "Aquecimento e válvulas de radiador",
+        "blinds": "Persianas e venezianas",
+        "locks": "Fechaduras",
+        "sensors": "Sensores de porta, movimento e vazamento",
+        "buttons": "Botões e interruptores",
+        "remotes": "Os seus controles remotos",
+        "media": "TVs e caixas de som"
+      }
+    }
+  },
+  "remote": {
+    "eyebrow": "De qualquer lugar",
+    "title": "Acesse a casa de qualquer lugar. Sem mexer no roteador.",
+    "simple": {
+      "title": "Acesse a sua casa quando estiver fora",
+      "lead": "Com segurança, e sem mudar nada no seu roteador.",
+      "own": {
+        "title": "Por uma conexão privada",
+        "text": "Conecte o seu celular à sua casa por uma rede privada que você configura uma vez, nas configurações do app."
+      },
+      "link": {
+        "title": "Remote Link",
+        "text": "Você não precisa configurar nada por conta própria: um clique, e você pode abrir a sua casa de qualquer lugar do mundo, por uma conexão com segurança pós-quântica. Ainda estamos trabalhando nela, e ela já está disponível para testes."
+      }
+    }
+  }
+}

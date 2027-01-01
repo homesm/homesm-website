@@ -1,0 +1,132 @@
+{
+  "site": {
+    "skip": "跳到正文",
+    "title": "{page} · {product}",
+    "meaning": "{product} 是 {name} 的缩写。"
+  },
+  "nav": {
+    "label": "主菜单",
+    "menu": "菜单",
+    "home": "首页",
+    "features": "功能",
+    "download": "下载",
+    "marketplace": "市场",
+    "demo": "在线演示",
+    "docs": "文档",
+    "github": "GitHub 上的 HomeSM",
+    "close": "关闭菜单"
+  },
+  "language": {
+    "menu": "语言",
+    "offer": "本页也有英文版。",
+    "offerLink": "阅读英文版",
+    "dismiss": "不用了，谢谢"
+  },
+  "theme": {
+    "dark": "深色主题"
+  },
+  "depth": {
+    "simple": "简单",
+    "technical": "技术",
+    "show": "显示："
+  },
+  "status": {
+    "available": "已推出",
+    "ready": "已就绪",
+    "testing": "可供测试",
+    "soon": "即将推出",
+    "planned": "计划中"
+  },
+  "stage": {
+    "production": "正式版",
+    "candidate": "发布候选版",
+    "dev": "开发版"
+  },
+  "release": {
+    "ready": "HomeSM 将随首个公开版本向公众开放。“已就绪”标出为此已经做好的部分。"
+  },
+  "cta": {
+    "tour": "参观导览",
+    "demo": "试用在线演示",
+    "download": "下载",
+    "docs": "阅读文档"
+  },
+  "close": {
+    "eyebrow": "开始使用",
+    "title": "硬件更少，家更多。",
+    "lead": {
+      "soon": "现在就来参观这个应用。在线演示和下载将随首个公开版本开放。",
+      "demo": "现在就在在线演示中逛一逛一个家。下载将随首个公开版本开放。",
+      "release": "参观这个应用，或把 HomeSM 装在你已有的电脑上。",
+      "both": "在在线演示中逛一逛一个家，或把 HomeSM 装在你已有的电脑上。"
+    },
+    "story": "HomeSM 背后的故事"
+  },
+  "hood": {
+    "label": "技术细节"
+  },
+  "copy": {
+    "copy": "复制",
+    "copied": "已复制",
+    "failed": "未能复制"
+  },
+  "figure": {
+    "note": "注 {mark}",
+    "about": "约 {value}",
+    "under": "不到 {value}",
+    "plus": "{value}+"
+  },
+  "footer": {
+    "tagline": "轻量的家居自动化，由 HomeSM 打造。",
+    "product": "产品",
+    "explore": "探索",
+    "project": "项目",
+    "features": "功能",
+    "download": "下载",
+    "install": "安装指南",
+    "releases": "版本说明",
+    "demo": "在线演示",
+    "marketplace": "市场",
+    "docs": "文档",
+    "remoteLink": "Remote Link",
+    "about": "关于",
+    "github": "GitHub",
+    "provided": "{product} 是一个独立的开源项目。",
+    "trademarks": "各产品名称是其所有者的商标。HomeSM 与这些所有者没有关联，也未获其认可。"
+  },
+  "art": {
+    "memory": {
+      "label": "HomeSM 各个程序占用的内存，并排显示：总共约 {total} MB。",
+      "added": "只在你开启时才加载",
+      "running": "运行着主要程序",
+      "mb": "{mb} MB"
+    },
+    "compare": {
+      "label": "HomeSM 运行着主要程序时大约用 {ours} MB。一款广泛使用的开源家居自动化系统要求一台 {gb} GB 或以上内存的机器。",
+      "theirs": "一款广泛使用的开源家居自动化系统要求的机器",
+      "theirsValue": "{gb} GB 或以上"
+    },
+    "homes": {
+      "label": "一个应用连起两个家和一栋公寓楼。在第一个家里，两个 Zigbee 网络和一个 Z-Wave 网络同时运行。",
+      "app": "一个应用",
+      "home": "家",
+      "second": "第二个家",
+      "building": "公寓楼"
+    },
+    "arch": {
+      "label": "HomeSM 的构成：核心掌管模型、规则和权限。网页应用、API 和 Webhook 与它对话。每一类设备都是一个独立的模块，通过本地套接字上的 JSON-RPC 与核心相连；某个模块崩溃了，会自行重启。",
+      "ui": "网页应用",
+      "uiNote": "适用于各种屏幕",
+      "api": "API",
+      "webhooks": "任何服务都能触发规则",
+      "core": "核心",
+      "model": "模型",
+      "rules": "规则",
+      "permissions": "权限",
+      "contract": "本地套接字上的 JSON-RPC",
+      "restarting": "正在重启",
+      "more": "更多模块",
+      "restart": "崩溃只会重启那一部分，绝不会影响整个家。"
+    }
+  }
+}

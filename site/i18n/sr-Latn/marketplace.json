@@ -1,0 +1,146 @@
+{
+  "meta": {
+    "title": "Integracije i prodavnica",
+    "description": "Kako HomeSM povezuje vaše uređaje pomoću ugrađenih integracija, šta je prodavnica, kako da iz nje nešto instalirate i kako da podelite ono što ste napravili."
+  },
+  "hero": {
+    "eyebrow": "Prodavnica",
+    "title": "Mnogo toga je već ugrađeno, a svako može da doda nešto svoje.",
+    "lead": "Integracije povezuju vaše uređaje i usluge. One su deo sistema HomeSM, pa ne morate ništa da tražite ni da instalirate. Prodavnica je otvorena za sve: podelite ono što ste napravili i koristite ono što su napravili drugi."
+  },
+  "parts": {
+    "eyebrow": "Dva dela",
+    "title": "Ugrađeno ili iz prodavnice.",
+    "questions": {
+      "what": "Šta je to",
+      "who": "Ko to pravi",
+      "run": "Kako radi",
+      "get": "Kako se dobija",
+      "update": "Kako se ažurira"
+    },
+    "builtin": {
+      "title": "Ugrađene integracije",
+      "what": "Deo sistema HomeSM koji razgovara sa jednom vrstom uređaja ili usluga: bežičnim standardom kao što je Bluetooth, svetlima jednog proizvođača ili onlajn kalendarom.",
+      "who": "Projekat HomeSM. Dolaze sa svakim izdanjem.",
+      "run": "Svaka je zaseban mali program i radi samo kada je uključena. Ako jedna otkaže, vaša pravila i aplikacija nastavljaju da rade.",
+      "get": "Već su tu. Izaberite uređaj koji želite da dodate, a HomeSM će uključiti ono što je potrebno.",
+      "update": "Zajedno sa sistemom HomeSM."
+    },
+    "market": {
+      "title": "Prodavnica",
+      "what": "Korisne stvari napravljene za druge: aplikacija, opis uređaja ili gotovo pravilo.",
+      "who": "Bilo ko. Uz svaku stavku piše ko ju je napravio i da li dolazi od tima HomeSM ili od zajednice.",
+      "run": "HomeSM pročita opis ili recept i sve obavi sam. Aplikacija iz prodavnice je program koji radi pored HomeSM-a.",
+      "get": "U aplikaciji otvorite {path}, izaberite stavku i pritisnite {install}.",
+      "update": "Aplikacija ponudi novu verziju, a odluka je vaša."
+    }
+  },
+  "builtin": {
+    "eyebrow": "Ugrađeno",
+    "title": "Jedan standard, mnogo proizvođača.",
+    "lead": "Uređaju koji podržava zajednički standard, kao što su Matter, Zigbee, {zwave} ili MQTT, nije potrebna sopstvena integracija, ko god da ga je proizveo. Uređaji i usluge koji govore svojim jezikom ovde imaju sopstvenu integraciju.",
+    "groups": {
+      "standards": "Standardi",
+      "home": "U domu",
+      "media": "Muzika i TV",
+      "energy": "Energija",
+      "network": "Vaša mreža",
+      "services": "Usluge"
+    },
+    "kinds": {
+      "lights": "Svetla i LED trake",
+      "plugs": "Utičnice i prekidači",
+      "sensors": "Senzori",
+      "cameras": "Kamere",
+      "infrared": "Infracrveni daljinski upravljači",
+      "speakers": "Zvučnici",
+      "tvs": "Televizori",
+      "music": "Muzičke kolekcije",
+      "solar": "Solarni invertori",
+      "batteries": "Kućne baterije",
+      "meters": "Pametna brojila",
+      "chargers": "Punjači za električna vozila",
+      "routers": "Ruteri",
+      "servers": "Kućni serveri",
+      "printers": "Štampači",
+      "vpn": "VPN",
+      "presence": "Telefoni na Wi-Fi mreži",
+      "calendars": "Kalendari",
+      "weather": "Vremenska prognoza",
+      "prices": "Cene struje",
+      "messages": "Poruke",
+      "radio": "Radio-stanice"
+    },
+    "more": "[Dokumentacija](docs) navodi proizvođače i modele i objašnjava kako da povežete svaki od njih.",
+    "later": "Napravljeno ih je još nekoliko, a otvaraju se kasnije: neke čekaju registraciju kod proizvođača, neke proveru njegovih uslova."
+  },
+  "market": {
+    "eyebrow": "Iz prodavnice",
+    "title": "Naučite svoj dom nečemu novom.",
+    "lead": "Opisi i recepti su informacije koje HomeSM čita. Aplikacija iz prodavnice je program nekog drugog: instalirajte je samo ako verujete onome ko ju je napravio.",
+    "descriptions": {
+      "title": "Opisi uređaja",
+      "text": "Dodaju uređaj koji HomeSM još ne poznaje. Opis govori kako da se uređaj očita i kako da se njime upravlja preko kućne mreže.",
+      "example": "Na primer: merač energije u tabli sa osiguračima."
+    },
+    "recipes": {
+      "title": "Recepti",
+      "text": "Recept je pravilo sa praznim mestima. Upišite svoja svetla, senzore i vremena, a pravilo će raditi u vašem domu.",
+      "example": "Na primer: svetlo se pali kada se neko pomeri."
+    },
+    "code": {
+      "title": "Aplikacije",
+      "text": "Programi koje su napisali drugi i koji dodaju uređaje u vaš dom. Aplikacija na vašem habu ili računaru može sve što može i HomeSM, a HomeSM vam to kaže pre nego što je instalirate. Aplikacije rade na 64-bitnom Linuxu, na primer na SMHUB-u ili Raspberry Pi-ju."
+    }
+  },
+  "how": {
+    "eyebrow": "Kako to radi",
+    "title": "Iz jednog doma u sve ostale.",
+    "lead": "Prodavnica je javni spisak na GitHubu. U njoj nema plaćanja, a za instalaciju vam nije potreban nalog.",
+    "make": {
+      "title": "Izrada",
+      "text": "U aplikaciji opišite uređaj ili sastavite pravilo, pa ga isprobajte kod kuće."
+    },
+    "share": {
+      "title": "Deljenje",
+      "text": "Pritisnite {share}. Aplikacija proverava stavku i na GitHubu otvara već popunjen obrazac. Štiklirajte polje i pošaljite ga."
+    },
+    "review": {
+      "title": "Provera",
+      "text": "Odlučuje automatska provera. Ako nešto nije u redu, ispod vašeg obrasca piše šta treba ispraviti."
+    },
+    "publish": {
+      "title": "Objava",
+      "text": "Stavka se pojavljuje u prodavnici sa vašim imenom."
+    },
+    "install": {
+      "title": "Instalacija",
+      "text": "Administrator doma izabere stavku u aplikaciji. Dom još jednom proveri datoteku, a zatim doda stavku."
+    },
+    "repo": "Repozitorijum prodavnice",
+    "hood": "Vaš dom preuzima datoteku stavke sa adrese koju daje katalog, ne čita više od veličine koju katalog navodi i ne koristi ništa od nje ako se njen SHA-256 i dužina ne poklapaju sa katalogom. Arhivu čita u memoriji i nikada je ne raspakuje. Opis proverava modul za opisane uređaje, koji odbija protokol koji ne podržava, kao što su Zigbee ili Matter. Recept prolazi proveru koju prolazi svako pravilo. Dom beleži svaku datoteku koju je instalirao, pa ažuriranje ili uklanjanje dira samo njih, a ono što ste sami promenili ostaje vaše.",
+    "formats": "Kako se piše stavka: [format prodavnice](marketplace) i [opisi uređaja](descriptions)."
+  },
+  "own": {
+    "eyebrow": "Napravite svoje",
+    "title": "Dodajte ono što nedostaje.",
+    "lead": "Postoji način za svakoga, od popunjavanja kratke datoteke do pisanja programa.",
+    "describe": {
+      "title": "Opišite uređaj",
+      "text": "Bez programiranja. Za uređaj u vašoj mreži koji govori HTTP, MQTT ili Modbus. Opis možete da podelite u prodavnici."
+    },
+    "program": {
+      "title": "Povežite svoj program",
+      "text": "U bilo kom programskom jeziku. Program objavljuje svoje uređaje preko MQTT-a, a oni se u aplikaciji pojavljuju kao i svi drugi."
+    },
+    "module": {
+      "title": "Napišite integraciju",
+      "text": "Za novu porodicu uređaja, sa našim kompletom za module. Pokrenite je u sopstvenom domu ili je podelite u prodavnici kao aplikaciju."
+    },
+    "api": {
+      "title": "Koristite API",
+      "text": "Vaša skripta ili alat čita dom i upravlja njime, i to samo sa pravima koja dobije od vas."
+    },
+    "guide": "Svi načini, korak po korak"
+  }
+}

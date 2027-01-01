@@ -1,0 +1,146 @@
+{
+  "meta": {
+    "title": "Integrasjoner og markedsplassen",
+    "description": "Hvordan HomeSM kobler til enhetene dine gjennom de innebygde integrasjonene, hva markedsplassen er, hvordan du installerer noe derfra, og hvordan du deler det du har laget."
+  },
+  "hero": {
+    "eyebrow": "Markedsplass",
+    "title": "Mye er innebygd, og alle kan bidra.",
+    "lead": "Integrasjoner kobler til enhetene og tjenestene dine. De er en del av HomeSM, så det er ingenting å lete etter og ingenting å installere. Markedsplassen er åpen for alle: del det du har laget, og bruk det andre har laget."
+  },
+  "parts": {
+    "eyebrow": "To deler",
+    "title": "Innebygd, eller fra markedsplassen.",
+    "questions": {
+      "what": "Hva det er",
+      "who": "Hvem som lager det",
+      "run": "Hvordan det kjører",
+      "get": "Hvordan du får det",
+      "update": "Hvordan det oppdateres"
+    },
+    "builtin": {
+      "title": "Innebygde integrasjoner",
+      "what": "Den delen av HomeSM som snakker med én type enhet eller tjeneste: en trådløs standard som Bluetooth, lysene fra én produsent eller en kalender på nettet.",
+      "who": "HomeSM-prosjektet. De følger med i hver utgivelse.",
+      "run": "Hver av dem er et lite program for seg selv og kjører bare når den er slått på. Hvis en av dem svikter, virker reglene dine og appen fortsatt.",
+      "get": "De er der allerede. Velg en enhet du vil legge til, så slår HomeSM på det som trengs.",
+      "update": "Sammen med HomeSM."
+    },
+    "market": {
+      "title": "Markedsplassen",
+      "what": "Nyttige ting som er laget for andre: en app, beskrivelsen av en enhet eller en ferdig regel.",
+      "who": "Hvem som helst. Det står alltid hvem som har laget det, og om det kommer fra HomeSM eller fra fellesskapet.",
+      "run": "HomeSM leser en beskrivelse eller en oppskrift og gjør jobben selv. En app fra markedsplassen er et program som kjører ved siden av HomeSM.",
+      "get": "Åpne {path} i appen, velg det du vil ha, og trykk {install}.",
+      "update": "Appen tilbyr deg den nye versjonen, og du bestemmer."
+    }
+  },
+  "builtin": {
+    "eyebrow": "Innebygd",
+    "title": "Én standard, mange produsenter.",
+    "lead": "En enhet som snakker en vanlig standard, som Matter, Zigbee, {zwave} eller MQTT, trenger ikke en egen integrasjon, uansett hvem som har laget den. Enheter og tjenester som snakker sitt eget språk, har en integrasjon her.",
+    "groups": {
+      "standards": "Standarder",
+      "home": "Rundt i hjemmet",
+      "media": "Musikk og TV",
+      "energy": "Energi",
+      "network": "Nettverket ditt",
+      "services": "Tjenester"
+    },
+    "kinds": {
+      "lights": "Lys og LED-lister",
+      "plugs": "Stikkontakter og brytere",
+      "sensors": "Sensorer",
+      "cameras": "Kameraer",
+      "infrared": "Infrarøde fjernkontroller",
+      "speakers": "Høyttalere",
+      "tvs": "TV-er",
+      "music": "Musikksamlinger",
+      "solar": "Solvekselrettere",
+      "batteries": "Hjemmebatterier",
+      "meters": "Smarte strømmålere",
+      "chargers": "Ladebokser",
+      "routers": "Rutere",
+      "servers": "Hjemmeservere",
+      "printers": "Skrivere",
+      "vpn": "VPN",
+      "presence": "Mobiler på Wi-Fi",
+      "calendars": "Kalendere",
+      "weather": "Vær",
+      "prices": "Strømpriser",
+      "messages": "Meldinger",
+      "radio": "Radiostasjoner"
+    },
+    "more": "[Dokumentasjonen](docs) nevner produsentene og modellene og forklarer hvordan du kobler til hver av dem.",
+    "later": "Enkelte andre er også bygget og åpner senere: noen venter på en registrering hos produsenten, andre på en sjekk av vilkårene til produsenten."
+  },
+  "market": {
+    "eyebrow": "Fra markedsplassen",
+    "title": "Lær hjemmet ditt noe nytt.",
+    "lead": "Beskrivelser og oppskrifter er informasjon som HomeSM leser. En app fra markedsplassen er et program fra noen andre: Installer den bare hvis du stoler på den som har laget den.",
+    "descriptions": {
+      "title": "Enhetsbeskrivelser",
+      "text": "De legger til en enhet som HomeSM ikke kjenner ennå. En beskrivelse sier hvordan enheten leses av og styres over hjemmenettverket ditt.",
+      "example": "For eksempel: en energimåler i sikringsskapet."
+    },
+    "recipes": {
+      "title": "Oppskrifter",
+      "text": "En oppskrift er en regel med tomrom. Fyll inn dine egne lys, sensorer og tidspunkter, så virker den i ditt hjem.",
+      "example": "For eksempel: lys når noen beveger seg."
+    },
+    "code": {
+      "title": "Apper",
+      "text": "Programmer som andre har skrevet, og som legger til enheter i hjemmet ditt. En app kan gjøre alt det HomeSM kan på maskinen din, og det sier HomeSM før du installerer den. Apper kjører på 64-biters Linux, for eksempel på en SMHUB eller en Raspberry Pi."
+    }
+  },
+  "how": {
+    "eyebrow": "Slik fungerer det",
+    "title": "Fra ett hjem til alle andre.",
+    "lead": "Markedsplassen er en offentlig liste på GitHub. Det er ingen betalinger der, og du trenger ingen konto for å installere noe derfra.",
+    "make": {
+      "title": "Lag",
+      "text": "Beskriv en enhet eller lag en regel i appen, og prøv det ut hjemme."
+    },
+    "share": {
+      "title": "Del",
+      "text": "Trykk {share}. Appen sjekker det du har laget, og åpner et skjema på GitHub som allerede er fylt ut. Kryss av i ruten og send det inn."
+    },
+    "review": {
+      "title": "Sjekk",
+      "text": "En automatisk sjekk avgjør. Hvis noe er feil, står det under skjemaet ditt hva du må rette."
+    },
+    "publish": {
+      "title": "Publiser",
+      "text": "Det vises på markedsplassen med navnet ditt på."
+    },
+    "install": {
+      "title": "Installer",
+      "text": "En administrator av et hjem velger det i appen. Hjemmet sjekker filen en gang til og legger den til."
+    },
+    "repo": "Kodelageret til markedsplassen",
+    "hood": "Hjemmet ditt henter filen fra adressen katalogen oppgir, leser ikke mer enn størrelsen den nevner, og bruker ingenting av den med mindre SHA-256 og lengden stemmer med katalogen. Det leser arkivet i minnet og pakker det aldri ut. En beskrivelse sjekkes av modulen for beskrevne enheter, som avviser en protokoll den ikke kjører, som Zigbee eller Matter. En oppskrift går gjennom den samme sjekken som alle regler. Hjemmet noterer hver fil det installerte, så en oppdatering eller en fjerning berører bare dem, og det du har endret selv, forblir ditt.",
+    "formats": "Hvordan noe skrives: [markedsplassformatet](marketplace) og [enhetsbeskrivelser](descriptions)."
+  },
+  "own": {
+    "eyebrow": "Lag ditt eget",
+    "title": "Legg til det som mangler.",
+    "lead": "Det finnes en måte for alle, fra å fylle ut en kort fil til å skrive et program.",
+    "describe": {
+      "title": "Beskriv en enhet",
+      "text": "Uten programmering. For en enhet i nettverket ditt som snakker HTTP, MQTT eller Modbus. Du kan dele beskrivelsen på markedsplassen."
+    },
+    "program": {
+      "title": "Koble til programmet ditt",
+      "text": "I et hvilket som helst programmeringsspråk. Det melder fra om enhetene sine over MQTT, og de vises i appen som alle andre."
+    },
+    "module": {
+      "title": "Skriv en integrasjon",
+      "text": "For en ny enhetsfamilie, med modulsettet vårt. Bruk den i ditt eget hjem, eller del den på markedsplassen som en app."
+    },
+    "api": {
+      "title": "Bruk API-et",
+      "text": "Ditt eget skript eller verktøy leser og styrer hjemmet, bare med de rettighetene du gir det."
+    },
+    "guide": "Alle måtene, steg for steg"
+  }
+}

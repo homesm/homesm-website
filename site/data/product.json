@@ -1,0 +1,40 @@
+{
+  "stage": "production",
+  "homesPerInstallation": 50,
+  "linkedHomes": 20,
+  "sources": [
+    {
+      "id": "stage",
+      "fields": [
+        "stage"
+      ],
+      "source": "Decided on 30 December 2026: HomeSM 0.90; the core, Bluetooth, Wi-Fi, Ethernet, MQTT and infrared in production, Zigbee and Z-Wave release candidates, Thread and Matter dev builds (networks.json, \"stage\"); docs/README.md, \"Where it stands\", in the homesm repository",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "homes",
+      "fields": [
+        "homesPerInstallation"
+      ],
+      "source": "HomeSM's API contract, docs/contracts/api.md \"Homes of this installation\": at most 50 homes in an installation (the table of limits: Homes in an installation, 50)",
+      "asOf": "2026-11-20"
+    },
+    {
+      "id": "linked",
+      "fields": [
+        "linkedHomes"
+      ],
+      "source": "HomeSM's API contract, docs/contracts/api.md \"Several homes\": the links a home holds, everyone's together, at most 20; links to a home, at most 20",
+      "asOf": "2026-11-20"
+    },
+    {
+      "id": "app-languages",
+      "fields": [
+        "appLanguagesOver"
+      ],
+      "source": "Decided on 23 November 2026: the app speaks more than 20 languages. ui/src/text/locales on the main branch of the homesm repository held four of them that day",
+      "asOf": "2026-11-23"
+    }
+  ],
+  "appLanguagesOver": 20
+}

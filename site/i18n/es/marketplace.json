@@ -1,0 +1,146 @@
+{
+  "meta": {
+    "title": "Integraciones y el marketplace",
+    "description": "Cómo conecta HomeSM tus dispositivos mediante las integraciones incluidas, qué es el marketplace, cómo instalar algo de él y cómo compartir lo que has hecho."
+  },
+  "hero": {
+    "eyebrow": "Marketplace",
+    "title": "Mucho ya incluido, y abierto a todos.",
+    "lead": "Las integraciones conectan tus dispositivos y servicios. Forman parte de HomeSM, así que no hay nada que buscar ni nada que instalar. El marketplace está abierto a todos: comparte lo que has hecho y usa lo que han hecho otros."
+  },
+  "parts": {
+    "eyebrow": "Dos partes",
+    "title": "Incluido, o del marketplace.",
+    "questions": {
+      "what": "Qué es",
+      "who": "Quién lo hace",
+      "run": "Cómo funciona",
+      "get": "Cómo se consigue",
+      "update": "Cómo se actualiza"
+    },
+    "builtin": {
+      "title": "Integraciones incluidas",
+      "what": "La parte de HomeSM que habla con un tipo de dispositivo o servicio: un estándar inalámbrico como Bluetooth, las luces de un fabricante o un calendario en línea.",
+      "who": "El proyecto HomeSM. Vienen con cada versión.",
+      "run": "Cada una es un pequeño programa aparte y solo se ejecuta cuando está activada. Si una falla, tus reglas y la app siguen funcionando.",
+      "get": "Ya están ahí. Elige el dispositivo que quieres añadir, y HomeSM activa lo que necesita.",
+      "update": "Junto con HomeSM."
+    },
+    "market": {
+      "title": "El marketplace",
+      "what": "Cosas útiles hechas para otros: una app, la descripción de un dispositivo o una regla ya preparada.",
+      "who": "Cualquiera. Cada elemento dice quién lo ha hecho y si viene de HomeSM o de la comunidad.",
+      "run": "HomeSM lee una descripción o una receta y se encarga del trabajo. Una app del marketplace es un programa que se ejecuta junto a HomeSM.",
+      "get": "En la app, abre {path}, elige un elemento y pulsa {install}.",
+      "update": "La app te ofrece la nueva versión, y tú decides."
+    }
+  },
+  "builtin": {
+    "eyebrow": "Incluidas",
+    "title": "Un estándar, muchos fabricantes.",
+    "lead": "Un dispositivo que habla un estándar común, como Matter, Zigbee, {zwave} o MQTT, no necesita una integración propia, sea cual sea su fabricante. Los dispositivos y los servicios que hablan su propio idioma tienen aquí la suya.",
+    "groups": {
+      "standards": "Estándares",
+      "home": "En casa",
+      "media": "Música y televisión",
+      "energy": "Energía",
+      "network": "Tu red",
+      "services": "Servicios"
+    },
+    "kinds": {
+      "lights": "Luces y tiras LED",
+      "plugs": "Enchufes e interruptores",
+      "sensors": "Sensores",
+      "cameras": "Cámaras",
+      "infrared": "Mandos por infrarrojos",
+      "speakers": "Altavoces",
+      "tvs": "Televisores",
+      "music": "Colecciones de música",
+      "solar": "Inversores solares",
+      "batteries": "Baterías domésticas",
+      "meters": "Contadores inteligentes",
+      "chargers": "Cargadores de coche eléctrico",
+      "routers": "Routers",
+      "servers": "Servidores domésticos",
+      "printers": "Impresoras",
+      "vpn": "VPN",
+      "presence": "Teléfonos en la red Wi-Fi",
+      "calendars": "Calendarios",
+      "weather": "El tiempo",
+      "prices": "Precios de la electricidad",
+      "messages": "Mensajes",
+      "radio": "Emisoras de radio"
+    },
+    "more": "[La documentación](docs) indica los fabricantes y los modelos, y explica cómo conectar cada uno.",
+    "later": "Algunas más ya están hechas y se abrirán más adelante: unas esperan un registro con el fabricante, otras una revisión de sus condiciones."
+  },
+  "market": {
+    "eyebrow": "Del marketplace",
+    "title": "Enseña algo nuevo a tu hogar.",
+    "lead": "Las descripciones y las recetas son información que HomeSM lee. Una app del marketplace es un programa de otra persona: instálala solo si confías en quien la hizo.",
+    "descriptions": {
+      "title": "Descripciones de dispositivos",
+      "text": "Añaden un dispositivo que HomeSM aún no conoce. Una descripción dice cómo leer el dispositivo y controlarlo a través de la red de tu casa.",
+      "example": "Por ejemplo: un medidor de energía en el cuadro eléctrico."
+    },
+    "recipes": {
+      "title": "Recetas",
+      "text": "Una receta es una regla con huecos. Rellénalos con tus luces, sensores y horarios, y funcionará en tu hogar.",
+      "example": "Por ejemplo: la luz se enciende cuando alguien se mueve."
+    },
+    "code": {
+      "title": "Apps",
+      "text": "Programas escritos por otros que añaden dispositivos a tu hogar. Una app puede hacer en tu máquina todo lo que puede HomeSM, y HomeSM te lo dice antes de instalarla. Las apps funcionan en Linux de 64 bits, como un SMHUB o una Raspberry Pi."
+    }
+  },
+  "how": {
+    "eyebrow": "Cómo funciona",
+    "title": "De un hogar a todos los demás.",
+    "lead": "El marketplace es una lista pública en GitHub. No hay pagos, y no necesitas ninguna cuenta para instalar algo de él.",
+    "make": {
+      "title": "Crear",
+      "text": "Describe un dispositivo o crea una regla en la app, y pruébalo en casa."
+    },
+    "share": {
+      "title": "Compartir",
+      "text": "Pulsa {share}. La app comprueba tu elemento y abre en GitHub un formulario ya relleno. Marca la casilla y envíalo."
+    },
+    "review": {
+      "title": "Comprobar",
+      "text": "Decide una comprobación automática. Si algo está mal, dice debajo de tu formulario qué hay que corregir."
+    },
+    "publish": {
+      "title": "Publicar",
+      "text": "Aparece en el marketplace con tu nombre."
+    },
+    "install": {
+      "title": "Instalar",
+      "text": "El administrador de un hogar lo elige en la app. El hogar comprueba el archivo una vez más y lo añade."
+    },
+    "repo": "El repositorio del marketplace",
+    "hood": "Tu hogar descarga el archivo del elemento desde la dirección que da el catálogo, no lee más del tamaño que indica y no usa nada de él si su SHA-256 y su longitud no son los del catálogo. Lee el archivo comprimido en memoria y nunca lo descomprime. Una descripción la comprueba el módulo de dispositivos descritos, que rechaza un protocolo que no maneja, como Zigbee o Matter. Una receta pasa la comprobación que pasa cada regla. El hogar registra cada archivo que instaló, así que una actualización o una eliminación solo toca esos, y lo que cambiaste tú sigue siendo tuyo.",
+    "formats": "Cómo se escribe un elemento: [el formato del marketplace](marketplace) y [las descripciones de dispositivos](descriptions)."
+  },
+  "own": {
+    "eyebrow": "Crea lo tuyo",
+    "title": "Añade lo que falta.",
+    "lead": "Hay una forma para cada persona, desde rellenar un archivo corto hasta escribir un programa.",
+    "describe": {
+      "title": "Describe un dispositivo",
+      "text": "Sin programar. Para un dispositivo de tu red que hable HTTP, MQTT o Modbus. Puedes compartir la descripción en el marketplace."
+    },
+    "program": {
+      "title": "Conecta tu programa",
+      "text": "En cualquier lenguaje de programación. Anuncia sus dispositivos por MQTT, y aparecen en la app como todos los demás."
+    },
+    "module": {
+      "title": "Escribe una integración",
+      "text": "Para una nueva familia de dispositivos, con nuestro kit de módulos. Úsala en tu propio hogar, o compártela en el marketplace como app."
+    },
+    "api": {
+      "title": "Usa la API",
+      "text": "Tu propio script o herramienta lee y controla el hogar, solo con los permisos que le das."
+    },
+    "guide": "Todas las formas, paso a paso"
+  }
+}

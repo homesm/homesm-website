@@ -1,0 +1,390 @@
+{
+  "platforms": {
+    "smhub": {
+      "name": "SMHUB",
+      "note": "L'hub di riferimento. HomeSM è una delle sue app.",
+      "steps": [
+        "Accendi il tuo SMHUB.",
+        "Nella sua pagina, apri App e installa HomeSM.",
+        "Apri {address} e configura la tua casa."
+      ],
+      "different": "HomeSM risponde sulla porta {port}, accanto alle pagine dell'hub, e si avvia insieme all'hub. Se sull'hub è in funzione zeesm o Zigbee2MQTT, prima disattivalo in App: HomeSM usa la stessa radio Zigbee."
+    },
+    "linux-x86-64": {
+      "name": "Linux, x86-64",
+      "note": "Un solo archivio, nessuna dipendenza.",
+      "steps": [
+        "Estrai l'archivio in /opt.",
+        "Aggiungi l'utente di sistema homesm.",
+        "Copia le due unità systemd e avviale.",
+        "Apri {address}."
+      ],
+      "different": "I programmi radio sono nell'archivio. Senza systemd, qualsiasi gestore di servizi può avviare HomeSM. Solo per provarlo, estrai l'archivio e fai doppio clic su homesm."
+    },
+    "windows-x64": {
+      "name": "Windows, x64",
+      "note": "Estrai ed esegui: un solo programma, nessun installer.",
+      "steps": [
+        "Estrai lo zip.",
+        "Fai doppio clic su homesm.exe.",
+        "Il browser apre {address}."
+      ],
+      "different": "All'inizio HomeSM risponde solo su questo PC. Avvialo con {command}, e potranno aprirlo anche i telefoni e i tablet di casa. Non ha una finestra propria: la sua icona appare accanto all'orologio, con un menu per aprire HomeSM o chiuderlo. Al primo avvio chiede se deve avviarsi con Windows, così la tua casa è di nuovo lì dopo il riavvio del PC. Gira solo mentre la tua sessione di Windows è aperta. Non ci sono installer né servizio. La tua casa è conservata nella cartella dei dati accanto al programma, e i moduli girano senza limiti di memoria. Thread, e la configurazione dei dispositivi Matter via Bluetooth, richiedono Linux."
+    },
+    "docker-x86-64": {
+      "name": "Docker",
+      "note": "Un'immagine minima per x86-64 e ARM a 64 bit, pubblicata su GitHub con ogni versione.",
+      "steps": [
+        "Scarica l'immagine dal registro di GitHub quando sarà uscita la prima versione.",
+        "Avviala con un volume per i dati della tua casa.",
+        "Apri {address}."
+      ],
+      "different": "L'immagine contiene HomeSM e nient'altro, nemmeno una shell, e gira come utente normale. Anche qui aggiorni HomeSM dall'app: la nuova versione è conservata nel volume, insieme alla tua casa. Dietro una porta pubblicata HomeSM non sente i dispositivi che si annunciano da soli; su Linux, la rete host risolve il problema."
+    },
+    "linux-arm64": {
+      "name": "Linux, ARM a 64 bit",
+      "note": "Un solo archivio per ARM a 64 bit, come un Raspberry Pi 3, 4 o 5, con i programmi radio."
+    },
+    "linux-armv7": {
+      "name": "Linux, ARM a 32 bit",
+      "note": "Un solo archivio per ARM a 32 bit, come un Raspberry Pi meno recente, con i programmi radio."
+    },
+    "riscv-generic": {
+      "name": "Linux, RISC-V",
+      "note": "Un solo archivio per schede RISC-V a 64 bit, come una Milk-V Duo S, con i programmi radio."
+    },
+    "macos": {
+      "name": "macOS",
+      "note": "Una build per Mac con Apple silicon e con processori Intel. I programmi radio devono ancora arrivare.",
+      "steps": [
+        "Estrai l'archivio.",
+        "Consenti il programma una volta nel Terminale, come spiega il suo README, e avvia homesm.",
+        "Il browser apre {address}."
+      ],
+      "different": "La build per Mac non ha ancora Zigbee, Z-Wave, Matter, Thread, Tailscale né WireGuard; i dispositivi sulla tua rete funzionano. La prima volta macOS ti chiede di consentire il programma. La tua casa è conservata nella cartella dei dati accanto al programma, e un solo file di backup la sposta su qualsiasi altra macchina."
+    },
+    "android-hub": {
+      "name": "Telefono o tablet Android",
+      "note": "L'app HomeSM Server fa di un telefono o di un tablet Android l'hub della tua casa, anche se è vecchio, da Android 8 in poi. Le sue radio sono in rete, come un SLZB; chiavette USB e Bluetooth non sono raggiungibili."
+    },
+    "wall-panel": {
+      "name": "Un tablet Android come pannello a parete",
+      "note": "Nel browser del tablet, con ?panel. Niente da installare.",
+      "steps": [
+        "Accedi sul tablet.",
+        "Apri «Impostazioni › Questo browser › Pannello a parete» e tocca «Usa come pannello a parete».",
+        "Oppure apri l'indirizzo della tua casa con ?panel alla fine."
+      ],
+      "different": "Il pannello mostra una pagina della schermata principale con pulsanti più grandi e senza menu. Tiene lo schermo acceso e lo attenua di notte. Per uscire, tieni premuto il lucchetto nell'angolo per due secondi."
+    }
+  },
+  "boards": {
+    "smhub-nano": {
+      "note": "Una radio integrata. Lo stesso chip e lo stesso sistema dell'SMHUB Essentials."
+    },
+    "smhub-essentials": {
+      "note": "Radio Zigbee e Thread integrate, e uno slot per Z-Wave."
+    },
+    "milk-v-duo-s": {
+      "note": "Lo stesso chip dell'SMHUB."
+    },
+    "luckfox-pico-ultra": {
+      "note": "Una scheda minuscola con un processore ARM a 32 bit."
+    },
+    "laptop": {
+      "name": "Portatile",
+      "note": "Linux o Windows, 64 bit. Uno che resta acceso a casa."
+    },
+    "pc": {
+      "name": "PC",
+      "note": "Linux o Windows, 64 bit. Un PC fisso che resta acceso a casa."
+    },
+    "mini-pc": {
+      "name": "Mini PC",
+      "note": "Linux o Windows, 64 bit. Piccolo e silenzioso, fatto per restare acceso."
+    },
+    "single-board": {
+      "name": "Computer a scheda singola"
+    },
+    "android-tablet": {
+      "name": "Telefono o tablet Android",
+      "note": "HomeSM stesso su un telefono o un tablet Android, anche vecchio."
+    },
+    "macbook": {
+      "note": "macOS su Apple silicon."
+    }
+  },
+  "footprint": {
+    "core": {
+      "label": "Nucleo"
+    },
+    "zigbee": {
+      "label": "Zigbee"
+    },
+    "matter": {
+      "label": "Matter"
+    },
+    "zwave": {
+      "label": "Z-Wave"
+    },
+    "thread": {
+      "label": "Thread"
+    },
+    "tailscale": {
+      "label": "Tailscale"
+    },
+    "phones": {
+      "label": "Telefoni"
+    },
+    "all": {
+      "label": "Tutto quanto sopra"
+    },
+    "values": {
+      "memory": "~{mb} MB"
+    }
+  },
+  "remote-access": {
+    "tailscale": {
+      "title": "Tailscale",
+      "what": "Attivalo nelle impostazioni, poi approva l'hub nella tua tailnet.",
+      "how": "HomeSM ha un proprio client Tailscale, quindi sull'hub non gira alcuna app Tailscale. Su un SMHUB occupa circa {own} di memoria, mentre l'app di Tailscale ne occupa circa {app}{note}. È fatto per il server di controllo di Tailscale e per Headscale, ed è stato provato con Headscale. Con i dispositivi con Tailscale 1.106 o successivo usa l'handshake post-quantistico di Tailscale stesso."
+    },
+    "remote-link": {
+      "title": "Remote Link",
+      "what": "L'alternativa agli strumenti che configuri da te: una connessione con un clic a cui stiamo lavorando. Ti permette di raggiungere la tua casa da qualsiasi parte del mondo, con sicurezza post-quantistica. È già disponibile per i test.",
+      "how": "Premi «Collega questa casa», conferma la tua e-mail, e la tua casa riceve un indirizzo tutto suo. L'hub apre tunnel in uscita verso un relay, che inoltra il traffico ma non può leggerlo. Niente da impostare sul router. I collegamenti usano uno scambio di chiavi post-quantistico accanto a quello classico."
+    },
+    "wireguard": {
+      "title": "WireGuard",
+      "what": "Collega HomeSM a un tuo server WireGuard e apri la tua casa da ogni dispositivo collegato a esso.",
+      "how": "HomeSM si collega da sé al tuo server e tiene aperto il tunnel, quindi sul router non si apre nulla. Il tunnel gira dentro HomeSM, accanto a qualsiasi VPN che la macchina abbia già, e per impostazione predefinita viene creata per esso una chiave precondivisa."
+    },
+    "ddns": {
+      "title": "DNS dinamico",
+      "what": "Raggiungi la tua casa con un nome tutto tuo, aprendo una porta sul router.",
+      "how": "La tua casa mantiene lo stesso nome anche quando cambia l'indirizzo che le assegna il tuo provider internet: DuckDNS, Cloudflare, deSEC, No-IP, Dynu o un altro servizio. Per questa via HomeSM non cifra la sua pagina, quindi mettile davanti un reverse proxy con un certificato, oppure usa una delle altre vie."
+    },
+    "own-vpn": {
+      "title": "La tua VPN",
+      "what": "Hai già una VPN? HomeSM funziona anche dietro di essa.",
+      "how": "HomeSM risponde sulla rete di casa, quindi qualsiasi VPN che raggiunge la tua rete raggiunge HomeSM."
+    }
+  },
+  "networks": {
+    "zigbee": {
+      "name": "Zigbee",
+      "gets": "Luci, prese, sensori, pulsanti, tapparelle, termostati e valvole termostatiche, serrature, ventilatori e sirene, di molti produttori.",
+      "needs": "Una radio Zigbee con un chip Texas Instruments o Silicon Labs: quella di un SMHUB, una chiavetta USB o un coordinatore di rete come un SLZB.",
+      "several": "Fino a {networks} reti Zigbee fianco a fianco, una per radio, con fino a {devices} dispositivi in tutto."
+    },
+    "zwave": {
+      "name": "Z-Wave",
+      "gets": "Prese, interruttori, dimmer, tapparelle, termostati, serrature, sensori e telecomandi, aggiunti con il loro codice QR.",
+      "needs": "Un controller Z-Wave su USB, oppure uno servito in rete da un SLZB.",
+      "several": "Una rete Z-Wave per controller, più reti fianco a fianco."
+    },
+    "matter": {
+      "name": "Matter",
+      "gets": "Dispositivi con il logo Matter su Wi-Fi, Ethernet e Thread, e dispositivi condivisi da altre app Matter con il loro codice di configurazione. Con un codice condividi con loro anche i tuoi.",
+      "needs": "Nulla per i dispositivi Wi-Fi ed Ethernet. Un adattatore Bluetooth su Linux per configurare nuovi dispositivi, e una radio Thread per i dispositivi su Thread.",
+      "several": "Più reti Matter, ognuna con le proprie chiavi."
+    },
+    "thread": {
+      "name": "Thread",
+      "gets": "HomeSM è il tuo border router Thread, così i dispositivi Matter su Thread entrano nella tua casa.",
+      "needs": "Una radio Thread: quella di un SMHUB, un SLZB che ne offre una, o una chiavetta USB. Thread richiede Linux.",
+      "several": "Fino a {networks} reti Thread, una per radio."
+    },
+    "bluetooth": {
+      "name": "Bluetooth",
+      "gets": "Sensori e tag che trasmettono, come quelli di Xiaomi, Govee, Ruuvi e SwitchBot: termometri, sensori di porta, di movimento e di perdite d'acqua, pulsanti, e tag che dicono chi è nei paraggi.",
+      "needs": "Un adattatore Bluetooth su Linux, o proxy Bluetooth in rete. L'SMHUB ha il suo."
+    },
+    "wifi": {
+      "name": "Dispositivi Wi-Fi",
+      "gets": "Shelly, WLED, ESPHome, Tasmota, TP-Link Kasa e Tapo, TV, altoparlanti e telecamere sul tuo Wi-Fi.",
+      "needs": "Nulla. Devono solo essere sulla stessa rete."
+    },
+    "ethernet": {
+      "name": "Dispositivi Ethernet",
+      "gets": "Hue Bridge, router, console UniFi, NAS e UPS, stampanti e altri dispositivi collegati via cavo.",
+      "needs": "Nulla. Devono solo essere sulla stessa rete."
+    },
+    "mqtt": {
+      "name": "MQTT",
+      "gets": "Il broker MQTT di HomeSM, e i dispositivi che altri programmi annunciano via MQTT, come i bridge Zigbee2MQTT.",
+      "needs": "Nulla in più. Usa il broker di HomeSM o uno che hai già."
+    },
+    "infrared": {
+      "name": "Infrarossi",
+      "gets": "Fai imparare i tasti dei tuoi telecomandi e inviali dall'app e dalle regole. Con un Broadlink, anche i telecomandi radio a 433 e 315 MHz.",
+      "needs": "Gli infrarossi di un SMHUB Essentials o Premium, o un telecomando universale Broadlink in rete."
+    }
+  },
+  "integrations": {
+    "zigbee": {
+      "summary": "Luci, prese, sensori, pulsanti, tapparelle, termostati, serrature, ventilatori e sirene Zigbee di molti produttori."
+    },
+    "zwave": {
+      "summary": "Prese, interruttori, dimmer, tapparelle, termostati, serrature, sensori e telecomandi Z-Wave, con SmartStart."
+    },
+    "matter": {
+      "summary": "Dispositivi Matter su Wi-Fi, Ethernet e Thread."
+    },
+    "thread": {
+      "summary": "Un border router Thread su ogni radio, per i dispositivi Matter su Thread."
+    },
+    "bluetooth": {
+      "summary": "Sensori, beacon e tag Bluetooth che trasmettono, come quelli di Xiaomi, Govee, Ruuvi e SwitchBot, ricevuti dall'hub o da proxy Bluetooth."
+    },
+    "mqttsm": {
+      "summary": "Il broker MQTT di HomeSM, dove si incontrano dispositivi, bridge e altri sistemi."
+    },
+    "mqtt": {
+      "summary": "Dispositivi che Zigbee2MQTT, Z-Wave JS UI, OpenMQTTGateway, ebusd e altri programmi annunciano via MQTT."
+    },
+    "described": {
+      "summary": "Semplici dispositivi HTTP, MQTT e Modbus TCP, descritti in un file, senza codice."
+    },
+    "hub": {
+      "summary": "L'anello luminoso, il cicalino e i pulsanti di un SMHUB, gli infrarossi sui modelli Essentials e Premium, e gli SMS dove è installato un modem."
+    },
+    "smlight": {
+      "summary": "Coordinatori SLZB e SMHUB: il loro stato, le loro radio e il loro firmware."
+    },
+    "wled": {
+      "summary": "Luci e strisce LED con WLED."
+    },
+    "shelly": {
+      "summary": "Dispositivi Shelly di ogni generazione, tramite le loro interfacce locali."
+    },
+    "esphome": {
+      "summary": "Dispositivi con firmware ESPHome, in chiaro o cifrati."
+    },
+    "tasmota": {
+      "summary": "Prese, interruttori, luci, contatori di energia e sensori con firmware Tasmota."
+    },
+    "hue": {
+      "summary": "Luci, sensori e interruttori Philips Hue tramite un massimo di 8 Hue Bridge."
+    },
+    "tplink": {
+      "summary": "Prese, interruttori, lampadine e strisce TP-Link Kasa e Tapo, sulla tua rete."
+    },
+    "broadlink": {
+      "summary": "Telecomandi universali Broadlink: impara e invia tasti a infrarossi e radio."
+    },
+    "camera": {
+      "summary": "Telecamere Reolink e ONVIF, e qualsiasi telecamera tramite il suo indirizzo: movimento, persone e suonate al campanello per le tue regole, e immagini fisse nelle notifiche. Nessuna vista in diretta e nessuna registrazione."
+    },
+    "fritz": {
+      "summary": "Il FRITZ!Box come router, e i suoi dispositivi FRITZ!SmartHome."
+    },
+    "unifi": {
+      "summary": "UniFi Network e Protect: access point, porte PoE, presenza, telecamere e sensori."
+    },
+    "servers": {
+      "summary": "Un NAS Synology, un UPS tramite Network UPS Tools, e AdGuard Home."
+    },
+    "nettools": {
+      "summary": "Se una macchina risponde, Wake on LAN e un test della velocità di internet."
+    },
+    "printer": {
+      "summary": "Stampanti di rete: cosa stanno facendo, inchiostro e toner, e pagine stampate."
+    },
+    "phones": {
+      "summary": "Chi è in casa, dai telefoni sul tuo Wi-Fi, su Linux e su un SMHUB."
+    },
+    "upnp": {
+      "summary": "Lettori Sonos, UPnP e DLNA, sintoamplificatori Denon e Marantz, la musica su un NAS, Plex o Jellyfin, e router con UPnP."
+    },
+    "cast": {
+      "summary": "Chromecast, altoparlanti e display Google e Nest, e gruppi di altoparlanti."
+    },
+    "tv": {
+      "summary": "LG webOS, Samsung Tizen, e dispositivi Android TV e Google TV."
+    },
+    "spotify": {
+      "summary": "Cosa riproduce un account Spotify sui suoi dispositivi Spotify Connect."
+    },
+    "p1": {
+      "summary": "Contatori intelligenti letti dalla loro porta P1, con un cavo USB, un bridge di rete o un misuratore HomeWizard P1, con i contatori del gas e dell'acqua collegati."
+    },
+    "solar": {
+      "summary": "Inverter solari, inverter ibridi e batterie domestiche sulla tua rete: SMA, SolarEdge, KOSTAL e altri tramite SunSpec, Fronius, Tesla Powerwall 2 e Powerwall+, Huawei e Sungrow."
+    },
+    "charging": {
+      "summary": "Wallbox che parlano OCPP 1.6J, e il gestore di ricarica evcc."
+    },
+    "cars": {
+      "summary": "Auto Tesla, Volvo, Škoda, BMW e MINI, tramite i servizi dei produttori."
+    },
+    "influxdb": {
+      "summary": "Copia le letture e le statistiche della tua casa in un InfluxDB tutto tuo, versione 1, 2 o 3."
+    },
+    "online": {
+      "summary": "Meteo, radar della pioggia, previsioni solari, intensità di carbonio, prezzi dell'elettricità, stazioni radio, un valore da un indirizzo web, una voce, e i modelli di IA Claude e Gemini."
+    },
+    "calsync": {
+      "summary": "Calendari sincronizzati in entrambe le direzioni con qualsiasi server CalDAV, come Nextcloud o iCloud, e calendari letti dal loro link di condivisione."
+    },
+    "messages": {
+      "summary": "Messaggi a Telegram, Slack, Teams, Element, e-mail, ntfy, Pushover, o un indirizzo web come quello di Discord o di Gotify."
+    },
+    "alexa": {
+      "summary": "Altoparlanti e display Echo: annunci, non disturbare, cosa riproducono."
+    },
+    "tuya": {
+      "summary": "Dispositivi delle app Smart Life e Tuya Smart."
+    },
+    "smartthings": {
+      "summary": "I dispositivi di una casa SmartThings."
+    },
+    "homeconnect": {
+      "summary": "Elettrodomestici dell'app Home Connect, di Bosch, Siemens, Neff e altri."
+    },
+    "thinq": {
+      "summary": "Elettrodomestici LG collegati dall'app LG ThinQ."
+    },
+    "ring": {
+      "summary": "Campanelli, telecamere e Ring Alarm di Ring."
+    },
+    "roborock": {
+      "summary": "Robot aspirapolvere Roborock, le loro stanze e il lavaggio dei pavimenti."
+    },
+    "commands": {
+      "summary": "Programmi della macchina come comandi, sensori e interruttori."
+    },
+    "homes": {
+      "summary": "Dispositivi scelti delle tue altre case, in tempo reale in questa."
+    },
+    "tailscale": {
+      "summary": "Mette l'hub sulla tua tailnet, con Tailscale o Headscale."
+    },
+    "wireguard": {
+      "summary": "Collega HomeSM a un tuo server WireGuard, così i dispositivi collegati a esso aprono la tua casa da ovunque."
+    },
+    "ddns": {
+      "summary": "Tiene un nome tutto tuo puntato sulla tua casa: DuckDNS, Cloudflare, deSEC, No-IP, Dynu e altri."
+    }
+  },
+  "catalogue": {
+    "kinds": {
+      "device_descriptions": "Descrizione di dispositivo",
+      "recipe": "Ricetta"
+    },
+    "levels": {
+      "official": "Ufficiale · creato e mantenuto da HomeSM",
+      "community": "Comunità · di {author}"
+    }
+  },
+  "footnotes": {
+    "memory": "Misurato il {date} su {machine} ({board}), in una casa di prova con {devices} dispositivi: la memoria residente del nucleo, del programma dei telefoni e dei programmi Zigbee, Z-Wave, Matter e Thread, {all}, in {product} {version}. Con il solo Zigbee è di {zigbee}. Il programma Tailscale, un accesso dall'esterno, aggiunge {outside}.",
+    "fresh": "Una casa nuova senza dispositivi occupa {fresh}. Un programma viene caricato solo quando lo attivi.",
+    "sizes": "Il download è la dimensione dell'archivio Linux. Lo spazio su disco è una stima basata sulle dimensioni dei file del programma, non una misura.",
+    "context": "Il minimo pubblicato di un sistema domotico open source molto diffuso per un Raspberry Pi o una macchina virtuale: {gb}. Consultato il {date}.",
+    "tailscale": "Misurato il {date} su {machine}: la memoria residente del programma Tailscale di HomeSM e quella dell'app di Tailscale."
+  },
+  "appLanguages": {
+    "line": "L'app stessa parla più di {count} lingue."
+  }
+}

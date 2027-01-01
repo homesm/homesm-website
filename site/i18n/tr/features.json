@@ -1,0 +1,416 @@
+{
+  "meta": {
+    "title": "Özellikler",
+    "description": "HomeSM bir evde neler yapar: Evi görmek ve kontrol etmek, otomatikleştirmek, ona dair bir yapay zekâ asistanına sormak, ailenin gününü paylaşmak, enerjinin nereye gittiğini görmek ve ona her yerden ulaşmak."
+  },
+  "hero": {
+    "eyebrow": "Özellikler",
+    "title": "Bir evin ihtiyacı olan her şey, karmaşa olmadan.",
+    "lead": "Her odayı görün ve kontrol edin, okuyabileceğiniz kurallarla otomatikleştirin ve yapay zekâ asistanınıza sorun. Takvimi, listeleri ve sohbeti orada yaşayan herkesle paylaşın ve enerjinizin nereye gittiğini görün.",
+    "alt": "HomeSM'de bir oda: Atmosferleri, güneşi izleyen ışıklar ve kartlar hâlinde cihazları."
+  },
+  "nav": {
+    "label": "Özellik grupları"
+  },
+  "see": {
+    "name": "Görün ve kontrol edin",
+    "title": "Bütün eviniz tek ve sakin bir ekranda.",
+    "lead": "Odalar ve cihazlar katıldıkça görünür; dizüstü bilgisayarda, telefonda ya da duvardaki bir tablette aynı basit düzenle. Her seçenek tek bir anahtar uzaklıkta.",
+    "alt": "Telefonda, bir göl fotoğrafının üzerinde HomeSM ana ekranı: Evde kimin olduğu, ön kapıdaki kamera, bir lamba, kilit ve müzik.",
+    "items": {
+      "home": {
+        "name": "Kendini kuran bir ana ekran",
+        "text": "Odalar ve cihazlar yerlerini kendileri bulur. En çok kullandıklarınızı sabitleyin, hiç dokunmadıklarınızı gizleyin.",
+        "tech": "Ekran evden hesaplanır; her kişi yalnızca kendi değişikliklerini her ekran türü için ayrı tutar: Telefon, geniş ekran ve duvar paneli. Daha fazla seçenek için bir anahtar her ayarı gösterir ve bir kişinin yapabileceklerinde hiçbir şeyi değiştirmez."
+      },
+      "look": {
+        "name": "Size özel bir görünüm",
+        "text": "Bir tema seçin ve ana ekranınızın arkasına bir fotoğraf koyun. Lambaları ve panjurları bulundukları odanın fotoğrafına yerleştirin.",
+        "tech": "Her kişi hazır bir tema, bir vurgu rengi, açık ya da koyu modu ve ana ekranın veya bir sayfanın arkasındaki resmi seçer. Resim kartı cihazları, değerleri ve düğmeleri koyduğunuz yerde tutar. Tarayıcı her resmi küçültür, eviniz de onu saklar."
+      },
+      "attention": {
+        "name": "Önce sizi bekleyenler",
+        "text": "Su, duman, zayıf bir pil ya da sessizleşen bir sensör ana ekranın en üstünde görünür.",
+        "tech": "Ana ekranın üstünde, yalnızca bir sorun varken görünen bir şerit: Alarm, su, duman ve karbonmonoksit için uyarılar; sessiz cihazlar, zayıf piller ve başarısız olan kurallar için ikazlar."
+      },
+      "rooms": {
+        "name": "Odalar ve cihazlar",
+        "text": "Her oda ışıklarını, perdelerini ve iklimini bir araya getirir. Her cihaz, her üretici için aynı şekilde, neler yapabildiğini gösterir.",
+        "tech": "Her cihaz, Matter'ın anlamlarını izleyen türlenmiş yeteneklerle tanımlanır. Bir değer birimini, zamanını ve kalitesini taşır."
+      },
+      "plan": {
+        "name": "Bir kat planı",
+        "text": "Katlarınızı bir kez çizin. Işıklar planda parlar; kapılar, pencereler ve perdeler gerçekleriyle birlikte hareket eder.",
+        "tech": "Katlar tarayıcıda çizilir ve evinizde tutulur. Plan üzerindeki ağ görünümü Zigbee, Z-Wave, Thread, Bluetooth ve Wi-Fi cihazlarının birbirine nasıl ulaştığını gösterir. Bir radar sensörüyle plan, birinin odanın neresinde olduğunu yalnızca canlı olarak gösterir."
+      },
+      "weather": {
+        "name": "Hava durumu ve yaklaşan yağmur",
+        "text": "Hava tahmini ana ekrandadır; bir hava durumu servisinin sunduğu yerlerde bir harita da evinizin çevresindeki yağmuru gösterir.",
+        "tech": "Tahmin MET Norway'den gelir. Yağmur radarı, ulusal hava durumu servisinin kendi radarıdır; bunların arasında Almanya, Slovenya, ABD ve Kanada'nınkiler vardır. Bir kural, yağmur yağıp yağmadığını ve en yakın yağmurun ne kadar uzakta olduğunu kullanabilir."
+      },
+      "panel": {
+        "name": "Duvarda bir tablet",
+        "text": "Her tablet kendi tarayıcısında bir duvar paneline dönüşür: Daha büyük düğmeler, menü yok ve geceleri kararan bir sayfa. Mutfakta aile takvimini gösterebilir. Kimse dokunmazken evinizin fotoğraflarını gösterebilir.",
+        "tech": "Evinizin adresini sonuna {code} ekleyerek açın ya da o tarayıcının ayarlarında Make this a wall panel seçeneğini seçin. Panel ana ekranla, bir sayfayla, planla, aile takvimiyle, Çocuk görünümüyle ya da Enerji ile başlar. Tabletin kendisini, ekranını açık tutacak şekilde ayarlayın. Çıkmak için köşedeki kilidi iki saniye basılı tutun."
+      },
+      "phone": {
+        "name": "Telefon için yapıldı",
+        "text": "Her ekran önce telefonda, zaten sahip olduğunuz tarayıcıda çalışır. Android uygulaması, bir kez kod taradıktan sonra evinizi parola olmadan açar.",
+        "tech": "Web uygulaması önce küçük ekranlar için, cihazınız gibi açık ya da koyu, büyük dokunma alanlarıyla, klavye ve ekran okuyucu için de düzenlenmiştir ve cihazınız daha az hareket istediğinde sabit kalır."
+      }
+    }
+  },
+  "automate": {
+    "name": "Otomatikleştirin",
+    "title": "Okuyabileceğiniz ve çalışmadan önce güvenebileceğiniz kurallar.",
+    "lead": "Ne olması gerektiğini sade dilli kartlarla söyleyin. HomeSM her kuralı kaydettiğinizde denetler, onu düne karşı denemenizi sağlar ve her çalışmanın neden öyle davrandığını anlatır.",
+    "tabs": {
+      "label": "Tek kural, iki görünüm",
+      "cards": "Kartlar",
+      "flow": "Akış"
+    },
+    "alt": {
+      "cards": "Düzenleyicinin basit görünümünde bir kural: Hol hareket sensörü birini gördüğünde hol lambasını yüzde 70'e ayarla.",
+      "flow": "Aynı kural akış olarak: Tetikleyici ve adım bir çizgiyle birleşmiş, ekleyebileceğiniz adımlar yanlarında listelenmiş."
+    },
+    "items": {
+      "cards": {
+        "name": "Sade dilli kartlardan kurallar",
+        "text": "Bir şey olduğunda, yalnızca uygunsa, şunu yap. Öğrenilecek kod ya da betik dili yok.",
+        "tech": "Bir kural; tetikleyicilerden, koşullardan, adımlardan ve bir moddan oluşan, bir JSON Schema ile tanımlanan türlenmiş bir belgedir. Düzenleyici aynı kuralı dört şekilde gösterir: Basit, gelişmiş, metin olarak ve akış olarak. Başka bir hizmetten gelen bir web isteği de bir kuralı başlatabilir."
+      },
+      "checked": {
+        "name": "Kaydederken denetlenir",
+        "text": "Çalışamayacak bir kural daha hiç çalışmadan reddedilir ve tüm sorunları bir kerede görürsünüz.",
+        "tech": "İfadelerin türleri ve birimleri kural kaydedilirken denetlenir; yanıt yalnızca ilkini değil, her sorunu adlandırır."
+      },
+      "replay": {
+        "name": "Düne karşı denenir",
+        "text": "Bir kurala güvenmeden önce onu varsayımsal değerlerle deneyin ya da geçmiş günlere karşı yeniden oynatın.",
+        "tech": "Bir deneme çalıştırması varsayılan değerleri ve sonuçları alır ve hiçbir şey göndermez; yeniden oynatma ise kuralı kayıtlı geçmişe karşı çalıştırır."
+      },
+      "why": {
+        "name": "Her çalışma açıklanır",
+        "text": "Her çalışma onu neyin başlattığını ve her cihazın nasıl yanıt verdiğini gösterir. Herhangi bir cihaza neden değiştiğini sorun.",
+        "tech": "Her çalışma bir iz tutar ve evdeki her değişiklik nedenini taşır; böylece evin etkinlik kaydı nedenini yanıtlayabilir."
+      },
+      "hunches": {
+        "name": "Önerdiği kurallar",
+        "text": "HomeSM her akşam ne yaptığınızı fark eder ve bunu bir kurala dönüştürmeyi önerir.",
+        "tech": "Gecede bir kez evde, son iki haftada olanları sayarak hesaplanır: Yapay zekâ yoktur ve hub'dan hiçbir şey çıkmaz. Bir öneri, siz onu kurala dönüştürene kadar hiçbir şey yapmaz."
+      },
+      "health": {
+        "name": "Göz atılması gereken kurallar",
+        "text": "Bir kural çalışmaz olduğunda ya da iki kural aynı lamba için çekiştiğinde HomeSM size haber verir.",
+        "tech": "Bir liste, sorunu olan her kuralı ve sorunun ne olduğunu gösterir: Artık olmayan bir cihaz, başarısız çalışmalar, kendi kendini başlatan bir kural, aynı cihazı birbirine karşı ayarlayan iki kural."
+      },
+      "scenes": {
+        "name": "Sahneler, modlar ve güneşi izleyen ışık",
+        "text": "Film gecesi için tek dokunuş. Evde, Dışarıda, Gece ve Tatil modları. Güneşi izleyen ışık ve geceleri sessiz saatler.",
+        "tech": "Sahneler ve oda atmosferleri; evde kimin olduğundan hesaplanan ve her kuralın okuyabildiği tek bir ev modu; Adaptive Lighting ile hareket ve parlaklığa göre ışıklar; geceleri kuralların yaptıklarını kısan ve yumuşatan sessiz saatler. Zamanlayıcılar, sayaçlar, haftalık programlar, formüller, istatistikler ve resmî tatilleriyle iş günleri için yardımcılar."
+      },
+      "speak": {
+        "name": "Müzik, radyo ve bir ses",
+        "text": "Bir radyo istasyonunu ya da NAS'ınızdaki müziği çalın; çamaşırın bittiğini de bir hoparlör söylesin.",
+        "tech": "Sonos, Chromecast ve diğer oynatıcılarda radyo istasyonları ve UPnP üzerinden medya kitaplıkları (bir NAS, Plex, Jellyfin). Bir kuralın bir adımı, kendi anahtarınızla ElevenLabs'in bir sesiyle hoparlörlerinizden bir cümle söyler."
+      }
+    }
+  },
+  "ai": {
+    "name": "Yapay zekâ ile",
+    "title": "En baştan yapay zekâ için yapıldı.",
+    "lead": "Evinizi {claude} gibi yapay zekâ asistanları aracılığıyla kendi sözlerinizle sorun. Asistanlar, kendi evinizde, HomeSM'in içindeki yerel bir MCP sunucusu üzerinden, sizin haklarınızla ve fazlası olmadan hareket eder. Sunucu şu anda test aşamasında.",
+    "items": {
+      "rights": {
+        "name": "Sizin sözleriniz, sizin haklarınız",
+        "text": "Asistan yalnızca sizin görebildiklerinizi görür ve yapabildiklerinizi yapar. Bir misafirin asistanı da evi bir misafir gibi görür.",
+        "tech": "MCP sunucusu yereldir: HomeSM'in bir parçasıdır ve ev ağınızda, {code} adresinde {transport} üzerinden, Settings bölümünde oluşturulan bir token ile yanıt verir. İnternete açık değildir. Bir asistanın yaptığı her şey, kişi adına asistanın yaptığı olarak kaydedilir; kişi asistanın erişimini istediği zaman geri alabilir. Araçlar [MCP sözleşmesinde](mcp) yer alır."
+      },
+      "confirm": {
+        "name": "Kilitler, alarmlar ve garaj sizin onayınızı ister",
+        "text": "Bir asistan, siz onaylayana kadar bir kapının kilidini açamaz, alarmı devre dışı bırakamaz ya da garaj kapısını hareket ettiremez.",
+        "tech": "Korunan türlere (kilitler, alarmlar, garaj kapıları ve bahçe kapıları) giden komutlar kişinin onayını gerektirir. Soramayan bir asistan reddedilir; kişinin gönderemeyeceği bir komut da öyle."
+      },
+      "drafts": {
+        "name": "Onayınız için hazırlanan kurallar",
+        "text": "Bir asistan bir kural, rutin ya da sahne taslağı hazırlayabilir. Bir kişi onaylayana kadar hiçbir şey yapmaz.",
+        "tech": "Bir taslak her kural gibi denetlenir ve düzenleyicide bekler. Onu yalnızca bir kişi etkinleştirir."
+      },
+      "step": {
+        "name": "Kuralda bir adım olarak yapay zekâ",
+        "text": "Bir kural, adımlarından biri olarak, kendi anahtarınızla bir yapay zekâ modeline, Claude'a ya da Gemini'ye, soru sorabilir.",
+        "tech": "Adım, soruyu ve seçtiğiniz değerleri kendi anahtarınızla modele gönderir."
+      },
+      "typed": {
+        "name": "Bir modelin anladığı bir ev",
+        "text": "Her cihazın, odanın ve değerin bir türü vardır; böylece bir model evinizi yalnızca adlardan değil, türlerinden okur.",
+        "tech": "Cihazlar yetenekleri ve türleriyle tanımlanır; kuralların biçimi de bir asistanın okuduğu bir araçtır. Programlar aynısını OpenAPI sözleşmesi aracılığıyla alır."
+      },
+      "develop": {
+        "name": "Yapay zekâ ile geliştirmeye açık",
+        "text": "HomeSM'in kendisi yapay zekâ ile geliştirmeye açıktır: Bir yapay zekâ kodlama aracı, birlikte çalışacağı açık sözleşmeler, belgeler ve denetimler bulur.",
+        "tech": "Her arayüzün, denetlenmiş örnekleri olan, makinece okunabilir bir sözleşmesi vardır; depo, bir kodlama asistanına projenin kurallarını anlatır ve tek bir komut, bir değişiklik birleştirilmeden önce tüm denetimleri çalıştırır."
+      }
+    }
+  },
+  "family": {
+    "name": "Aile hayatı",
+    "title": "Ailenizin günü, tek uygulamada.",
+    "lead": "Herkes için bir takvim, paylaşılan listeler, sohbet ve çocuklar için yapılmış bir görünüm; ışıkların ve ısıtmanın yanında. Herkes kendine ait olanı görür.",
+    "alt": "Takvimde ailenin haftası: Her takvim kendi renginde, her etkinlikte kime ait olduğu belirtilmiş.",
+    "items": {
+      "calendar": {
+        "name": "Bir aile takvimi",
+        "text": "Herkesin etkinlikleri tek yerde, günlük görünümden aylık görünüme, telefonunuzun kendi takvim uygulamasında da. Bir kişinin iki etkinliğinin ne zaman çakıştığını ve bir etkinliğin yapıldığı yerdeki hava durumunu görün.",
+        "tech": "Gün, Hafta, Ay ve Yaklaşanlar; Aile ya da Ben gibi setler. Bir etkinliği tek satırda yazın, örneğin Yüzme @Amy Cum 17:00 her hafta. HomeSM'de tutulan, bir iPhone'un, bir Mac'in, Thunderbird'ün ve DAVx5 ile Android'in kendi uygulamalarında gösterip değiştirdiği takvimler; herhangi bir CalDAV sunucusuyla iki yönlü eşitlenen ve paylaşılan bağlantılarından okunan takvimler; resmî tatiller ve okul tatilleri; hatırlatıcılar. Duvar panelinde bir aile panosudur: Yedi güne kadar, bugünün ev işleriyle birlikte. Bir çakışma işaretlenir ve uyarı verilir, asla engellenmez. Hava durumu yaklaşık dokuz gün ileriye kadar MET Norway'den gelir: Evden yalnızca yaklaşık bir kilometreye yuvarlanmış yer çıkar. Bir kural bir etkinlikle başlar ya da bir etkinlik ekler."
+      },
+      "kids": {
+        "name": "Çocuklar için yapılmış bir görünüm",
+        "text": "Büyük resimler ve az söz: Yol gibi çizilmiş gün, şimdi ve sırada ne olduğu, yıldız kazandıran görevler ve bir doğum gününe kaç uyku kaldığı.",
+        "tech": "Çocuk görünümü bir çocuk için varsayılan olarak açılır, bir duvar paneli de onunla başlayabilir: Dolan bir halkada şu anki etkinlik, oraya ne götürüleceği, gün baloncukları olarak hafta, listelerden yıldızlı ev işleri, dört dilek ve tarayıcıdan ya da evin bir hoparlöründen “Bana oku”."
+      },
+      "chat": {
+        "name": "Aileyle ve evle sohbet",
+        "text": "Evdeki herkesle konuşun ve fotoğraf paylaşın. Eve iyi geceler deyin; seçtiklerinizi yapar ve size yanıt verir.",
+        "tech": "Ailenin, grupların ve iki kişinin konuşmaları, kendi hub'ınızda tutulur; bir yönetici bile içinde olmadığı bir konuşmayı açamaz. Bir kural eve söyleneni duyar ve onu düğmeler sunarak, cevabı bekleyerek yanıtlar."
+      },
+      "lists": {
+        "name": "Paylaşılan listeler",
+        "text": "Bütün ev için alışveriş, yapılacaklar ve ev işleri listeleri. Alışverişe çıktığınızı söyleyin; siz oradayken aile gerekenleri ekler.",
+        "tech": "Süt, 2 l yazın, miktar ayarlanır. Mağazanızın sırasına göre bölümler, fotoğraflar, şablonlar, sıra kimde, tekrarlar, hatırlatıcılar ve ödüller ve kimin neyi eklediği."
+      },
+      "alarm": {
+        "name": "Gününüzü bilen bir çalar saat",
+        "text": "İlk etkinliğiniz erken olduğunda sizi daha erken uyandırır ve tatilleri atlar. Ev de sizinle birlikte uyanabilir: Işıklar yavaşça yanar ve perdeler açılır.",
+        "tech": "Haftanın her günü için ayrı saatler; erken etkinliklerde daha erken, varsayılan olarak ilkinden 45 dakika önce ve asla 05:30'dan önce değil; resmî tatilleri, izin günlerini ve tatil dönemlerini atlar. Alarm, kişinin telefonunda, açık tarayıcılarında ve duvar panelinde “Ertele” ve “Durdur” düğmeli bir uyarıdır ve sessiz saatler onu asla engellemez. Hazır “Evle birlikte uyanış” kuralı ışıkları sıcak beyazdan başlayarak yavaşça yakar, perdeleri açar, bir hoparlörden günaydın der ve evi önceden ısıtır."
+      }
+    }
+  },
+  "energy": {
+    "name": "Enerji",
+    "title": "Enerjinizin nereye gittiğini görün.",
+    "lead": "Elektrik, gaz ve su; varsa güneş ve batarya da: Her odanın ve cihazın ne kullandığı, neyin hep açık olduğu ve çamaşır makinesi için en iyi saatler.",
+    "alt": "Enerji sayfası: Bir günün enerjisinin nereden geldiği ve nereye gittiği.",
+    "items": {
+      "flow": {
+        "name": "Nereden geldi, nereye gitti",
+        "text": "Günün bir resmi: Şebekeden, güneşten ve bataryadan gelen; odalara ve cihazlara giden.",
+        "tech": "Enerji sayfasında bir Genel Bakış ile Elektrik, Odalar, Gaz, Su ve Şimdi sekmeleri vardır; gün, hafta, ay, yıl ya da fatura dönemine göre, bir önceki dönemle ve geçen yılla karşılaştırmalı. Her günün özeti, şebekenin düşük karbonlu payıyla birlikte süresiz tutulur. Bir duvar paneli doğrudan bu sayfayla açılabilir."
+      },
+      "prices": {
+        "name": "Kendi fiyatlarınızla",
+        "text": "Her cihazın ve odanın ne kullandığı ve tarifenize göre neye mal olduğu.",
+        "tech": "Her ev için elektrik, şebekeye verilen enerji, gaz, su ve ısı tarifeleri: Sabit, günün saatine göre ya da ülkeler için hazır ayarlarla çeyrek saatlik fiyatlar, sabit günlük ücretler ve kapasite ücretleri. Sayaçlara ne ölçtükleri bir kez sorulur. Tedarikçinizin dosyasını içe aktarın, bir elektrik faturasını denetleyin ve herhangi bir dönemi CSV olarak kaydedin."
+      },
+      "solar": {
+        "name": "Güneş ve batarya",
+        "text": "Güneş panelleri ve bir ev bataryası aynı resimde; her cihazın kullandığı enerjideki güneş payıyla birlikte.",
+        "tech": "Güneş invertörleri ve bataryalar: SunSpec üzerinden SMA, SolarEdge, KOSTAL ve diğerleri, Fronius, Tesla Powerwall 2 ve Powerwall+, Huawei ve Sungrow; OpenDTU üzerinden balkon güneş panelleri, P1 bağlantı noktaları üzerinden akıllı sayaçlar ve Shelly, ESPHome, MQTT, Z-Wave ve Matter'daki sayaçlar. Bataryadaki enerjinin karışımı günler boyunca izlenir; böylece depolanan güneş, güneş olarak kalır. Bir fazla üretim yöneticisi ve bir ısı pompasının COP değeri."
+      },
+      "alerts": {
+        "name": "Zamanında haberiniz olur",
+        "text": "Bir şey açık kaldığında, bir sayaç sustuğunda, su akmaya devam ettiğinde ya da bir gün olağanın çok üstüne çıktığında bir bildirim.",
+        "tech": "Evin Enerji cihazında, her biri siz seçtiğinizde açılan hazır uyarılar vardır: Açık kaldı, sayaç sessiz, olağanın çok üstünde, fiyat, su akıyor, bütçe, kapasite ve fazlar. Hep açık güç ve sabit güç kendiliğinden bulunur."
+      },
+      "family": {
+        "name": "Bütün aile yardım eder",
+        "text": "Bu akşamın planı çamaşır makinesi, bulaşık makinesi ve kurutma makinesi için en iyi saatleri söyler; çocuklar da yıldız kazanmak için hep açık kalanların peşine düşer.",
+        "tech": "Haftalık bir özet satırı ve aylık bir mektup; dönem başına bir kez hatırlatmayla hedefler ve bütçeler; ekibin yıldızlarıyla güç avı; hane için bir güç kapatma saati; bir binada, belirlenmiş bir paylaşım anahtarına göre bölüştürülen ortak güneş enerjisi."
+      }
+    }
+  },
+  "remember": {
+    "name": "Hatırlayın",
+    "title": "Ne oldu ve ne kadar tüketildi.",
+    "lead": "HomeSM evinizin hikâyesini tutar: Her ölçüm bir grafik olarak ve geri dönüş yoluyla birlikte her değişikliğin kaydı.",
+    "alt": "Bir iklim sensörünün sayfası: Şu anki sıcaklık ve nem ile bir günlük sıcaklık grafiği.",
+    "items": {
+      "history": {
+        "name": "Geçmiş ve grafikler",
+        "text": "Herhangi bir ölçümü bir gün, bir hafta ya da bir ay boyunca, net bir grafik olarak görün.",
+        "tech": "Örnekler ve beş dakikalık istatistikler on gün, saatlik istatistikler süresiz tutulur. Ölçümler, Grafana gibi araçlar için size ait bir InfluxDB'ye (sürüm 1, 2 ya da 3) de kopyalanabilir."
+      },
+      "undo": {
+        "name": "Geri alabileceğiniz değişiklikler",
+        "text": "Kurulumunuzdaki çoğu değişiklik geri alınabilir; böylece bir şey doğru olmadığında geri dönebilirsiniz.",
+        "tech": "Yapılandırma sürümlüdür: Bir yıllık değişiklikler, her biri tek dokunuşla geri alınır. Kaldırılan bir cihaz ya da kişi bu yolla geri gelmez. Kurallar kaydedilmiş sürümlerini tutar."
+      }
+    }
+  },
+  "together": {
+    "name": "Birlikte yaşayın",
+    "title": "Orada yaşayan herkes için yapıldı.",
+    "lead": "Her kişi evi görmesi gerektiği gibi görür. Bir misafir tek bir oda görür, bir çocuk ön kapıyı açamaz ve her kişinin menüsü kendisine aittir.",
+    "alt": "Bir kişinin sayfası: Okul çantasındaki etiket duyulduğundan beri evde, HomeSM bunu nasıl biliyor, bunu kim görebilir ve gruplar.",
+    "items": {
+      "people": {
+        "name": "Kişiler, gruplar ve misafirler",
+        "text": "Her kişiye, gruba ya da misafire, seçtiğiniz saatler için oda ve cihaz bazında haklar verin.",
+        "tech": "Tek komut yolunda oda ve cihaz bazında haklar; grupların içinde gruplar; hakların geçerli olduğu saatler; yalnızca ev ağı; bir kimlik doğrulama uygulamasından ikinci adımla oturum açma."
+      },
+      "presence": {
+        "name": "Evde kim var ve nerede",
+        "text": "HomeSM evde kimin olduğunu telefonlardan ve etiketlerden bilir; izlenip izlenmeyeceğine her kişi kendisi karar verir. Herkes nerede olduğunu telefonundan paylaşabilir; harita da onları iş ya da okul gibi yerlerle birlikte gösterir.",
+        "tech": "Wi-Fi ağındaki telefonlardan (Linux'ta ve bir SMHUB'da), Bluetooth etiketlerinden ve bir yönlendiricinin gördüğü cihazlardan varlık algılama. Bunu kendisi için kapatan bir kişi, onu yeniden açabilecek tek kişidir. Siz gelirken bir kural kapının kilidini açacaksa telefonunuz önce size sorar. Bölgeler yerlerin çevresindeki dairelerdir ve yalnızca en son yer bellekte tutulur: HomeSM bir haritadaki yeri asla saklamaz. Bir telefon yerini yalnızca evin güvenli adresinde paylaşır, örneğin Remote Link'inkinde."
+      },
+      "menu": {
+        "name": "Size ait bir menü",
+        "text": "En çok kullandığınızı başa koyun; telefon, tablet ve bilgisayar için ayrı bir menüyle.",
+        "tech": "Her kişinin öğe sırası ve seçimi, kişiyle birlikte her tarayıcıya taşınır. Yöneticiler her menünün neleri içerebileceğini herkes için ya da tek bir kişi için seçer; haklar Kişiler sayfasında kalır ve bir menünün dışında bırakılan bir sayfa yine de adresinden açılır."
+      },
+      "notify": {
+        "name": "Bildirimler",
+        "text": "Açık uygulamada, Android uygulamasında, bir sohbet uygulamasında ya da e-postada, doğru kişiye, gerektiğinde fotoğrafla uyarılar.",
+        "tech": "HomeSM içinde açıkken tarayıcı, yanıt düğmeleriyle Android uygulaması, rutinleri çalıştıran size ait sözcüklerle Telegram, Slack, Microsoft Teams, Element, e-posta, ntfy, Pushover, bir web isteği ve SMHUB'da modem varsa kısa mesajlar; kişi başına seçilir."
+      }
+    }
+  },
+  "connect": {
+    "name": "Bağlayın",
+    "title": "Cihazlarınız, hangi dili konuşursa konuşsun.",
+    "lead": "Radyo ağları, Wi-Fi, kablolar ve MQTT tek bir evde yan yana çalışır. Aynı türden ikinci bir ağ, kendine ait bir radyoda, ilkiyle aynı şekilde eklenir.",
+    "items": {
+      "several": {
+        "name": "Aynı türden birkaç ağ",
+        "tech": "Her ağın kendi radyosu, kanalı, anahtarları ve yedeği vardır."
+      },
+      "bring": {
+        "name": "Zigbee ağınızı yanınızda getirin",
+        "text": "Zigbee2MQTT'den mi geliyorsunuz ya da radyonuzda zaten bir ağ mı var? HomeSM ağı devralır, cihazlarınız eşleşmiş kalır.",
+        "tech": "Radyonun kendisinden ya da Zigbee2MQTT'nin coordinator_backup.json dosyasından. Sonra Touchlink ile lambalar ya da kurulum koduyla cihazlar ekleyin, bir kumandayı doğrudan bir lambaya bağlayın, gruplar oluşturun, en iyi kanalı bulun ve ağı denetleyin."
+      },
+      "replace": {
+        "name": "Bozulan bir cihazı değiştirin",
+        "text": "Yeni bir priz ya da sensör, başka türden bile olsa eskisinin yerini alır: Adı, odası, kuralları ve geçmişi kalır.",
+        "tech": "Değişimden önce bir liste, eski cihazı kullanan her şeyi ve yenisinin de bunu yapıp yapamadığını gösterir. Yalnızca sessizleşmiş bir cihaz, sahip olduğu her şeyle birlikte adım adım geri getirilir."
+      },
+      "guide": {
+        "name": "Adım adım yol gösterir",
+        "text": "Bir cihazın nasıl bağlandığını söyleyin; HomeSM onu ağınızda arar ya da eşleştirmeyi açar ve gerisinde size yol gösterir.",
+        "tech": "Her entegrasyonun uygulamada kendi yönlendirmeli kurulumu vardır. Katılan bir cihaza ad verilir, bir odaya yerleştirilir ve ana ekranda gösterilir."
+      },
+      "described": {
+        "name": "Kod olmadan tanımlanan cihazlar",
+        "text": "HTTP, MQTT ya da Modbus TCP konuşan basit bir cihazı bir dosyada tanımlayarak ekleyin.",
+        "tech": "Bir tanım, cihazın değerlerini ve komutlarını yeteneklere eşler; uygulamada bunun için bir düzenleyici ve bir test aracı vardır."
+      },
+      "integrations": {
+        "name": "Birçok yerleşik entegrasyon",
+        "text": "Cihaz markaları, medya, ağ araçları ve çevrimiçi hizmetler; hepsi tek bir indirmede.",
+        "tech": "Her entegrasyon bir HomeSM modülüdür; onunla birlikte tutulur ve güncellenir."
+      }
+    }
+  },
+  "homes": {
+    "name": "Birçok ev",
+    "title": "Baktığınız her ev için tek bir uygulama.",
+    "lead": "Bir ev ve bahçe katındaki daire, bir yazlık, annenizle babanızın dairesi ya da bütün bir bina: HomeSM her evi ayrı tutar ve hepsine tek bir yerden ulaşmanızı sağlar.",
+    "items": {
+      "several": {
+        "name": "Tek kurulumda birkaç ev",
+        "text": "En fazla {homes} ev tek bir HomeSM'i ve radyolarını paylaşır; her birinin kendi odaları, kuralları, kişileri ve saat dilimi vardır.",
+        "tech": "Evler tek bir çekirdeğin içinde ayrı tutulur. Bir cihaz bir evden diğerine taşınabilir ve bir ağ her eve ya da seçtiklerinize hizmet eder."
+      },
+      "building": {
+        "name": "Bir apartman",
+        "text": "Bütün bir bina için tek sistem. Her daire özel kalır; giriş ve garaj ortaktır.",
+        "tech": "Daireler ve ortak alanlardan oluşan bir kurulum; her daire için üyeler, taşınma kodları ve daireyi sonrakine devreden bir taşınıp çıkma."
+      },
+      "linked": {
+        "name": "Bağlı evler",
+        "text": "Annenizle babanızın dairesine kendi evinizin uygulamasından bakın. Onların paylaştıklarını görür ve kontrol edersiniz, fazlasını değil.",
+        "tech": "Bağlantı, diğer evden alınan tek kullanımlık bir kodla kurulur ve bir ev en fazla {links} bağlantı tutar. Ardından o evin seçilmiş cihazları kurallar, sahneler ve kartlar için sizinkinde canlı olarak görünür.",
+        "lan": "Ağınız ya da bir VPN üzerinden",
+        "relay": "Remote Link üzerinden"
+      }
+    }
+  },
+  "remote": {
+    "name": "Her yerden",
+    "title": "Evinize uzaktan ulaşın.",
+    "lead": "HomeSM'e yerleşik Tailscale'i, size ait bir WireGuard sunucusunu veya zaten kullandığınız VPN'i kullanın. Ya da üzerinde çalıştığımız ve şimdiden testlere açık olan tek tıkla bağlantıyı, Remote Link'i deneyin. Bunların hiçbiri yönlendiricinizde bir değişiklik gerektirmez. Size ait bir ad sağlayan Dinamik DNS ise açık bir bağlantı noktası gerektirir.",
+    "more": "Remote Link hakkında"
+  },
+  "trust": {
+    "name": "Güven",
+    "title": "Kendi başına çalışmaya devam eder.",
+    "lead": "Eviniz kendi donanımınızda, internet bağlantısı kesikken ve hesapsız çalışır. Arızalanan bir parça kendi kendine yeniden başlar ve tek bir dosya evinizi geri getirir.",
+    "items": {
+      "offline": {
+        "name": "Çevrimdışı çalışır",
+        "text": "Işıklar, kurallar ve uygulama internet bağlantısı kesikken de çalışmaya devam eder. Hesap gerekmez.",
+        "tech": "Önce yerel: HomeSM internete yalnızca güncellemeler ve harita gibi belirttiği şeyler için çıkar ve her kural internete ihtiyacı olup olmadığını söyler."
+      },
+      "restart": {
+        "name": "Arızalanan bir parça tek başına yeniden başlar",
+        "text": "Her cihaz türü kendi programıdır. Biri durursa yeniden başlar ve evinizin geri kalanı çalışmaya devam eder.",
+        "tech": "Her modülün kendi bellek sınırı vardır (Windows'ta değil) ve giderek uzayan bir aradan sonra yeniden başlar; sürekli arızalanan bir modül durdurulur ve modüller sayfasında adıyla gösterilir. Çekirdek normal başlayamadığında güvenli modda başlar."
+      },
+      "backup": {
+        "name": "Radyo ağlarıyla birlikte yedekler",
+        "text": "Tek bir dosya, Zigbee ağı dahil evinizi tutar. Onu aynı türden bir makinede, aynı tipte bir Zigbee radyosuyla geri yükleyin; cihazlarınız yeniden eşleştirme gerekmeden gelir.",
+        "tech": "Her veritabanının ve her modülün verilerinin tutarlı bir kopyası, SHA-256 manifestosuyla. Her güncellemeden önce bir yedek alınır. Birkaç evden biri tek başına geri yüklenebilir ya da taşınabilir. Geri yüklemeden sonra Remote Link'in ve eşleştirilmiş telefonların yeniden bağlanması gerekir; başka bir makinede VPN'in ve bağlı takvim hesaplarının da."
+      },
+      "path": {
+        "name": "Her komut için tek yol",
+        "text": "Bir dokunuş, bir kural, bir asistan ya da başka bir program: Her komut, kimin neyi yapabileceğine dair aynı denetimden geçer.",
+        "tech": "Haklar, korunan türler ve sessiz saatler tek komut yolunda durur ve her komut onu kimin ya da neyin gönderdiğini tutar."
+      },
+      "updates": {
+        "name": "Siz istediğinizde güncelleme",
+        "text": "HomeSM yeni bir sürüm çıktığında size söyler: ne yenilik var, ne kadar indirilecek ve aşağı yukarı ne kadar sürecek. Siz “Update” düğmesine basana kadar hiçbir şey kurulmaz.",
+        "tech": "HomeSM, son bakışından 24 saat sonra GitHub'daki kendi sürüm listesine bakar ve yeni bir sürüm olduğunu yöneticilere bildirir. “Update” düğmesine basıldığında dosyayı yalnızca HomeSM'in kendi deposundan alır, SHA-512 özetini denetler, evin bir yedeğini alır, yeni sürümü kurar ve yeniden başlar. Linux, Docker, SMHUB, Windows ve macOS'ta bu aynıdır; Android'de uygulama indirilir ve Android kurmadan önce sorar. Yapıldı ve ilk sürümle birlikte başlar."
+      },
+      "pq": {
+        "name": "Kuantum sonrası güvenlik önlemleri",
+        "text": "HomeSM'in bir bağlantının iki ucunu da yönettiği yerde, bağlantıyı klasik bir yöntem ve kuantum sonrası bir yöntem birlikte korur; böylece bir saldırganın ikisini birden kırması gerekir.",
+        "tech": "Ev ile Remote Link arasında ve HomeSM uygulaması ile ev arasında hibrit anahtar değişimi: X25519 ile ML-KEM-768 (FIPS 203); Remote Link üzerinden, bunu sunan bir tarayıcı da bundan yararlanır. Settings bölümü, oturum açmış her cihaz için dışarıdan gelen bağlantılarının kuantum sonrası korumalı olup olmadığını gösterir ve tek bir ayar bunu zorunlu kılabilir. Tarayıcınız evinizin sertifikasını hâlâ klasik yolla denetler, cihazlar kendi korumalarını kullanmaya devam eder ve bu tasarımı henüz HomeSM dışından kimse incelemedi."
+      }
+    }
+  },
+  "build": {
+    "name": "Üzerine geliştirin",
+    "title": "Yazdığınız programlara açık.",
+    "lead": "Uygulamanın yaptığı her şeyi bir program da yapabilir. Modül kitiyle, size ait bir modül HomeSM'in henüz tanımadığı cihazları getirebilir.",
+    "items": {
+      "api": {
+        "name": "API",
+        "text": "WebSocket üzerinden REST ve canlı olaylar; böylece kendi programlarınız evi okuyabilir ve kontrol edebilir.",
+        "tech": "[OpenAPI sözleşmesi](api) tek doğru kaynaktır: Web uygulamasının türleri ondan üretilir ve çekirdeğin her yanıtı ona karşı test edilir. Bir webhook, herhangi bir hizmetin bir kuralı başlatmasını sağlar."
+      },
+      "kit": {
+        "name": "Modül kiti",
+        "text": "Yeni bir cihaz ailesi için Rust ile, çalışan bir örneği ve testleri olan bir şablondan modül yazın.",
+        "tech": "Bir modül, çekirdekle yerel bir soket üzerinde sürümlü bir [JSON-RPC sözleşmesiyle](modules) konuşur ve kendi programı olarak çalışır."
+      },
+      "market": {
+        "name": "Pazar yeri",
+        "text": "HomeSM'den ve topluluktan uygulamalar, cihaz tanımları ve kural tarifleri; uygulamanın ayarlarından kurulur.",
+        "tech": "Cihaz tanımları ve tarifler veridir, asla kod değildir. Pazar yerindeki bir uygulama, yazarının kendi GitHub deposundan gelen bir programdır ve makinede HomeSM'in haklarıyla ayrı bir süreç olarak çalışır. Paylaşım pazar yeriyle birlikte açılıyor: Bir formla yapılır ve kararı otomatik bir denetim verir."
+      }
+    },
+    "licence": {
+      "closed": "Çekirdek, web uygulaması ve modül kiti ilk herkese açık sürümle {licence} lisansıyla açık kaynak olarak yayımlanacak.",
+      "open": "Çekirdek, web uygulaması ve modül kiti {licence} lisansıyla açık kaynaktır."
+    }
+  },
+  "status": {
+    "eyebrow": "Durum",
+    "title": "İşler ne durumda",
+    "lead": "HomeSM şu anda {version} sürümünde. Her parça aynı ölçüde ilerlemiş değil; hangisinden ne bekleyebileceğiniz burada.",
+    "part": {
+      "label": "HomeSM'in parçaları ve her birinin ne kadar ilerlediği",
+      "name": "Parça",
+      "stage": "Aşama",
+      "means": "Ne beklemeli",
+      "via": "{network}, {app} uygulamasıyla",
+      "core": "Çekirdek: Uygulama, odalar, kurallar, kişiler, geçmiş ve yedekler"
+    },
+    "means": {
+      "production": "Günlük kullanıma hazır.",
+      "candidate": "Eksiksiz; üretime hazır sayılmadan önceki son testlerinde. Henüz kimsenin denemediği cihaz modelleri ek çalışma gerektirebilir.",
+      "dev": "Çalışır ve denenmek için oradadır. Hâlâ değişebilir ve başarısız olabilir."
+    },
+    "unreleased": "İlk herkese açık sürüm hazırlanıyor."
+  }
+}

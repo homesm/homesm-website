@@ -1,0 +1,245 @@
+{
+  "meta": {
+    "title": "O nama",
+    "description": "Priča o HomeSM-u, neovisnom projektu otvorenog koda za pametni dom: kako je počeo, tko će se o njemu brinuti, za što se zalaže i kako HomeSM Remote Link i ovo web-mjesto postupaju s vašim podacima."
+  },
+  "hero": {
+    "eyebrow": "O nama",
+    "title": "Počelo je s jednim malim hubom",
+    "lead": "{product} je kratica za {name}. To je neovisan sustav otvorenog koda za pametni dom, besplatan za kućnu upotrebu."
+  },
+  "story": {
+    "eyebrow": "Naša priča",
+    "title": "Kako je nastao {product}",
+    "hub": {
+      "title": "Jedan hub, jedan skroman plan",
+      "first": "Počelo je s malim hubom za pametni dom, SMHUB-om, i jednostavnom željom: softverom koji na njemu može sam voditi dom. Plan je bio skroman: paliti svjetla, čitati senzore i stati u memoriju vrlo male pločice.",
+      "second": "Upravo je to posljednje oblikovalo sve što je došlo poslije. Kad je memorije malo, dvaput razmislite o svemu što dodajete i odmah to napravite kako treba."
+    },
+    "appetite": {
+      "title": "Jedno je vodilo drugome",
+      "first": "Onda su svjetla proradila, pa smo poželjeli pravila koja kažu zašto su se pokrenula. Pravila su proradila, pa smo poželjeli tlocrt na kojem ćemo ih vidjeti. Nakon tlocrta došli su popisi za kupnju, pa kalendar, jer dom mora znati i kad počinje škola, chat za obitelj, prikaz za djecu i stranica koja pokazuje kamo odlazi energija.",
+      "second": "Nitko sve to nije planirao. Svaka stvar koja je proradila pokazala nam je sljedeću koja nam nedostaje."
+    },
+    "whole": {
+      "title": "Prerastao je svoj hub",
+      "first": "Jednog dana to više nije bio softver za jedan hub. Radio je i na računalu, razgovarao s uređajima mnogih proizvođača i postao cijeli sustav za pametni dom. Zato je dobio vlastito ime: {product}."
+    }
+  },
+  "join": {
+    "eyebrow": "Pridružite se",
+    "title": "Vrata su otvorena",
+    "lead": "Svatko može pomoći da {product} ide naprijed, odakle god bio i s onim što zna. Ne morate biti programer.",
+    "build": {
+      "title": "Gradite",
+      "body": "Pišite kod, opišite uređaj koji {product} još ne poznaje ili osmislite tiskanu pločicu ili kućište."
+    },
+    "shape": {
+      "title": "Oblikujte",
+      "body": "Nacrtajte zaslon, pojednostavnite rečenicu ili učinite aplikaciju jasnom na svojem jeziku."
+    },
+    "try": {
+      "title": "Isprobajte",
+      "body": "Koristite ga u svojem domu, recite nam što je pošlo po zlu i što bi vaša obitelj voljela imati."
+    },
+    "share": {
+      "title": "Podijelite",
+      "body": "Napišite vodič, pomozite susjedu s prvom svjetiljkom ili donesite ono što znate o energiji, sigurnosti ili zajedničkom vođenju projekta."
+    },
+    "state": "Želite li pomoći ili imate ideju? Projekt živi na GitHubu i to je mjesto na kojem to možete reći."
+  },
+  "values": {
+    "eyebrow": "Vrijednosti",
+    "title": "Za što se zalaže",
+    "lead": "Sustav {product} nosi jedna ideja: velik dom na malenom otisku. Šest stvari to ostvaruje.",
+    "lean": {
+      "title": "Radi gotovo ni na čemu",
+      "body": "Cijeli dom s manje od {memory} memorije. Dovoljan je mali hub ili računalo koje već imate."
+    },
+    "own": {
+      "title": "Radi na onome što već imate",
+      "body": "Prijenosno računalo, PC, Raspberry Pi ili {smhub}, a i NAS na kojem radi {docker}. Jedna datoteka sigurnosne kopije prenosi sobe, pravila i povijest doma s jednog na drugo."
+    },
+    "friendly": {
+      "title": "Ugodan za sve u kući",
+      "body": "Jednostavan po zadanom, svaka opcija jedan prekidač dalje. Početni zaslon slaže se sam, a pravila nastaju iz kartica jednostavnim riječima."
+    },
+    "more": {
+      "title": "Radi ono što drugi zaobilaze",
+      "body": "Nekoliko mreža {zigbee}, {zwave} i {thread} odjednom, mnogo domova u jednoj aplikaciji, pravila isprobana na jučerašnjem danu i objašnjenje za svaku radnju."
+    },
+    "ai": {
+      "title": "Od početka građen za AI",
+      "body": "Svaki uređaj i svaka vrijednost ima tip, pa AI model može čitati dom. Asistent ima vaša prava i ništa više, a brave, alarmi i garaža najprije traže vašu potvrdu. Sam projekt otvoren je za razvoj uz AI."
+    },
+    "itself": {
+      "title": "Brine se sam o sebi",
+      "body": "Svaki dio zaseban je program i sam se ponovno pokreće. Radi i kad je internet isključen i ništa ga ne može ugasiti: nema provjere licence ni računa. Provjerava svako pravilo prije nego što ga pokrene i izrađuje sigurnosnu kopiju prije svakog ažuriranja."
+    }
+  },
+  "source": {
+    "eyebrow": "Kod",
+    "title": "Otvoreni kod",
+    "lead": "Jezgra, web-aplikacija i komplet za module sustava {product} bit će otvorenog koda pod licencom {licence}.",
+    "leadPublic": "Jezgra, web-aplikacija i komplet za module sustava {product} otvorenog su koda pod licencom {licence}.",
+    "code": {
+      "title": "Jezgra, web-aplikacija i komplet za module",
+      "soon": "Njihovi se repozitoriji otvaraju s prvim javnim izdanjem. Tada možete pročitati svaki redak i sami ih izgraditi.",
+      "public": "Njihovi su repozitoriji javni: pročitajte svaki redak i sami ih izgradite."
+    },
+    "market": {
+      "title": "Tržnica",
+      "body": "Popis aplikacija, opisa uređaja i recepata za {product}, u javnom repozitoriju. Dijeljenje putem obrasca otvara se zajedno s tržnicom.",
+      "link": "Tržnica na GitHubu"
+    }
+  },
+  "association": {
+    "title": "Udruga",
+    "first": "Osnivamo neprofitnu udrugu koja će upravljati sustavom {product} i sličnim projektima: {association} ({site}).",
+    "second": "Svaka pretplata na Remote Link pomaže projektu da raste: cijela, sto posto, ide u njegov razvoj."
+  },
+  "remote": {
+    "eyebrow": "Udaljeni pristup",
+    "title": "Što je {link}",
+    "lead": "{product} vodi vaš dom i bez njega, besplatno i bez računa. Remote Link dodatak je za vrijeme kad niste kod kuće.",
+    "first": "To je veza s vašim domom jednim klikom, s bilo kojeg mjesta na svijetu. Pritisnete „Poveži ovaj dom“, potvrdite svoju e-poštu i vaš dom dobiva vlastitu adresu. Na usmjerivaču ne treba ništa postavljati.",
+    "second": "Vaš dom sam otvara vezu, a relej je prosljeđuje i ne može je čitati. Postkvantna razmjena ključeva radi uz klasičnu. Još radimo na usluzi Remote Link, a već je dostupna za testiranje.",
+    "more": "Kako radi Remote Link",
+    "date": "Verzija od {date}",
+    "privacy": {
+      "title": "Privatnost",
+      "lead": "U jednoj rečenici: vaš dom ostaje kod kuće, a mi čuvamo samo ono što je potrebno da ga povežemo.",
+      "home": {
+        "title": "Što ostaje u vašem domu",
+        "text": "Vaši uređaji, vaša povijest, vaša pravila, podaci o ljudima u vašem domu i njihove lozinke ostaju na vašem vlastitom računalu. Ništa od toga ne dolazi do nas."
+      },
+      "keep": {
+        "title": "Što čuvamo",
+        "text": "Vašu adresu e-pošte, a za svaki dom koji povežete njegov naziv, model računala na kojem radi, verziju sustava {product}, adresu, pretplatu i koliko je prometa potrošio u mjesec dana. Kad plaćate, i državu iz vaše adrese za naplatu."
+      },
+      "relay": {
+        "title": "Što vidi relej",
+        "text": "Kojem se domu pristupa, koliko podataka prolazi i, dok veza traje, IP adresu s koje veza dolazi. Sadržaj je šifriran cijelim putem do vašeg doma. Relej ga ne može pročitati ni promijeniti. Čuva samo dva broja: količinu podataka i broj veza."
+      },
+      "helpers": {
+        "title": "Tko radi za nas",
+        "text": "{aws} vodi uslugu računa u Njemačkoj i šalje kodove za prijavu; zahtjev može proći kroz neku od lokacija te tvrtke u drugoj državi. {hetzner} vodi releje u Njemačkoj. {stripe} prima plaćanja, pa podaci o vašoj kartici nikad ne dolaze do nas."
+      },
+      "cookies": {
+        "title": "Kolačići",
+        "text": "Stranice računa postavljaju samo kolačiće koji su potrebni za prijavu i plaćanje. Nikoga se ne prati, podaci se ne prodaju i nema oglasa. Radi zaštite od zloupotrebe oko sat vremena brojimo pokušaje prijave, a pritom ne spremamo vašu IP adresu."
+      },
+      "public": {
+        "title": "Što može vidjeti svatko",
+        "text": "Adresa vašeg doma nasumičan je naziv s certifikatom koji izdaje {letsencrypt}. Kao i svaki certifikat na webu, nalazi se na javnom popisu. Popis pokazuje adresu i ništa o tome tko ondje živi."
+      },
+      "long": {
+        "title": "Koliko dugo to čuvamo",
+        "text": "Dok ne izbrišete svoj račun: time se vaša adresa e-pošte i vaši domovi odmah uklanjaju. Tehnički zapisnici brišu se nakon 30 dana, a sigurnosne kopije nakon 35. Zapis o tome što je učinjeno, bez vaše adrese e-pošte, ostaje dvije godine, a nasumični naziv uklonjenog doma jednu godinu. {stripe} čuva račune za plaćanja onoliko dugo koliko zakon traži. Ako vam se kod za prijavu nije mogao dostaviti ili ste ga označili kao neželjenu poštu, {aws} zadržava vašu adresu e-pošte na svojem popisu adresa na koje više ne piše."
+      },
+      "rights": {
+        "title": "Vaša prava",
+        "text": "Možete pitati koji se podaci o vama čuvaju, zatražiti njihov ispravak ili brisanje, ponijeti ih sa sobom ili prigovoriti njihovoj upotrebi. Možete se i požaliti tijelu za zaštitu podataka u državi u kojoj živite."
+      },
+      "who": {
+        "title": "Tko je odgovoran",
+        "text": "Dok projekt {product} nema vlastiti pravni oblik, Remote Link nudimo preko svog partnera. Taj partner, tvrtka {company}, odgovoran je za te podatke. Poštanska adresa: {address}."
+      }
+    },
+    "terms": {
+      "title": "Uvjeti korištenja",
+      "lead": "Ovi uvjeti vrijede samo za Remote Link. Za sam {product} vrijedi njegova licenca otvorenog koda.",
+      "what": {
+        "title": "Što dobivate",
+        "text": "Vaš dom dobiva vlastitu adresu i pristupate mu s bilo kojeg mjesta dok radi i dok je povezan s internetom. Remote Link sada je tu za testiranje, pa se još može promijeniti, privremeno stati ili zakazati."
+      },
+      "account": {
+        "title": "Vaš račun",
+        "text": "Prijavljujete se svojom adresom e-pošte i kodom koji na nju stigne. Čuvajte taj sandučić: tko ga može čitati, može se i prijaviti. Povezujte samo domove koji su vaši ili čiji se vlasnik slaže, najviše 20."
+      },
+      "price": {
+        "title": "Koliko stoji",
+        "text": "Plaćate za svaki dom, mjesečno ili godišnje. [Cijena](price) je na stranici usluge Remote Link, a puni iznos s porezom vidite prije plaćanja. Pretplata se sama obnavlja dok je ne otkažete."
+      },
+      "cancel": {
+        "title": "Otkazivanje",
+        "text": "Pretplatu možete otkazati u bilo kojem trenutku na stranicama računa. Remote Link tada radi do kraja plaćenog razdoblja i ništa se više ne naplaćuje. Ako uklonite dom ili izbrišete račun, usluga odmah prestaje, a novac za ostatak razdoblja ne vraća se, osim unutar 14 dana navedenih u nastavku. Sam vaš dom radi dalje kao i prije."
+      },
+      "withdraw": {
+        "title": "Ako se predomislite",
+        "text": "Potrošači u Europskoj uniji mogu u roku od 14 dana od sklapanja pretplate jednostrano raskinuti ugovor bez navođenja razloga i dobiti svoj novac natrag. Ako ste tražili da počnemo odmah, plaćate samo za dane do raskida. Dovoljno je pismo na adresu navedenu u nastavku."
+      },
+      "failed": {
+        "title": "Ako plaćanje ne uspije",
+        "text": "Plaćanje se pokušava ponovno, a vaš dom ostaje dostupan 14 dana. Nakon toga udaljeni pristup prestaje dok neko plaćanje ne uspije."
+      },
+      "fair": {
+        "title": "Pošteno korištenje",
+        "text": "Svaki dom ima 50 GB prometa mjesečno. Iznad toga veza je sporija do kraja mjeseca, ali se nikad ne prekida. Molimo vas da uslugu ne napadate i ne preopterećujete te da je ne koristite ni za što protuzakonito."
+      },
+      "promise": {
+        "title": "Što ne možemo obećati",
+        "text": "Rad usluge Remote Link može se prekinuti. Nemojte se oslanjati samo na nju za alarme, medicinske potrebe ili bilo što gdje bi netko mogao stradati. U potpunosti odgovaramo za štetu koju prouzročimo namjerno ili krajnjom nepažnjom i svugdje gdje to zakon nalaže. Inače, koliko zakon dopušta, ne odgovaramo za običnu nepažnju, neizravnu štetu ni izgubljenu dobit."
+      },
+      "changes": {
+        "title": "Ako se ovi uvjeti promijene",
+        "text": "Važeći uvjeti uvijek su ovdje. Prije nego što promjena uvjeta ili cijene počne vrijediti za vašu pretplatu, javljamo vam dovoljno rano da je stignete otkazati. Razdoblje koje ste platili ostaje kakvo je bilo."
+      },
+      "law": {
+        "title": "Vaša zaštita",
+        "text": "Zakoni koji štite potrošače u državi u kojoj živite uvijek vrijede."
+      },
+      "who": {
+        "title": "Tko pruža uslugu",
+        "text": "Dok projekt {product} nema vlastiti pravni oblik, Remote Link nudimo preko svog partnera. Ovaj ugovor sklapate s tim partnerom: {company}, {address}."
+      }
+    }
+  },
+  "website": {
+    "eyebrow": "Ovo web-mjesto",
+    "title": "Ne prikuplja ništa o vama",
+    "lead": "Bez računa, bez kolačića, bez obrazaca, bez brojenja posjetitelja i bez ičega učitanog s drugih web-mjesta, osim ako to sami ne zatražite.",
+    "visit": {
+      "title": "Što se događa kad ga posjetite",
+      "choices": {
+        "title": "Vaši odabiri ostaju kod vas",
+        "text": "Ono što ovdje odaberete, primjerice svijetlu ili tamnu temu ili jezik, pamti vaš vlastiti preglednik. Nama se to nikad ne šalje."
+      },
+      "language": {
+        "title": "Jezik vašeg preglednika",
+        "text": "Stranice se otvaraju na jeziku koji traži vaš preglednik, ili na engleskom ako taj jezik nemamo. O tome se odlučuje u vašem pregledniku: mi taj podatak ne prikupljamo i ne pohranjujemo."
+      },
+      "host": {
+        "title": "Kako stranice dolaze do vas",
+        "text": "Stranice šalje {aws} i za odgovor treba vašu IP adresu, kao i svako web-mjesto. Ne vodimo zapisnik posjeta."
+      },
+      "demo": {
+        "title": "Demo uživo",
+        "text": "Dok ne pritisnete gumb za lozinku ovog tjedna, vaš preglednik ništa ne traži od poslužitelja dema. Tek tada ga pita za lozinku, a poslužitelj za odgovor treba vašu IP adresu, kao i svako web-mjesto. Stranica lozinku nigdje ne sprema."
+      },
+      "city": {
+        "title": "Vaš grad u demu",
+        "text": "Demo je smješten u London dok na njegovoj prvoj stranici ne odaberete svoj grad. Poslužitelj dema potraži ga na svojem popisu i ne sprema ga. Odabrani grad pamti vaš preglednik."
+      },
+      "app": {
+        "title": "Sam {product}",
+        "text": "Bez usluge Remote Link {product} nam ne šalje ništa. Njegova ažuriranja i popis tržnice datoteke su koje preuzima s usluge {github}, a ona vidi IP adresu s koje zahtjev dolazi. Račun nije potreban i ništa u zahtjevu ne imenuje vas ni vaš dom."
+      }
+    },
+    "terms": {
+      "title": "Uvjeti korištenja ovog web-mjesta",
+      "use": {
+        "title": "Koristite ga slobodno",
+        "text": "Čitajte ga, povezujte na njega, citirajte ga i dijelite."
+      },
+      "care": {
+        "title": "Napisano s pažnjom",
+        "text": "Brinemo se da stranice budu točne, ali pogreške su moguće, a {product} se možda promijenio otkad je stranica napisana."
+      },
+      "others": {
+        "title": "Nazivi i poveznice",
+        "text": "Nazivi proizvoda pripadaju svojim vlasnicima. Poveznice vode na tuđa web-mjesta, koja imaju vlastita pravila."
+      }
+    }
+  }
+}

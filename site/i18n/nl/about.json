@@ -1,0 +1,245 @@
+{
+  "meta": {
+    "title": "Over ons",
+    "description": "Het verhaal achter HomeSM, een onafhankelijk opensourceproject voor het slimme huis: hoe het begon, wie ervoor gaat zorgen, waar het voor staat, en hoe HomeSM Remote Link en deze website met je gegevens omgaan."
+  },
+  "hero": {
+    "eyebrow": "Over ons",
+    "title": "Het begon met één kleine hub",
+    "lead": "{product} staat voor {name}. Het is een onafhankelijk opensourcesysteem voor het slimme huis, thuis gratis te gebruiken."
+  },
+  "story": {
+    "eyebrow": "Ons verhaal",
+    "title": "Hoe {product} is ontstaan",
+    "hub": {
+      "title": "Eén hub, één bescheiden plan",
+      "first": "Het begon met een kleine hub voor het slimme huis, de SMHUB, en een eenvoudige wens: software die daarop zelfstandig een huis kon draaien. Het plan was bescheiden: de lampen schakelen, de sensoren lezen, en passen in het geheugen van een heel klein bord.",
+      "second": "Dat laatste heeft alles gevormd wat erna kwam. Als geheugen schaars is, denk je twee keer na over alles wat je toevoegt, en doe je het meteen de eerste keer goed."
+    },
+    "appetite": {
+      "title": "Van het een kwam het ander",
+      "first": "Toen deden de lampen het, en we wilden regels die zeggen waarom ze draaiden. De regels deden het, en we wilden een plattegrond om ze op te zien. Na de plattegrond kwamen boodschappenlijsten, toen een agenda, want een huis moet ook weten wanneer school begint, een chat voor het gezin, een weergave voor kinderen, en een pagina die laat zien waar de energie heen gaat.",
+      "second": "Niemand had dat allemaal gepland. Alles wat werkte, liet ons het volgende zien dat we nog misten."
+    },
+    "whole": {
+      "title": "Het groeide uit zijn hub",
+      "first": "Op een dag was het geen software meer voor één hub. Het draaide ook op een pc, het sprak met de apparaten van veel fabrikanten, en het was een compleet systeem voor het slimme huis geworden. Dus kreeg het een eigen naam: {product}."
+    }
+  },
+  "join": {
+    "eyebrow": "Doe mee",
+    "title": "De deur staat open",
+    "lead": "Iedereen kan {product} verder helpen, waar je ook bent, met wat je kunt. Je hoeft geen programmeur te zijn.",
+    "build": {
+      "title": "Bouwen",
+      "body": "Schrijf code, beschrijf een apparaat dat {product} nog niet kent, of ontwerp een printplaat of een behuizing."
+    },
+    "shape": {
+      "title": "Vormgeven",
+      "body": "Teken een scherm, vereenvoudig een zin, of maak de app duidelijk in je eigen taal."
+    },
+    "try": {
+      "title": "Proberen",
+      "body": "Gebruik het bij je thuis, vertel ons wat er misging, en wat je gezin graag zou hebben."
+    },
+    "share": {
+      "title": "Delen",
+      "body": "Schrijf een handleiding, help een buur met de eerste lamp, of breng in wat je weet over energie, veiligheid of samen een project draaiende houden."
+    },
+    "state": "Wil je helpen, of heb je een idee? Het project leeft op GitHub, en dat is de plek om het te zeggen."
+  },
+  "values": {
+    "eyebrow": "Waarden",
+    "title": "Waar het voor staat",
+    "lead": "Eén idee draagt {product}: een groot huis op een kleine voetafdruk. Zes dingen maken dat waar.",
+    "lean": {
+      "title": "Draait op bijna niets",
+      "body": "Een heel huis in minder dan {memory} geheugen. Een kleine hub of een computer die je al hebt is genoeg."
+    },
+    "own": {
+      "title": "Draait op wat je al hebt",
+      "body": "Een laptop, een pc, een Raspberry Pi of een {smhub}, en een NAS met {docker}. Eén back-upbestand neemt de kamers, regels en geschiedenis van het huis mee van het ene naar het andere."
+    },
+    "friendly": {
+      "title": "Vriendelijk voor iedereen thuis",
+      "body": "Standaard eenvoudig, elke optie één schakelaar verderop. Het startscherm bouwt zichzelf op, en regels maak je met kaarten in gewone taal."
+    },
+    "more": {
+      "title": "Doet waar anderen omheen werken",
+      "body": "Meerdere {zigbee}-, {zwave}- en {thread}-netwerken tegelijk, veel huizen in één app, regels getest op gisteren, en elke actie uitgelegd."
+    },
+    "ai": {
+      "title": "Vanaf het begin gebouwd voor AI",
+      "body": "Elk apparaat en elke waarde heeft een type, zodat een AI-model het huis kan lezen. Een assistent heeft jouw rechten en niets meer, en sloten, alarmen en de garage vragen eerst om jouw bevestiging. Het project zelf staat open voor ontwikkeling met AI."
+    },
+    "itself": {
+      "title": "Regelt zichzelf",
+      "body": "Elk onderdeel is een eigen programma en start vanzelf opnieuw. Het werkt zonder internet, en niets kan het uitzetten: geen licentiecontrole, geen account. Het controleert elke regel voordat die draait, en maakt een back-up voor elke update."
+    }
+  },
+  "source": {
+    "eyebrow": "De code",
+    "title": "Open source",
+    "lead": "De kern, de web-app en de modulekit van {product} worden open source onder de {licence}-licentie.",
+    "leadPublic": "De kern, de web-app en de modulekit van {product} zijn open source onder de {licence}-licentie.",
+    "code": {
+      "title": "De kern, de web-app en de modulekit",
+      "soon": "Hun repository's gaan open met de eerste publieke release. Dan kun je elke regel lezen en het zelf bouwen.",
+      "public": "Hun repository's zijn openbaar: lees elke regel en bouw het zelf."
+    },
+    "market": {
+      "title": "De marketplace",
+      "body": "De lijst met apps, apparaatbeschrijvingen en recepten voor {product}, in een openbare repository. Delen via een formulier kan zodra de marketplace opengaat.",
+      "link": "De marketplace op GitHub"
+    }
+  },
+  "association": {
+    "title": "De vereniging",
+    "first": "We richten een vereniging zonder winstoogmerk op die {product} en vergelijkbare projecten gaat beheren: {association} ({site}).",
+    "second": "Elk abonnement op Remote Link helpt het project groeien: het gaat helemaal, voor honderd procent, naar de ontwikkeling."
+  },
+  "remote": {
+    "eyebrow": "Toegang op afstand",
+    "title": "Wat {link} is",
+    "lead": "{product} bestuurt je huis zonder Remote Link, gratis en zonder account. Remote Link is een extra voor als je weg bent.",
+    "first": "Het is een verbinding met je huis met één klik, vanaf elke plek ter wereld. Je drukt op ‘Dit huis verbinden’, bevestigt je e-mailadres, en je huis krijgt een eigen adres. Op de router hoef je niets in te stellen.",
+    "second": "Je huis opent de verbinding zelf, en een relay geeft het verkeer door zonder het te kunnen lezen. Postkwantum-sleuteluitwisseling werkt naast de klassieke. We werken nog aan Remote Link, en het is al beschikbaar om te testen.",
+    "more": "Hoe Remote Link werkt",
+    "date": "Versie van {date}.",
+    "privacy": {
+      "title": "Privacy",
+      "lead": "In één zin: je huis blijft thuis, en wij bewaren alleen wat nodig is om het te verbinden.",
+      "home": {
+        "title": "Wat in je huis blijft",
+        "text": "Je apparaten, je geschiedenis, je regels, de mensen in je huis en hun wachtwoorden blijven op je eigen machine. Niets daarvan bereikt ons."
+      },
+      "keep": {
+        "title": "Wat wij bewaren",
+        "text": "Je e-mailadres, en voor elk huis dat je koppelt de naam, het model van de machine, de versie van {product}, het adres, het abonnement en hoeveel verkeer het in een maand heeft gebruikt. Als je betaalt, ook het land van je factuuradres."
+      },
+      "relay": {
+        "title": "Wat de relay ziet",
+        "text": "Welk huis wordt opgevraagd, hoeveel gegevens er langskomen en, zolang een verbinding duurt, het internetadres waar ze vandaan komt. De inhoud is de hele weg tot in je huis versleuteld. De relay kan die niet lezen of veranderen. Hij bewaart alleen twee getallen: de hoeveelheid gegevens en het aantal verbindingen."
+      },
+      "helpers": {
+        "title": "Wie er voor ons werkt",
+        "text": "{aws} beheert de accountdienst in Duitsland en verstuurt de inlogcodes; een verzoek kan via een van de locaties van het bedrijf in een ander land lopen. {hetzner} beheert de relays in Duitsland. {stripe} verwerkt de betalingen, dus je kaartgegevens bereiken ons nooit."
+      },
+      "cookies": {
+        "title": "Cookies",
+        "text": "De accountpagina's plaatsen alleen de cookies die nodig zijn om in te loggen en te betalen. Niemand wordt gevolgd, er worden geen gegevens verkocht, en er is geen reclame. Tegen misbruik tellen we inlogpogingen ongeveer een uur lang, zonder je internetadres op te slaan."
+      },
+      "public": {
+        "title": "Wat iedereen kan zien",
+        "text": "Het adres van je huis is een willekeurige naam met een certificaat van {letsencrypt}. Zoals elk certificaat op het web staat het in een openbare lijst. Die lijst toont het adres en niets over wie er woont."
+      },
+      "long": {
+        "title": "Hoe lang we het bewaren",
+        "text": "Tot je je account verwijdert: daarmee verdwijnen je e-mailadres en je huizen meteen. Technische logboeken verdwijnen na 30 dagen en back-ups na 35. Een overzicht van wat er is gedaan, zonder je e-mailadres, blijft twee jaar bewaard, en de willekeurige naam van een verwijderd huis één jaar. {stripe} bewaart facturen zo lang als de wet vraagt. Als een inlogcode niet bij je kon worden bezorgd, of als je die als spam hebt gemarkeerd, houdt {aws} je e-mailadres op de lijst van adressen waar het niet meer naar schrijft."
+      },
+      "rights": {
+        "title": "Je rechten",
+        "text": "Je kunt vragen wat er over je wordt bewaard, het laten verbeteren of verwijderen, het meenemen, of bezwaar maken tegen het gebruik ervan. Je kunt ook een klacht indienen bij de gegevensbeschermingsautoriteit van het land waar je woont."
+      },
+      "who": {
+        "title": "Wie verantwoordelijk is",
+        "text": "Zolang het project {product} nog geen eigen rechtsvorm heeft, bieden we Remote Link aan via onze partner. Die partner, {company}, is verantwoordelijk voor deze gegevens. Post komt aan op dit adres: {address}."
+      }
+    },
+    "terms": {
+      "title": "Gebruiksvoorwaarden",
+      "lead": "Deze voorwaarden gelden alleen voor Remote Link. {product} zelf valt onder zijn eigen opensourcelicentie.",
+      "what": {
+        "title": "Wat je krijgt",
+        "text": "Je huis krijgt een eigen adres, en je bereikt het overal zolang je huis draait en online is. Remote Link is er nu om te testen, dus het kan nog veranderen, tijdelijk stilliggen of falen."
+      },
+      "account": {
+        "title": "Je account",
+        "text": "Je logt in met je e-mailadres en een code die daarheen wordt gestuurd. Pas goed op die mailbox: wie die kan lezen, kan inloggen. Koppel alleen huizen die van jou zijn of waarvan de eigenaar het goedvindt, hoogstens 20."
+      },
+      "price": {
+        "title": "Wat het kost",
+        "text": "Je betaalt voor elk huis, per maand of per jaar. [De prijs](price) staat op de pagina van Remote Link, en je ziet het volledige bedrag met belasting voordat je betaalt. Een abonnement wordt vanzelf verlengd tot je het opzegt."
+      },
+      "cancel": {
+        "title": "Opzeggen",
+        "text": "Je kunt op elk moment opzeggen op de accountpagina's. Remote Link werkt dan tot het einde van de periode die je hebt betaald, en er wordt niets meer afgeschreven. Als je het huis weghaalt of het account verwijdert, stopt het meteen, en de rest van de periode wordt niet terugbetaald, behalve binnen de 14 dagen die hieronder staan. Je huis zelf blijft werken zoals voorheen."
+      },
+      "withdraw": {
+        "title": "Als je je bedenkt",
+        "text": "Consumenten in de Europese Unie kunnen het abonnement binnen 14 dagen na het afsluiten herroepen, zonder een reden te geven, en krijgen hun geld terug. Als je ons hebt gevraagd om meteen te beginnen, betaal je alleen voor de dagen tot dat moment. Een brief naar het adres hieronder is genoeg."
+      },
+      "failed": {
+        "title": "Als een betaling mislukt",
+        "text": "Die wordt opnieuw geprobeerd, en je huis blijft 14 dagen bereikbaar. Daarna stopt de toegang van buitenaf tot een betaling lukt."
+      },
+      "fair": {
+        "title": "Eerlijk gebruik",
+        "text": "Elk huis heeft 50 GB verkeer per maand. Daarboven is de verbinding langzamer tot het einde van de maand, en ze wordt nooit verbroken. Val de dienst alsjeblieft niet aan, overbelast hem niet, en gebruik hem niet voor iets wat tegen de wet is."
+      },
+      "promise": {
+        "title": "Wat we niet kunnen beloven",
+        "text": "Remote Link kan onderbroken worden. Vertrouw niet alleen op Remote Link voor alarmen, medische behoeften of iets waarbij iemand gewond kan raken. We zijn volledig aansprakelijk voor schade die we met opzet of door grove nalatigheid veroorzaken, en overal waar de wet dat zegt. Verder zijn we, voor zover de wet het toestaat, niet aansprakelijk voor lichte nalatigheid, indirecte schade of gederfde winst."
+      },
+      "changes": {
+        "title": "Als deze voorwaarden veranderen",
+        "text": "De huidige voorwaarden staan altijd hier. Voordat een wijziging van de voorwaarden of de prijs voor jouw abonnement gaat gelden, laten we het je op tijd weten, zodat je kunt opzeggen. Een periode die je hebt betaald, blijft zoals die was."
+      },
+      "law": {
+        "title": "Je bescherming",
+        "text": "De wetten die consumenten beschermen in het land waar je woont, gelden altijd."
+      },
+      "who": {
+        "title": "Wie het levert",
+        "text": "Zolang het project {product} nog geen eigen rechtsvorm heeft, bieden we Remote Link aan via onze partner. Je sluit deze overeenkomst met die partner: {company}, {address}."
+      }
+    }
+  },
+  "website": {
+    "eyebrow": "Deze website",
+    "title": "Hij verzamelt niets over je",
+    "lead": "Geen account, geen cookies, geen formulieren, geen telling van bezoekers, en er wordt niets van andere websites geladen, tenzij je er zelf om vraagt.",
+    "visit": {
+      "title": "Wat er gebeurt bij je bezoek",
+      "choices": {
+        "title": "Je keuzes blijven bij jou",
+        "text": "Wat je hier kiest, zoals licht of donker, of een taal, wordt onthouden door je eigen browser. Het wordt nooit naar ons gestuurd."
+      },
+      "language": {
+        "title": "De taal van je browser",
+        "text": "De pagina's openen in de taal waar je browser om vraagt, of in het Engels als we die niet hebben. Dat wordt in je browser bepaald: wij verzamelen en bewaren die taal niet."
+      },
+      "host": {
+        "title": "Hoe de pagina's bij je komen",
+        "text": "De pagina's komen van {aws}, dat je internetadres nodig heeft om je te antwoorden, zoals elke website. We houden geen logboek van bezoeken bij."
+      },
+      "demo": {
+        "title": "De live demo",
+        "text": "Voordat je op de knop voor het wachtwoord van deze week drukt, wordt er niets opgevraagd. Daarna haalt je browser het op bij de server van de demo, die je internetadres nodig heeft om je te antwoorden, zoals elke website. De pagina bewaart het wachtwoord nergens."
+      },
+      "city": {
+        "title": "Je stad in de demo",
+        "text": "De demo speelt zich af in Londen, tot je op de eerste pagina je eigen stad kiest. De server van de demo zoekt die op en bewaart haar niet. Je browser onthoudt de stad die je kiest."
+      },
+      "app": {
+        "title": "{product} zelf",
+        "text": "Zonder Remote Link stuurt {product} ons niets. De updates en de lijst van de marketplace zijn bestanden die het ophaalt bij {github}, dat het internetadres ziet waar het verzoek vandaan komt. Er is geen account nodig, en niets in het verzoek noemt jou of je huis."
+      }
+    },
+    "terms": {
+      "title": "Gebruiksvoorwaarden van deze website",
+      "use": {
+        "title": "Gebruik hem vrij",
+        "text": "Lees hem, link ernaar, citeer eruit en deel hem."
+      },
+      "care": {
+        "title": "Met zorg geschreven",
+        "text": "We houden de pagina's correct, maar er kunnen fouten in staan, en {product} kan verder zijn gegaan sinds een pagina is geschreven."
+      },
+      "others": {
+        "title": "Namen en links",
+        "text": "Productnamen zijn van hun eigenaars. Links leiden naar websites van anderen, die hun eigen regels hebben."
+      }
+    }
+  }
+}

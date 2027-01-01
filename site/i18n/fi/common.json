@@ -1,0 +1,132 @@
+{
+  "site": {
+    "skip": "Siirry sisältöön",
+    "title": "{page} · {product}",
+    "meaning": "{product} on lyhenne sanoista {name}."
+  },
+  "nav": {
+    "label": "Päävalikko",
+    "menu": "Valikko",
+    "home": "Etusivu",
+    "features": "Ominaisuudet",
+    "download": "Lataa",
+    "marketplace": "Markkinapaikka",
+    "demo": "Live-demo",
+    "docs": "Ohjeet",
+    "github": "HomeSM GitHubissa",
+    "close": "Sulje valikko"
+  },
+  "language": {
+    "menu": "Kieli",
+    "offer": "Tämä sivu on myös suomeksi.",
+    "offerLink": "Lue suomeksi",
+    "dismiss": "Ei kiitos"
+  },
+  "theme": {
+    "dark": "Tumma teema"
+  },
+  "depth": {
+    "simple": "Helppo",
+    "technical": "Tekninen",
+    "show": "Näytä:"
+  },
+  "status": {
+    "available": "Saatavilla",
+    "ready": "Valmis",
+    "testing": "Nyt testattavana",
+    "soon": "Tulossa pian",
+    "planned": "Suunnitteilla"
+  },
+  "stage": {
+    "production": "Tuotanto",
+    "candidate": "Julkaisuehdokas",
+    "dev": "Kehitysversio"
+  },
+  "release": {
+    "ready": "HomeSM avautuu kaikille ensimmäisen julkaisunsa myötä. ”Valmis” merkitsee sitä, mikä on jo tehty sitä varten."
+  },
+  "cta": {
+    "tour": "Katso esittely",
+    "demo": "Kokeile live-demoa",
+    "download": "Lataa",
+    "docs": "Lue ohjeet"
+  },
+  "close": {
+    "eyebrow": "Aloita",
+    "title": "Vähemmän laitteita. Enemmän kotia.",
+    "lead": {
+      "soon": "Katso sovelluksen esittely jo nyt. Live-demo ja lataus avautuvat ensimmäisen julkisen julkaisun myötä.",
+      "demo": "Tutustu kotiin live-demossa jo nyt. Lataus avautuu ensimmäisen julkisen julkaisun myötä.",
+      "release": "Katso sovelluksen esittely tai asenna HomeSM tietokoneelle, joka sinulla jo on.",
+      "both": "Tutustu kotiin live-demossa tai asenna HomeSM tietokoneelle, joka sinulla jo on."
+    },
+    "story": "HomeSM:n tarina"
+  },
+  "hood": {
+    "label": "Konepellin alla"
+  },
+  "copy": {
+    "copy": "Kopioi",
+    "copied": "Kopioitu",
+    "failed": "Ei kopioitu"
+  },
+  "figure": {
+    "note": "Alaviite {mark}",
+    "about": "noin {value}",
+    "under": "alle {value}",
+    "plus": "{value}+"
+  },
+  "footer": {
+    "tagline": "Kevyt kodin automaatio, tekijänä HomeSM.",
+    "product": "Tuote",
+    "explore": "Tutustu",
+    "project": "Projekti",
+    "features": "Ominaisuudet",
+    "download": "Lataa",
+    "install": "Asennusohje",
+    "releases": "Julkaisutiedot",
+    "demo": "Live-demo",
+    "marketplace": "Markkinapaikka",
+    "docs": "Ohjeet",
+    "remoteLink": "Remote Link",
+    "about": "Tietoa",
+    "github": "GitHub",
+    "provided": "{product} on riippumaton avoimen lähdekoodin projekti.",
+    "trademarks": "Tuotenimet ovat omistajiensa tavaramerkkejä. HomeSM ei ole sidoksissa niihin eivätkä ne ole hyväksyneet sitä."
+  },
+  "art": {
+    "memory": {
+      "label": "HomeSM:n ohjelmien muisti vierekkäin: yhteensä noin {total} MB.",
+      "added": "Ladataan vain, kun otat ne käyttöön",
+      "running": "tärkeimmät ohjelmat käynnissä",
+      "mb": "{mb} MB"
+    },
+    "compare": {
+      "label": "HomeSM tärkeimpine ohjelmineen käyttää noin {ours} MB. Eräs laajalti käytetty avoin kodin automaatiojärjestelmä vaatii koneen, jossa on vähintään {gb} GB.",
+      "theirs": "Kone, jonka eräs laajalti käytetty avoin kodin automaatiojärjestelmä vaatii",
+      "theirsValue": "vähintään {gb} GB"
+    },
+    "homes": {
+      "label": "Yksi sovellus tavoittaa kaksi kotia ja kerrostalon. Ensimmäisessä kodissa toimii rinnakkain kaksi Zigbee-verkkoa ja Z-Wave-verkko.",
+      "app": "Yksi sovellus",
+      "home": "Koti",
+      "second": "Toinen koti",
+      "building": "Kerrostalo"
+    },
+    "arch": {
+      "label": "Näin HomeSM on rakennettu: ydin pitää mallin, säännöt ja käyttöoikeudet. Verkkosovellus, API ja webhookit keskustelevat sen kanssa. Jokainen laiteperhe on oma moduulinsa, joka on liitetty ytimeen JSON-RPC:llä paikallisen socketin kautta, ja kaatunut moduuli käynnistyy uudelleen itsestään.",
+      "ui": "Verkkosovellus",
+      "uiNote": "kaikilla näytöillä",
+      "api": "API",
+      "webhooks": "mikä tahansa palvelu voi käynnistää säännön",
+      "core": "Ydin",
+      "model": "Malli",
+      "rules": "Säännöt",
+      "permissions": "Käyttöoikeudet",
+      "contract": "JSON-RPC paikallisen socketin kautta",
+      "restarting": "käynnistyy uudelleen",
+      "more": "Lisää moduuleja",
+      "restart": "Kaatuminen käynnistää uudelleen vain sen osan, ei koskaan koko kotia."
+    }
+  }
+}

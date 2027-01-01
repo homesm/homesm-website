@@ -1,0 +1,146 @@
+{
+  "meta": {
+    "title": "Integracije in tržnica",
+    "description": "Kako HomeSM z vgrajenimi integracijami poveže tvoje naprave, kaj je tržnica, kako iz nje kaj namestiš in kako deliš, kar narediš."
+  },
+  "hero": {
+    "eyebrow": "Tržnica",
+    "title": "Veliko je že vgrajeno, svoje pa lahko doda vsak.",
+    "lead": "Integracije povežejo tvoje naprave in storitve. So del HomeSM, zato ti ni treba ničesar iskati in ničesar nameščati. Tržnica je odprta za vse: deli, kar narediš, in uporabljaj, kar so naredili drugi."
+  },
+  "parts": {
+    "eyebrow": "Dva dela",
+    "title": "Vgrajeno ali iz tržnice.",
+    "questions": {
+      "what": "Kaj je to",
+      "who": "Kdo to ustvarja",
+      "run": "Kako deluje",
+      "get": "Kako to dobiš",
+      "update": "Kako se posodablja"
+    },
+    "builtin": {
+      "title": "Vgrajene integracije",
+      "what": "Del HomeSM, ki se pogovarja z eno vrsto naprav ali storitev: z brezžičnim standardom, kot je Bluetooth, z lučmi enega proizvajalca ali s spletnim koledarjem.",
+      "who": "Projekt HomeSM. Vključene so v vsako izdajo.",
+      "run": "Vsaka je svoj majhen program in teče samo, ko je vklopljena. Če ena odpove, tvoja pravila in aplikacija delujejo naprej.",
+      "get": "So že tam. Izberi napravo, ki jo želiš dodati, in HomeSM vklopi, kar je treba.",
+      "update": "Skupaj s HomeSM."
+    },
+    "market": {
+      "title": "Tržnica",
+      "what": "Uporabne stvari, narejene za druge: aplikacija, opis naprave ali pripravljeno pravilo.",
+      "who": "Kdorkoli. Pri vsakem elementu piše, kdo ga je naredil in ali je od HomeSM ali od skupnosti.",
+      "run": "Opis ali recept HomeSM prebere in delo opravi sam. Aplikacija iz tržnice je program, ki teče poleg HomeSM.",
+      "get": "V aplikaciji odpri {path}, izberi element in pritisni {install}.",
+      "update": "Aplikacija ponudi novo različico, odločiš pa se ti."
+    }
+  },
+  "builtin": {
+    "eyebrow": "Vgrajeno",
+    "title": "En standard, veliko proizvajalcev.",
+    "lead": "Naprava, ki podpira skupni standard, kot je Matter, Zigbee, {zwave} ali MQTT, ne potrebuje svoje integracije, ne glede na to, kdo jo je izdelal. Naprave in storitve, ki govorijo svoj jezik, imajo tukaj svojo integracijo.",
+    "groups": {
+      "standards": "Standardi",
+      "home": "Doma",
+      "media": "Glasba in TV",
+      "energy": "Energija",
+      "network": "Tvoje omrežje",
+      "services": "Storitve"
+    },
+    "kinds": {
+      "lights": "Luči in trakovi LED",
+      "plugs": "Vtičnice in stikala",
+      "sensors": "Senzorji",
+      "cameras": "Kamere",
+      "infrared": "Infrardeči daljinci",
+      "speakers": "Zvočniki",
+      "tvs": "Televizorji",
+      "music": "Glasbene zbirke",
+      "solar": "Sončni razsmerniki",
+      "batteries": "Domače baterije",
+      "meters": "Pametni števci",
+      "chargers": "Polnilnice za električna vozila",
+      "routers": "Usmerjevalniki",
+      "servers": "Domači strežniki",
+      "printers": "Tiskalniki",
+      "vpn": "VPN",
+      "presence": "Telefoni v omrežju Wi-Fi",
+      "calendars": "Koledarji",
+      "weather": "Vreme",
+      "prices": "Cene elektrike",
+      "messages": "Sporočila",
+      "radio": "Radijske postaje"
+    },
+    "more": "[Dokumentacija](docs) navaja proizvajalce in modele ter pove, kako povežeš vsakega od njih.",
+    "later": "Še nekaj jih je narejenih in se odprejo pozneje: nekatere čakajo na registracijo pri proizvajalcu, nekatere na pregled njegovih pogojev."
+  },
+  "market": {
+    "eyebrow": "Iz tržnice",
+    "title": "Nauči svoj dom kaj novega.",
+    "lead": "Opisi in recepti so informacije, ki jih HomeSM prebere. Aplikacija iz tržnice je program nekoga drugega: namesti jo samo, če zaupaš tistemu, ki jo je izdelal.",
+    "descriptions": {
+      "title": "Opisi naprav",
+      "text": "Dodajo napravo, ki je HomeSM še ne pozna. Opis pove, kako napravo brati in upravljati prek domačega omrežja.",
+      "example": "Na primer: števec energije v električni omarici."
+    },
+    "recipes": {
+      "title": "Recepti",
+      "text": "Recept je pravilo s praznimi mesti. Vpiši svoje luči, senzorje in ure, pa bo deloval v tvojem domu.",
+      "example": "Na primer: luč se prižge, ko se kdo premakne."
+    },
+    "code": {
+      "title": "Aplikacije",
+      "text": "Programi, ki so jih napisali drugi in v tvoj dom dodajo naprave. Aplikacija lahko na tvojem zvezdišču ali računalniku naredi vse, kar lahko naredi HomeSM, in HomeSM ti to pove, preden jo namestiš. Aplikacije tečejo na 64-bitnem Linuxu, na primer na SMHUB-u ali Raspberry Piju."
+    }
+  },
+  "how": {
+    "eyebrow": "Kako deluje",
+    "title": "Iz enega doma v vse druge.",
+    "lead": "Tržnica je javni seznam na GitHubu. Plačil v njej ni, za nameščanje pa ne potrebuješ uporabniškega računa.",
+    "make": {
+      "title": "Izdelava",
+      "text": "V aplikaciji opiši napravo ali sestavi pravilo in to preizkusi doma."
+    },
+    "share": {
+      "title": "Deljenje",
+      "text": "Pritisni {share}. Aplikacija element preveri in na GitHubu odpre že izpolnjen obrazec. Označi polje in ga oddaj."
+    },
+    "review": {
+      "title": "Preverjanje",
+      "text": "Odloči samodejno preverjanje. Če je kaj narobe, pod tvojim obrazcem piše, kaj je treba popraviti."
+    },
+    "publish": {
+      "title": "Objava",
+      "text": "Element se pojavi v tržnici s tvojim imenom."
+    },
+    "install": {
+      "title": "Namestitev",
+      "text": "Skrbnik doma ga izbere v aplikaciji. Dom datoteko še enkrat preveri in element doda."
+    },
+    "repo": "Repozitorij tržnice",
+    "hood": "Tvoj dom prenese datoteko elementa z naslova, ki ga navaja katalog, ne prebere več od navedene velikosti in je ne uporabi, če se njena SHA-256 in dolžina ne ujemata s katalogom. Arhiv prebere v pomnilniku in ga nikoli ne razširi. Opis preveri modul za opisane naprave, ki zavrne protokol, ki ga ne poganja, na primer Zigbee ali Matter. Recept opravi isto preverjanje kot vsako pravilo. Dom zabeleži vsako datoteko, ki jo je namestil, zato posodobitev ali odstranitev zadeva samo te, in kar si spremenil sam, ostane tvoje.",
+    "formats": "Kako se element zapiše: [oblika tržnice](marketplace) in [opisi naprav](descriptions)."
+  },
+  "own": {
+    "eyebrow": "Naredi svoje",
+    "title": "Dodaj, kar manjka.",
+    "lead": "Vsakdo najde svojo pot, od izpolnjevanja kratke datoteke do pisanja programa.",
+    "describe": {
+      "title": "Opiši napravo",
+      "text": "Brez programiranja. Za napravo v tvojem omrežju, ki govori HTTP, MQTT ali Modbus. Opis lahko deliš v tržnici."
+    },
+    "program": {
+      "title": "Poveži svoj program",
+      "text": "V kateremkoli programskem jeziku. Program svoje naprave objavi prek MQTT in v aplikaciji se pojavijo kot vse druge."
+    },
+    "module": {
+      "title": "Napiši integracijo",
+      "text": "Za novo družino naprav, z našim kompletom za module. Poganjaj jo v svojem domu ali jo deli v tržnici kot aplikacijo."
+    },
+    "api": {
+      "title": "Uporabi API",
+      "text": "Tvoj skript ali orodje bere in upravlja dom, a samo s pravicami, ki mu jih daš."
+    },
+    "guide": "Vse poti, korak za korakom"
+  }
+}

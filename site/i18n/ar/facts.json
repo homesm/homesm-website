@@ -1,0 +1,282 @@
+{
+  "platforms": {
+    "smhub": {
+      "name": "SMHUB",
+      "note": "الجهاز المركزي المرجعي. HomeSM تطبيق عليه.",
+      "steps": [
+        "شغّل جهاز SMHUB.",
+        "افتح «التطبيقات» في صفحته وثبّت HomeSM.",
+        "افتح {address} وأعدّ منزلك."
+      ],
+      "different": "يعمل HomeSM على المنفذ {port}، بجانب صفحات الجهاز المركزي نفسه، ويبدأ مع تشغيله. إذا كان zeesm أو Zigbee2MQTT يعمل على الجهاز المركزي، فأوقفه من «التطبيقات» أولًا: يستخدم HomeSM راديو Zigbee نفسه."
+    },
+    "linux-x86-64": {
+      "name": "Linux، x86-64",
+      "note": "أرشيف واحد بلا تبعيات.",
+      "steps": [
+        "فك ضغط الأرشيف في /opt.",
+        "أضف مستخدم النظام homesm.",
+        "انسخ وحدتَي systemd وشغّلهما.",
+        "افتح {address}."
+      ],
+      "different": "برامج الراديو موجودة في الأرشيف. ومن دون systemd، يمكن لأي مدير خدمات تشغيل HomeSM. لتجربته فقط، فك ضغط الأرشيف وانقر نقرًا مزدوجًا على homesm."
+    },
+    "windows-x64": {
+      "name": "Windows، x64",
+      "note": "فك الضغط وشغّل: برنامج واحد، بلا حاجة إلى مثبّت.",
+      "steps": [
+        "فك ضغط ملف zip.",
+        "انقر نقرًا مزدوجًا على homesm.exe.",
+        "يفتح متصفحك {address}."
+      ],
+      "different": "في البداية لا يستجيب HomeSM إلا على هذا الحاسوب. شغّله بالأمر {command}، فتستطيع الهواتف والأجهزة اللوحية في المنزل فتحه أيضًا. ليست له نافذة خاصة به: تظهر أيقونته بجانب الساعة، ومعها قائمة لفتح HomeSM أو إغلاقه. عند التشغيل الأول يسأل هل يبدأ مع Windows، كي يعود منزلك متاحًا بعد إعادة تشغيل الحاسوب. ولا يعمل إلا ما دمت مسجّلًا الدخول إلى Windows. لا مثبّت ولا خدمة. يُحفظ منزلك في مجلد البيانات بجانب البرنامج، وتعمل الوحدات بلا حدود للذاكرة. يحتاج Thread، وإعداد أجهزة Matter عبر Bluetooth، إلى Linux."
+    },
+    "docker-x86-64": {
+      "name": "Docker",
+      "note": "صورة مصغّرة لمعالجات x86-64 و ARM بمعمارية 64 بت، تُنشر على GitHub مع كل إصدار.",
+      "steps": [
+        "اسحب الصورة من سجلّ GitHub بعد صدور الإصدار الأول.",
+        "شغّلها مع وحدة تخزين (volume) لبيانات منزلك.",
+        "افتح {address}."
+      ],
+      "different": "تضم الصورة HomeSM ولا شيء غيره، ولا حتى صدفة أوامر (shell)، وتعمل بصلاحيات مستخدم عادي. وهنا أيضًا تحدّث HomeSM من التطبيق: يُحفظ الإصدار الجديد في وحدة التخزين مع منزلك. خلف منفذ منشور لا يسمع HomeSM الأجهزة التي تعلن عن نفسها؛ وعلى Linux يحل ذلك استخدامُ شبكة المضيف (host networking)."
+    },
+    "linux-arm64": {
+      "name": "Linux، ARM بمعمارية 64 بت",
+      "note": "أرشيف واحد لمعالجات ARM بمعمارية 64 بت، مثل Raspberry Pi 3 أو 4 أو 5، مع برامج الراديو."
+    },
+    "linux-armv7": {
+      "name": "Linux، ARM بمعمارية 32 بت",
+      "note": "أرشيف واحد لمعالجات ARM بمعمارية 32 بت، مثل طراز أقدم من Raspberry Pi، مع برامج الراديو."
+    },
+    "riscv-generic": {
+      "name": "Linux، RISC-V",
+      "note": "أرشيف واحد للوحات RISC-V بمعمارية 64 بت، مثل Milk-V Duo S، مع برامج الراديو."
+    },
+    "macos": {
+      "name": "macOS",
+      "note": "نسخة لأجهزة Mac بمعالجات Apple silicon وبمعالجات Intel. أما برامج الراديو فلم تصل بعد.",
+      "steps": [
+        "فك ضغط الأرشيف.",
+        "اسمح للبرنامج مرة واحدة في الطرفية (Terminal)، كما يشرح ملف README الخاص به، ثم شغّل homesm.",
+        "يفتح متصفحك {address}."
+      ],
+      "different": "ليس في نسخة Mac بعد Zigbee أو Z-Wave أو Matter أو Thread أو Tailscale أو WireGuard؛ أما الأجهزة على شبكتك فتعمل. يطلب منك macOS السماح للبرنامج في المرة الأولى. يُحفظ منزلك في مجلد البيانات بجانب البرنامج، وملف نسخ احتياطي واحد ينقله إلى أي جهاز آخر."
+    },
+    "android-hub": {
+      "name": "هاتف أو جهاز لوحي بنظام Android",
+      "note": "يجعل تطبيق HomeSM Server هاتفًا أو جهازًا لوحيًا بنظام Android الجهازَ المركزي لمنزلك، حتى إن كان قديمًا، بدءًا من Android 8. أجهزة الراديو الخاصة به على الشبكة، مثل SLZB؛ ولا يصل إلى وحدات USB و Bluetooth."
+    },
+    "wall-panel": {
+      "name": "جهاز لوحي بنظام Android كلوحة جدارية",
+      "note": "في متصفح الجهاز اللوحي، مع ?panel. لا شيء للتثبيت.",
+      "steps": [
+        "سجّل الدخول على الجهاز اللوحي.",
+        "افتح Settings › This browser › Wall panel واضغط Make this a wall panel.",
+        "أو افتح عنوان منزلك مع ?panel في آخره."
+      ],
+      "different": "تعرض اللوحة صفحة واحدة من الشاشة الرئيسية بأزرار أكبر ومن دون قوائم. تُبقي الشاشة مضاءة وتخفّت إضاءتها ليلًا. للخروج منها، اضغط مطوّلًا على القفل في الزاوية لمدة ثانيتين."
+    }
+  },
+  "boards": {
+    "smhub-nano": { "note": "راديو واحد مدمج. الشريحة والنظام نفسهما في SMHUB Essentials." },
+    "smhub-essentials": { "note": "راديو Zigbee وراديو Thread مدمجان، ومنفذ لـ Z-Wave." },
+    "milk-v-duo-s": {
+      "note": "الشريحة نفسها التي في SMHUB."
+    },
+    "luckfox-pico-ultra": {
+      "note": "لوحة صغيرة جدًا بمعالج ARM بمعمارية 32 بت."
+    },
+    "laptop": {
+      "name": "حاسوب محمول",
+      "note": "Linux أو Windows، 64 بت. حاسوب يبقى يعمل في المنزل."
+    },
+    "pc": {
+      "name": "حاسوب مكتبي",
+      "note": "Linux أو Windows، 64 بت. حاسوب مكتبي يبقى يعمل في المنزل."
+    },
+    "mini-pc": {
+      "name": "حاسوب مصغّر",
+      "note": "Linux أو Windows، 64 بت. صغير وهادئ، مصنوع ليبقى يعمل."
+    },
+    "single-board": {
+      "name": "حاسوب أحادي اللوحة"
+    },
+    "android-tablet": {
+      "name": "هاتف أو جهاز لوحي بنظام Android",
+      "note": "HomeSM نفسه على هاتف أو جهاز لوحي بنظام Android، حتى إن كان قديمًا."
+    },
+    "macbook": {
+      "note": "macOS على Apple silicon."
+    }
+  },
+  "footprint": {
+    "core": { "label": "النواة" },
+    "zigbee": { "label": "Zigbee" },
+    "matter": { "label": "Matter" },
+    "zwave": { "label": "Z-Wave" },
+    "thread": { "label": "Thread" },
+    "tailscale": { "label": "Tailscale" },
+    "phones": { "label": "الهواتف" },
+    "all": { "label": "كل ما سبق" },
+    "values": {
+      "memory": "~{mb} MB"
+    }
+  },
+  "remote-access": {
+    "tailscale": {
+      "title": "Tailscale",
+      "what": "فعّله في الإعدادات، ثم وافق على الجهاز المركزي في شبكة tailnet الخاصة بك.",
+      "how": "لدى HomeSM عميل Tailscale خاص به، فلا يعمل أي تطبيق Tailscale على الجهاز المركزي. على SMHUB يشغل نحو {own} من الذاكرة، بينما يشغل تطبيق Tailscale نفسه نحو {app}{note}. صُمّم لخادم التحكم الخاص بـ Tailscale ولـ Headscale، وجُرّب مع Headscale. ومع الأجهزة التي تشغّل Tailscale 1.106 أو أحدث، يستخدم مصافحة ما بعد الكم الخاصة بـ Tailscale."
+    },
+    "remote-link": {
+      "title": "Remote Link",
+      "what": "البديل عن الأدوات التي تُعدّها بنفسك: اتصال بنقرة واحدة ما زلنا نعمل عليه. يتيح لك الوصول إلى منزلك من أي مكان في العالم، بأمان ما بعد الكم. وقد صار متاحًا للتجربة.",
+      "how": "اضغط Connect this home، وأكّد بريدك الإلكتروني، فيحصل منزلك على عنوان خاص به. يفتح الجهاز المركزي أنفاقًا صادرة إلى خادم ترحيل يمرّر البيانات ولا يستطيع قراءتها. لا شيء لضبطه في جهاز التوجيه (الراوتر). وتستخدم الروابط تبادل مفاتيح لما بعد الكم إلى جانب التبادل الكلاسيكي."
+    },
+    "wireguard": {
+      "title": "WireGuard",
+      "what": "اربط HomeSM بخادم WireGuard خاص بك، وافتح منزلك من كل جهاز متصل به.",
+      "how": "يتصل HomeSM بخادمك ويُبقي النفق مفتوحًا، فلا يُفتح شيء في جهاز التوجيه لديك. يعمل النفق داخل HomeSM، بجانب أي VPN موجود أصلًا على الجهاز، ويُنشأ له افتراضيًا مفتاح مشترك مسبقًا."
+    },
+    "ddns": {
+      "title": "DNS ديناميكي",
+      "what": "صِل إلى منزلك باسم خاص بك، مع منفذ مفتوح في جهاز التوجيه.",
+      "how": "يحتفظ منزلك باسم واحد بينما يتغيّر العنوان الذي يمنحه له مزوّد الإنترنت: عبر DuckDNS أو Cloudflare أو deSEC أو No-IP أو Dynu أو خدمة أخرى. لا يشفّر HomeSM صفحته بهذه الطريقة، فضع أمامه وكيلًا عكسيًا له شهادة، أو استخدم إحدى الطرق الأخرى."
+    },
+    "own-vpn": {
+      "title": "شبكة VPN الخاصة بك",
+      "what": "تستخدم شبكة VPN أصلًا؟ يعمل HomeSM من خلفها.",
+      "how": "يستجيب HomeSM على شبكة منزلك، فأي VPN يصل إلى شبكتك يصل إلى HomeSM."
+    }
+  },
+  "networks": {
+    "zigbee": {
+      "name": "Zigbee",
+      "gets": "أضواء ومقابس ومستشعرات وأزرار وستائر وأجهزة تحكم بالحرارة وصمامات مشعّات وأقفال ومراوح وصفّارات إنذار، من مصنّعين كثيرين.",
+      "needs": "راديو Zigbee بشريحة من Texas Instruments أو Silicon Labs: المدمج في SMHUB، أو وحدة USB، أو منسّق شبكي مثل SLZB.",
+      "several": "حتى {networks} شبكة Zigbee جنبًا إلى جنب، شبكة لكل راديو، وحتى {devices} جهاز إجمالًا."
+    },
+    "zwave": {
+      "name": "Z-Wave",
+      "gets": "مقابس ومفاتيح ومخفّتات إضاءة وستائر وأجهزة تحكم بالحرارة وأقفال ومستشعرات وأجهزة تحكم عن بُعد، تُضاف برمز QR الخاص بها.",
+      "needs": "وحدة تحكم Z-Wave عبر USB، أو وحدة يقدّمها SLZB عبر الشبكة.",
+      "several": "شبكة Z-Wave واحدة لكل وحدة تحكم، وعدة شبكات جنبًا إلى جنب."
+    },
+    "matter": {
+      "name": "Matter",
+      "gets": "الأجهزة التي تحمل شعار Matter عبر Wi-Fi و Ethernet و Thread، والأجهزة المشاركة من تطبيقات Matter أخرى برمز الإعداد الخاص بها. وبرمز واحد تشارك أجهزتك معها أيضًا.",
+      "needs": "لا شيء لأجهزة Wi-Fi و Ethernet. محوّل Bluetooth على Linux لإعداد الأجهزة الجديدة، وراديو Thread للأجهزة التي تعمل على Thread.",
+      "several": "عدة شبكات Matter، لكل منها مفاتيحها."
+    },
+    "thread": {
+      "name": "Thread",
+      "gets": "يكون HomeSM موجّه الحدود (border router) لشبكة Thread، فتنضم أجهزة Matter العاملة على Thread إلى منزلك.",
+      "needs": "راديو Thread: المدمج في SMHUB، أو SLZB يقدّم واحدًا، أو وحدة USB. يحتاج Thread إلى Linux.",
+      "several": "حتى {networks} شبكات Thread، شبكة لكل راديو."
+    },
+    "bluetooth": {
+      "name": "Bluetooth",
+      "gets": "مستشعرات وبطاقات تبثّ إشاراتها، مثل التي من Xiaomi و Govee و Ruuvi و SwitchBot: موازين حرارة، ومستشعرات أبواب وحركة وتسرّب مياه، وأزرار، وبطاقات تخبر بمن هو قريب.",
+      "needs": "محوّل Bluetooth على Linux، أو وسطاء Bluetooth (proxies) على الشبكة. لدى SMHUB واحد مدمج."
+    },
+    "wifi": {
+      "name": "أجهزة Wi-Fi",
+      "gets": "Shelly و WLED و ESPHome و Tasmota و TP-Link Kasa و Tapo، وأجهزة التلفاز ومكبّرات الصوت والكاميرات على شبكة Wi-Fi لديك.",
+      "needs": "لا شيء. يكفي أن تكون على الشبكة نفسها."
+    },
+    "ethernet": {
+      "name": "أجهزة Ethernet",
+      "gets": "جسور Hue وأجهزة التوجيه ووحدات UniFi وأجهزة NAS و UPS والطابعات وغيرها من الأجهزة الموصولة بكابل.",
+      "needs": "لا شيء. يكفي أن تكون على الشبكة نفسها."
+    },
+    "mqtt": {
+      "name": "MQTT",
+      "gets": "وسيط MQTT الخاص بـ HomeSM، والأجهزة التي تعلن عنها برامج أخرى عبر MQTT، مثل جسور Zigbee2MQTT.",
+      "needs": "لا شيء إضافي. استخدم وسيط HomeSM أو وسيطًا تشغّله أصلًا."
+    },
+    "infrared": {
+      "name": "الأشعة تحت الحمراء",
+      "gets": "علّم HomeSM أزرار أجهزة التحكم عن بُعد لديك وأرسلها من التطبيق ومن القواعد. ومع Broadlink، أجهزة التحكم اللاسلكية بتردد 433 و 315 MHz أيضًا.",
+      "needs": "الأشعة تحت الحمراء في SMHUB Essentials أو Premium، أو جهاز تحكم عام Broadlink على الشبكة."
+    }
+  },
+  "integrations": {
+    "zigbee": { "summary": "أضواء ومقابس ومستشعرات وأزرار وستائر وأجهزة تحكم بالحرارة وأقفال ومراوح وصفّارات إنذار Zigbee من مصنّعين كثيرين." },
+    "zwave": { "summary": "مقابس ومفاتيح ومخفّتات وستائر وأجهزة تحكم بالحرارة وأقفال ومستشعرات وأجهزة تحكم عن بُعد Z-Wave، مع SmartStart." },
+    "matter": { "summary": "أجهزة Matter عبر Wi-Fi و Ethernet و Thread." },
+    "thread": { "summary": "موجّه حدود Thread على كل راديو، لأجهزة Matter العاملة على Thread." },
+    "bluetooth": { "summary": "مستشعرات ومنارات وبطاقات Bluetooth تبثّ إشاراتها، مثل التي من Xiaomi و Govee و Ruuvi و SwitchBot، يسمعها الجهاز المركزي أو وسطاء Bluetooth." },
+    "mqttsm": { "summary": "وسيط MQTT الخاص بـ HomeSM، حيث تلتقي الأجهزة والجسور والأنظمة الأخرى." },
+    "mqtt": { "summary": "الأجهزة التي يعلن عنها Zigbee2MQTT و Z-Wave JS UI و OpenMQTTGateway و ebusd وبرامج أخرى عبر MQTT." },
+    "described": { "summary": "أجهزة HTTP و MQTT و Modbus TCP بسيطة، موصوفة في ملف، بلا شيفرة." },
+    "hub": { "summary": "حلقة الضوء والجرس والأزرار في SMHUB نفسه، والأشعة تحت الحمراء في Essentials و Premium، والرسائل النصية حيث يكون مودم مركّبًا." },
+    "smlight": { "summary": "منسّقات SLZB وأجهزة SMHUB: حالتها وأجهزة الراديو فيها وبرامجها الثابتة." },
+    "wled": { "summary": "أضواء وشرائط LED تعمل بـ WLED." },
+    "shelly": { "summary": "أجهزة Shelly من كل الأجيال، عبر واجهاتها المحلية." },
+    "esphome": { "summary": "أجهزة ببرنامج ESPHome الثابت، عادية أو مشفّرة." },
+    "tasmota": { "summary": "مقابس ومفاتيح وأضواء وعدّادات طاقة ومستشعرات ببرنامج Tasmota الثابت." },
+    "hue": { "summary": "أضواء ومستشعرات ومفاتيح Philips Hue عبر ما يصل إلى 8 جسور Hue." },
+    "tplink": { "summary": "مقابس ومفاتيح ومصابيح وشرائط TP-Link Kasa و Tapo، على شبكتك أنت." },
+    "broadlink": { "summary": "أجهزة التحكم العامة Broadlink: تعلّم أزرار الأشعة تحت الحمراء والراديو وأرسلها." },
+    "camera": { "summary": "كاميرات Reolink و ONVIF، وأي كاميرا عبر عنوانها: الحركة والأشخاص وضغطات جرس الباب لقواعدك، وصور ثابتة في الإشعارات. لا بثّ مباشر ولا تسجيل." },
+    "fritz": { "summary": "جهاز FRITZ!Box بوصفه جهاز توجيه، وأجهزة FRITZ!SmartHome الخاصة به." },
+    "unifi": { "summary": "UniFi Network و Protect: نقاط الوصول ومنافذ PoE والتواجد والكاميرات والمستشعرات." },
+    "servers": { "summary": "جهاز Synology NAS، وجهاز UPS عبر Network UPS Tools، و AdGuard Home." },
+    "nettools": { "summary": "هل يستجيب جهاز ما، و Wake on LAN، واختبار سرعة الإنترنت." },
+    "printer": { "summary": "طابعات الشبكة: ماذا تفعل، والحبر ومسحوق الحبر، والصفحات المطبوعة." },
+    "phones": { "summary": "من في المنزل، من الهواتف المتصلة بشبكة Wi-Fi لديك، على Linux وعلى SMHUB." },
+    "upnp": { "summary": "مشغّلات Sonos و UPnP و DLNA، وأجهزة استقبال Denon و Marantz، والموسيقى على NAS أو Plex أو Jellyfin، وأجهزة التوجيه التي تدعم UPnP." },
+    "cast": { "summary": "أجهزة Chromecast، ومكبّرات صوت وشاشات Google و Nest، ومجموعات مكبّرات الصوت." },
+    "tv": { "summary": "أجهزة LG webOS و Samsung Tizen، وأجهزة Android TV و Google TV." },
+    "spotify": { "summary": "ما يشغّله حساب Spotify على أجهزة Spotify Connect الخاصة به." },
+    "p1": {
+      "summary": "عدّادات ذكية تُقرأ عبر منفذ P1 الخاص بها، بكابل USB أو جسر شبكي أو عدّاد HomeWizard P1، مع عدّادات الغاز والمياه الموصولة بها."
+    },
+    "solar": {
+      "summary": "عاكسات الطاقة الشمسية والعاكسات الهجينة وبطاريات المنازل على شبكتك: SMA و SolarEdge و KOSTAL وغيرها عبر SunSpec، و Fronius، و Tesla Powerwall 2 و Powerwall+، و Huawei و Sungrow."
+    },
+    "charging": { "summary": "شواحن السيارات الجدارية التي تدعم OCPP 1.6J، ومدير الشحن evcc." },
+    "cars": { "summary": "سيارات Tesla و Volvo و Škoda و BMW و MINI، عبر خدمات الشركات المصنّعة." },
+    "influxdb": { "summary": "ينسخ قراءات منزلك وإحصاءاته إلى قاعدة InfluxDB خاصة بك، بالإصدار 1 أو 2 أو 3." },
+    "online": { "summary": "الطقس، ورادار المطر، وتوقعات الطاقة الشمسية، وكثافة الكربون، وأسعار الكهرباء، ومحطات الراديو، وقيمة من عنوان ويب، وصوت ناطق، ونموذجا الذكاء الاصطناعي Claude و Gemini." },
+    "calsync": {
+      "summary": "تقويمات تُزامَن في الاتجاهين مع أي خادم CalDAV، مثل Nextcloud أو iCloud، وتقويمات تُقرأ من رابط مشاركتها."
+    },
+    "messages": { "summary": "رسائل إلى Telegram أو Slack أو Teams أو Element أو البريد الإلكتروني أو ntfy أو Pushover أو عنوان ويب مثل عنوان Discord أو Gotify." },
+    "alexa": { "summary": "مكبّرات صوت وشاشات Echo: الإعلانات، ووضع عدم الإزعاج، وما تشغّله." },
+    "tuya": { "summary": "أجهزة تطبيقَي Smart Life و Tuya Smart." },
+    "smartthings": { "summary": "أجهزة منزل SmartThings." },
+    "homeconnect": { "summary": "أجهزة تطبيق Home Connect المنزلية، من Bosch و Siemens و Neff وغيرها." },
+    "thinq": { "summary": "أجهزة LG المنزلية التي يربطها تطبيق LG ThinQ." },
+    "ring": { "summary": "أجراس أبواب Ring وكاميراتها و Ring Alarm." },
+    "roborock": { "summary": "مكانس Roborock الآلية، وغرفها، والمسح بالممسحة." },
+    "commands": { "summary": "برامج على الجهاز بوصفها أوامر ومستشعرات ومفاتيح." },
+    "homes": { "summary": "أجهزة مختارة من منازلك الأخرى، مباشرةً في هذا المنزل." },
+    "tailscale": { "summary": "يضع الجهاز المركزي على شبكة tailnet الخاصة بك، مع Tailscale أو Headscale." },
+    "wireguard": {
+      "summary": "يربط HomeSM بخادم WireGuard خاص بك، فتفتح الأجهزة المتصلة به منزلك من أي مكان."
+    },
+    "ddns": {
+      "summary": "يُبقي اسمًا خاصًا بك يشير إلى منزلك: DuckDNS و Cloudflare و deSEC و No-IP و Dynu وغيرها."
+    }
+  },
+  "catalogue": {
+    "kinds": {
+      "device_descriptions": "وصف جهاز",
+      "recipe": "وصفة"
+    },
+    "levels": {
+      "official": "رسمي · من صنع HomeSM وصيانته",
+      "community": "المجتمع · من {author}"
+    }
+  },
+  "footnotes": {
+    "memory": "قيس في {date} على {machine} ({board})، في منزل تجريبي فيه {devices} من الأجهزة: الذاكرة المقيمة للنواة وبرنامج الهواتف وبرامج Zigbee و Z-Wave و Matter و Thread هي {all}، في {product} {version}. ومع Zigbee وحده تكون {zigbee}. ويضيف برنامج Tailscale، للوصول إلى المنزل من الخارج، {outside}.",
+    "fresh": "يأخذ منزل جديد بلا أجهزة {fresh}. ولا يُحمَّل أي برنامج إلا بعد أن تشغّله.",
+    "sizes": "حجم التنزيل هو حجم أرشيف Linux. والمساحة على القرص تقدير من أحجام ملفات البرنامج، لا قياس.",
+    "context": "الحد الأدنى المنشور لنظام أتمتة منزلية مفتوح واسع الانتشار على Raspberry Pi أو آلة افتراضية: {gb}. قُرئ في {date}.",
+    "tailscale": "قيس في {date} على {machine}: الذاكرة المقيمة لبرنامج Tailscale الخاص بـ HomeSM ولتطبيق Tailscale نفسه."
+  },
+  "appLanguages": { "line": "التطبيق نفسه يتحدث أكثر من {count} لغة." }
+}

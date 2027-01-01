@@ -1,0 +1,132 @@
+{
+  "site": {
+    "skip": "Treci la conținut",
+    "title": "{page} · {product}",
+    "meaning": "{product} înseamnă {name}."
+  },
+  "nav": {
+    "label": "Principal",
+    "menu": "Meniu",
+    "home": "Acasă",
+    "features": "Funcții",
+    "download": "Descărcare",
+    "marketplace": "Marketplace",
+    "demo": "Demo live",
+    "docs": "Documentație",
+    "github": "HomeSM pe GitHub",
+    "close": "Închide meniul"
+  },
+  "language": {
+    "menu": "Limbă",
+    "offer": "Această pagină există și în română.",
+    "offerLink": "Citește-o în română",
+    "dismiss": "Nu, mulțumesc"
+  },
+  "theme": {
+    "dark": "Temă întunecată"
+  },
+  "depth": {
+    "simple": "Simplu",
+    "technical": "Tehnic",
+    "show": "Arată:"
+  },
+  "status": {
+    "available": "Disponibil",
+    "ready": "Gata",
+    "testing": "De testat acum",
+    "soon": "În curând",
+    "planned": "Planificat"
+  },
+  "stage": {
+    "production": "Producție",
+    "candidate": "Versiune candidat",
+    "dev": "Versiune de dezvoltare"
+  },
+  "release": {
+    "ready": "HomeSM devine public odată cu prima sa versiune. „Gata” marchează ce este construit pentru ea."
+  },
+  "cta": {
+    "tour": "Fă turul",
+    "demo": "Încearcă demo-ul live",
+    "download": "Descarcă",
+    "docs": "Citește documentația"
+  },
+  "close": {
+    "eyebrow": "Primii pași",
+    "title": "Mai puțin hardware. Mai multă casă.",
+    "lead": {
+      "soon": "Fă acum turul aplicației. Demo-ul live și descărcarea se deschid odată cu prima versiune publică.",
+      "demo": "Explorează acum o casă în demo-ul live. Descărcarea se deschide odată cu prima versiune publică.",
+      "release": "Fă turul aplicației sau instalează HomeSM pe un calculator pe care îl ai deja.",
+      "both": "Explorează o casă în demo-ul live sau instalează HomeSM pe un calculator pe care îl ai deja."
+    },
+    "story": "Povestea HomeSM"
+  },
+  "hood": {
+    "label": "Detalii tehnice"
+  },
+  "copy": {
+    "copy": "Copiază",
+    "copied": "Copiat",
+    "failed": "Necopiat"
+  },
+  "figure": {
+    "note": "Nota {mark}",
+    "about": "circa {value}",
+    "under": "sub {value}",
+    "plus": "{value}+"
+  },
+  "footer": {
+    "tagline": "Automatizare suplă pentru casă, de la HomeSM.",
+    "product": "Produs",
+    "explore": "Explorează",
+    "project": "Proiect",
+    "features": "Funcții",
+    "download": "Descărcare",
+    "install": "Ghid de instalare",
+    "releases": "Note de versiune",
+    "demo": "Demo live",
+    "marketplace": "Marketplace",
+    "docs": "Documentație",
+    "remoteLink": "Remote Link",
+    "about": "Despre",
+    "github": "GitHub",
+    "provided": "{product} este un proiect open source independent.",
+    "trademarks": "Numele de produse sunt mărci ale proprietarilor lor. HomeSM nu este afiliat cu aceștia și nici susținut de ei."
+  },
+  "art": {
+    "memory": {
+      "label": "Memoria programelor HomeSM, unul lângă altul: circa {total} MB în total.",
+      "added": "Se încarcă doar când le pornești",
+      "running": "cu programele principale pornite",
+      "mb": "{mb} MB"
+    },
+    "compare": {
+      "label": "HomeSM, cu programele sale principale pornite, folosește circa {ours} MB. Un sistem deschis de automatizare a casei, foarte răspândit, cere un aparat cu {gb} GB sau mai mult.",
+      "theirs": "Aparatul cerut de un sistem deschis de automatizare a casei, foarte răspândit",
+      "theirsValue": "{gb} GB sau mai mult"
+    },
+    "homes": {
+      "label": "O singură aplicație ajunge la două case și la un bloc de apartamente. În prima casă, două rețele Zigbee și o rețea Z-Wave funcționează una lângă alta.",
+      "app": "O aplicație",
+      "home": "Acasă",
+      "second": "A doua casă",
+      "building": "Bloc de apartamente"
+    },
+    "arch": {
+      "label": "Cum este construit HomeSM: nucleul ține modelul, regulile și permisiunile. Aplicația web, API-ul și webhookurile comunică cu el. Fiecare familie de dispozitive este un modul separat, legat de nucleu prin JSON-RPC pe un socket local, iar un modul care se blochează este repornit automat.",
+      "ui": "Aplicația web",
+      "uiNote": "pe orice ecran",
+      "api": "API",
+      "webhooks": "orice serviciu poate porni o regulă",
+      "core": "Nucleu",
+      "model": "Model",
+      "rules": "Reguli",
+      "permissions": "Permisiuni",
+      "contract": "JSON-RPC pe un socket local",
+      "restarting": "repornește",
+      "more": "Alte module",
+      "restart": "O eroare repornește acea parte, niciodată casa."
+    }
+  }
+}

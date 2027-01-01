@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "title": "Stáhnout",
+    "description": "Kde HomeSM běží, co si stáhnete, jaký hardware potřebuje a jak zkontrolovat stažený soubor."
+  },
+  "hero": {
+    "eyebrow": "Stažení",
+    "title": "Běží na tom, co už vlastníte",
+    "lead": "Jeden archiv obsahuje celý HomeSM: program, jeho rádiové programy a webovou aplikaci, bez dalšího softwaru k instalaci. Nainstalujte ho na hub nebo na počítač, který už máte, a otevřete svůj domov v prohlížeči. Žádný účet nepotřebujete. Na Macu rádiové programy teprve přijdou.",
+    "version": "Verze {version}",
+    "released": "Vydáno {date}",
+    "notes": "Poznámky k vydání",
+    "notYet": "První veřejné vydání se připravuje. [Návod k instalaci](install) ukazuje, jak se bude instalovat."
+  },
+  "platforms": {
+    "eyebrow": "Platformy",
+    "title": "Vyberte svou platformu",
+    "lead": "Vyberte jednu a uvidíte, co si stáhnete, jednotlivé kroky a čím se liší.",
+    "elsewhere": "Na telefonu? Otevřete svůj domov v prohlížeči telefonu. Samotný HomeSM běží na každé platformě, která je tu označená {ready}, i na starém telefonu s Androidem.",
+    "label": "Platformy",
+    "yours": "Váš systém",
+    "get": "Co si stáhnete",
+    "file": "Soubor",
+    "size": "Velikost",
+    "checksum": "Kontrolní součet",
+    "download": "Stáhnout",
+    "github": "Stáhnout z {github}",
+    "sizes": "Velikosti souborů sestavených {date}; zveřejněné soubory se mohou lišit.",
+    "steps": "Postup",
+    "different": "Čím se to tu liší",
+    "guide": "Všechny příkazy v návodu k instalaci",
+    "docs": "Více v části Spuštění HomeSM",
+    "image": "Minimální obraz pro x86-64 a 64bitový ARM, ve veřejném registru GitHubu s každým vydáním.",
+    "imageLink": "Zobrazit příkaz",
+    "nothing": "Nic ke stažení. Nástěnný panel je webová aplikace otevřená v prohlížeči tabletu.",
+    "later": "Další platformy"
+  },
+  "docker": {
+    "eyebrow": "Kontejnery",
+    "title": "Spusťte ho v Dockeru",
+    "lead": "Minimální obraz: HomeSM a jeho webová aplikace a nic jiného, ani shell. Běží jako běžný uživatel a váš domov uchovává ve svazku.",
+    "registry": "Každé vydání zveřejní obraz ve veřejném registru GitHubu, počínaje tím prvním. Ke stažení nepotřebujete účet.",
+    "label": "Příkaz pro Docker",
+    "image": "{image} je nejnovější stabilní obraz. Váš domov je uložen ve svazku {volume}, který kontejner přežije.",
+    "network": "Za publikovaným portem HomeSM neslyší zařízení, která se sama ohlašují. Na počítači s Linuxem to vyřeší {host} místo {port}.",
+    "more": "Spuštění HomeSM v Dockeru"
+  },
+  "hardware": {
+    "eyebrow": "Hardware",
+    "title": "Počítače, na kterých běží",
+    "lead": "Stačí malý hub, počítač nebo starý telefon, který už máte.",
+    "caption": "Počítače, na kterých HomeSM běží",
+    "machine": "Počítač",
+    "chip": "Čip",
+    "memory": "Paměť",
+    "none": "Neuvedeno",
+    "radios": "Co potřebuje rádio",
+    "radiosLead": "HomeSM se k zařízením dostává přes rádio: vestavěné v hubu, USB adaptér nebo koordinátor ve vaší síti. Na Androidu je to vždy ten ve vaší síti. Zařízení na Wi-Fi a Ethernetu nepotřebují nic navíc.",
+    "linux": "Thread a nastavování zařízení Matter přes Bluetooth vyžadují Linux."
+  },
+  "box": {
+    "eyebrow": "V balení",
+    "title": "Co je v balení",
+    "lead": "Jeden archiv obsahuje všechno. Žádný účet a žádný cloud.",
+    "core": {
+      "title": "Jádro",
+      "text": "Jeden program drží váš domov: zařízení, místnosti, pravidla, lidi a jejich oprávnění, historii a zálohy."
+    },
+    "app": {
+      "title": "Webová aplikace",
+      "text": "Aplikace pro každou obrazovku, kterou poskytuje jádro. Otevřete ji v prohlížeči telefonu, tabletu nebo počítače."
+    },
+    "radios": {
+      "title": "Rádiové programy",
+      "text": "Zigbee, Z-Wave, Matter a Thread a k tomu Tailscale a WireGuard pro přístup k domovu na dálku. Každý běží jako samostatný program a ten, který se zastaví, se znovu spustí. Sestavení pro Mac je zatím nemá."
+    },
+    "account": {
+      "title": "Žádný účet",
+      "text": "Domov si nastavíte na vlastním počítači. První osoba, kterou vytvoříte, je jeho správce."
+    },
+    "cloud": {
+      "title": "Žádný cloud",
+      "text": "Váš domov běží na vašem počítači a funguje dál i s odpojeným internetem."
+    },
+    "updates": {
+      "title": "Aktualizace",
+      "text": "HomeSM vám oznámí novou verzi: co je nového, kolik se stáhne a jak dlouho to asi potrvá. Nic se nenainstaluje, dokud nestisknete „Aktualizovat“. HomeSM pak zálohuje váš domov, nainstaluje novou verzi a restartuje se. Na Androidu se stáhne nová aplikace a Android se vás zeptá, než ji nainstaluje."
+    }
+  },
+  "verify": {
+    "eyebrow": "Kontrolní součty",
+    "title": "Zkontrolujte stažený soubor",
+    "lead": "Každé vydání uvádí kontrolní součet každého svého souboru v {sums}, vedle souborů. Ve složce se staženým souborem spusťte:",
+    "label": "Kontrola kontrolních součtů",
+    "ok": "Ke každému souboru, který odpovídá, vypíše {ok}.",
+    "windows": "Ve Windows zobrazí kontrolní součet souboru PowerShell. Porovnejte ho s řádkem daného souboru v {sums}.",
+    "windowsLabel": "Kontrolní součet souboru ve Windows",
+    "origin": "GitHub také zaznamenává, kde byl každý soubor sestaven. Vlastním nástrojem GitHubu pro příkazový řádek můžete ověřit, že soubor vznikl ze zdrojového kódu HomeSM, v jeho workflow pro vydání:",
+    "originLabel": "Kontrola, kde byl soubor sestaven",
+    "updates": "Když HomeSM instaluje aktualizaci sám, nic z toho nepotřebujete: soubor bere jen z vlastního repozitáře na GitHubu, zkontroluje jeho kontrolní součet SHA-512 a nenainstaluje nic, co nesouhlasí."
+  },
+  "needs": {
+    "eyebrow": "Požadavky",
+    "title": "Kolik paměti a místa potřebuje",
+    "lead": "Celý domov zabere méně než {memory} paměti a program, který nepoužíváte, se nenačte. Rozšířený otevřený systém pro automatizaci domácnosti žádá počítač s {gb} nebo více{note}.",
+    "memory": "Paměť celého domova, když běží všechny rádiové programy",
+    "disk": "Místo na disku se všemi rádiovými programy",
+    "download": "Stažený soubor včetně rádiových programů"
+  }
+}

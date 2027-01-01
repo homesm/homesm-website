@@ -1,0 +1,282 @@
+{
+  "platforms": {
+    "smhub": {
+      "name": "SMHUB",
+      "note": "기준이 되는 허브예요. HomeSM은 그 위에서 실행되는 앱이에요.",
+      "steps": [
+        "SMHUB를 켜세요.",
+        "SMHUB 페이지에서 ‘앱’을 열고 HomeSM을 설치하세요.",
+        "{address}을(를) 열고 집을 설정하세요."
+      ],
+      "different": "HomeSM은 허브 자체 페이지와 함께 포트 {port}에서 응답하고, 허브와 함께 시작돼요. 허브에서 zeesm이나 Zigbee2MQTT가 실행 중이면 먼저 ‘앱’에서 끄세요. HomeSM은 같은 Zigbee 무선 장치를 사용해요."
+    },
+    "linux-x86-64": {
+      "name": "Linux, x86-64",
+      "note": "압축 파일 하나, 의존성 없음.",
+      "steps": [
+        "압축 파일을 /opt에 풀어 주세요.",
+        "시스템 사용자 homesm을 추가하세요.",
+        "systemd 유닛 두 개를 복사하고 시작하세요.",
+        "{address}을(를) 여세요."
+      ],
+      "different": "무선 프로그램은 압축 파일에 들어 있어요. systemd가 없어도 어떤 서비스 관리자로든 HomeSM을 시작할 수 있어요. 그냥 써 보려면 압축 파일을 풀고 homesm을 더블클릭하세요."
+    },
+    "windows-x64": {
+      "name": "Windows, x64",
+      "note": "풀고 실행하세요. 프로그램 하나이고, 설치 프로그램은 필요 없어요.",
+      "steps": [
+        "zip 파일을 풀어 주세요.",
+        "homesm.exe를 더블클릭하세요.",
+        "브라우저에서 {address}이(가) 열려요."
+      ],
+      "different": "처음에는 HomeSM이 이 PC에서만 응답해요. {command}(으)로 시작하면 집에 있는 휴대폰과 태블릿에서도 열 수 있어요. 자체 창은 없어요. 시계 옆에 아이콘이 나타나고, 아이콘 메뉴에서 HomeSM을 열거나 닫을 수 있어요. 처음 시작할 때, PC가 다시 시작된 뒤에도 집을 다시 쓸 수 있도록 Windows와 함께 시작할지 물어봐요. Windows에 로그인해 있는 동안에만 실행돼요. 설치 프로그램도, 서비스도 없어요. 집 데이터는 프로그램 옆의 data 폴더에 보관되고, 모듈은 메모리 제한 없이 실행돼요. Thread, 그리고 Bluetooth로 Matter 기기를 설정하려면 Linux가 필요해요."
+    },
+    "docker-x86-64": {
+      "name": "Docker",
+      "note": "x86-64와 ARM 64비트용 최소한의 이미지로, 릴리스마다 GitHub에 게시돼요.",
+      "steps": [
+        "첫 번째 릴리스가 나오면 GitHub의 레지스트리에서 이미지를 받아 오세요.",
+        "집 데이터를 위한 볼륨을 지정해 실행하세요.",
+        "{address}을(를) 여세요."
+      ],
+      "different": "이미지에는 HomeSM만 들어 있고, 셸조차 없으며, 일반 사용자 권한으로 실행돼요. 여기서도 HomeSM은 앱에서 업데이트해요. 새 버전은 집 데이터와 함께 볼륨에 보관돼요. 포트를 게시하는 방식에서는 HomeSM이 스스로를 알리는 기기를 감지하지 못해요. Linux에서는 호스트 네트워킹으로 해결돼요."
+    },
+    "linux-arm64": {
+      "name": "Linux, ARM 64비트",
+      "note": "Raspberry Pi 3, 4 또는 5 같은 64비트 ARM용 압축 파일 하나로, 무선 프로그램이 함께 들어 있어요."
+    },
+    "linux-armv7": {
+      "name": "Linux, ARM 32비트",
+      "note": "오래된 Raspberry Pi 같은 32비트 ARM용 압축 파일 하나로, 무선 프로그램이 함께 들어 있어요."
+    },
+    "riscv-generic": {
+      "name": "Linux, RISC-V",
+      "note": "Milk-V Duo S 같은 64비트 RISC-V 보드를 위한 압축 파일 하나, 무선 프로그램도 들어 있어요."
+    },
+    "macos": {
+      "name": "macOS",
+      "note": "Apple 실리콘 Mac과 Intel 프로세서 Mac을 위한 빌드예요. 무선 프로그램은 아직 없고, 앞으로 추가돼요.",
+      "steps": [
+        "압축 파일을 풀어 주세요.",
+        "README에 나온 대로 터미널에서 프로그램을 한 번 허용하고 homesm을 시작하세요.",
+        "브라우저에서 {address}이(가) 열려요."
+      ],
+      "different": "Mac 빌드에는 아직 Zigbee, Z-Wave, Matter, Thread, Tailscale, WireGuard가 없어요. 네트워크에 있는 기기는 작동해요. 처음 실행할 때 macOS가 프로그램을 허용할지 물어봐요. 집 데이터는 프로그램 옆의 data 폴더에 보관되고, 백업 파일 하나로 다른 어떤 기기로든 옮길 수 있어요."
+    },
+    "android-hub": {
+      "name": "Android 휴대폰 또는 태블릿",
+      "note": "HomeSM Server 앱이 Android 휴대폰이나 태블릿을 집의 허브로 만들어요. Android 8부터라면 오래된 기기도 괜찮아요. 무선 장치는 SLZB처럼 네트워크에 있는 것을 써요. USB 동글과 Bluetooth는 쓸 수 없어요."
+    },
+    "wall-panel": {
+      "name": "월 패널로 쓰는 Android 태블릿",
+      "note": "태블릿 브라우저에서 ?panel을 붙여 열어요. 설치할 것이 없어요.",
+      "steps": [
+        "태블릿에서 로그인하세요.",
+        "‘설정 › 이 브라우저 › 월 패널’을 열고 ‘월 패널로 만들기’를 누르세요.",
+        "또는 집 주소 끝에 ?panel을 붙여 여세요."
+      ],
+      "different": "패널은 홈 화면의 한 페이지를 더 큰 버튼으로, 메뉴 없이 보여 줘요. 화면을 켜 둔 채로 두고 밤에는 어둡게 해요. 나가려면 모서리의 자물쇠를 2초 동안 누르고 있으세요."
+    }
+  },
+  "boards": {
+    "smhub-nano": { "note": "무선 장치 하나 내장. SMHUB Essentials와 같은 칩과 시스템이에요." },
+    "smhub-essentials": { "note": "Zigbee와 Thread 무선 장치가 내장되어 있고, Z-Wave용 슬롯이 있어요." },
+    "milk-v-duo-s": {
+      "note": "SMHUB와 같은 칩이에요."
+    },
+    "luckfox-pico-ultra": {
+      "note": "32비트 ARM 프로세서를 쓰는 아주 작은 보드예요."
+    },
+    "laptop": {
+      "name": "노트북",
+      "note": "Linux 또는 Windows, 64비트. 집에서 계속 켜 두는 노트북이요."
+    },
+    "pc": {
+      "name": "PC",
+      "note": "Linux 또는 Windows, 64비트. 집에서 계속 켜 두는 데스크톱 PC요."
+    },
+    "mini-pc": {
+      "name": "미니 PC",
+      "note": "Linux 또는 Windows, 64비트. 작고 조용하며, 계속 켜 두도록 만들어졌어요."
+    },
+    "single-board": {
+      "name": "싱글 보드 컴퓨터"
+    },
+    "android-tablet": {
+      "name": "Android 휴대폰 또는 태블릿",
+      "note": "Android 휴대폰이나 태블릿에서 HomeSM 자체를 실행해요. 오래된 기기도 괜찮아요."
+    },
+    "macbook": {
+      "note": "Apple 실리콘의 macOS."
+    }
+  },
+  "footprint": {
+    "core": { "label": "코어" },
+    "zigbee": { "label": "Zigbee" },
+    "matter": { "label": "Matter" },
+    "zwave": { "label": "Z-Wave" },
+    "thread": { "label": "Thread" },
+    "tailscale": { "label": "Tailscale" },
+    "phones": { "label": "휴대폰" },
+    "all": { "label": "위의 모든 항목" },
+    "values": {
+      "memory": "~{mb} MB"
+    }
+  },
+  "remote-access": {
+    "tailscale": {
+      "title": "Tailscale",
+      "what": "설정에서 켠 다음, tailnet에서 허브를 승인하세요.",
+      "how": "HomeSM에는 자체 Tailscale 클라이언트가 있어서 허브에서 Tailscale 앱을 실행하지 않아요. SMHUB에서 이 클라이언트는 메모리를 약 {own} 쓰는데, Tailscale 자체 앱은 약 {app}{note} 써요. Tailscale의 컨트롤 서버와 Headscale용으로 만들었고, Headscale로 테스트했어요. Tailscale 1.106 이상의 기기와는 Tailscale 자체의 포스트 양자 핸드셰이크를 써요."
+    },
+    "remote-link": {
+      "title": "Remote Link",
+      "what": "직접 설정하는 도구를 대신할 방법이에요. 저희가 개발하고 있는 원클릭 연결로, 포스트 양자 보안을 갖추고 세계 어디서든 집에 연결하게 해 줘요. 테스트용으로는 이미 쓸 수 있어요.",
+      "how": "‘이 집 연결’을 누르고 이메일을 확인하면, 집에 고유한 주소가 생겨요. 허브가 릴레이로 나가는 터널을 열고, 릴레이는 트래픽을 전달만 할 뿐 읽을 수 없어요. 공유기에서 설정할 것이 없어요. 연결에는 기존 방식의 키 교환과 함께 포스트 양자 키 교환을 써요."
+    },
+    "wireguard": {
+      "title": "WireGuard",
+      "what": "HomeSM을 나만의 WireGuard 서버에 연결하고, 그 서버에 연결된 모든 기기에서 집을 여세요.",
+      "how": "HomeSM이 먼저 여러분의 서버에 연결하고 터널을 열어 두기 때문에, 공유기에서 열 것이 없어요. 터널은 HomeSM 안에서, HomeSM이 실행되는 기기에 이미 있는 VPN과 나란히 작동하고, 사전 공유 키가 기본으로 만들어져요."
+    },
+    "ddns": {
+      "title": "동적 DNS",
+      "what": "공유기에서 포트를 열고, 나만의 이름으로 집에 연결하세요.",
+      "how": "인터넷 서비스 제공업체가 주는 주소가 바뀌어도 집은 하나의 이름을 유지해요. DuckDNS, Cloudflare, deSEC, No-IP, Dynu 또는 다른 서비스를 쓸 수 있어요. 이 방법에서는 HomeSM이 자기 페이지를 암호화하지 않아요. 인증서가 있는 리버스 프록시를 앞에 두거나 다른 방법을 쓰세요."
+    },
+    "own-vpn": {
+      "title": "나만의 VPN",
+      "what": "이미 VPN을 운영하고 있나요? HomeSM은 그 뒤에서도 작동해요.",
+      "how": "HomeSM은 집 네트워크에서 응답하므로, 집 네트워크에 닿는 VPN이라면 무엇이든 HomeSM에도 닿아요."
+    }
+  },
+  "networks": {
+    "zigbee": {
+      "name": "Zigbee",
+      "gets": "여러 제조사의 조명, 플러그, 센서, 버튼, 블라인드, 온도 조절기와 라디에이터 밸브, 도어락, 선풍기, 사이렌.",
+      "needs": "Texas Instruments나 Silicon Labs 칩을 쓰는 Zigbee 무선 장치: SMHUB에 내장된 것, USB 동글, 또는 SLZB 같은 네트워크 코디네이터.",
+      "several": "무선 장치마다 하나씩, 최대 {networks}개의 Zigbee 네트워크를 나란히, 모두 합쳐 기기 최대 {devices}개까지."
+    },
+    "zwave": {
+      "name": "Z-Wave",
+      "gets": "플러그, 스위치, 디머, 블라인드, 온도 조절기, 도어락, 센서, 리모컨을 QR 코드로 추가해요.",
+      "needs": "USB Z-Wave 컨트롤러, 또는 SLZB가 네트워크로 제공하는 컨트롤러.",
+      "several": "컨트롤러마다 Z-Wave 네트워크 하나, 여러 개를 나란히."
+    },
+    "matter": {
+      "name": "Matter",
+      "gets": "Wi-Fi, 이더넷, Thread를 쓰는 Matter 로고 기기, 그리고 다른 Matter 앱에서 설정 코드로 공유한 기기. 여러분의 기기도 코드로 그 앱들과 공유할 수 있어요.",
+      "needs": "Wi-Fi와 이더넷 기기는 필요한 것이 없어요. 새 기기를 설정하려면 Linux에서 Bluetooth 어댑터가, Thread 기기에는 Thread 무선 장치가 필요해요.",
+      "several": "각자 고유한 키를 가진 여러 Matter 네트워크."
+    },
+    "thread": {
+      "name": "Thread",
+      "gets": "HomeSM이 Thread 보더 라우터가 되어, Thread를 쓰는 Matter 기기가 집에 참여해요.",
+      "needs": "Thread 무선 장치: SMHUB에 내장된 것, 이를 제공하는 SLZB, 또는 USB 동글. Thread에는 Linux가 필요해요.",
+      "several": "무선 장치마다 하나씩, 최대 {networks}개의 Thread 네트워크."
+    },
+    "bluetooth": {
+      "name": "Bluetooth",
+      "gets": "Xiaomi, Govee, Ruuvi, SwitchBot 등의 신호를 방송하는 센서와 태그: 온도계, 문·동작·누수 센서, 버튼, 그리고 누가 가까이 있는지 알려 주는 태그.",
+      "needs": "Linux의 Bluetooth 어댑터, 또는 네트워크의 Bluetooth 프록시. SMHUB에는 자체 Bluetooth가 있어요."
+    },
+    "wifi": {
+      "name": "Wi-Fi 기기",
+      "gets": "Wi-Fi에 연결된 Shelly, WLED, ESPHome, Tasmota, TP-Link Kasa와 Tapo, TV, 스피커, 카메라.",
+      "needs": "필요한 것이 없어요. 같은 네트워크에만 있으면 돼요."
+    },
+    "ethernet": {
+      "name": "이더넷 기기",
+      "gets": "Hue Bridge, 공유기, UniFi 콘솔, NAS와 UPS, 프린터 등 케이블로 연결된 기기.",
+      "needs": "필요한 것이 없어요. 같은 네트워크에만 있으면 돼요."
+    },
+    "mqtt": {
+      "name": "MQTT",
+      "gets": "HomeSM 자체 MQTT 브로커, 그리고 Zigbee2MQTT 브리지처럼 다른 프로그램이 MQTT로 알리는 기기.",
+      "needs": "따로 필요한 것이 없어요. HomeSM 자체 브로커나 이미 운영 중인 브로커를 쓰세요."
+    },
+    "infrared": {
+      "name": "적외선",
+      "gets": "리모컨 버튼을 학습시켜 앱과 규칙에서 보낼 수 있어요. Broadlink가 있으면 433 MHz와 315 MHz 무선 리모컨도 돼요.",
+      "needs": "SMHUB Essentials나 Premium의 적외선, 또는 네트워크의 Broadlink 만능 리모컨."
+    }
+  },
+  "integrations": {
+    "zigbee": { "summary": "여러 제조사의 Zigbee 조명, 플러그, 센서, 버튼, 블라인드, 온도 조절기, 도어락, 선풍기, 사이렌." },
+    "zwave": { "summary": "SmartStart를 지원하는 Z-Wave 플러그, 스위치, 디머, 블라인드, 온도 조절기, 도어락, 센서, 리모컨." },
+    "matter": { "summary": "Wi-Fi, 이더넷, Thread를 쓰는 Matter 기기." },
+    "thread": { "summary": "Thread를 쓰는 Matter 기기를 위해, 무선 장치마다 Thread 보더 라우터." },
+    "bluetooth": { "summary": "허브나 Bluetooth 프록시가 수신하는, Xiaomi, Govee, Ruuvi, SwitchBot 등의 신호를 방송하는 Bluetooth 센서, 비콘, 태그." },
+    "mqttsm": { "summary": "기기, 브리지, 다른 시스템이 만나는 HomeSM 자체 MQTT 브로커." },
+    "mqtt": { "summary": "Zigbee2MQTT, Z-Wave JS UI, OpenMQTTGateway, ebusd와 다른 프로그램이 MQTT로 알리는 기기." },
+    "described": { "summary": "파일로 설명하는 간단한 HTTP, MQTT, Modbus TCP 기기. 코드가 필요 없어요." },
+    "hub": { "summary": "SMHUB 자체의 라이트 링, 부저, 버튼, Essentials와 Premium의 적외선, 그리고 모뎀이 장착된 경우 문자 메시지." },
+    "smlight": { "summary": "SLZB 코디네이터와 SMHUB: 상태, 무선 장치, 펌웨어." },
+    "wled": { "summary": "WLED로 작동하는 조명과 LED 스트립." },
+    "shelly": { "summary": "모든 세대의 Shelly 기기, 로컬 인터페이스로 연결." },
+    "esphome": { "summary": "ESPHome 펌웨어 기기, 일반 또는 암호화 연결." },
+    "tasmota": { "summary": "Tasmota 펌웨어를 쓰는 플러그, 스위치, 조명, 전력량계, 센서." },
+    "hue": { "summary": "최대 8개의 Hue Bridge를 통한 Philips Hue 조명, 센서, 스위치." },
+    "tplink": { "summary": "내 네트워크에 있는 TP-Link Kasa와 Tapo 플러그, 스위치, 전구, 스트립." },
+    "broadlink": { "summary": "Broadlink 만능 리모컨: 적외선과 무선 버튼을 학습하고 보내요." },
+    "camera": { "summary": "Reolink와 ONVIF 카메라, 그리고 주소가 있는 모든 카메라. 움직임, 사람, 초인종 누름을 규칙에 쓰고, 알림에 정지 사진을 담아요. 실시간 영상과 녹화는 없어요." },
+    "fritz": { "summary": "공유기로서의 FRITZ!Box와 FRITZ!SmartHome 기기." },
+    "unifi": { "summary": "UniFi Network와 Protect: 액세스 포인트, PoE 포트, 재실 감지, 카메라, 센서." },
+    "servers": { "summary": "Synology NAS, Network UPS Tools를 통한 UPS, AdGuard Home." },
+    "nettools": { "summary": "기기의 응답 여부, Wake on LAN, 인터넷 속도 측정." },
+    "printer": { "summary": "네트워크 프린터: 현재 상태, 잉크와 토너, 인쇄한 페이지 수." },
+    "phones": { "summary": "Linux와 SMHUB에서, Wi-Fi에 연결된 휴대폰으로 누가 집에 있는지 알아요." },
+    "upnp": { "summary": "Sonos, UPnP·DLNA 플레이어, Denon과 Marantz 리시버, NAS·Plex·Jellyfin에 있는 음악, UPnP 공유기." },
+    "cast": { "summary": "Chromecast, Google과 Nest 스피커와 디스플레이, 스피커 그룹." },
+    "tv": { "summary": "LG webOS, Samsung Tizen, Android TV와 Google TV 기기." },
+    "spotify": { "summary": "Spotify 계정이 Spotify Connect 기기에서 재생하는 것." },
+    "p1": {
+      "summary": "P1 포트로 읽는 스마트 계량기와 그 뒤에 연결된 가스·수도 계량기. USB 케이블, 네트워크 브리지, 또는 HomeWizard P1 미터로 읽어요."
+    },
+    "solar": {
+      "summary": "내 네트워크에 있는 태양광 인버터, 하이브리드 인버터, 가정용 배터리: SunSpec을 통한 SMA, SolarEdge, KOSTAL 등, Fronius, Tesla Powerwall 2와 Powerwall+, Huawei, Sungrow."
+    },
+    "charging": { "summary": "OCPP 1.6J를 지원하는 월박스 충전기와 충전 관리자 evcc." },
+    "cars": { "summary": "제조사 서비스를 통한 Tesla, Volvo, Škoda, BMW, MINI 자동차." },
+    "influxdb": { "summary": "집의 측정값과 통계를 내 InfluxDB(버전 1, 2, 3)로 복사해요." },
+    "online": { "summary": "날씨, 비 레이더, 태양광 예보, 탄소 집약도, 전기 요금, 라디오 방송국, 웹 주소에서 가져온 값, 음성, 그리고 AI 모델 Claude와 Gemini." },
+    "calsync": {
+      "summary": "Nextcloud나 iCloud 같은 모든 CalDAV 서버와 양방향으로 동기화되는 캘린더, 그리고 공유 링크로 읽어 오는 캘린더."
+    },
+    "messages": { "summary": "Telegram, Slack, Teams, Element, 이메일, ntfy, Pushover, 또는 Discord나 Gotify 같은 웹 주소로 메시지를 보내요." },
+    "alexa": { "summary": "Echo 스피커와 디스플레이: 안내 방송, 방해 금지, 재생 중인 것." },
+    "tuya": { "summary": "Smart Life와 Tuya Smart 앱의 기기." },
+    "smartthings": { "summary": "SmartThings 집의 기기." },
+    "homeconnect": { "summary": "Bosch, Siemens, Neff 등의 Home Connect 앱 가전." },
+    "thinq": { "summary": "LG ThinQ 앱이 연결하는 LG 가전." },
+    "ring": { "summary": "Ring 초인종, 카메라, Ring Alarm." },
+    "roborock": { "summary": "Roborock 로봇 청소기, 방 구분과 물걸레 청소." },
+    "commands": { "summary": "기기의 프로그램을 명령, 센서, 스위치로 사용해요." },
+    "homes": { "summary": "다른 집에서 고른 기기를 이 집에서 실시간으로." },
+    "tailscale": { "summary": "Tailscale이나 Headscale로 허브를 tailnet에 연결해요." },
+    "wireguard": {
+      "summary": "HomeSM을 나만의 WireGuard 서버에 연결해, 그 서버에 연결된 기기에서 어디서든 집을 열어요."
+    },
+    "ddns": {
+      "summary": "나만의 이름이 계속 집을 가리키게 해요: DuckDNS, Cloudflare, deSEC, No-IP, Dynu 등."
+    }
+  },
+  "catalogue": {
+    "kinds": {
+      "device_descriptions": "기기 설명",
+      "recipe": "레시피"
+    },
+    "levels": {
+      "official": "공식 · HomeSM이 만들고 관리해요",
+      "community": "커뮤니티 · {author} 작성"
+    }
+  },
+  "footnotes": {
+    "memory": "{date}에 {machine}({board})에서 측정했어요. 기기 {devices}개가 있는 시험용 집에서 {product} {version}의 상주 메모리를 쟀어요. 코어, 휴대폰 프로그램, 그리고 Zigbee, Z-Wave, Matter, Thread 프로그램을 모두 더하면 {all}예요. Zigbee만 켜면 {zigbee}예요. 밖에서 집에 연결하는 Tailscale 프로그램은 {outside}를 더 써요.",
+    "fresh": "기기가 없는 새 집은 {fresh}를 사용해요. 프로그램은 켤 때에만 불러와요.",
+    "sizes": "다운로드 크기는 Linux 압축 파일의 크기예요. 디스크 공간은 프로그램 파일 크기로 추정한 값이고, 측정한 값은 아니에요.",
+    "context": "널리 쓰이는 오픈 홈 오토메이션 시스템이 Raspberry Pi나 가상 머신에 대해 공개한 최소 사양: {gb}. {date}에 확인했어요.",
+    "tailscale": "{date}에 {machine}에서 측정: HomeSM의 Tailscale 프로그램과 Tailscale 자체 앱의 상주 메모리."
+  },
+  "appLanguages": { "line": "앱 자체는 {count}개가 넘는 언어를 지원해요." }
+}

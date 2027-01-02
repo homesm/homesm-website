@@ -1,0 +1,509 @@
+{
+  "meta": {
+    "title": "Systemen voor het slimme huis vergeleken",
+    "description": "Wat er in HomeSM is ingebouwd, vergeleken met een doorsnee gesloten systeem voor het slimme huis en een doorsnee opensourcesysteem: instellen, schermen, gezinsleven, regels, energie, rechten, apparaten en updates, rij voor rij."
+  },
+  "hero": {
+    "eyebrow": "Vergelijking",
+    "title": "Vergelijk {product} met andere systemen.",
+    "lead": "Wat er in {product} is ingebouwd, van de eerste avond tot de stroomrekening, vergeleken met een doorsnee gesloten systeem en een doorsnee opensourcesysteem.",
+    "note": "De andere twee kolommen staan elk voor een doorsnee systeem van die soort. [Zo hebben we vergeleken](how)"
+  },
+  "short": {
+    "label": "In het kort: wat er in elk systeem is ingebouwd",
+    "rules": "Een regel veilig uitproberen, en botsende regels vinden",
+    "all_one": "{count} vergelijking",
+    "all_other": "Alle {count} vergelijkingen"
+  },
+  "cols": {
+    "what": "Functie",
+    "closed": "Gesloten systemen",
+    "open": "Andere opensourcesystemen",
+    "closedShort": "Gesloten",
+    "openShort": "Andere open source"
+  },
+  "marks": {
+    "yes": "Ingebouwd",
+    "part": "Deels, of met beperkingen",
+    "no": "Niet ingebouwd"
+  },
+  "nav": {
+    "label": "Groepen functies"
+  },
+  "fold_one": "{count} vergelijking",
+  "fold_other": "{count} vergelijkingen",
+  "groups": {
+    "start": {
+      "name": "Aan de slag",
+      "title": "Waar het op draait, en wat het van je vraagt."
+    },
+    "screens": {
+      "name": "Schermen",
+      "title": "De telefoon, de tablet, de muur."
+    },
+    "family": {
+      "name": "Gezinsleven",
+      "title": "Meer dan schakelaars."
+    },
+    "rules": {
+      "name": "Regels",
+      "title": "Maken, controleren, begrijpen."
+    },
+    "energy": {
+      "name": "Energie",
+      "title": "Niet alleen wat je verbruikt, maar ook wat het kost."
+    },
+    "people": {
+      "name": "Mensen",
+      "title": "Wie wat mag doen, waar en wanneer."
+    },
+    "homes": {
+      "name": "Veel huizen",
+      "title": "Het vakantiehuisje, je ouders, een appartementengebouw."
+    },
+    "devices": {
+      "name": "Apparaten",
+      "title": "Gemaakt voor jaren, niet voor één seizoen."
+    },
+    "safe": {
+      "name": "Gaat lang mee",
+      "title": "Als er iets misgaat."
+    },
+    "remote": {
+      "name": "Overal",
+      "title": "Van buitenaf en met AI, op jouw voorwaarden."
+    },
+    "build": {
+      "name": "Voor ontwikkelaars",
+      "title": "Bouw erop voort."
+    }
+  },
+  "rows": {
+    "runs": {
+      "what": "Draait op een computer die je al hebt",
+      "ours": "Eén klein programma voor Linux, Windows of Docker",
+      "closed": "Betaalde licentie; op Windows in een virtuele machine",
+      "open": "Op Windows alleen in een virtuele machine"
+    },
+    "phone": {
+      "what": "Een oude Android-telefoon of -tablet als hub",
+      "ours": "Eén app, vanaf Android 8; radio's via het netwerk"
+    },
+    "memory": {
+      "what": "Een minicomputer met {board} geheugen is genoeg",
+      "ours": "HomeSM gebruikt er minder dan {memory} van",
+      "closed": "Er moet {needs} vrij zijn",
+      "open": "Vraagt minstens {asks}"
+    },
+    "processors": {
+      "what": "Processors waarvoor het is gemaakt"
+    },
+    "notext": {
+      "what": "Apparaten, kamers en regels stel je in de app in",
+      "ours": "Geen tekstbestanden nodig",
+      "open": "Tekstbestand nodig voor sommige apparaten en functies"
+    },
+    "account": {
+      "what": "Werkt zonder onlineaccount",
+      "ours": "Een naam en een wachtwoord, thuis bewaard",
+      "closed": "Account nodig bij het instellen",
+      "open": "Met een account, thuis bewaard"
+    },
+    "offline": {
+      "what": "Blijft werken zonder internet",
+      "ours": "De apparaten thuis, de regels en de app",
+      "closed": "Thuis wel; de cloudversie niet"
+    },
+    "free": {
+      "what": "Gratis voor alles in huis",
+      "ours": "Geen limiet waarna je betaalt, back-ups inbegrepen",
+      "closed": "Gratis voor {devices} apparaten in de eigen cloud; de rest kost geld"
+    },
+    "open": {
+      "what": "Open source",
+      "ours": "Ook de programma's voor de radio's"
+    },
+    "homescreen": {
+      "what": "Een startscherm dat zichzelf opbouwt uit je kamers",
+      "ours": "Vanaf dag één klaar, en zelf aan te passen",
+      "closed": "Kamers verschijnen vanzelf; het startscherm vul je zelf"
+    },
+    "plan": {
+      "what": "Een live plattegrond",
+      "ours": "Getekend in de app: meubels, lampen die gloeien, zon door de ramen",
+      "closed": "Alleen via apps uit de community",
+      "open": "Zelf een plaatje toevoegen en elk icoon met de hand plaatsen"
+    },
+    "radar": {
+      "what": "Mensen zien bewegen op de plattegrond",
+      "ours": "Live van een radarsensor, nooit vastgelegd"
+    },
+    "wall": {
+      "what": "Een oude tablet als wandpaneel",
+      "ours": "In elke browser: pincode, klok, familiefoto's, 's nachts gedimd",
+      "closed": "Schermvullende weergave voor tablets, of een eigen controller",
+      "open": "Volledige kioskmodus alleen op iPad en iPhone"
+    },
+    "menu": {
+      "what": "Een eigen menu voor elke persoon, groep en soort scherm",
+      "closed": "Elke telefoon heeft zijn eigen startscherm",
+      "open": "Iedereen ordent de eigen zijbalk"
+    },
+    "chat": {
+      "what": "Een gezinschat waarin het huis meepraat",
+      "ours": "Het huis vertelt, vraagt en antwoordt, zonder externe dienst",
+      "closed": "Alleen pushberichten die je kunt beantwoorden"
+    },
+    "calendar": {
+      "what": "Een gezinsagenda",
+      "ours": "Markeert afspraken die botsen en toont het weer ter plaatse",
+      "closed": "Alleen via apps uit de community",
+      "open": "Afspraken maken, bewerken en herhalen; waarschuwt niet als ze botsen"
+    },
+    "caldav": {
+      "what": "De agenda's van het huis in de eigen agenda-app van je telefoon",
+      "ours": "Op Android via een gratis app; op de iPhone nog in de testfase"
+    },
+    "lists": {
+      "what": "Boodschappen en klusjes",
+      "ours": "Een modus voor in de winkel; beurten, sterren en beloningen voor klusjes",
+      "closed": "Alleen via apps uit de community",
+      "open": "Gewone to-dolijsten"
+    },
+    "kids": {
+      "what": "Een Kinderweergave",
+      "ours": "Grote plaatjes, de taakjes van vandaag met sterren, en de dag voorgelezen"
+    },
+    "holidays": {
+      "what": "Feestdagen en schoolvakanties",
+      "ours": "Ingebouwd, met de schoolvakanties van {countries} landen",
+      "closed": "Alleen via apps uit de community",
+      "open": "Feestdagen; schoolvakanties in weinig landen"
+    },
+    "wake": {
+      "what": "Een wekker die de agenda volgt",
+      "ours": "Eerder bij een vroege afspraak, stil op een vrije dag",
+      "closed": "Wekkers per dag van de week, los van de agenda"
+    },
+    "flow": {
+      "what": "Een regel als stroomschema tekenen, ook op je telefoon",
+      "ours": "Toont ook hoe een test verliep of wat de regel vannacht deed",
+      "closed": "Wel in de web-app, niet in de telefoonapp",
+      "open": "Het schema toont alleen wat de regel eerder deed"
+    },
+    "views": {
+      "what": "Dezelfde regel in meerdere weergaven",
+      "ours": "Eenvoudig, uitgebreid, stroomschema en tekst; wat je in één wijzigt, zie je in alle vier",
+      "closed": "Twee aparte editors",
+      "open": "Een visuele editor en tekst"
+    },
+    "checked": {
+      "what": "Controleert regels vóór het opslaan",
+      "ours": "Ontbrekende apparaten, foute waarden en eenheden, elk gemarkeerd op de plek zelf",
+      "closed": "Markeert kapotte kaarten en verbindingen",
+      "open": "Controleert velden; een ontbrekend apparaat blijkt pas als de regel draait"
+    },
+    "dry": {
+      "what": "Een regel proberen zonder iets te schakelen",
+      "ours": "Toont elke stap, verstuurt niets",
+      "closed": "Een test schakelt de echte apparaten",
+      "open": "Voorwaarden zie je live; een test schakelt de echte apparaten"
+    },
+    "replay": {
+      "what": "Een regel proberen op de afgelopen week",
+      "ours": "Toont wanneer hij gedraaid zou hebben, op basis van de geschiedenis"
+    },
+    "versions": {
+      "what": "Oudere versies van een regel",
+      "ours": "Wat er veranderde, in gewone zinnen, en een weg terug",
+      "closed": "Alleen via een app uit de community"
+    },
+    "waits": {
+      "what": "Een wachtende regel overleeft een herstart",
+      "ours": "Gaat verder waar hij gebleven was",
+      "closed": "De wachttijd gaat verloren",
+      "open": "De wachttijd gaat verloren"
+    },
+    "fight": {
+      "what": "Vindt twee regels die om één apparaat vechten",
+      "ours": "Noemt beide regels, het apparaat en hoe vaak"
+    },
+    "skip": {
+      "what": "‘Vanavond niet’ voor één geplande beurt, zoals de auto opladen",
+      "ours": "Eén tik in het energieplan voor vanavond, ongedaan te maken",
+      "closed": "Zet de regel uit, en denk eraan hem weer aan te zetten",
+      "open": "Zet de regel uit, en denk eraan hem weer aan te zetten"
+    },
+    "hunches": {
+      "what": "Stelt regels voor op basis van je gewoonten",
+      "ours": "Thuis uitgerekend, 's nachts en zonder AI"
+    },
+    "mode": {
+      "what": "Een modus voor het huis: thuis, afwezig, nacht of vakantie",
+      "ours": "Volgt de mensen die er wonen; een agenda kan de vakantie starten",
+      "closed": "Thuis, afwezig of slapend, per persoon",
+      "open": "Thuis of afwezig per persoon; modi alleen met een alarmsysteem"
+    },
+    "emptying": {
+      "what": "Wie zonder telefoon thuis is, telt niet als afwezig",
+      "ours": "Het huis kan wachten tot de sensoren niets meer merken",
+      "closed": "Alleen via apps uit de community",
+      "open": "Zelf bouwen"
+    },
+    "quiet": {
+      "what": "Stille uren voor het hele huis",
+      "ours": "Regels dimmen het licht, zetten het geluid zachter en sturen stille meldingen"
+    },
+    "adaptive": {
+      "what": "Lampen die het daglicht volgen",
+      "ours": "Kies de lampen, geen regel nodig",
+      "closed": "Alleen via apps uit de community",
+      "open": "Een oude functie, ingesteld in een tekstbestand"
+    },
+    "roomlight": {
+      "what": "Licht op beweging, zonder zelf een regel te maken",
+      "ours": "Eén scherm per kamer",
+      "closed": "Een schema met beweging als voorwaarde",
+      "open": "Een sjabloon voor een eenvoudige regel"
+    },
+    "needsnet": {
+      "what": "Zegt welke regels internet nodig hebben",
+      "open": "Markeert alleen integraties"
+    },
+    "why": {
+      "what": "Antwoord op ‘waarom gebeurde dit?’",
+      "ours": "De regel, de persoon of de knop erachter",
+      "closed": "Noemt de regel, niet de stappen"
+    },
+    "devcost": {
+      "what": "Wat elk apparaat en elke kamer kost",
+      "ours": "In geld, tegen de prijs van elk uur",
+      "closed": "Voor apparaten, niet voor kamers",
+      "open": "Het huis in geld, apparaten in kWh"
+    },
+    "alwayson": {
+      "what": "Wat het huis dag en nacht verbruikt",
+      "ours": "Het sluipverbruik, en wat dat per jaar kost",
+      "closed": "Stand-byverbruik van losse apparaten"
+    },
+    "bill": {
+      "what": "Controleert de stroomrekening van je leverancier",
+      "ours": "Voer hem in en zie waar hij afwijkt"
+    },
+    "budget": {
+      "what": "Een maandbudget",
+      "ours": "Zegt al vroeg waar de maand op uitkomt",
+      "closed": "Alleen via apps uit de community",
+      "open": "Alleen een prognose van een paar leveranciers"
+    },
+    "tariffs": {
+      "what": "Je echte tarief",
+      "ours": "Vast, per dagdeel, per kwartier, vaste leveringskosten, capaciteitstarief, teruglevering",
+      "closed": "Een vaste prijs of uurprijs, en teruglevering",
+      "open": "Een prijs of een prijssensor, en vaste kosten"
+    },
+    "besttime": {
+      "what": "De beste tijd vanavond voor wasmachine, vaatwasser en droger",
+      "ours": "Op basis van je verwachte zonnestroom of uurprijzen",
+      "closed": "Voorwaarden voor goedkope uren, om zelf mee te bouwen",
+      "open": "Alleen sensoren voor het goedkoopste uur, van een paar leveranciers"
+    },
+    "estimates": {
+      "what": "Verbruik van apparaten zonder meter",
+      "ours": "Gemeten: zet ze uit en aan, en leest de meter van het huis",
+      "closed": "Bekende modellen, of watts die je zelf invult"
+    },
+    "letter": {
+      "what": "Elke week een berichtje, elke maand een brief",
+      "ours": "Wat er veranderde, en de twee apparaten erachter",
+      "closed": "Alleen grafieken; er wordt niets verstuurd"
+    },
+    "alerts": {
+      "what": "Kant-en-klare energiewaarschuwingen",
+      "ours": "Zet aan wat je wilt: iets blijft aan, water blijft lopen, te weinig zonnestroom",
+      "closed": "Overbelaste fase, meter valt stil",
+      "open": "Voor deuren en rook, niet voor energie"
+    },
+    "import": {
+      "what": "Eerder verbruik uit een bestand van je leverancier",
+      "ours": "Leest het bestand uit het klantenportaal, tot {years} jaar terug",
+      "open": "Via onlineaccounts bij een paar leveranciers, niet uit een bestand"
+    },
+    "correct": {
+      "what": "Een foute meterstand corrigeren",
+      "ours": "Op nul zetten of uitsmeren, ongedaan te maken",
+      "closed": "De volledige dag wissen",
+      "open": "De juiste waarde invullen"
+    },
+    "games": {
+      "what": "Energie besparen als gezinsspel",
+      "ours": "Een stroomjacht voor kinderen, een zuinig uur voor iedereen"
+    },
+    "rights": {
+      "what": "Rechten per kamer en per apparaat",
+      "ours": "Zien, bedienen, instellen of alles",
+      "closed": "Vier rollen voor het hele huis",
+      "open": "Beheerder of niet"
+    },
+    "protected": {
+      "what": "Een apart recht voor sloten, alarmen en garagedeuren",
+      "ours": "Kinderen bedienen de lampen, niet het deurslot",
+      "open": "Hooguit een code, als het slot die heeft"
+    },
+    "hours": {
+      "what": "Rechten voor bepaalde dagen en uren",
+      "ours": "De schoonmaker: alleen op dinsdagochtend",
+      "closed": "Alleen voor gasten, voor het hele huis",
+      "open": "Alleen deurcodes op Matter-sloten"
+    },
+    "groups": {
+      "what": "Groepen mensen, met subgroepen die hun rechten erven",
+      "ours": "Weekendgasten mogen wat alle gasten mogen, en meer",
+      "closed": "Vier vaste rollen"
+    },
+    "places": {
+      "what": "De kaart van wie waar is, laat geen spoor na",
+      "ours": "Alleen de laatste plaats, nooit opgeslagen",
+      "closed": "Geen kaart; de telefoon meldt alleen thuis of afwezig",
+      "open": "Thuis bewaard, maar blijft {days} dagen in de geschiedenis"
+    },
+    "unlock": {
+      "what": "De deur ontgrendelen als iemand thuiskomt",
+      "ours": "Vraagt het aan wie thuiskomt; zonder ja gaat er niets open",
+      "closed": "De vraag bouw je zelf",
+      "open": "Een sjabloon voor de vraag; de rest bouw je zelf"
+    },
+    "homes": {
+      "what": "Wisselen tussen meerdere huizen in de app",
+      "ours": "Bedien je kantoor, je vakantiehuis of het appartement van je ouders; tot {homes} huizen dicht bij elkaar kunnen één hub delen",
+      "closed": "Ja, maar elk huis heeft een eigen hub of licentie nodig",
+      "open": "Ja, in de telefoonapp; elk huis heeft een eigen installatie nodig"
+    },
+    "flats": {
+      "what": "Een appartementengebouw",
+      "ours": "Bewoners die verhuizen, en apparaten die het hele gebouw deelt"
+    },
+    "linked": {
+      "what": "Huizen die gekozen apparaten delen",
+      "ours": "Live, met de rechten die je aan het andere huis geeft",
+      "closed": "Tussen de eigen hubs, met minder functies",
+      "open": "Via MQTT, ingesteld in een tekstbestand"
+    },
+    "replace": {
+      "what": "Een kapot apparaat vervangen door een nieuw",
+      "ours": "Het nieuwe neemt naam, kamer, regels, schermen en geschiedenis over",
+      "closed": "Alleen Zigbee-apparaten van hetzelfde model",
+      "open": "Automatisch voor één apparaatfamilie, de rest met de hand"
+    },
+    "networks": {
+      "what": "Tot {networks} Zigbee-netwerken tegelijk",
+      "ours": "Elk met een eigen radio, bijvoorbeeld één per verdieping",
+      "closed": "Eén",
+      "open": "Eén ingebouwd; voor meer zijn extra servers nodig"
+    },
+    "takeover": {
+      "what": "Een Zigbee-netwerk meenemen uit een ander systeem zonder opnieuw te koppelen",
+      "ours": "Uit de radiostick zelf, of uit een back-up van het oude systeem",
+      "closed": "Alleen van een oudere hub van hetzelfde merk",
+      "open": "Alleen uit een back-up die het zelf maakte"
+    },
+    "netmap": {
+      "what": "Zien hoe het radionetwerk in elkaar zit",
+      "ours": "Zigbee en Thread, op de plattegrond",
+      "closed": "Een tabel in de tools voor ontwikkelaars",
+      "open": "Zigbee en Z-Wave, als diagram"
+    },
+    "describe": {
+      "what": "Een onbekend apparaat toevoegen zonder te programmeren",
+      "ours": "HTTP, MQTT of Modbus, in een editor die het op het apparaat uitprobeert",
+      "closed": "Alleen als algemeen Zigbee- of Z-Wave-apparaat",
+      "open": "MQTT in de app; HTTP en Modbus in een tekstbestand"
+    },
+    "silent": {
+      "what": "Hulp als een apparaat niet meer reageert",
+      "ours": "Stap voor stap begeleid, of een lijst om na te lopen",
+      "closed": "Waarschuwt; de reparatie start je zelf",
+      "open": "Toont de reden en sinds wanneer"
+    },
+    "undo": {
+      "what": "Ongedaan maken",
+      "ours": "De meeste wijzigingen in je huis, tot een jaar terug",
+      "closed": "Alleen zolang de editor open is",
+      "open": "Alleen zolang de editor open is"
+    },
+    "crash": {
+      "what": "Eén integratie die crasht, legt de rest niet stil",
+      "ours": "Elke integratie draait apart en wordt opnieuw gestart",
+      "closed": "Elke app draait apart",
+      "open": "De meeste fouten worden opgevangen, maar alles draait in één proces"
+    },
+    "backup": {
+      "what": "Een gratis back-up met de radionetwerken erin",
+      "ours": "Eén druk op de knop, één bestand",
+      "closed": "Handmatig via USB; een nachtelijke back-up kost extra",
+      "open": "Ook Zigbee; van de Z-Wave-stick maak je apart een back-up"
+    },
+    "updates": {
+      "what": "Updates alleen wanneer jij het zegt",
+      "ours": "Niets werkt zichzelf bij",
+      "closed": "Automatisch, tot je dat uitzet",
+      "open": "Ja, behalve één systeemonderdeel dat zichzelf bijwerkt"
+    },
+    "vpn": {
+      "what": "Je huis van buitenaf bereiken, zonder abonnement",
+      "ours": "Tailscale, je eigen WireGuard-server of dynamische DNS, in te stellen in de app",
+      "closed": "Via de cloud van de fabrikant",
+      "open": "Dynamische DNS is ingebouwd, een VPN is extra software"
+    },
+    "aidraft": {
+      "what": "Regels geschreven door AI wachten op jouw goedkeuring",
+      "ours": "Een concept doet niets totdat jij het goedkeurt",
+      "closed": "Ze gaan meteen in",
+      "open": "Ze gaan meteen in"
+    },
+    "airights": {
+      "what": "Een AI-assistent met alleen jouw eigen rechten",
+      "ours": "En sloten, alarmen en garagedeuren vragen om jouw bevestiging",
+      "closed": "Aangemeld met jouw account",
+      "open": "Controleert je account, maar kent slechts twee niveaus"
+    },
+    "anylang": {
+      "what": "Integraties schrijven in elke programmeertaal",
+      "ours": "Een eigen programma achter een gedocumenteerd protocol",
+      "closed": "JavaScript, TypeScript of Python",
+      "open": "Python; andere talen via MQTT of de API"
+    },
+    "openapi": {
+      "what": "De API als OpenAPI-bestand",
+      "ours": "Getoetst aan het draaiende programma",
+      "closed": "Gedocumenteerd, in een eigen formaat"
+    },
+    "cards": {
+      "what": "Kaarten van anderen",
+      "ours": "Elk in een kader dat nergens anders bij kan",
+      "closed": "Widgets uit de eigen appwinkel",
+      "open": "Draaien met volledige toegang tot de pagina"
+    }
+  },
+  "how": {
+    "eyebrow": "Zo hebben we vergeleken",
+    "title": "Wat meetelt, en wat niet.",
+    "one": {
+      "title": "Een doorsnee systeem van elke soort",
+      "text": "De andere twee kolommen beschrijven elk een doorsnee systeem van die soort, zoals het op {date} was. Andere systemen doen misschien meer, of minder."
+    },
+    "addons": {
+      "title": "Alleen wat is ingebouwd",
+      "text": "Uitbreidingen uit de community kunnen bij elk systeem sommige gaten vullen. Ze tellen niet mee."
+    },
+    "doubt": {
+      "title": "Bij twijfel in het voordeel van de ander",
+      "text": "Waar twee tekens mogelijk waren, kreeg het andere systeem het betere."
+    },
+    "off": {
+      "title": "Sommige dingen wachten op jou",
+      "text": "Een deel van wat er in {product} is ingebouwd, zoals de chat en Energie, staat uit tot je het aanzet."
+    },
+    "wrong": "Klopt hier iets niet, of is er iets verouderd? [Laat het ons weten op GitHub](github)."
+  }
+}

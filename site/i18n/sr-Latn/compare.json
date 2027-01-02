@@ -1,0 +1,511 @@
+{
+  "meta": {
+    "title": "Poređenje sistema za pametni dom",
+    "description": "Šta je ugrađeno u HomeSM, u poređenju sa dva tipična sistema za pametni dom, jednim zatvorenog i jednim otvorenog koda: podešavanje, ekrani, porodični život, pravila, energija, prava, uređaji i ažuriranja, red po red."
+  },
+  "hero": {
+    "eyebrow": "Poređenje",
+    "title": "Uporedite {product} sa drugima.",
+    "lead": "Šta {product} ima ugrađeno, od prve večeri do računa za struju, u poređenju sa tipičnim sistemom zatvorenog koda i tipičnim sistemom otvorenog koda.",
+    "note": "Druge dve kolone predstavljaju po jedan tipičan sistem svoje vrste. [Kako smo poredili](how)"
+  },
+  "short": {
+    "label": "Ukratko: šta koji sistem ima ugrađeno",
+    "rules": "Bezbedno isprobajte pravila i nađite ona u sukobu",
+    "all_one": "Svih {count} poređenje",
+    "all_few": "Sva {count} poređenja",
+    "all_other": "Svih {count} poređenja"
+  },
+  "cols": {
+    "what": "Mogućnost",
+    "closed": "Sistemi zatvorenog koda",
+    "open": "Drugi sistemi otvorenog koda",
+    "closedShort": "Zatvoreni",
+    "openShort": "Drugi otvoreni"
+  },
+  "marks": {
+    "yes": "Ugrađeno",
+    "part": "Delimično ili uz ograničenja",
+    "no": "Nije ugrađeno"
+  },
+  "nav": {
+    "label": "Grupe mogućnosti"
+  },
+  "fold_one": "{count} poređenje",
+  "fold_few": "{count} poređenja",
+  "fold_other": "{count} poređenja",
+  "groups": {
+    "start": {
+      "name": "Prvi koraci",
+      "title": "Na čemu radi i šta traži od vas."
+    },
+    "screens": {
+      "name": "Ekrani",
+      "title": "Telefon, tablet, zid."
+    },
+    "family": {
+      "name": "Porodični život",
+      "title": "Više od prekidača."
+    },
+    "rules": {
+      "name": "Pravila",
+      "title": "Da ih napravite, proverite i razumete."
+    },
+    "energy": {
+      "name": "Energija",
+      "title": "Ne samo koliko trošite, već i koliko to košta."
+    },
+    "people": {
+      "name": "Ljudi",
+      "title": "Ko šta sme, gde i kada."
+    },
+    "homes": {
+      "name": "Mnogo domova",
+      "title": "Vikendica, roditelji, stambena zgrada."
+    },
+    "devices": {
+      "name": "Uređaji",
+      "title": "Napravljeno da traje godinama, ne jednu sezonu."
+    },
+    "safe": {
+      "name": "Pouzdanost",
+      "title": "Kada nešto krene naopako."
+    },
+    "remote": {
+      "name": "Bilo odakle",
+      "title": "Spolja i uz AI, pod vašim uslovima."
+    },
+    "build": {
+      "name": "Za programere",
+      "title": "Gradite dalje na njemu."
+    }
+  },
+  "rows": {
+    "runs": {
+      "what": "Radi na računaru koji već imate",
+      "ours": "Jedan mali program za Linux, Windows ili Docker",
+      "closed": "Licenca se plaća; na Windowsu u virtuelnoj mašini",
+      "open": "Na Windowsu samo u virtuelnoj mašini"
+    },
+    "phone": {
+      "what": "Stari Android telefon ili tablet kao hab",
+      "ours": "Jedna aplikacija, za Android 8 ili noviji; radio-adapteri preko mreže"
+    },
+    "memory": {
+      "what": "Dovoljan je mali računar na pločici sa {board} memorije",
+      "ours": "HomeSM od toga zauzima manje od {memory}",
+      "closed": "Treba {needs} slobodne memorije",
+      "open": "Traži najmanje {asks}"
+    },
+    "processors": {
+      "what": "Procesori za koje je napravljen"
+    },
+    "notext": {
+      "what": "Uređaji, prostorije i pravila podešavaju se u aplikaciji",
+      "ours": "Bez uređivanja tekstualnih datoteka",
+      "open": "Neki uređaji i mogućnosti traže tekstualnu datoteku"
+    },
+    "account": {
+      "what": "Radi bez onlajn naloga",
+      "ours": "Ime i lozinka koji se čuvaju kod kuće",
+      "closed": "Nalog je potreban za podešavanje",
+      "open": "Uz nalog koji se čuva kod kuće"
+    },
+    "offline": {
+      "what": "Nastavlja da radi bez interneta",
+      "ours": "Uređaji kod kuće, pravila i aplikacija",
+      "closed": "Kod kuće da; verzija u oblaku prestaje da radi"
+    },
+    "free": {
+      "what": "Sve mogućnosti u domu su besplatne",
+      "ours": "Ništa se ne doplaćuje, ni rezervne kopije",
+      "closed": "Besplatno za {devices} uređaja u njegovom oblaku; inače se plaća"
+    },
+    "open": {
+      "what": "Otvoreni kod",
+      "ours": "I programi za radio-adaptere"
+    },
+    "homescreen": {
+      "what": "Početni ekran koji se sam slaže prema vašim prostorijama",
+      "ours": "Spreman od prvog dana, menjate ga po želji",
+      "closed": "Spisak prostorija nastaje sam; početni ekran popunjavate vi"
+    },
+    "plan": {
+      "what": "Plan sprata uživo",
+      "ours": "Crta se u aplikaciji: nameštaj, lampe koje sijaju, sunce kroz prozore",
+      "closed": "Samo uz aplikacije zajednice",
+      "open": "Dodajte sliku i ručno postavite svaku ikonicu"
+    },
+    "radar": {
+      "what": "Kretanje ljudi na planu sprata",
+      "ours": "Uživo sa radarskog senzora, nikada se ne beleži"
+    },
+    "wall": {
+      "what": "Stari tablet kao zidni panel",
+      "ours": "U bilo kom pregledaču: PIN, sat, porodične fotografije, zatamnjenje noću",
+      "closed": "Režim celog ekrana za tablete ili sopstveni kontroler",
+      "open": "Potpun kiosk režim samo za iPad i iPhone"
+    },
+    "menu": {
+      "what": "Poseban meni za svaku osobu, grupu i vrstu ekrana",
+      "closed": "Svaki telefon ima svoj početni ekran",
+      "open": "Svako sam ređa stavke svoje bočne trake"
+    },
+    "chat": {
+      "what": "Porodični čet u kom učestvuje i dom",
+      "ours": "Dom javlja, pita i odgovara, bez spoljnih usluga",
+      "closed": "Samo obaveštenja na koja možete da odgovorite"
+    },
+    "calendar": {
+      "what": "Porodični kalendar",
+      "ours": "Označava preklapanja i pokazuje kakvo je vreme na mestu događaja",
+      "closed": "Samo uz aplikacije zajednice",
+      "open": "Dodavanje, izmena i ponavljanje događaja; bez upozorenja na preklapanje"
+    },
+    "caldav": {
+      "what": "Kalendari doma u kalendarskoj aplikaciji vašeg telefona",
+      "ours": "Na Androidu uz besplatnu aplikaciju; za iPhone se još testira"
+    },
+    "lists": {
+      "what": "Kupovina i kućni poslovi",
+      "ours": "Režim za odlazak u kupovinu; za poslove: ko je na redu, zvezdice i nagrade",
+      "closed": "Samo uz aplikacije zajednice",
+      "open": "Obični spiskovi zadataka"
+    },
+    "kids": {
+      "what": "Prikaz za decu",
+      "ours": "Velike slike, današnja zaduženja sa zvezdicama i dan pročitan naglas"
+    },
+    "holidays": {
+      "what": "Državni praznici i školski raspusti",
+      "ours": "Ugrađeni, sa školskim raspustima za {countries} zemalja",
+      "closed": "Samo uz aplikacije zajednice",
+      "open": "Državni praznici; školski raspusti za mali broj zemalja"
+    },
+    "wake": {
+      "what": "Budilnik koji prati kalendar",
+      "ours": "Zvoni ranije za rani događaj, a ćuti na slobodan dan",
+      "closed": "Budilnici po danima u sedmici; ne prate kalendar"
+    },
+    "flow": {
+      "what": "Nacrtajte pravilo kao dijagram toka, i na telefonu",
+      "ours": "Pokazuje i kako je prošla proba ili sinoćnje pokretanje",
+      "closed": "U veb-aplikaciji, ne i u aplikaciji za telefon",
+      "open": "Dijagram samo prikazuje ranija pokretanja"
+    },
+    "views": {
+      "what": "Isto pravilo u više prikaza",
+      "ours": "Jednostavno, napredno, dijagram toka i tekst; izmena u jednom vidi se u svima",
+      "closed": "Dva odvojena uređivača",
+      "open": "Vizuelni uređivač i tekst"
+    },
+    "checked": {
+      "what": "Provera pravila pre čuvanja",
+      "ours": "Uređaji koji nedostaju, pogrešne vrednosti i jedinice, sve označeno na svom mestu",
+      "closed": "Označava neispravne kartice i veze",
+      "open": "Polja se proveravaju; uređaj koji nedostaje primeti se tek kada se pravilo pokrene"
+    },
+    "dry": {
+      "what": "Isprobajte pravilo bez paljenja i gašenja uređaja",
+      "ours": "Prikazuje svaki korak, ne šalje ništa",
+      "closed": "Probno pokretanje zaista pali i gasi uređaje",
+      "open": "Uslovi se vide uživo; probno pokretanje zaista pali i gasi uređaje"
+    },
+    "replay": {
+      "what": "Isprobajte pravilo na protekloj sedmici",
+      "ours": "Pokazuje kada bi se pokrenulo, prema onome što je dom zabeležio"
+    },
+    "versions": {
+      "what": "Starije verzije pravila",
+      "ours": "Šta se promenilo, opisano rečenicama, i povratak na staro",
+      "closed": "Samo uz aplikaciju zajednice"
+    },
+    "waits": {
+      "what": "Ponovno pokretanje ne prekida pravilo koje čeka",
+      "ours": "Nastavlja tamo gde je stalo",
+      "closed": "Čekanje se gubi",
+      "open": "Čekanje se gubi"
+    },
+    "fight": {
+      "what": "Pronalazi dva pravila koja se otimaju oko jednog uređaja",
+      "ours": "Navodi oba pravila, uređaj i koliko često"
+    },
+    "skip": {
+      "what": "„Večeras ne“ za jedno planirano pokretanje, na primer punjenje automobila",
+      "ours": "Jedan dodir u večerašnjem planu energije, i može da se poništi",
+      "closed": "Isključite pravilo i ne zaboravite da ga ponovo uključite",
+      "open": "Isključite pravilo i ne zaboravite da ga ponovo uključite"
+    },
+    "hunches": {
+      "what": "Predlaže pravila na osnovu vaših navika",
+      "ours": "Do predloga dolazi noću, kod kuće, bez AI"
+    },
+    "mode": {
+      "what": "Režim doma: kod kuće, odsutni, noć ili odmor",
+      "ours": "Ravna se prema ukućanima; kalendar može da pokrene odmor",
+      "closed": "Za svaku osobu: kod kuće, odsutna ili spava",
+      "open": "Za svaku osobu: kod kuće ili odsutna; režimi samo uz alarm"
+    },
+    "emptying": {
+      "what": "Ko je kod kuće bez telefona, ne računa se kao odsutan",
+      "ours": "Dom može da sačeka da se senzori smire",
+      "closed": "Samo uz aplikacije zajednice",
+      "open": "Napravite to sami"
+    },
+    "quiet": {
+      "what": "Tihi sati za ceo dom",
+      "ours": "Pravila prigušuju svetla, stišavaju zvuk i poruke šalju nečujno"
+    },
+    "adaptive": {
+      "what": "Svetla koja prate dnevnu svetlost",
+      "ours": "Izaberite svetla, pravilo nije potrebno",
+      "closed": "Samo uz aplikacije zajednice",
+      "open": "Stara funkcija, podešava se u tekstualnoj datoteci"
+    },
+    "roomlight": {
+      "what": "Svetla koja reaguju na pokret, bez pisanja pravila",
+      "ours": "Jedan ekran za svaku prostoriju",
+      "closed": "Raspored sa pokretom kao uslovom",
+      "open": "Šablon za jednostavno pravilo"
+    },
+    "needsnet": {
+      "what": "Kaže kojim pravilima treba internet",
+      "open": "Označava samo integracije"
+    },
+    "why": {
+      "what": "Odgovara na pitanje „Zašto se ovo desilo?“",
+      "ours": "Pravilo, osoba ili dugme koje stoji iza toga",
+      "closed": "Navodi pravilo, ali ne i njegove korake"
+    },
+    "devcost": {
+      "what": "Koliko vas košta svaki uređaj i svaka prostorija",
+      "ours": "U novcu, po ceni za svaki sat",
+      "closed": "Za uređaje, ne i za prostorije",
+      "open": "Za dom u novcu, za uređaje u kWh"
+    },
+    "alwayson": {
+      "what": "Koliko dom troši danonoćno",
+      "ours": "Stalna potrošnja i koliko to košta godišnje",
+      "closed": "Potrošnja u mirovanju, po uređaju"
+    },
+    "bill": {
+      "what": "Proverava račun za struju od snabdevača",
+      "ours": "Unesite ga i vidite gde se razlikuje"
+    },
+    "budget": {
+      "what": "Mesečni budžet",
+      "ours": "Rano javlja kuda mesec ide",
+      "closed": "Samo uz aplikacije zajednice",
+      "open": "Samo prognoza od nekoliko snabdevača"
+    },
+    "tariffs": {
+      "what": "Vaša stvarna tarifa",
+      "ours": "Fiksna, po dobu dana ili na 15 minuta, uz stalnu naknadu, obračunsku snagu i otkup viška struje",
+      "closed": "Fiksna ili satna cena i otkup viška struje",
+      "open": "Cena ili senzor cene, i fiksni troškovi"
+    },
+    "besttime": {
+      "what": "Najbolje vreme večeras za veš-mašinu, mašinu za sudove i sušilicu",
+      "ours": "Prema vašoj solarnoj prognozi ili cenama po satu",
+      "closed": "Uslovi za jeftine sate, pravilo pravite sami",
+      "open": "Samo senzori najjeftinijeg sata, od nekoliko snabdevača"
+    },
+    "estimates": {
+      "what": "Potrošnja uređaja bez merača",
+      "ours": "Izmereno: isključuje ih i uključuje, i čita brojilo doma",
+      "closed": "Poznati modeli ili vati koje sami unesete"
+    },
+    "letter": {
+      "what": "Kratka poruka svake sedmice, pismo svakog meseca",
+      "ours": "Šta se promenilo i koja dva uređaja stoje iza toga",
+      "closed": "Samo grafikoni; ništa se ne šalje"
+    },
+    "alerts": {
+      "what": "Gotova upozorenja o energiji",
+      "ours": "Uključite koja želite: uređaj ostao uključen, voda teče, paneli slabo rade",
+      "closed": "Preopterećena faza, utihnulo brojilo",
+      "open": "Za vrata i dim, ne za energiju"
+    },
+    "import": {
+      "what": "Ranija potrošnja energije iz datoteke vašeg snabdevača",
+      "ours": "Čita datoteku sa portala snabdevača, do {years} god. unazad",
+      "open": "Sa onlajn naloga nekoliko snabdevača, ne iz datoteke"
+    },
+    "correct": {
+      "what": "Ispravka pogrešnog očitavanja brojila",
+      "ours": "Nula ili podela po satima; može da se poništi",
+      "closed": "Brisanje celog dana",
+      "open": "Unos tačne vrednosti"
+    },
+    "games": {
+      "what": "Štednja energije kao porodična igra",
+      "ours": "Za decu lov na struju, za sve sat štednje"
+    },
+    "rights": {
+      "what": "Prava po prostoriji i po uređaju",
+      "ours": "Gledanje, korišćenje, podešavanje ili sve",
+      "closed": "Četiri uloge za ceo dom",
+      "open": "Administrator ili ne"
+    },
+    "protected": {
+      "what": "Brave, alarmi i garažna vrata traže posebno pravo",
+      "ours": "Deca upravljaju lampama, ali ne i bravom na vratima",
+      "open": "Najviše šifra, tamo gde je brava ima"
+    },
+    "hours": {
+      "what": "Prava za određene dane i sate",
+      "ours": "Pomoć u kući: samo utorkom pre podne",
+      "closed": "Samo za goste, i to za ceo dom",
+      "open": "Samo šifre za vrata na Matter bravama"
+    },
+    "groups": {
+      "what": "Grupe i podgrupe ljudi, sa nasleđenim pravima",
+      "ours": "Vikend-gosti smeju sve što i ostali gosti, i još ponešto",
+      "closed": "Četiri fiksne uloge"
+    },
+    "places": {
+      "what": "Mapa sa ljudima ne ostavlja trag kretanja",
+      "ours": "Zna se samo poslednja lokacija, a ni ona se nikada ne čuva",
+      "closed": "Bez mape; telefon javlja samo da li ste kod kuće",
+      "open": "Čuva se kod kuće, ali ostaje {days} dana u istoriji"
+    },
+    "unlock": {
+      "what": "Otključavanje kada neko dolazi kući",
+      "ours": "Pita osobu koja stiže; bez njenog „da“ ništa se ne otvara",
+      "closed": "Pitanje pravite sami",
+      "open": "Šablon za pitanje; ostalo pravite sami"
+    },
+    "homes": {
+      "what": "Prebacivanje između više domova u aplikaciji",
+      "ours": "Upravljajte kancelarijom, vikendicom ili stanom roditelja; do {homes} obližnjih domova može da deli jedan hab",
+      "closed": "Da, ali svakom domu treba sopstveni hab ili licenca",
+      "open": "Da, u aplikaciji za telefon; svakom domu treba sopstvena instalacija"
+    },
+    "flats": {
+      "what": "Stambena zgrada",
+      "ours": "Useljenje i iseljenje stanara, kao i zajednički uređaji zgrade"
+    },
+    "linked": {
+      "what": "Domovi koji dele izabrane uređaje",
+      "ours": "Uživo, sa pravima koja date drugom domu",
+      "closed": "Između sopstvenih habova, sa manje mogućnosti",
+      "open": "Preko MQTT-a, podešeno u tekstualnoj datoteci"
+    },
+    "replace": {
+      "what": "Zamenite pokvaren uređaj novim",
+      "ours": "Novi preuzima naziv, prostoriju, pravila, ekrane i istoriju",
+      "closed": "Samo Zigbee uređaji istog modela",
+      "open": "Automatski za jednu porodicu uređaja, za ostale ručno"
+    },
+    "networks": {
+      "what": "Do {networks} Zigbee mreža istovremeno",
+      "ours": "Svaka na svom radio-adapteru, na primer po jedna za svaki sprat",
+      "closed": "Jedna",
+      "open": "Jedna je ugrađena; za više trebaju dodatni serveri"
+    },
+    "takeover": {
+      "what": "Preuzimanje Zigbee mreže iz drugog sistema bez ponovnog uparivanja",
+      "ours": "Sa samog radio-adaptera ili iz rezervne kopije starog sistema",
+      "closed": "Samo sa starijeg haba istog proizvođača",
+      "open": "Samo iz rezervne kopije koju je sam napravio"
+    },
+    "netmap": {
+      "what": "Pogledajte kako je radio-mreža povezana",
+      "ours": "Zigbee i Thread, na planu sprata",
+      "closed": "Tabela u alatima za programere",
+      "open": "Zigbee i Z-Wave, kao dijagram"
+    },
+    "describe": {
+      "what": "Dodajte nepoznat uređaj bez programiranja",
+      "ours": "HTTP, MQTT ili Modbus, u uređivaču koji opis isprobava na uređaju",
+      "closed": "Samo generički Zigbee i Z-Wave uređaji",
+      "open": "MQTT u aplikaciji; HTTP i Modbus u tekstualnoj datoteci"
+    },
+    "silent": {
+      "what": "Pomoć kada uređaj prestane da odgovara",
+      "ours": "Vodi vas korak po korak ili daje spisak za proveru",
+      "closed": "Upozorava; popravku pokrećete sami",
+      "open": "Pokazuje razlog i od kada traje"
+    },
+    "undo": {
+      "what": "Poništavanje promena",
+      "ours": "Većina promena u domu, do godinu dana unazad",
+      "closed": "Samo dok je uređivač otvoren",
+      "open": "Samo dok je uređivač otvoren"
+    },
+    "crash": {
+      "what": "Kada jedna integracija otkaže, ostalo nastavlja da radi",
+      "ours": "Svaka radi zasebno, a kada stane, ponovo se pokreće",
+      "closed": "Svaka aplikacija radi zasebno",
+      "open": "Većina grešaka se ne širi, ali sve integracije dele isti proces"
+    },
+    "backup": {
+      "what": "Besplatna rezervna kopija sa radio-mrežama",
+      "ours": "Jedan dodir, jedna datoteka",
+      "closed": "Ručno preko USB-a; noćne se doplaćuju",
+      "open": "Sadrži i Zigbee; kopija Z-Wave adaptera pravi se posebno"
+    },
+    "updates": {
+      "what": "Ažuriranja samo kada vi kažete",
+      "ours": "Ništa se ne ažurira samo od sebe",
+      "closed": "Automatska dok to ne isključite",
+      "open": "Da, osim jednog dela sistema koji se sam ažurira"
+    },
+    "vpn": {
+      "what": "Pristup domu spolja, bez pretplate",
+      "ours": "Tailscale, sopstveni WireGuard server ili dinamički DNS; podešava se u aplikaciji",
+      "closed": "Preko oblaka proizvođača",
+      "open": "Dinamički DNS je ugrađen, VPN je dodatni softver"
+    },
+    "aidraft": {
+      "what": "Pravila koja napiše AI čekaju vaše odobrenje",
+      "ours": "Nacrt ne radi ništa dok ga ne odobrite",
+      "closed": "Važe odmah",
+      "open": "Važe odmah"
+    },
+    "airights": {
+      "what": "AI asistent koji ima samo vaša prava",
+      "ours": "Pritom brave, alarmi i garažna vrata traže vašu potvrdu",
+      "closed": "Prijavljen kao vi",
+      "open": "Proverava vaš nalog, ali zna samo za dva nivoa"
+    },
+    "anylang": {
+      "what": "Napišite integraciju u bilo kom programskom jeziku",
+      "ours": "Zaseban program iza dokumentovanog protokola",
+      "closed": "JavaScript, TypeScript ili Python",
+      "open": "Python; drugi jezici preko MQTT-a ili API-ja"
+    },
+    "openapi": {
+      "what": "API kao OpenAPI datoteka",
+      "ours": "Proverena prema programu koji radi",
+      "closed": "Dokumentovan, u sopstvenom formatu"
+    },
+    "cards": {
+      "what": "Kartice koje su napravili drugi",
+      "ours": "Svaka u svom okviru, bez pristupa bilo čemu drugom",
+      "closed": "Vidžeti iz njegove prodavnice aplikacija",
+      "open": "Rade uz pun pristup stranici"
+    }
+  },
+  "how": {
+    "eyebrow": "Kako smo poredili",
+    "title": "Šta se računa, a šta ne.",
+    "one": {
+      "title": "Po jedan tipičan sistem svake vrste",
+      "text": "Svaka od druge dve kolone opisuje kakav je na dan {date} bio jedan tipičan sistem svoje vrste. Drugi možda umeju više, a možda i manje."
+    },
+    "addons": {
+      "title": "Samo ono što je ugrađeno",
+      "text": "Dodaci zajednice mogu da popune neke praznine, kod svih sistema. Oni se ne računaju."
+    },
+    "doubt": {
+      "title": "U slučaju sumnje, u korist drugih",
+      "text": "Tamo gde je oznaka mogla da se protumači na dva načina, drugi sistem je dobio bolju."
+    },
+    "off": {
+      "title": "Neke stvari čekaju na vas",
+      "text": "Deo onoga što {product} ima ugrađeno, kao što su Čet i Energija, isključen je dok ga ne uključite."
+    },
+    "wrong": "Nešto ovde nije tačno ili je zastarelo? [Javite nam na GitHubu](github)."
+  }
+}

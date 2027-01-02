@@ -1,0 +1,146 @@
+{
+  "meta": {
+    "title": "Intégrations et place de marché",
+    "description": "Comment HomeSM connecte vos appareils grâce aux intégrations incluses, ce qu'est la place de marché, comment en installer un élément et comment partager ce que vous avez fait."
+  },
+  "hero": {
+    "eyebrow": "Place de marché",
+    "title": "Déjà intégré, et ouvert à tous.",
+    "lead": "Les intégrations connectent vos appareils et vos services. Elles font partie de HomeSM : il n'y a rien à chercher et rien à installer. La place de marché est ouverte à tous. Partagez ce que vous avez fait, et utilisez ce que d'autres ont fait."
+  },
+  "parts": {
+    "eyebrow": "Deux parties",
+    "title": "Intégré, ou venu de la place de marché.",
+    "questions": {
+      "what": "Ce que c'est",
+      "who": "Qui le fait",
+      "run": "Comment ça fonctionne",
+      "get": "Comment l'obtenir",
+      "update": "Comment se fait la mise à jour"
+    },
+    "builtin": {
+      "title": "Les intégrations incluses",
+      "what": "La partie de HomeSM qui parle avec un type d'appareil ou de service : une norme sans fil comme Bluetooth, les lampes d'un fabricant ou un calendrier en ligne.",
+      "who": "Le projet HomeSM. Elles sont livrées avec chaque version.",
+      "run": "Chacune est un petit programme à part, qui ne tourne que si elle est activée. Si l'une tombe en panne, vos règles et l'app continuent de fonctionner.",
+      "get": "Elles sont déjà là. Choisissez un appareil à ajouter, et HomeSM active ce qu'il lui faut.",
+      "update": "En même temps que HomeSM."
+    },
+    "market": {
+      "title": "La place de marché",
+      "what": "Des choses utiles faites pour les autres : une app, la description d'un appareil ou une règle toute prête.",
+      "who": "Tout le monde. Chaque élément indique qui l'a fait, et s'il vient de HomeSM ou de la communauté.",
+      "run": "HomeSM lit une description ou une recette et fait lui-même le travail. Une app de la place de marché est un programme qui s'exécute à côté de HomeSM.",
+      "get": "Dans l'app, ouvrez {path}, choisissez un élément et appuyez sur {install}.",
+      "update": "L'app vous propose la nouvelle version, et c'est vous qui décidez."
+    }
+  },
+  "builtin": {
+    "eyebrow": "Intégré",
+    "title": "Une norme, de nombreux fabricants.",
+    "lead": "Un appareil qui utilise une norme courante, comme Matter, Zigbee, {zwave} ou MQTT, n'a pas besoin d'une intégration à lui, quel que soit son fabricant. Les appareils et les services qui parlent leur propre langue ont ici leur intégration.",
+    "groups": {
+      "standards": "Normes",
+      "home": "Dans la maison",
+      "media": "Musique et télévision",
+      "energy": "Énergie",
+      "network": "Votre réseau",
+      "services": "Services"
+    },
+    "kinds": {
+      "lights": "Lampes et rubans LED",
+      "plugs": "Prises et interrupteurs",
+      "sensors": "Capteurs",
+      "cameras": "Caméras",
+      "infrared": "Télécommandes infrarouges",
+      "speakers": "Enceintes",
+      "tvs": "Téléviseurs",
+      "music": "Bibliothèques musicales",
+      "solar": "Onduleurs solaires",
+      "batteries": "Batteries domestiques",
+      "meters": "Compteurs communicants",
+      "chargers": "Bornes de recharge",
+      "routers": "Routeurs",
+      "servers": "Serveurs domestiques",
+      "printers": "Imprimantes",
+      "vpn": "VPN",
+      "presence": "Téléphones sur le Wi-Fi",
+      "calendars": "Calendriers",
+      "weather": "Météo",
+      "prices": "Prix de l'électricité",
+      "messages": "Messages",
+      "radio": "Stations de radio"
+    },
+    "more": "[La doc](docs) indique les fabricants et les modèles, et explique comment connecter chacun.",
+    "later": "Quelques autres sont déjà construites et ouvriront plus tard : certaines attendent un enregistrement auprès du fabricant, d'autres un examen de ses conditions."
+  },
+  "market": {
+    "eyebrow": "De la place de marché",
+    "title": "Apprenez quelque chose de nouveau à votre maison.",
+    "lead": "Les descriptions et les recettes sont des informations que HomeSM lit. Une app de la place de marché est un programme fait par quelqu'un d'autre : ne l'installez que si vous faites confiance à la personne qui l'a créée.",
+    "descriptions": {
+      "title": "Descriptions d'appareils",
+      "text": "Elles ajoutent un appareil que HomeSM ne connaît pas encore. Une description indique comment lire l'appareil et le commander par votre réseau domestique.",
+      "example": "Par exemple : un compteur d'énergie dans le tableau électrique."
+    },
+    "recipes": {
+      "title": "Recettes",
+      "text": "Une recette est une règle à trous. Indiquez vos propres lumières, capteurs et horaires, et elle fonctionne chez vous.",
+      "example": "Par exemple : la lumière s'allume quand quelqu'un bouge."
+    },
+    "code": {
+      "title": "Apps",
+      "text": "Des programmes écrits par d'autres, qui ajoutent des appareils à votre maison. Une app peut faire sur votre machine tout ce que HomeSM peut faire, et HomeSM vous le dit avant que vous l'installiez. Les apps fonctionnent sous Linux 64 bits, par exemple sur un SMHUB ou un Raspberry Pi."
+    }
+  },
+  "how": {
+    "eyebrow": "Comment ça marche",
+    "title": "D'une maison à toutes les autres.",
+    "lead": "La place de marché est une liste publique sur GitHub. On n'y paie rien, et aucun compte n'est nécessaire pour installer un élément.",
+    "make": {
+      "title": "Créer",
+      "text": "Décrivez un appareil ou créez une règle dans l'app, puis essayez le résultat chez vous."
+    },
+    "share": {
+      "title": "Partager",
+      "text": "Appuyez sur {share}. L'app contrôle votre élément et ouvre sur GitHub un formulaire déjà rempli. Cochez la case et envoyez-le."
+    },
+    "review": {
+      "title": "Contrôler",
+      "text": "Un contrôle automatique décide. Si quelque chose ne va pas, il indique sous votre formulaire ce qu'il faut corriger."
+    },
+    "publish": {
+      "title": "Publier",
+      "text": "Il apparaît sur la place de marché avec votre nom."
+    },
+    "install": {
+      "title": "Installer",
+      "text": "L'administrateur d'une maison le choisit dans l'app. La maison contrôle le fichier encore une fois et l'ajoute."
+    },
+    "repo": "Le dépôt de la place de marché",
+    "hood": "Votre maison récupère le fichier de l'élément à l'adresse indiquée par le catalogue, ne lit pas plus que la taille qu'il annonce, et n'en utilise rien si son SHA-256 et sa longueur ne sont pas ceux du catalogue. Elle lit l'archive en mémoire et ne la décompresse jamais. Une description est contrôlée par le module des appareils décrits, qui refuse un protocole qu'il ne gère pas, comme Zigbee ou Matter. Une recette passe le même contrôle que chaque règle. La maison note chaque fichier qu'elle a installé, si bien qu'une mise à jour ou une suppression ne touche que ceux-là, et ce que vous avez modifié vous-même reste à vous.",
+    "formats": "Comment un élément s'écrit : [le format de la place de marché](marketplace) et [les descriptions d'appareils](descriptions)."
+  },
+  "own": {
+    "eyebrow": "Faites le vôtre",
+    "title": "Ajoutez ce qui manque.",
+    "lead": "Il y a une solution pour chacun, du petit fichier à remplir au programme à écrire.",
+    "describe": {
+      "title": "Décrire un appareil",
+      "text": "Sans programmation. Pour un appareil de votre réseau qui parle HTTP, MQTT ou Modbus. Vous pouvez partager la description sur la place de marché."
+    },
+    "program": {
+      "title": "Connecter votre programme",
+      "text": "Dans n'importe quel langage de programmation. Il annonce ses appareils par MQTT, et ils apparaissent dans l'app comme tous les autres."
+    },
+    "module": {
+      "title": "Écrire une intégration",
+      "text": "Pour une nouvelle famille d'appareils, avec notre kit de modules. Utilisez-la chez vous, ou partagez-la sur la place de marché sous forme d'app."
+    },
+    "api": {
+      "title": "Utiliser l'API",
+      "text": "Votre propre script ou outil lit l'état de la maison et la commande, avec les seuls droits que vous lui donnez."
+    },
+    "guide": "Toutes les solutions, étape par étape"
+  }
+}

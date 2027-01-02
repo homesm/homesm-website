@@ -1,0 +1,245 @@
+{
+  "meta": {
+    "title": "Hakkında",
+    "description": "Bağımsız ve açık kaynaklı bir akıllı ev projesi olan HomeSM'in hikâyesi: Nasıl başladı, ona kim sahip çıkacak, neyi savunuyor; HomeSM Remote Link ve bu web sitesi verilerinizi nasıl ele alıyor."
+  },
+  "hero": {
+    "eyebrow": "Hakkında",
+    "title": "Küçük bir hub ile başladı",
+    "lead": "{product}, {name} sözcüklerinin kısaltmasıdır. Evde kullanımı ücretsiz, bağımsız ve açık kaynaklı bir akıllı ev sistemidir."
+  },
+  "story": {
+    "eyebrow": "Hikâyemiz",
+    "title": "{product} nasıl ortaya çıktı",
+    "hub": {
+      "title": "Bir hub, mütevazı bir plan",
+      "first": "Her şey akıllı ev için küçük bir hub, SMHUB, ve basit bir istekle başladı: Üzerinde bir evi tek başına çalıştırabilecek bir yazılım. Plan mütevazıydı: Işıkları açıp kapatmak, sensörleri okumak ve çok küçük bir kartın belleğine sığmak.",
+      "second": "Sonrasındaki her şeyi işte bu son madde biçimlendirdi. Bellek kısıtlıysa eklediğiniz her şeyi iki kez düşünür, işi de ilk seferde düzgün yaparsınız."
+    },
+    "appetite": {
+      "title": "Bir şey bir başkasını getirdi",
+      "first": "Derken ışıklar çalıştı; bu kez neden çalıştığını söyleyen kurallar istedik. Kurallar çalıştı, onları üzerinde görebileceğimiz bir kat planı istedik. Plandan sonra alışveriş listeleri geldi, sonra bir takvim, çünkü bir evin okulun ne zaman başladığını da bilmesi gerekir; ardından aile için bir sohbet, çocuklar için yapılmış bir görünüm ve enerjinin nereye gittiğini gösteren bir sayfa.",
+      "second": "Bunların hepsini kimse planlamamıştı. Çalışan her şey, bize eksikliğini duyduğumuz bir sonrakini gösterdi."
+    },
+    "whole": {
+      "title": "Hub'ına sığmaz oldu",
+      "first": "Bir gün baktık ki artık tek bir hub'ın yazılımı değildi. PC'de de çalışıyor, birçok üreticinin cihazlarıyla konuşuyordu; bütün bir akıllı ev sistemi olmuştu. Böylece kendi adını aldı: {product}."
+    }
+  },
+  "join": {
+    "eyebrow": "Katılın",
+    "title": "Kapı açık",
+    "lead": "Herkes, her yerden, elinden gelenle {product} projesinin ilerlemesine yardım edebilir. Programcı olmanız gerekmez.",
+    "build": {
+      "title": "Geliştirin",
+      "body": "Kod yazın, {product} sisteminin henüz tanımadığı bir cihazı tanımlayın ya da bir devre kartı veya bir kutu tasarlayın."
+    },
+    "shape": {
+      "title": "Biçim verin",
+      "body": "Bir ekran çizin, bir cümleyi sadeleştirin ya da uygulamayı kendi dilinizde anlaşılır kılın."
+    },
+    "try": {
+      "title": "Deneyin",
+      "body": "Evinizde kullanın; neyin ters gittiğini ve ailenizin ne istediğini bize anlatın."
+    },
+    "share": {
+      "title": "Paylaşın",
+      "body": "Bir kılavuz yazın, ilk lambasında bir komşunuza yardım edin ya da enerji, güvenlik veya bir projeyi birlikte yürütmek hakkında bildiklerinizi getirin."
+    },
+    "state": "Yardım etmek ister misiniz ya da bir fikriniz mi var? Proje GitHub'da yaşıyor; bunu söylemenin yeri de orası."
+  },
+  "values": {
+    "eyebrow": "Değerler",
+    "title": "Neyi savunuyor",
+    "lead": "{product} tek bir fikre dayanır: Çok küçük bir ayak izinde büyük bir ev. Bunu altı şey gerçeğe dönüştürür.",
+    "lean": {
+      "title": "Neredeyse hiçbir şeyle çalışır",
+      "body": "Bütün bir ev, {memory} altında bellekle. Küçük bir hub ya da zaten sahip olduğunuz bir bilgisayar yeterlidir."
+    },
+    "own": {
+      "title": "Zaten sahip olduklarınızda çalışır",
+      "body": "Bir dizüstü bilgisayar, bir PC, bir Raspberry Pi ya da bir {smhub}; {docker} ile bir NAS da. Tek bir yedek dosyası evin odalarını, kurallarını ve geçmişini birinden ötekine taşır."
+    },
+    "friendly": {
+      "title": "Evdeki herkes için kolay",
+      "body": "Varsayılan olarak basit, her seçenek tek bir anahtar uzaklıkta. Ana ekran kendini kurar, kurallar da sade dilli kartlardan oluşur."
+    },
+    "more": {
+      "title": "Başkalarının etrafından dolaştığını yapar",
+      "body": "Aynı anda birden fazla {zigbee}, {zwave} ve {thread} ağı, tek uygulamada birçok ev, düne karşı test edilen kurallar ve açıklanan her eylem."
+    },
+    "ai": {
+      "title": "En baştan yapay zekâ için yapıldı",
+      "body": "Her cihazın ve değerin bir türü vardır; böylece bir yapay zekâ modeli evi okuyabilir. Bir asistan sizin haklarınıza sahiptir, fazlasına değil; kilitler, alarmlar ve garaj önce sizin onayınızı ister. Projenin kendisi yapay zekâ ile geliştirmeye açıktır."
+    },
+    "itself": {
+      "title": "Kendi kendini yönetir",
+      "body": "Her parça kendi programıdır ve tek başına yeniden başlar. İnternet bağlantısı kesikken de çalışır ve hiçbir şey onu kapatamaz: Lisans denetimi yok, hesap yok. Her kuralı çalıştırmadan önce denetler ve her güncellemeden önce bir yedek alır."
+    }
+  },
+  "source": {
+    "eyebrow": "Kod",
+    "title": "Açık kaynak",
+    "lead": "{product} çekirdeği, web uygulaması ve modül kiti {licence} lisansıyla açık kaynak olacak.",
+    "leadPublic": "{product} çekirdeği, web uygulaması ve modül kiti {licence} lisansıyla açık kaynaktır.",
+    "code": {
+      "title": "Çekirdek, web uygulaması ve modül kiti",
+      "soon": "Depoları ilk herkese açık sürümle açılıyor. O zaman her satırı okuyabilir ve kendiniz derleyebilirsiniz.",
+      "public": "Depoları herkese açık: Her satırı okuyun ve kendiniz derleyin."
+    },
+    "market": {
+      "title": "Pazar yeri",
+      "body": "{product} için uygulamaların, cihaz tanımlarının ve tariflerin listesi, herkese açık bir depoda. Formla paylaşım pazar yeriyle birlikte açılıyor.",
+      "link": "GitHub'daki pazar yeri"
+    }
+  },
+  "association": {
+    "title": "Dernek",
+    "first": "{product} ve benzer projeleri yönetecek, kâr amacı gütmeyen bir dernek kuruyoruz: {association} ({site}).",
+    "second": "Her Remote Link aboneliği projenin büyümesine yardımcı olur: Tamamı, yüzde yüzü, geliştirmeye gider."
+  },
+  "remote": {
+    "eyebrow": "Uzaktan erişim",
+    "title": "{link} nedir",
+    "lead": "{product}, evinizi onsuz da çalıştırır; ücretsiz ve hesapsız. Remote Link, evden uzakta olduğunuz zamanlar için bir ektir.",
+    "first": "Evinize dünyanın her yerinden tek tıkla bağlanmanızı sağlar. Connect this home düğmesine basarsınız, e-postanızı onaylarsınız ve evinize kendi adresi verilir. Yönlendiricide ayarlanacak bir şey yoktur.",
+    "second": "Bağlantıyı evinizin kendisi açar; bir aktarıcı da onu okuyamadan iletir. Kuantum sonrası anahtar değişimi, klasik olanın yanında çalışır. Remote Link üzerinde hâlâ çalışıyoruz ve şimdiden testlere açık.",
+    "more": "Remote Link nasıl çalışır",
+    "date": "{date} tarihli sürüm.",
+    "privacy": {
+      "title": "Gizlilik",
+      "lead": "Tek cümleyle: Eviniz evde kalır, biz de yalnızca onu bağlamak için gerekeni saklarız.",
+      "home": {
+        "title": "Evinizde kalanlar",
+        "text": "Cihazlarınız, geçmişiniz, kurallarınız, evinizdeki kişiler ve onların parolaları kendi makinenizde kalır. Bunların hiçbiri bize ulaşmaz."
+      },
+      "keep": {
+        "title": "Sakladıklarımız",
+        "text": "E-posta adresiniz ve bağladığınız her evin adı, makinesinin modeli, {product} sürümü, adresi, aboneliği ve bir ayda ne kadar trafik kullandığı. Ödeme yaptığınızda fatura adresinizin ülkesini de saklarız."
+      },
+      "relay": {
+        "title": "Aktarıcının gördükleri",
+        "text": "Hangi evin istendiği, ne kadar veri geçtiği ve bağlantı sürdüğü sürece onun hangi internet adresinden geldiği. İçerik, evinize kadar tüm yol boyunca şifrelidir. Aktarıcı onu okuyamaz ve değiştiremez. Yalnızca iki sayı saklar: veri miktarı ve bağlantı sayısı."
+      },
+      "helpers": {
+        "title": "Bizim için çalışanlar",
+        "text": "{aws}, hesap hizmetini Almanya'da çalıştırır ve oturum açma kodlarını gönderir; bir istek, bu şirketin başka bir ülkedeki tesislerinden birinden geçebilir. {hetzner}, aktarıcıları Almanya'da çalıştırır. Ödemeleri {stripe} alır; bu yüzden kart bilgileriniz bize hiç ulaşmaz."
+      },
+      "cookies": {
+        "title": "Çerezler",
+        "text": "Hesap sayfaları yalnızca oturum açmak ve ödeme yapmak için gereken çerezleri yerleştirir. Kimse izlenmez, hiçbir veri satılmaz ve reklam yoktur. Kötüye kullanıma karşı oturum açma denemelerini, internet adresinizi saklamadan, yaklaşık bir saat boyunca sayarız."
+      },
+      "public": {
+        "title": "Herkesin görebildikleri",
+        "text": "Evinizin web adresi, {letsencrypt} sertifikası olan rastgele bir addır. Web'deki her sertifika gibi bu da herkese açık bir listede yer alır. Liste adresi gösterir, orada kimin yaşadığı hakkında ise hiçbir şey göstermez."
+      },
+      "long": {
+        "title": "Ne kadar süre saklarız",
+        "text": "Hesabınızı silene kadar: Sildiğinizde e-posta adresiniz ve evleriniz hemen kaldırılır. Teknik günlükler 30 gün, yedekler 35 gün sonra silinir. Yapılan işlemlerin kaydı, e-posta adresiniz olmadan, iki yıl; kaldırılan bir evin rastgele adı ise bir yıl kalır. {stripe}, faturaları yasanın gerektirdiği süre boyunca saklar. Bir oturum açma kodu size teslim edilemediyse ya da siz onu spam olarak işaretlediyseniz {aws}, e-posta adresinizi artık yazmadığı adresler listesinde tutar."
+      },
+      "rights": {
+        "title": "Haklarınız",
+        "text": "Hakkınızda hangi verilerin saklandığını sorabilir, bunların düzeltilmesini veya silinmesini isteyebilir, onları yanınızda götürebilir ya da kullanılmalarına itiraz edebilirsiniz. Yaşadığınız ülkenin veri koruma kurumuna şikâyette de bulunabilirsiniz."
+      },
+      "who": {
+        "title": "Kim sorumlu",
+        "text": "{product} projesinin kendi tüzel kişiliği olana kadar Remote Link'i iş ortağımız aracılığıyla sunuyoruz. Bu iş ortağı, {company}, bu verilerden sorumludur. Posta adresi: {address}."
+      }
+    },
+    "terms": {
+      "title": "Kullanım koşulları",
+      "lead": "Bu koşullar yalnızca Remote Link içindir. {product} ise kendi açık kaynak lisansına tabidir.",
+      "what": {
+        "title": "Ne elde edersiniz",
+        "text": "Evinize kendi adresi verilir; eviniz çalıştığı ve internete bağlı olduğu sürece ona her yerden ulaşırsınız. Remote Link şu anda test edilmek için sunuluyor; bu yüzden hâlâ değişebilir, duraklayabilir veya başarısız olabilir."
+      },
+      "account": {
+        "title": "Hesabınız",
+        "text": "E-posta adresinizle ve ona gönderilen bir kodla oturum açarsınız. O posta kutusuna iyi bakın: Onu okuyabilen herkes oturum açabilir. Yalnızca size ait olan veya sahibinin onay verdiği evleri bağlayın; en fazla 20 ev."
+      },
+      "price": {
+        "title": "Ne kadar tutar",
+        "text": "Her ev için aylık veya yıllık ödersiniz. [Fiyat](price), Remote Link sayfasındadır ve ödemeden önce vergi dahil tam tutarı görürsünüz. Abonelik, siz iptal edene kadar kendiliğinden yenilenir."
+      },
+      "cancel": {
+        "title": "İptal",
+        "text": "Hesap sayfalarından istediğiniz zaman iptal edebilirsiniz. Remote Link o zaman ödediğiniz dönemin sonuna kadar çalışır ve sizden başka ücret alınmaz. Evi kaldırır veya hesabı silerseniz hemen sona erer ve aşağıda belirtilen 14 günlük süre dışında dönemin geri kalanının ücreti iade edilmez. Evinizin kendisi eskisi gibi çalışmaya devam eder."
+      },
+      "withdraw": {
+        "title": "Fikrinizi değiştirirseniz",
+        "text": "Avrupa Birliği'ndeki tüketiciler, abone olduktan sonraki 14 gün içinde, gerekçe göstermeden cayabilir ve paralarını geri alabilir. Hemen başlamamızı istediyseniz yalnızca caydığınız ana kadarki günler için ödersiniz. Aşağıdaki adrese bir mektup yeterlidir."
+      },
+      "failed": {
+        "title": "Bir ödeme başarısız olursa",
+        "text": "Ödeme yeniden denenir ve eviniz 14 gün boyunca ulaşılabilir kalır. Ondan sonra, bir ödeme gerçekleşene kadar uzaktan erişim durur."
+      },
+      "fair": {
+        "title": "Adil kullanım",
+        "text": "Her evin ayda 50 GB trafiği vardır. Bunun üzerinde bağlantı ay sonuna kadar daha yavaştır, ama hiçbir zaman kesilmez. Lütfen hizmete saldırmayın, onu aşırı yüklemeyin ve yasaya aykırı hiçbir şey için kullanmayın."
+      },
+      "promise": {
+        "title": "Söz veremeyeceklerimiz",
+        "text": "Remote Link kesintiye uğrayabilir. Alarmlar, tıbbi ihtiyaçlar veya birinin zarar görebileceği herhangi bir konuda yalnızca ona güvenmeyin. Kasten veya ağır ihmalle verdiğimiz zararlardan ve yasanın öngördüğü her durumda tam olarak sorumluyuz. Bunun dışında, yasanın izin verdiği ölçüde, hafif ihmalden, dolaylı zararlardan veya kâr kaybından sorumlu değiliz."
+      },
+      "changes": {
+        "title": "Bu koşullar değişirse",
+        "text": "Geçerli koşullar her zaman buradadır. Koşullardaki veya fiyattaki bir değişiklik aboneliğinize yansımadan önce, iptal edebilmeniz için size zamanında haber veririz. Ödediğiniz bir dönem olduğu gibi kalır."
+      },
+      "law": {
+        "title": "Sizi koruyan yasalar",
+        "text": "Yaşadığınız ülkede tüketicileri koruyan yasalar her zaman geçerlidir."
+      },
+      "who": {
+        "title": "Kim sunuyor",
+        "text": "{product} projesinin kendi tüzel kişiliği olana kadar Remote Link'i iş ortağımız aracılığıyla sunuyoruz. Bu sözleşmeyi bu iş ortağıyla yaparsınız: {company}, {address}."
+      }
+    }
+  },
+  "website": {
+    "eyebrow": "Bu web sitesi",
+    "title": "Hakkınızda hiçbir şey toplamaz",
+    "lead": "Hesap yok, çerez yok, form yok, ziyaretçi sayımı yok ve siz istemedikçe başka web sitelerinden yüklenen hiçbir şey yok.",
+    "visit": {
+      "title": "Ziyaret ettiğinizde ne olur",
+      "choices": {
+        "title": "Seçimleriniz sizde kalır",
+        "text": "Burada seçtiklerinizi, örneğin açık veya koyu temayı ya da bir dili, kendi tarayıcınız hatırlar. Bunlar bize hiçbir zaman gönderilmez."
+      },
+      "language": {
+        "title": "Tarayıcınızın dili",
+        "text": "Sayfalar tarayıcınızın istediği dilde açılır; o dil bizde yoksa İngilizce açılır. Buna tarayıcınızda karar verilir: bu bilgiyi toplamayız ve saklamayız."
+      },
+      "host": {
+        "title": "Sayfaların sunulması",
+        "text": "Sayfaları {aws} sunar; her web sitesi gibi, size yanıt verebilmek için internet adresinize ihtiyaç duyar. Ziyaretlerin kaydını tutmayız."
+      },
+      "demo": {
+        "title": "Canlı demo",
+        "text": "Bu haftanın şifresi için düğmeye basmadığınız sürece hiçbir istek gönderilmez. Bastığınızda tarayıcınız şifreyi demonun sunucusundan ister; bu sunucu, her web sitesi gibi, size yanıt verebilmek için internet adresinize ihtiyaç duyar. Sayfa şifreyi hiçbir yerde saklamaz."
+      },
+      "city": {
+        "title": "Demodaki şehriniz",
+        "text": "Siz ilk sayfasında kendi şehrinizi seçene kadar demo Londra'da geçer. Demonun sunucusu onu listesinde arar ve saklamaz. Seçtiğiniz şehri tarayıcınız hatırlar."
+      },
+      "app": {
+        "title": "{product} sisteminin kendisi",
+        "text": "Remote Link olmadan {product} bize hiçbir şey göndermez. Güncellemeleri ve pazar yerinin listesi, {github} üzerinden aldığı dosyalardır; bu hizmet, isteğin geldiği internet adresini görür. Hesap gerekmez ve istekte sizin ya da evinizin adını veren hiçbir şey yoktur."
+      }
+    },
+    "terms": {
+      "title": "Bu web sitesinin kullanım koşulları",
+      "use": {
+        "title": "Özgürce kullanın",
+        "text": "Okuyun, bağlantı verin, alıntılayın ve paylaşın."
+      },
+      "care": {
+        "title": "Özenle yazıldı",
+        "text": "Sayfaları doğru tutarız, ama hatalar olabilir ve {product}, bir sayfa yazıldığından beri ilerlemiş olabilir."
+      },
+      "others": {
+        "title": "Adlar ve bağlantılar",
+        "text": "Ürün adları sahiplerine aittir. Bağlantılar başkalarının web sitelerine götürür; onların kendi kuralları vardır."
+      }
+    }
+  }
+}

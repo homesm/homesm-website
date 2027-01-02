@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "title": "Prenos",
+    "description": "Kje deluje HomeSM, kaj preneseš, katero strojno opremo potrebuje in kako preveriš prenos."
+  },
+  "hero": {
+    "eyebrow": "Prenos",
+    "title": "Deluje na tem, kar že imaš",
+    "lead": "En arhiv vsebuje ves HomeSM: program, njegove radijske programe in spletno aplikacijo, brez druge programske opreme za namestitev. Namesti ga na zvezdišče ali na računalnik, ki ga že imaš, in svoj dom odpri v brskalniku. Računa ne potrebuješ. Na Macu radijski programi še pridejo.",
+    "version": "Različica {version}",
+    "released": "Izdano {date}",
+    "notes": "Opombe ob izdaji",
+    "notYet": "Prva javna izdaja je v pripravi. [Navodila za namestitev](install) pokažejo, kako se bo namestila."
+  },
+  "platforms": {
+    "eyebrow": "Platforme",
+    "title": "Izberi svojo platformo",
+    "lead": "Izberi eno in poglej, kaj preneseš, korake in kaj je tam drugače.",
+    "elsewhere": "Na telefonu? Svoj dom odpri v brskalniku telefona. Sam HomeSM deluje na vsaki platformi, ki je tukaj označena z {ready}, tudi na starem telefonu Android.",
+    "label": "Platforme",
+    "yours": "Tvoj sistem",
+    "get": "Kaj preneseš",
+    "file": "Datoteka",
+    "size": "Velikost",
+    "download": "Prenesi",
+    "github": "Prenesi z {github}",
+    "sizes": "Velikosti datotek, zgrajenih {date}; objavljene datoteke se lahko razlikujejo.",
+    "steps": "Koraki",
+    "different": "Kaj je tukaj drugače",
+    "guide": "Vsi ukazi v navodilih za namestitev",
+    "docs": "Več v poglavju Running HomeSM",
+    "image": "Minimalna slika za x86-64 in 64-bitni ARM, v GitHubovem javnem registru z vsako izdajo.",
+    "imageLink": "Poglej ukaz",
+    "nothing": "Ničesar ni treba prenesti. Stenski zaslon je spletna aplikacija, odprta v brskalniku tablice.",
+    "later": "Več platform"
+  },
+  "docker": {
+    "eyebrow": "Vsebniki",
+    "title": "Zaženi ga v Dockerju",
+    "lead": "Minimalna slika: HomeSM in njegova spletna aplikacija, nič drugega, niti lupine ne. Deluje kot navaden uporabnik in tvoj dom hrani v nosilcu (volume).",
+    "registry": "Vsaka izdaja objavi sliko v GitHubovem javnem registru, začenši s prvo. Za prenos ne potrebuješ računa.",
+    "label": "Ukaz za Docker",
+    "image": "{image} je najnovejša stabilna slika. Tvoj dom je shranjen v nosilcu {volume}, ki preživi vsebnik.",
+    "network": "Za objavljenimi vrati HomeSM ne sliši naprav, ki se same oglašajo v omrežju. Na računalniku z Linuxom to reši {host} namesto {port}.",
+    "more": "HomeSM v Dockerju"
+  },
+  "hardware": {
+    "eyebrow": "Strojna oprema",
+    "title": "Naprave, na katerih deluje",
+    "lead": "Dovolj je majhno zvezdišče, računalnik ali star telefon, ki ga že imaš.",
+    "caption": "Naprave, na katerih deluje HomeSM",
+    "machine": "Naprava",
+    "chip": "Čip",
+    "memory": "Pomnilnik",
+    "none": "Ni podatka",
+    "radios": "Kaj potrebuje radio",
+    "radiosLead": "HomeSM doseže naprave prek radia: vgrajenega v zvezdišče, ključka USB ali koordinatorja v tvojem omrežju. Na Androidu je to vedno tisti v tvojem omrežju. Naprave na Wi-Fi in Ethernetu ne potrebujejo ničesar dodatnega.",
+    "linux": "Thread in nastavitev naprav Matter prek Bluetootha potrebujeta Linux."
+  },
+  "box": {
+    "eyebrow": "V paketu",
+    "title": "Kaj je v paketu",
+    "lead": "En arhiv vsebuje vse. Brez računa in brez oblaka.",
+    "core": {
+      "title": "Jedro",
+      "text": "En program hrani tvoj dom: naprave, prostore, pravila, osebe in njihove pravice, zgodovino in varnostne kopije."
+    },
+    "app": {
+      "title": "Spletna aplikacija",
+      "text": "Aplikacija za vsak zaslon, ki jo streže jedro. Odpri jo v brskalniku telefona, tablice ali računalnika."
+    },
+    "radios": {
+      "title": "Radijski programi",
+      "text": "Zigbee, Z-Wave, Matter in Thread ter Tailscale in WireGuard za dostop do doma od drugod. Vsak deluje kot svoj program, in tisti, ki se ustavi, se znova zažene. Različica za Mac jih še nima."
+    },
+    "account": {
+      "title": "Brez računa",
+      "text": "Svoj dom nastaviš na lastni napravi. Prva oseba, ki jo ustvariš, je njegov skrbnik."
+    },
+    "cloud": {
+      "title": "Brez oblaka",
+      "text": "Tvoj dom deluje na tvoji napravi in deluje naprej tudi brez interneta."
+    },
+    "updates": {
+      "title": "Posodobitve",
+      "text": "HomeSM te obvesti o novi različici: kaj je novega, koliko se prenese in koliko časa približno traja. Nič se ne namesti, dokler ne pritisneš „Posodobi“. HomeSM nato naredi varnostno kopijo tvojega doma, namesti različico in se znova zažene. Na Androidu se prenese nova aplikacija, Android pa te vpraša, preden jo namesti."
+    }
+  },
+  "verify": {
+    "eyebrow": "Kontrolne vsote",
+    "title": "Preveri svoj prenos",
+    "lead": "Vsaka izdaja navaja kontrolno vsoto vsake svoje datoteke v {sums}, poleg datotek. V mapi s prenosom zaženi:",
+    "label": "Preveri kontrolne vsote",
+    "ok": "Ob vsaki datoteki, ki se ujema, izpiše {ok}.",
+    "windows": "Na Windows pokaže kontrolno vsoto datoteke PowerShell. Primerjaj jo z vrstico te datoteke v {sums}.",
+    "windowsLabel": "Kontrolna vsota datoteke na Windows",
+    "origin": "GitHub zabeleži tudi, kje je bila zgrajena vsaka datoteka. Z GitHubovim lastnim orodjem za ukazno vrstico lahko preveriš, da je datoteka nastala iz izvorne kode HomeSM, v njegovem poteku dela za izdaje:",
+    "originLabel": "Preveri, kje je bila datoteka zgrajena",
+    "updates": "Kadar HomeSM sam namesti posodobitev, ničesar od tega ne potrebuješ: datoteko vzame samo iz lastnega repozitorija na GitHubu, preveri njeno kontrolno vsoto SHA-512 in ne namesti ničesar, kar se ne ujema."
+  },
+  "needs": {
+    "eyebrow": "Zahteve",
+    "title": "Koliko pomnilnika in prostora potrebuje",
+    "lead": "Ves dom zasede manj kot {memory} pomnilnika, program, ki ga ne uporabljaš, pa se ne naloži. Tipičen odprt sistem za avtomatizacijo doma zahteva napravo z {gb} ali več{note}.",
+    "memory": "Pomnilnik celotnega doma, ko so vklopljeni vsi radijski programi",
+    "disk": "Prostor na disku z vsemi radijskimi programi",
+    "download": "Prenos, odvisno od sistema"
+  }
+}

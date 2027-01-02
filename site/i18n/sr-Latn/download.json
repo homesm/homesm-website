@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "title": "Preuzimanje",
+    "description": "Gde HomeSM radi, šta preuzimate, koji hardver mu treba i kako da proverite preuzetu datoteku."
+  },
+  "hero": {
+    "eyebrow": "Preuzimanje",
+    "title": "Radi na onome što već imate",
+    "lead": "Jedna arhiva sadrži ceo HomeSM: program, programe za radio-mreže i veb-aplikaciju, bez drugog softvera za instalaciju. Stavite ga na hab ili na računar koji već imate i otvorite svoj dom u pregledaču. Nalog vam nije potreban. Na Mac računaru programi za radio-mreže tek stižu.",
+    "version": "Verzija {version}",
+    "released": "Objavljeno {date}",
+    "notes": "Beleške o izdanju",
+    "notYet": "Prvo javno izdanje se priprema. [Uputstvo za instalaciju](install) pokazuje kako će se instalirati."
+  },
+  "platforms": {
+    "eyebrow": "Platforme",
+    "title": "Izaberite svoju platformu",
+    "lead": "Izaberite jednu da vidite šta preuzimate, korake i šta je tamo drugačije.",
+    "elsewhere": "Na telefonu ste? Otvorite svoj dom u pregledaču telefona. Sam HomeSM radi na svakoj platformi koja je ovde označena kao {ready}, pa i na starom Android telefonu.",
+    "label": "Platforme",
+    "yours": "Vaš sistem",
+    "get": "Šta preuzimate",
+    "file": "Datoteka",
+    "size": "Veličina",
+    "download": "Preuzmite",
+    "github": "Preuzmite sa {github}",
+    "sizes": "Veličine datoteka napravljenih {date}; objavljene datoteke mogu da se razlikuju.",
+    "steps": "Koraci",
+    "different": "Šta je ovde drugačije",
+    "guide": "Sve komande u uputstvu za instalaciju",
+    "docs": "Više u odeljku Pokretanje sistema HomeSM",
+    "image": "Minimalna slika za x86-64 i 64-bitni ARM, u javnom GitHub registru sa svakim izdanjem.",
+    "imageLink": "Pogledajte komandu",
+    "nothing": "Nema šta da se preuzme. Zidni panel je veb-aplikacija, otvorena u pregledaču tableta.",
+    "later": "Još platformi"
+  },
+  "docker": {
+    "eyebrow": "Kontejneri",
+    "title": "Pokrenite ga u Dockeru",
+    "lead": "Minimalna slika: HomeSM i njegova veb-aplikacija, i ništa drugo, čak ni šel. Radi kao običan korisnik i čuva vaš dom u volumenu.",
+    "registry": "Svako izdanje objavljuje sliku u javnom GitHub registru, počev od prvog. Za preuzimanje vam ne treba nalog.",
+    "label": "Docker komanda",
+    "image": "{image} je najnovija stabilna slika. Vaš dom se čuva u volumenu {volume}, koji nadživljava kontejner.",
+    "network": "Iza objavljenog porta HomeSM ne čuje uređaje koji se sami najavljuju. Na Linux mašini to rešava {host} umesto {port}.",
+    "more": "Pokretanje sistema HomeSM u Dockeru"
+  },
+  "hardware": {
+    "eyebrow": "Hardver",
+    "title": "Mašine na kojima radi",
+    "lead": "Dovoljan je mali hab, računar ili stari telefon koji već imate.",
+    "caption": "Mašine na kojima HomeSM radi",
+    "machine": "Mašina",
+    "chip": "Čip",
+    "memory": "Memorija",
+    "none": "Nije navedeno",
+    "radios": "Šta je potrebno za radio",
+    "radiosLead": "HomeSM dopire do uređaja preko radio-adaptera: ugrađenog u hab, USB stika ili koordinatora na vašoj mreži. Na Androidu je to uvek onaj na vašoj mreži. Uređajima na Wi-Fi mreži i Ethernetu ništa dodatno nije potrebno.",
+    "linux": "Za Thread i za podešavanje Matter uređaja preko Bluetootha potreban je Linux."
+  },
+  "box": {
+    "eyebrow": "U paketu",
+    "title": "Šta je u paketu",
+    "lead": "Jedna arhiva sadrži sve. Bez naloga i bez oblaka.",
+    "core": {
+      "title": "Jezgro",
+      "text": "Jedan program čuva vaš dom: uređaje, prostorije, pravila, ljude i njihova prava, istoriju i rezervne kopije."
+    },
+    "app": {
+      "title": "Veb-aplikacija",
+      "text": "Aplikacija za svaki ekran, koju isporučuje jezgro. Otvorite je u pregledaču telefona, tableta ili računara."
+    },
+    "radios": {
+      "title": "Programi za radio-mreže",
+      "text": "Zigbee, Z-Wave, Matter i Thread, kao i Tailscale i WireGuard za pristup domu kada niste kod kuće. Svaki radi kao zaseban program, a onaj koji stane ponovo se pokreće. Verzija za Mac ih još nema."
+    },
+    "account": {
+      "title": "Bez naloga",
+      "text": "Dom podešavate na sopstvenoj mašini. Prva osoba koju napravite je njegov administrator."
+    },
+    "cloud": {
+      "title": "Bez oblaka",
+      "text": "Vaš dom radi na vašoj mašini i nastavlja da radi i kad je internet isključen."
+    },
+    "updates": {
+      "title": "Ažuriranja",
+      "text": "HomeSM vam javlja kada postoji nova verzija: šta je novo, koliko se preuzima i koliko to otprilike traje. Ništa se ne instalira dok ne pritisnete „Ažuriraj“. HomeSM tada pravi rezervnu kopiju vašeg doma, instalira verziju i ponovo se pokreće. Na Androidu se preuzima nova aplikacija, a Android vas pita pre nego što je instalira."
+    }
+  },
+  "verify": {
+    "eyebrow": "Kontrolni zbirovi",
+    "title": "Proverite preuzetu datoteku",
+    "lead": "Svako izdanje navodi kontrolni zbir svake svoje datoteke u {sums}, pored datoteka. U folderu sa preuzetom datotekom pokrenite:",
+    "label": "Proverite kontrolne zbirove",
+    "ok": "Pored svake datoteke koja se poklapa ispisuje {ok}.",
+    "windows": "Na Windowsu PowerShell prikazuje kontrolni zbir datoteke. Uporedite ga sa redom te datoteke u {sums}.",
+    "windowsLabel": "Kontrolni zbir datoteke na Windowsu",
+    "origin": "GitHub beleži i gde je svaka datoteka napravljena. GitHubovim sopstvenim alatom za komandnu liniju možete proveriti da je datoteka nastala iz izvornog koda sistema HomeSM, u njegovom toku rada za izdanja:",
+    "originLabel": "Proverite gde je datoteka napravljena",
+    "updates": "Kada HomeSM sam instalira ažuriranje, ništa od ovoga vam ne treba: datoteku uzima samo iz sopstvenog repozitorijuma na GitHubu, proverava njen kontrolni zbir SHA-512 i ne instalira ništa što se ne poklapa."
+  },
+  "needs": {
+    "eyebrow": "Zahtevi",
+    "title": "Koliko mu treba memorije i prostora",
+    "lead": "Ceo dom zauzima manje od {memory} memorije, a program koji ne koristite se ne učitava. Tipičan otvoreni sistem za automatizaciju doma traži mašinu sa {gb} ili više{note}.",
+    "memory": "Memorija celog doma, kada su uključeni svi programi za radio-mreže",
+    "disk": "Prostor na disku, sa svim programima za radio-mreže",
+    "download": "Preuzimanje, zavisno od sistema"
+  }
+}

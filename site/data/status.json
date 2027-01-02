@@ -1,0 +1,98 @@
+[
+  {
+    "id": "mcp",
+    "status": "testing",
+    "about": "HomeSM's own local MCP server, a part of the core that answers on the home network, with the person's rights: Your words, your rights",
+    "source": "docs/contracts/mcp.md, docs/README.md, \"Where it stands\", and docs/targets.md, \"Not shown on real hardware\", in the homesm repository: built and checked with test clients; no real assistant has connected yet"
+  },
+  {
+    "id": "ai-confirm",
+    "status": "testing",
+    "about": "Commands to locks, alarms, garage doors and gates need the person's confirmation, asked through MCP",
+    "source": "docs/contracts/mcp.md, \"Confirmations\""
+  },
+  {
+    "id": "ai-drafts",
+    "status": "testing",
+    "about": "An assistant drafts a rule, a routine or a scene that does nothing until a person approves it",
+    "source": "docs/contracts/mcp.md, \"Drafts\", and the draft tools of contracts/mcp/tools.json"
+  },
+  {
+    "id": "ai-step",
+    "status": "available",
+    "about": "One step of a rule asks an AI model, with the person's own key",
+    "source": "docs/contracts/rules.md, \"Asking an AI model\": built, shown against stand-ins of a model"
+  },
+  {
+    "id": "plan",
+    "status": "available",
+    "about": "The plan of each floor in the app (/plan): rooms, walls, doors and windows with the devices they follow, furniture, the devices placed, the lamps' glow, the sun through the windows, the network lines",
+    "source": "ui/src/plan/ in the homesm repository, and docs/contracts/api.md, \"A floor's plan\": built and in HomeSM 1.0.0"
+  },
+  {
+    "id": "editor-home",
+    "status": "available",
+    "about": "The home screen's editor (Edit on the home screen): Add a card with its gallery of card types, pages and favourites of a person's own, a layout for each kind of screen, More options",
+    "source": "ui/src/home/edit/ in the homesm repository: built and in HomeSM 1.0.0"
+  },
+  {
+    "id": "editor-rules",
+    "status": "available",
+    "about": "The rule editor: four views of one rule (simple, advanced, text, flow), the Flow view's palette of steps, ready-made blocks, the rule checked as it is built",
+    "source": "ui/src/editor/ in the homesm repository, and contracts/schemas/rule.schema.json: built and in HomeSM 1.0.0"
+  },
+  {
+    "id": "editor-plan",
+    "status": "available",
+    "about": "The plan editor (Edit the plan): rooms, walls, doors, windows, furniture, texts and hatched areas on a grid, openings that follow their devices, devices dragged onto the plan",
+    "source": "ui/src/plan/PlanPage.tsx in the homesm repository: built and in HomeSM 1.0.0"
+  },
+  {
+    "id": "linked-homes",
+    "status": "available",
+    "about": "A home linked to another that runs on another machine, over the home network or a VPN",
+    "source": "docs/contracts/api.md, \"Several homes\""
+  },
+  {
+    "id": "linked-homes-relay",
+    "status": "planned",
+    "about": "Linked homes reaching each other through HomeSM Remote Link",
+    "source": "scouts/product.md, \"Multihome\""
+  },
+  {
+    "id": "updates",
+    "status": "available",
+    "about": "HomeSM's own updates: a look at its own list on GitHub 24 hours after the last one, a notice to the administrators with what is new, the size of the download and about how long it takes; after a press on Update a file taken only from HomeSM's own repository and checked by its SHA-512, a backup of the home and a restart into the new version; the same on Linux, in Docker, on the SMHUB, on Windows and on macOS; on Android the app is downloaded and Android asks",
+    "source": "docs/running.md, \"Updates of HomeSM\", and docs/contracts/update-files.md in homesm; built, and tried with the published 1.0.0 on Linux and on the SMHUB"
+  },
+  {
+    "id": "post-quantum",
+    "status": "available",
+    "about": "Post-quantum security measures: hybrid key exchange (X25519 with ML-KEM-768) on HomeSM's own links, the home to Remote Link's relay and account service and the HomeSM app to the home, and for a browser through Remote Link that offers it; a mark for each signed-in device and a switch that requires it",
+    "source": "docs/development/security.md, \"What protects connections\", at homesm main cb9fd0f6; the statements and their limits as notes/platform/reports/wave41-post-quantum/handover-marketing.md gives them (lines 1 to 5, 7, 10 and 11; not 6 and 9); decided on 6 December 2026: public, worded as post-quantum security measures, not as full post-quantum protection"
+  },
+  {
+    "id": "marketplace",
+    "status": "available",
+    "about": "The marketplace in the app (Settings › Marketplace) and its catalogue, a list on GitHub in the marketplace's own repository",
+    "source": "docs/contracts/marketplace.md, and docs/targets.md, \"Not shown on real hardware\": shown in the builder against a catalogue of its own; the catalogue is not live and nothing is published"
+  },
+  {
+    "id": "marketplace-repo",
+    "status": "public",
+    "about": "The marketplace's public repository, github.com/homesm/homesm-marketplace",
+    "source": "The repository is public; its format for community items and their checks open with the marketplace"
+  },
+  {
+    "id": "module-kit",
+    "status": "available",
+    "about": "The module kit: a module of one's own for a new device family, in Rust",
+    "source": "docs/development/modules.md and docs/development/own-module.md"
+  },
+  {
+    "id": "community-modules",
+    "status": "available",
+    "about": "Apps: programs from others, installed from the marketplace or from a link to their repository, on 64-bit Linux",
+    "source": "docs/contracts/apps.md, and docs/targets.md, \"Not shown on real hardware\": one app was installed and used on x86-64; the catalogue lists apps like everything else"
+  }
+]

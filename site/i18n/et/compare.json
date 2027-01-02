@@ -1,0 +1,509 @@
+{
+  "meta": {
+    "title": "Targa kodu süsteemide võrdlus",
+    "description": "Mis on HomeSM-i sisse ehitatud, kõrvuti ühe tüüpilise suletud ja ühe tüüpilise avatud lähtekoodiga targa kodu süsteemiga: seadistamine, ekraanid, pereelu, reeglid, energia, õigused, seadmed ja uuendused, rida-realt."
+  },
+  "hero": {
+    "eyebrow": "Võrdlus",
+    "title": "Vaata, milline on {product} teiste kõrval.",
+    "lead": "Mis on {product}-i sisse ehitatud, esimesest õhtust kuni elektriarveni, kõrvuti ühe tüüpilise suletud ja ühe tüüpilise avatud lähtekoodiga süsteemiga.",
+    "note": "Ülejäänud kaks veergu esindavad kumbki üht oma liigi tüüpilist süsteemi. [Kuidas me võrdlesime](how)"
+  },
+  "short": {
+    "label": "Lühidalt: mis on igasse süsteemi sisse ehitatud",
+    "rules": "Proovi reeglit ohutult ja leia tülitsevad reeglid",
+    "all_one": "{count} võrdlus",
+    "all_other": "Kõik {count} võrdlust"
+  },
+  "cols": {
+    "what": "Võimalus",
+    "closed": "Suletud süsteemid",
+    "open": "Teised avatud lähtekoodiga süsteemid",
+    "closedShort": "Suletud",
+    "openShort": "Teised avatud"
+  },
+  "marks": {
+    "yes": "Sisse ehitatud",
+    "part": "Osaliselt või piirangutega",
+    "no": "Pole sisse ehitatud"
+  },
+  "nav": {
+    "label": "Võimaluste rühmad"
+  },
+  "fold_one": "{count} võrdlus",
+  "fold_other": "{count} võrdlust",
+  "groups": {
+    "start": {
+      "name": "Alustamine",
+      "title": "Millel see töötab ja mida see sinult ootab."
+    },
+    "screens": {
+      "name": "Ekraanid",
+      "title": "Telefon, tahvelarvuti, sein."
+    },
+    "family": {
+      "name": "Pereelu",
+      "title": "Rohkem kui lülitid."
+    },
+    "rules": {
+      "name": "Reeglid",
+      "title": "Koosta neid, kontrolli neid, saa neist aru."
+    },
+    "energy": {
+      "name": "Energia",
+      "title": "Mitte ainult tarbimine, vaid ka selle hind."
+    },
+    "people": {
+      "name": "Inimesed",
+      "title": "Kes mida teha tohib, kus ja millal."
+    },
+    "homes": {
+      "name": "Mitu kodu",
+      "title": "Suvila, vanemad, kortermaja."
+    },
+    "devices": {
+      "name": "Seadmed",
+      "title": "Tehtud aastateks, mitte üheks hooajaks."
+    },
+    "safe": {
+      "name": "Töökindlus",
+      "title": "Kui midagi läheb viltu."
+    },
+    "remote": {
+      "name": "Kõikjalt",
+      "title": "Eemalt ja AI-ga, sinu tingimustel."
+    },
+    "build": {
+      "name": "Arendajatele",
+      "title": "Ehita selle peale midagi oma."
+    }
+  },
+  "rows": {
+    "runs": {
+      "what": "Töötab arvutis, mis sul juba on",
+      "ours": "Üks väike programm Linuxile, Windowsile või Dockerile",
+      "closed": "Tasuline litsents; Windowsis virtuaalmasina sees",
+      "open": "Windowsis ainult virtuaalmasina sees"
+    },
+    "phone": {
+      "what": "Vana Androidi telefon või tahvelarvuti keskseadmena",
+      "ours": "Üks rakendus, alates Android 8-st; raadiod võrgu kaudu"
+    },
+    "memory": {
+      "what": "Piisab {board} mäluga miniarvutist",
+      "ours": "HomeSM võtab sellest alla {memory}",
+      "closed": "Vajab {needs} vaba mälu",
+      "open": "Nõuab vähemalt {asks}"
+    },
+    "processors": {
+      "what": "Toetatud protsessorid"
+    },
+    "notext": {
+      "what": "Seadmed, ruumid ja reeglid seadistatakse rakenduses",
+      "ours": "Tekstifaile pole vaja muuta",
+      "open": "Mõned seadmed ja võimalused vajavad tekstifaili"
+    },
+    "account": {
+      "what": "Töötab ilma veebikontota",
+      "ours": "Nimi ja parool, mida hoitakse kodus",
+      "closed": "Seadistamiseks on vaja kontot",
+      "open": "Kontoga, mida hoitakse kodus"
+    },
+    "offline": {
+      "what": "Töötab edasi ka internetita",
+      "ours": "Kodus olevad seadmed, reeglid ja rakendus",
+      "closed": "Kodus jah; pilveversioon seiskub"
+    },
+    "free": {
+      "what": "Kodus on kõik tasuta",
+      "ours": "Tasulisi piiranguid pole, ka varukoopiad on tasuta",
+      "closed": "Pilves {devices} seadet tasuta; muidu tasuline"
+    },
+    "open": {
+      "what": "Avatud lähtekood",
+      "ours": "Ka raadiote programmid"
+    },
+    "homescreen": {
+      "what": "Avakuva, mis paneb end sinu ruumidest ise kokku",
+      "ours": "Valmis esimesel päeval, muuda oma käe järgi",
+      "closed": "Ruumide loend tekib ise; avakuva täidad sina"
+    },
+    "plan": {
+      "what": "Elav korruseplaan",
+      "ours": "Rakenduses joonistatud: mööbel, helendavad lambid, akendest paistev päike",
+      "closed": "Ainult kogukonna rakenduste kaudu",
+      "open": "Lisa ise pilt ja paiguta iga ikoon käsitsi"
+    },
+    "radar": {
+      "what": "Inimeste liikumine korruseplaanil",
+      "ours": "Reaalajas radariandurilt, ei salvestata kunagi"
+    },
+    "wall": {
+      "what": "Vana tahvelarvuti seinapaneelina",
+      "ours": "Igas brauseris: PIN-kood, kell, perefotod, öösel hämar",
+      "closed": "Täisekraanirežiim tahvelarvutile või tootja enda juhtseade",
+      "open": "Täielik kioskirežiim ainult iPadis ja iPhone’is"
+    },
+    "menu": {
+      "what": "Oma menüü igale inimesele, rühmale ja ekraanitüübile",
+      "closed": "Igal telefonil on oma avakuva",
+      "open": "Igaüks järjestab ise oma külgriba"
+    },
+    "chat": {
+      "what": "Pere vestlus, kus ka kodu kaasa räägib",
+      "ours": "Kodu annab teada, küsib ja vastab, ilma välise teenuseta",
+      "closed": "Ainult märguanded, millele saab vastata"
+    },
+    "calendar": {
+      "what": "Pere kalender",
+      "ours": "Märgib kattuvad sündmused ja näitab toimumiskoha ilma",
+      "closed": "Ainult kogukonna rakenduste kaudu",
+      "open": "Sündmusi saab lisada, muuta ja korrata; kattumise eest ei hoiata"
+    },
+    "caldav": {
+      "what": "Kodu kalendrid telefoni enda kalendrirakenduses",
+      "ours": "Androidis tasuta rakenduse kaudu; iPhone on alles testimisel"
+    },
+    "lists": {
+      "what": "Ostud ja toimetused",
+      "ours": "Poeskäigu režiim; toimetused kordamööda, tähekeste ja auhindadega",
+      "closed": "Ainult kogukonna rakenduste kaudu",
+      "open": "Lihtsad ülesannete nimekirjad"
+    },
+    "kids": {
+      "what": "Lastevaade",
+      "ours": "Suured pildid, tänased toimetused tähekestega ja päeva ettelugemine"
+    },
+    "holidays": {
+      "what": "Riigipühad ja koolivaheajad",
+      "ours": "Sisse ehitatud, koos {countries} riigi koolivaheaegadega",
+      "closed": "Ainult kogukonna rakenduste kaudu",
+      "open": "Riigipühad; koolivaheajad ainult vähestes riikides"
+    },
+    "wake": {
+      "what": "Äratus, mis järgib kalendrit",
+      "ours": "Varase sündmuse puhul varem, vabal päeval vaikib",
+      "closed": "Äratused nädalapäevade järgi; kalendrit ei arvestata"
+    },
+    "flow": {
+      "what": "Joonista reegel skeemina, ka telefonis",
+      "ours": "Skeem näitab ka, kuidas läks proov või eileõhtune käivitus",
+      "closed": "Veebirakenduses, mitte telefonirakenduses",
+      "open": "Skeem näitab ainult varasemaid käivitusi"
+    },
+    "views": {
+      "what": "Sama reegel mitmes vaates",
+      "ours": "Lihtne, täpsem, skeem ja tekst; muudad ühes, muutub kõigis",
+      "closed": "Kaks eraldi redaktorit",
+      "open": "Visuaalne redaktor ja tekst"
+    },
+    "checked": {
+      "what": "Reegleid kontrollitakse enne salvestamist",
+      "ours": "Puuduvad seadmed, valed väärtused ja ühikud, iga viga omal kohal märgitud",
+      "closed": "Märgib katkised kaardid ja ühendused",
+      "open": "Välju kontrollitakse; puuduv seade selgub alles reegli käivitumisel"
+    },
+    "dry": {
+      "what": "Proovi reeglit ilma midagi lülitamata",
+      "ours": "Näitab iga sammu, ei saada midagi välja",
+      "closed": "Proovikäivitus lülitab päris seadmeid",
+      "open": "Tingimused on näha reaalajas; proovikäivitus lülitab päris seadmeid"
+    },
+    "replay": {
+      "what": "Proovi reeglit möödunud nädala peal",
+      "ours": "Näitab kodu salvestatu põhjal, millal see oleks käivitunud"
+    },
+    "versions": {
+      "what": "Reegli varasemad versioonid",
+      "ours": "Muudatused lausetena ja võimalus tagasi minna",
+      "closed": "Ainult kogukonna rakenduse kaudu"
+    },
+    "waits": {
+      "what": "Ootel reegel elab taaskäivituse üle",
+      "ours": "Jätkab sealt, kus pooleli jäi",
+      "closed": "Ootamine katkeb",
+      "open": "Ootamine katkeb"
+    },
+    "fight": {
+      "what": "Leiab kaks reeglit, mis ühe seadme pärast tülitsevad",
+      "ours": "Ütleb, mis reeglid, mis seade ja kui tihti"
+    },
+    "skip": {
+      "what": "„Mitte täna õhtul“ ühele plaanitud käivitusele, näiteks auto laadimisele",
+      "ours": "Üks vajutus tänaõhtuses energiakavas; saab tagasi võtta",
+      "closed": "Lülita reegel välja ja ära unusta seda uuesti sisse lülitada",
+      "open": "Lülita reegel välja ja ära unusta seda uuesti sisse lülitada"
+    },
+    "hunches": {
+      "what": "Soovitab reegleid sinu harjumuste põhjal",
+      "ours": "Arvutatakse välja öösel kodus, ilma AI-ta"
+    },
+    "mode": {
+      "what": "Kodu režiim: kodus, eemal, öö või puhkus",
+      "ours": "Järgib kodu elanikke; puhkuse võib käivitada kalender",
+      "closed": "Iga inimese kohta: kodus, eemal või magab",
+      "open": "Iga inimese kohta: kodus või eemal; režiimid ainult valvesüsteemiga"
+    },
+    "emptying": {
+      "what": "Telefonita kodusolijat ei peeta eemalolijaks",
+      "ours": "Kodu võib oodata, kuni andurid enam midagi ei märka",
+      "closed": "Ainult kogukonna rakenduste kaudu",
+      "open": "Tuleb ise teha"
+    },
+    "quiet": {
+      "what": "Vaikne aeg kogu kodule",
+      "ours": "Reeglid teevad tuled hämaramaks, heli vaiksemaks ja teated hääletuks"
+    },
+    "adaptive": {
+      "what": "Tuled, mis järgivad päevavalgust",
+      "ours": "Vali tuled, reeglit pole vaja",
+      "closed": "Ainult kogukonna rakenduste kaudu",
+      "open": "Vana võimalus, seadistatakse tekstifailis"
+    },
+    "roomlight": {
+      "what": "Tuled, mis järgivad liikumist, ilma reeglit kirjutamata",
+      "ours": "Üks leht iga ruumi kohta",
+      "closed": "Ajakava liikumise tingimusega",
+      "open": "Lihtsa reegli mall"
+    },
+    "needsnet": {
+      "what": "Ütleb, millised reeglid vajavad internetti",
+      "open": "Märgib ainult lõiminguid"
+    },
+    "why": {
+      "what": "Vastab küsimusele „Miks see juhtus?“",
+      "ours": "Reegel, inimene või nupp, mis selle põhjustas",
+      "closed": "Nimetab reegli, mitte selle samme"
+    },
+    "devcost": {
+      "what": "Kui palju iga seade ja iga ruum maksma läheb",
+      "ours": "Rahas, iga tunni hinnaga",
+      "closed": "Seadmete, mitte ruumide kohta",
+      "open": "Kodu kohta rahas, seadmete kohta kilovatt-tundides"
+    },
+    "alwayson": {
+      "what": "Kui palju kodu ööpäev läbi tarbib",
+      "ours": "Pidev tarbimine ja selle hind aastas",
+      "closed": "Üksikute seadmete ooterežiim"
+    },
+    "bill": {
+      "what": "Kontrollib elektrimüüja arvet",
+      "ours": "Sisesta arve ja vaata, kus on vahe"
+    },
+    "budget": {
+      "what": "Igakuine eelarve",
+      "ours": "Ütleb varakult, kuhu kuu kulu tüürib",
+      "closed": "Ainult kogukonna rakenduste kaudu",
+      "open": "Ainult prognoos mõnelt elektrimüüjalt"
+    },
+    "tariffs": {
+      "what": "Sinu tegelik tariif",
+      "ours": "Fikseeritud, kellaaja järgi, veerandtunni kaupa, püsitasu, võimsustasu, müük võrku",
+      "closed": "Fikseeritud hind või tunnihind ning müük võrku",
+      "open": "Hind või hinnaandur ning püsikulud"
+    },
+    "besttime": {
+      "what": "Parim aeg täna õhtul pesumasinale, nõudepesumasinale ja kuivatile",
+      "ours": "Sinu päikeseelektri prognoosi või tunnihindade järgi",
+      "closed": "Odavate tundide tingimused, millest ise reegel koostada",
+      "open": "Ainult odavaima tunni andurid mõnelt elektrimüüjalt"
+    },
+    "estimates": {
+      "what": "Arvestita seadmete energiakulu",
+      "ours": "Mõõdab: lülitab need välja ja sisse ning loeb kodu arvestit",
+      "closed": "Teadaolevad mudelid või ise sisestatud vatid"
+    },
+    "letter": {
+      "what": "Igal nädalal rida, igal kuul kiri",
+      "ours": "Mis muutus ja mis kaks seadet selle taga on",
+      "closed": "Ainult graafikud; midagi ei saadeta"
+    },
+    "alerts": {
+      "what": "Valmis energiahoiatused",
+      "ours": "Lülita sisse, mida soovid: sisse jäänud seade, jooksev vesi, nõrk päikesetoodang",
+      "closed": "Ülekoormatud faas, vaikiv arvesti",
+      "open": "Uste ja suitsu, mitte energia kohta"
+    },
+    "import": {
+      "what": "Varasem energiakulu elektrimüüja failist",
+      "ours": "Loeb müüja portaalist saadud faili, kuni {years} aastat tagasi",
+      "open": "Mõne elektrimüüja veebikontolt, mitte failist"
+    },
+    "correct": {
+      "what": "Paranda vale arvestinäit",
+      "ours": "Nulli või jaota tundidele; saab tagasi võtta",
+      "closed": "Kustuta terve päev",
+      "open": "Sisesta õige väärtus"
+    },
+    "games": {
+      "what": "Energia säästmine peremänguna",
+      "ours": "Lastele elektrijaht, kõigile säästutund"
+    },
+    "rights": {
+      "what": "Õigused ruumide ja seadmete kaupa",
+      "ours": "Vaatamine, kasutamine, seadistamine või kõik",
+      "closed": "Neli rolli kogu kodu kohta",
+      "open": "Administraator või mitte"
+    },
+    "protected": {
+      "what": "Lukud, valve ja garaažiuksed vajavad eraldi õigust",
+      "ours": "Lapsed juhivad lampe, aga mitte ukselukku",
+      "open": "Kõige enam kood, kui lukul see on"
+    },
+    "hours": {
+      "what": "Õigused kindlateks päevadeks ja tundideks",
+      "ours": "Koristaja: ainult teisipäeva hommikuti",
+      "closed": "Ainult külalistele, kogu kodu kohta",
+      "open": "Ainult uksekoodid Matter-lukkudel"
+    },
+    "groups": {
+      "what": "Inimeste rühmad ja alarühmad, mis pärivad rühma õigused",
+      "ours": "Nädalavahetuse külalised tohivad sama mis kõik külalised ja veel muudki",
+      "closed": "Neli etteantud rolli"
+    },
+    "places": {
+      "what": "Inimesed maakaardil, jälgi jätmata",
+      "ours": "Meeles on ainult viimane koht, seda ei salvestata kunagi",
+      "closed": "Maakaarti pole; telefon teatab ainult, kas kodus või eemal",
+      "open": "Hoitakse kodus, kuid jääb {days} päevaks ajalukku"
+    },
+    "unlock": {
+      "what": "Ukseluku avamine, kui keegi koju tuleb",
+      "ours": "Küsib tulijalt; ilma tema nõusolekuta ei avane midagi",
+      "closed": "Küsimus tuleb ise teha",
+      "open": "Küsimuse jaoks on mall; ülejäänu tuleb ise teha"
+    },
+    "homes": {
+      "what": "Liigu rakenduses mitme kodu vahel",
+      "ours": "Juhi oma kontorit, suvilat või vanemate korterit; kuni {homes} lähestikku asuvat kodu võib jagada üht keskseadet",
+      "closed": "Jah, aga iga kodu vajab oma keskseadet või litsentsi",
+      "open": "Jah, telefonirakenduses; iga kodu vajab oma paigaldust"
+    },
+    "flats": {
+      "what": "Kortermaja",
+      "ours": "Sisse- ja väljakolimine ning kogu maja ühised seadmed"
+    },
+    "linked": {
+      "what": "Kodud, mis jagavad valitud seadmeid",
+      "ours": "Reaalajas, õigustega, mille teisele kodule annad",
+      "closed": "Tootja enda keskseadmete vahel, vähemate võimalustega",
+      "open": "MQTT kaudu, seadistatakse tekstifailis"
+    },
+    "replace": {
+      "what": "Vaheta katkine seade uue vastu",
+      "ours": "Uus võtab üle nime, ruumi, reeglid, ekraanid ja ajaloo",
+      "closed": "Ainult sama mudeli Zigbee-seadmed",
+      "open": "Ühe seadmepere puhul automaatselt, muidu käsitsi"
+    },
+    "networks": {
+      "what": "Kuni {networks} Zigbee-võrku korraga",
+      "ours": "Igaüks oma raadioga, näiteks igale korrusele üks",
+      "closed": "Üks",
+      "open": "Üks sisse ehitatud; rohkemaks on vaja lisaservereid"
+    },
+    "takeover": {
+      "what": "Võta Zigbee-võrk teisest süsteemist üle ilma uuesti sidumata",
+      "ours": "Otse raadiopulgalt või vana süsteemi varukoopiast",
+      "closed": "Ainult sama tootja vanemast keskseadmest",
+      "open": "Ainult süsteemi enda tehtud varukoopiast"
+    },
+    "netmap": {
+      "what": "Vaata raadiovõrgu ühendusi",
+      "ours": "Zigbee ja Thread korruseplaanil",
+      "closed": "Tabel arendaja tööriistades",
+      "open": "Zigbee ja Z-Wave skeemina"
+    },
+    "describe": {
+      "what": "Lisa tundmatu seade ilma programmeerimata",
+      "ours": "HTTP, MQTT või Modbus redaktoris, mis proovib selle seadmel järele",
+      "closed": "Ainult üldised Zigbee- ja Z-Wave-seadmed",
+      "open": "MQTT rakenduses; HTTP ja Modbus tekstifailis"
+    },
+    "silent": {
+      "what": "Abi, kui seade enam ei vasta",
+      "ours": "Juhised samm-sammult või loend, mida kontrollida",
+      "closed": "Hoiatab; parandamist alustad ise",
+      "open": "Näitab, miks ja mis ajast saadik"
+    },
+    "undo": {
+      "what": "Tagasivõtmine",
+      "ours": "Enamik kodu muudatusi, kuni aasta tagant",
+      "closed": "Ainult seni, kuni redaktor on avatud",
+      "open": "Ainult seni, kuni redaktor on avatud"
+    },
+    "crash": {
+      "what": "Ühe lõimingu kokkujooksmine ei peata ülejäänuid",
+      "ours": "Igaüks töötab eraldi ja käivitatakse uuesti",
+      "closed": "Iga rakendus töötab eraldi",
+      "open": "Enamik vigu ei levi, kuid kõik jagavad üht protsessi"
+    },
+    "backup": {
+      "what": "Tasuta varukoopia koos raadiovõrkudega",
+      "ours": "Üks vajutus, üks fail",
+      "closed": "Käsitsi USB kaudu; igaöised on lisatasu eest",
+      "open": "Ka Zigbee; Z-Wave-pulk salvestatakse eraldi"
+    },
+    "updates": {
+      "what": "Uuendused ainult siis, kui sina ütled",
+      "ours": "Midagi ei uuene iseenesest",
+      "closed": "Automaatsed, kuni sa selle välja lülitad",
+      "open": "Jah, välja arvatud üks süsteemiosa, mis uueneb ise"
+    },
+    "vpn": {
+      "what": "Jõua koju ka eemalt, ilma tellimuseta",
+      "ours": "Tailscale, oma WireGuardi server või dünaamiline DNS; seadistatakse rakenduses",
+      "closed": "Tootja pilve kaudu",
+      "open": "Dünaamiline DNS on sisse ehitatud, VPN on lisatarkvara"
+    },
+    "aidraft": {
+      "what": "AI kirjutatud reeglid ootavad sinu heakskiitu",
+      "ours": "Mustand ei tee midagi, kuni sa selle heaks kiidad",
+      "closed": "Hakkavad kohe kehtima",
+      "open": "Hakkavad kohe kehtima"
+    },
+    "airights": {
+      "what": "AI-assistent ainult sinu enda õigustega",
+      "ours": "Lisaks vajavad lukud, valve ja garaažiuksed sinu kinnitust",
+      "closed": "Sisse logitud sinu nime all",
+      "open": "Kontrollib sinu kontot, kuid tunneb ainult kaht taset"
+    },
+    "anylang": {
+      "what": "Kirjuta lõiming mis tahes keeles",
+      "ours": "Omaette programm dokumenteeritud protokolli taga",
+      "closed": "JavaScript, TypeScript või Python",
+      "open": "Python; muud keeled MQTT või API kaudu"
+    },
+    "openapi": {
+      "what": "API OpenAPI-failina",
+      "ours": "Kontrollitud töötava programmi järgi",
+      "closed": "Dokumenteeritud, omas vormingus"
+    },
+    "cards": {
+      "what": "Teiste tehtud kaardid",
+      "ours": "Igaüks raamis, mis mujale ei ulatu",
+      "closed": "Vidinad tootja rakendustepoest",
+      "open": "Töötavad täieliku ligipääsuga lehele"
+    }
+  },
+  "how": {
+    "eyebrow": "Kuidas me võrdlesime",
+    "title": "Mis läheb arvesse ja mis mitte.",
+    "one": {
+      "title": "Kummastki liigist üks tüüpiline süsteem",
+      "text": "Ülejäänud kaks veergu kirjeldavad kumbki üht oma liigi tüüpilist süsteemi seisuga {date}. Teised võivad osata rohkem või vähem."
+    },
+    "addons": {
+      "title": "Ainult see, mis on sisse ehitatud",
+      "text": "Kogukonna lisadega saab mõne lünga täita, iga süsteemi puhul. Need ei lähe arvesse."
+    },
+    "doubt": {
+      "title": "Kahtluse korral teiste kasuks",
+      "text": "Kui märki võis mõista kaht moodi, sai teine süsteem parema."
+    },
+    "off": {
+      "title": "Mõni asi ootab sinu järel",
+      "text": "Osa sellest, mis on {product}-i sisse ehitatud, näiteks Vestlus ja Energia, on välja lülitatud, kuni sa selle sisse lülitad."
+    },
+    "wrong": "Kas midagi on siin valesti või vananenud? [Anna meile GitHubis teada](github)."
+  }
+}

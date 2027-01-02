@@ -1,0 +1,81 @@
+<!--
+title: Install HomeSM
+description: How to install HomeSM on an SMHUB, a Linux machine or a Windows PC, and the packages for every other machine.
+-->
+<section class="hero" aria-labelledby="top">
+<div class="wrap hero-grid">
+<div class="hero-text">
+<p class="eyebrow">Install guide</p>
+<h1 class="display" id="top">Install HomeSM</h1>
+<p class="soon-line"><span class="chip chip-soon">Coming soon</span><span>The first public release is being prepared.</span></p>
+<p class="lead">The commands below show how HomeSM will be installed on an SMHUB, on a Linux PC or server, and on a Windows PC. Every command on this page is taken from <a href="/docs/running/">Running HomeSM</a> when the site is built.</p>
+<div class="actions">
+<a class="button quiet small" href="#smhub"><span>On an SMHUB</span></a>
+<a class="button quiet small" href="#linux"><span>On a Linux machine</span></a>
+<a class="button quiet small" href="#windows"><span>On a Windows PC</span></a>
+</div>
+</div>
+</div>
+</section>
+<div class="wrap prose">
+<h2 id="packages">The packages</h2>
+<p>One archive: the program <code>homesm</code>, its radio programs and the web app's files, with no other software to install. The Mac archives have no radio programs yet.</p>
+<div class="table-wrap" role="group" aria-label="Table" tabindex="0">
+<table>
+<thead>
+<tr><th scope="col">Machine</th><th scope="col">Package</th><th scope="col">Address after installing</th></tr>
+</thead>
+<tbody>
+<tr><td>SMHUB</td><td>{{running-code:homesm_<version>-2_riscv64.ipk}}</td><td>{{running-code:http://<hub>:8090/}}</td></tr>
+<tr><td>Linux PC or server (x86-64)</td><td><code>homesm-&lt;version&gt;-linux-x86_64.tar.gz</code></td><td>{{running-code:http://<machine>:8080/}}</td></tr>
+<tr><td>Linux, ARM 64-bit, such as a Raspberry Pi 3, 4 or 5</td><td><code>homesm-&lt;version&gt;-linux-aarch64.tar.gz</code></td><td>{{running-code:http://<machine>:8080/}}</td></tr>
+<tr><td>Linux, ARM 32-bit, such as an older Raspberry Pi</td><td><code>homesm-&lt;version&gt;-linux-armv7.tar.gz</code></td><td>{{running-code:http://<machine>:8080/}}</td></tr>
+<tr><td>Linux, RISC-V</td><td><code>homesm-&lt;version&gt;-linux-riscv64.tar.gz</code></td><td>{{running-code:http://<machine>:8080/}}</td></tr>
+<tr><td>Docker, x86-64 and ARM 64-bit</td><td>{{running-code:ghcr.io/homesm/homesm}}</td><td>{{running-code:http://<machine>:8080/}}</td></tr>
+<tr><td>Windows PC</td><td>{{running-code:homesm-<version>-windows-x86_64.zip}}</td><td>{{running-code:http://localhost:8080/}}</td></tr>
+<tr><td>Mac, Apple silicon or Intel</td><td>{{running-code:homesm-<version>-macos-<arch>.tar.gz}}</td><td>{{running-code:http://localhost:8080/}}</td></tr>
+<tr><td>Android tablet or phone as the hub</td><td>{{running-code:homesm-server-<version>-android.apk}}</td><td>{{running-code:http://<tablet>:8080/}}</td></tr>
+</tbody>
+</table>
+</div>
+<p>What is new in each version is in the <a href="/releases/">release notes</a>.</p>
+
+<h2 id="smhub">On an SMHUB</h2>
+<p>Start the hub, open Apps on its page and install HomeSM. That is all.</p>
+<p>For those who prefer the command line, one command does it too, as root on the hub:</p>
+{{running:On an SMHUB:1:install.sh | sudo sh}}
+<p>It downloads the package, stops the hub's own Zigbee service and Zigbee2MQTT (they hold the Zigbee radio HomeSM uses; nothing is removed), installs the package and prints the address to open HomeSM at. By hand, the same package installs with:</p>
+{{running:On an SMHUB:2:opkg install}}
+<p>HomeSM then answers on port 8090, beside the hub's own pages, which it does not touch. Removing the package leaves the data folder, {{running-code:/opt/homesm/data}}, so a home is never removed with the program.</p>
+
+<h2 id="linux">On a Linux machine</h2>
+<p>The steps are the same for every processor; take the archive of yours.</p>
+<ol><li>Unpack the archive:</li></ol>
+{{running:On a Linux machine:1:tar -xzf}}
+<ol start="2"><li>Add the user HomeSM runs as:</li></ol>
+{{running:On a Linux machine:2:useradd}}
+<ol start="3"><li>Install the systemd units and start them:</li></ol>
+{{running:On a Linux machine:3:systemctl enable}}
+<p>The unit keeps the data in {{running-code:/var/lib/homesm}} and answers on port 8080. Without systemd, run {{running-code:/opt/homesm/homesm core --data <folder>}} from any service manager.</p>
+
+<h2 id="windows">On a Windows PC</h2>
+<ol>
+<li>Unpack the zip and double-click {{running-code:homesm.exe}}.</li>
+<li>HomeSM has no window of its own: its icon appears next to the clock (Windows may keep it behind the arrow there), and the browser opens {{running-code:http://localhost:8080/}}.</li>
+<li>At the first start HomeSM asks whether it is to start with Windows, so that your home is there again after the PC restarts.</li>
+</ol>
+<p>A click on the icon opens its menu:</p>
+<ul>
+<li><strong>Open HomeSM</strong> opens the browser.</li>
+<li><strong>Start with Windows</strong> has HomeSM start each time you sign in to Windows. After you move HomeSM's folder, turn it on once more.</li>
+<li><strong>Close HomeSM</strong> saves the home and stops HomeSM.</li>
+</ul>
+<p>HomeSM runs only while you are signed in to Windows and the PC is awake. The home is kept in the <code>data</code> folder beside the program.</p>
+<p>At first HomeSM answers only on this PC. For phones and tablets at home to open it too, at this PC's address, close HomeSM and start it in a terminal, in its folder, with <code>.\homesm.exe --tray --listen 0.0.0.0:8080</code>.</p>
+<p>When another program holds port 8080, {{running-code:.\homesm.exe --tray --browser --listen 127.0.0.1:8085}} starts it on another port.</p>
+<p><strong>Start with Windows</strong>, turned on while HomeSM runs with such options, keeps them.</p>
+
+<h2 id="first-visit">The first visit</h2>
+<p>The first page asks for the home's name, its time zone and its location, and creates the first person, an administrator. From then on everyone signs in with a user name and a password.</p>
+<p>Adding devices, people and their rights, backups and the program's options are in <a href="/docs/running/">Running HomeSM</a>.</p>
+</div>

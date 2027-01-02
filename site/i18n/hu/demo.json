@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "title": "Élő demó",
+    "description": "A HomeSM élő demója: a valódi alkalmazás egy család otthonaival, amelyeken minden látogató végigkattinthat. Nincs fiók, és semmi sem marad meg abból, amit megváltoztatsz.",
+    "descriptionSoon": "A HomeSM élő demója az első nyilvános kiadással nyílik meg. Addig a képernyőit egy bemutató ismerteti."
+  },
+  "hero": {
+    "eyebrow": "Élő demó",
+    "title": "Nézz körül egy család otthonaiban",
+    "lead": "A valódi alkalmazás egy család {homes} otthonával, {rooms} szobával, {devices} eszközzel és egy teljes év előzményeivel. Nyiss meg minden oldalt, nézz bele a kamerák képébe, kapcsolgasd a lámpákat, olvasd el a család chatjét. Néhány perc múlva az otthonban magától visszaáll minden.",
+    "leadSoon": "Amikor megnyílik, az élő demó a valódi alkalmazást futtatja egy család {homes} otthonával: {rooms} szoba, {devices} eszköz és egy teljes év előzményei."
+  },
+  "launch": {
+    "soon": "Az élő demó az első nyilvános kiadással nyílik meg. Addig [a lenti bemutató](try) képernyőről képernyőre megmutatja.",
+    "open": "Az élő demó megnyitása",
+    "why": "Az e heti jelszóval nyílik meg, amelyet itt kapsz meg.",
+    "script": "Az élő demóhoz JavaScript kell. Kapcsold be ebben a böngészőben, majd töltsd be újra az oldalt.",
+    "alt": "A demó kezdőképernyője: a földszint alaprajza, a bejárati ajtónál és a kertben lévő kamerák, az időjárás, és hogy ki van otthon."
+  },
+  "password": {
+    "wait": "Egy pillanat türelmet",
+    "title": "Az e heti jelszó",
+    "use": "A demó a következő oldalon kéri. Minden hétfőn változik.",
+    "go": "Tovább a demóhoz",
+    "silent": "A demó most nem válaszol. Minden éjjel újraépül, ami nagyjából egy percig tart.",
+    "busy": "Most sokan kérik egyszerre a jelszót. Várj egy kicsit, aztán próbáld újra.",
+    "again": "Próbáld újra"
+  },
+  "try": {
+    "eyebrow": "A bemutató",
+    "title": "Amit érdemes kipróbálni",
+    "leadSoon": "Kis feladatok a demó megnyitásának idejére, mindegyiknél a képernyő, ahol kezdődik, és hogy mit találsz ott.",
+    "leadOpen": "Kis feladatok, mindegyiknél a képernyő, ahol kezdődik, és hogy mit találsz ott. A demóban a {look} gomb is körbevezet.",
+    "startsOn": "Kezdés: {screen}",
+    "room": {
+      "title": "Kapcsolj fel vagy le egy lámpát",
+      "body": "Nyisd meg ezt a szobát: {room}, és koppints egy lámpára, vagy válassz egy hangulatot, például ezt: {mood}. A fény azonnal reagál. Néhány perc múlva az otthonban magától visszaáll minden.",
+      "alt": "A nappali Naplemente hangulatban: két lámpa, amely a hangulat színeiben világít, a fűtés, a zene és a redőnyök."
+    },
+    "plan": {
+      "title": "Nézd meg a házat felülről",
+      "body": "Minden szint és a kert is úgy van lerajzolva, ahogy megépült. Koppints egy lámpára az alaprajzon, hogy fel- vagy lekapcsold, vagy tartsd az ujjad bármelyik eszközön, hogy megnyisd.",
+      "alt": "A földszint alaprajza a szobákkal, a bútorokkal és az eszközökkel, mellette a garázs."
+    },
+    "energy": {
+      "title": "Kövesd az energia útját",
+      "body": "Nézd meg, hogyan érkezett ma az energia a napelemekből, az akkumulátorból és a hálózatból, és hová ment. Az {year} nézet a korábbi hónapokat mutatja, a {now} nézet pedig éppen ezt a pillanatot.",
+      "alt": "Az egész nap energiája áramlatokként megrajzolva: a hálózatból, a napelemekből és az akkumulátorból a házba, onnan pedig az autóhoz, a hőszivattyúhoz és a többi eszközhöz."
+    },
+    "kids": {
+      "title": "Lásd úgy a napot, ahogy egy gyerek",
+      "body": "A három pont mögött válaszd ezt: {kids}. Képekben mutatja meg, mi van most és mi következik, azoknak, akik még nem tudnak olvasni. A {read} gomb fel is olvassa.",
+      "alt": "A naptár gyerekeknek szóló nézete telefonon: egy köszöntés, az időjárás azzal a tanáccsal, hogy vigyél kabátot, és az, hogy mi van most."
+    },
+    "chat": {
+      "title": "Olvasd el a család chatjét",
+      "body": "Ebben a beszélgetésben egymásnak írnak: {family}. Ebben pedig maga az otthon válaszol, az alapján, amit az eszközei jeleznek: {ask}.",
+      "alt": "A család chatje telefonon: Eva visszaért az uszodából, Mia tésztát szeretne, Leo pedig megszámolta a pályákat."
+    },
+    "mia": {
+      "title": "Nézz körül egy gyerek szemével",
+      "body": "Nyomd meg a {look} gombot, és a {as} résznél válaszd ezt: {mia}. Mia kilencéves: látja a feladatait és a csillagait, a szobáját és a lámpáját, de egyetlen zár vagy riasztó sem hallgat rá.",
+      "alt": "A kezdőképernyő, ahogy Mia látja: a gyerekek házimunkái, mi következik, milyen meleg van a szobájában, és a lámpája."
+    },
+    "flow": {
+      "title": "Olvass el egy szabályt képként",
+      "body": "Nyisd meg ezt a szabályt: {rule}, és válaszd ezt: {flow}. Amikor véget ér az éjszaka, felmennek a redőnyök, felkapcsol a lámpa a konyhában, és felmelegszik a nappali.",
+      "alt": "Egy szabály a Folyamat nézetben. Amikor az otthon reggel felébred, három ágon halad tovább: felhúzza a redőnyöket, felkapcsolja a lámpát a konyhában, és beállítja a fűtést."
+    },
+    "why": {
+      "title": "Kérdezd meg, miért kapcsolt fel a lámpa",
+      "body": "A szabály ({rule}) melletti óra minden futást megmutat: mi indította el a szabályt, mit ellenőrzött, és hogyan válaszolt a lámpa.",
+      "alt": "Egy szabály futásai: valaki megnyomta az előszobai kapcsolót, kint sötét volt, és felkapcsolt az előszobai lámpa."
+    },
+    "homes": {
+      "title": "Látogasd meg a többi otthont",
+      "body": "Menj át a család házából a nagymama lakásába ({flat}), a tóparti faházba és Eva stúdiójába. Mindegyik külön otthon, és mind egyetlen alkalmazásban van.",
+      "alt": "Az otthonok egy oldalon, mindegyik a hálózataival, az eszközeivel és azzal a jelzéssel, hogy semmivel sincs teendő."
+    }
+  },
+  "about": {
+    "eyebrow": "A demóról",
+    "title": "Mi ez a demó",
+    "lead": "Ugyanaz a program, amely egy otthont működtet, demó módban indítva, benne egy család otthonaival.",
+    "build": {
+      "title": "A valódi, legújabb build",
+      "body": "A demó a {product} legújabb buildjét futtatja. Amit látsz, azt csinálja a program."
+    },
+    "alive": {
+      "title": "Otthonok, amelyek tovább működnek",
+      "body": "Az eszközök folyamatosan jelentenek, a szabályok folyamatosan futnak, miközben nézelődsz. A demó minden éjjel újraépül, hogy a család napja mindig a mai nap legyen."
+    },
+    "eyes": {
+      "title": "Másik ember, másik nézet",
+      "body": "Evaként érkezel, aki az összes otthonról gondoskodik. Körülnézhetsz Miaként, Vera nagymamaként vagy Tomként is, aki csütörtökönként takarít, és láthatod, melyikük mit nézhet meg és mit tehet."
+    },
+    "switch": {
+      "title": "Amit kapcsolgathatsz",
+      "body": "A lámpák, a redőnyök, a fűtés, a ventilátorok, a zene, a jelenetek és a robotporszívó hallgatnak rád. A zárak, a riasztó, a beállítások és az üzenetek jelzik, hogy a demóban ki vannak kapcsolva."
+    },
+    "made": {
+      "title": "Egy kitalált család",
+      "body": "Az emberek, az otthonaik és a napjaik kitaláltak, a képek pedig MI-vel készültek róluk."
+    },
+    "out": {
+      "title": "Ami kimarad belőle",
+      "maps": "Térképek és esőradar: a demó semmit sem ér el a saját gépén kívül.",
+      "market": "Bármi telepítése a Piactérről.",
+      "radios": "Valódi rádiók: az eszközök a történethez tartoznak.",
+      "homes": "Kapcsolatok más hubokon futó otthonokkal.",
+      "home": "A saját eszközeidhez a {product} rendszerre van szükség az otthonodban: egy kis hubon vagy egy számítógépen, ami már megvan.",
+      "download": "Futtasd otthon"
+    }
+  }
+}

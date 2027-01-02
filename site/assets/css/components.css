@@ -1,0 +1,1459 @@
+/* The shared pieces of a page. Each class is listed in docs/design.md;
+   the components of site/components write them. */
+
+/* Type. The eyebrow is one thing on every page: monospace, upper case, in
+   the accent, a short line before it; a glyph a page puts in it is not
+   shown. */
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 0.75em;
+  margin-block: 0 var(--space-4);
+  color: var(--accent-text);
+  font-family: var(--font-mono);
+  font-size: var(--fs-eyebrow);
+  font-weight: 500;
+  letter-spacing: var(--tracking-eyebrow);
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.eyebrow::before {
+  content: "";
+  flex: none;
+  inline-size: 1.5rem;
+  block-size: 1px;
+  background: currentColor;
+}
+
+.eyebrow > svg {
+  display: none;
+}
+
+.display {
+  max-inline-size: 15ch;
+  margin-block: 0 var(--space-5);
+  font-size: var(--fs-display);
+  font-weight: var(--fw-display);
+  letter-spacing: var(--tracking-display);
+  line-height: var(--lh-display);
+  text-wrap: balance;
+}
+
+.headline {
+  max-inline-size: 22ch;
+  margin-block: 0 var(--space-4);
+  font-size: var(--fs-headline);
+  font-weight: var(--fw-headline);
+  letter-spacing: var(--tracking-headline);
+  line-height: var(--lh-headline);
+  text-wrap: balance;
+}
+
+.lead {
+  max-inline-size: 40rem;
+  margin-block: 0 var(--space-4);
+  color: var(--ink-2);
+  font-size: var(--fs-lead);
+  line-height: var(--lh-lead);
+  text-wrap: pretty;
+}
+
+.aside {
+  max-inline-size: 40rem;
+  color: var(--ink-3);
+}
+
+/* Sections: the space between them, an optional band and a centred head.
+   .section-head holds the eyebrow, the headline and the lead. */
+.section {
+  padding-block: calc(var(--section-gap) / 2);
+}
+
+.section-head {
+  margin-block-end: clamp(2rem, 4vw, 3.5rem);
+}
+
+.section-head > :last-child {
+  margin-block-end: 0;
+}
+
+.section-center .section-head {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.section-center .eyebrow {
+  justify-content: center;
+}
+
+.section-center .tab-list {
+  margin-inline: auto;
+}
+
+.section-band {
+  margin-block: calc(var(--section-gap) / 2);
+  padding-block: calc(var(--section-gap) * 0.75);
+  border-block: 1px solid var(--line);
+  background:
+    radial-gradient(60rem 24rem at 50% 0%, light-dark(var(--glow-faint), color-mix(in srgb, var(--glow) 16%, transparent)), transparent 70%),
+    var(--sunken);
+}
+
+.section-band .card {
+  background: var(--surface);
+}
+
+/* A section rises into place as it enters the view: each part of it, over
+   the first 30 % of its entry. Only where the browser ties an animation to
+   scrolling and motion is not reduced; nothing is hidden otherwise. */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .section > .wrap > * {
+      animation: rise var(--ease) both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 30%;
+    }
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    translate: 0 24px;
+  }
+}
+
+/* Buttons: links or buttons that look like one. Primary is the default. */
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-block-size: 2.75rem;
+  padding-block: var(--space-2);
+  padding-inline: 1.3rem;
+  border: 1px solid transparent;
+  border-radius: var(--radius-pill);
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  box-shadow: inset 0 1px 0 var(--highlight), var(--shadow-1);
+  transition:
+    translate var(--duration-1) var(--ease),
+    box-shadow var(--duration-2) var(--ease),
+    background-color var(--duration-1) var(--ease),
+    border-color var(--duration-1) var(--ease);
+}
+
+.button:hover {
+  translate: 0 -1px;
+  box-shadow:
+    inset 0 1px 0 var(--highlight),
+    0 0 0 4px var(--glow-soft),
+    0 8px 28px -6px var(--glow-soft);
+}
+
+.button:active {
+  translate: 0 0;
+}
+
+.button.quiet {
+  border-color: var(--line-strong);
+  background: transparent;
+  color: var(--ink);
+  box-shadow: none;
+}
+
+.button.quiet:hover {
+  translate: 0 0;
+  background: var(--surface);
+  box-shadow: var(--shadow-1);
+}
+
+.button.small {
+  min-block-size: 2.25rem;
+  padding-inline: 1rem;
+  font-size: var(--fs-small);
+}
+
+.button .icon {
+  inline-size: 1.15em;
+  block-size: 1.15em;
+}
+
+.button-arrow {
+  margin-inline-end: -0.15rem;
+  transition: translate var(--duration-1) var(--ease);
+}
+
+.button:hover .button-arrow {
+  translate: 2px 0;
+}
+
+:dir(rtl) .button:hover .button-arrow {
+  translate: -2px 0;
+}
+
+/* Icons. */
+.icon {
+  flex: none;
+  vertical-align: middle;
+}
+
+:dir(rtl) .icon-directional {
+  transform: scaleX(-1);
+}
+
+/* The status chip: a pill with a dot in the status's colour, the text in
+   monospace, on a wash of the same colour. --chip is the dot's colour. The
+   wash is mixed into --surface, not into the page behind it, so the text
+   keeps 4.5 to 1 on any background, the sunken one too. */
+.chip {
+  --chip: var(--line-strong);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-block-size: 1.5rem;
+  padding-inline: 0.55rem 0.65rem;
+  border-radius: var(--radius-pill);
+  background: color-mix(in srgb, var(--chip) 12%, var(--surface));
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--chip) 20%, transparent);
+  font-family: var(--font-mono);
+  font-size: var(--fs-mono-small);
+  font-weight: 450;
+  letter-spacing: 0.01em;
+  line-height: 1.2;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+
+.chip::before {
+  content: "";
+  flex: none;
+  inline-size: 6px;
+  block-size: 6px;
+  border-radius: 50%;
+  background: var(--chip);
+}
+
+.chip-available {
+  --chip: var(--accent);
+  color: var(--accent-text);
+}
+
+/* Available is alive: its dot glows a little. */
+.chip-available::before {
+  box-shadow: 0 0 0 2px var(--glow-faint), 0 0 6px var(--glow-soft);
+}
+
+.chip-soon {
+  --chip: var(--warm);
+  color: var(--warm-text);
+}
+
+/* In testing, and a part's stage: production as sure as Available, a release
+   candidate in the colour of a notice, a dev build in the warm colour of a
+   thing to be careful with. */
+.chip-production {
+  --chip: var(--accent);
+  color: var(--accent-text);
+}
+
+.chip:is(.chip-testing, .chip-dev) {
+  --chip: var(--warm);
+  color: var(--warm-text);
+}
+
+.chip-candidate {
+  --chip: var(--info-text);
+  color: var(--info-text);
+}
+
+.chip-planned {
+  --chip: var(--line-strong);
+  color: var(--ink-3);
+}
+
+/* Cards. A card with a link (.card-link) is the link as a whole: it lifts
+   and its border leans to the accent on hover and focus. --card-pad is the
+   room inside it. */
+.card {
+  --card-pad: 1.75rem;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: var(--card-pad);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-card);
+  background: var(--surface);
+  box-shadow: var(--shadow-1);
+  transition:
+    translate var(--duration-2) var(--ease),
+    border-color var(--duration-1) var(--ease),
+    box-shadow var(--duration-2) var(--ease);
+}
+
+.card > * {
+  max-inline-size: 100%;
+}
+
+.card-icon {
+  display: grid;
+  place-items: center;
+  inline-size: 2.75rem;
+  block-size: 2.75rem;
+  margin-block-end: var(--space-5);
+  border-radius: var(--radius-2);
+  background: var(--sunken);
+  box-shadow: inset 0 0 0 1px var(--line);
+  color: var(--accent);
+}
+
+.card-icon .icon,
+.card-icon svg {
+  inline-size: 1.375rem;
+  block-size: 1.375rem;
+}
+
+/* The status chip stands at the top of a card, before its title: in the
+   icon's row, at its end, when the card has an icon, else on a row of its
+   own. Where cards side by side mix cards with a chip and without, the
+   title of a card without one keeps the chip's row, so the titles line up.
+   --card-chip-gap is the space under the chip. */
+.card > .chip {
+  margin-block-end: var(--card-chip-gap, var(--space-4));
+}
+
+.card:has(> .card-icon) > .chip {
+  position: absolute;
+  inset-block-start: calc(var(--card-pad) + 0.625rem);
+  inset-inline-end: var(--card-pad);
+  margin: 0;
+}
+
+@media (min-width: 40rem) {
+  :is(.grid, .grid-2, .grid-3, .grid-4, .fx-cards):has(> .card > .chip) > .card:not(:has(> .chip, > .card-icon)) > .card-title {
+    margin-block-start: calc(1.5rem + var(--card-chip-gap, var(--space-4)));
+  }
+}
+
+.card-title {
+  margin-block: 0 var(--space-2);
+  font-size: var(--fs-card);
+  font-weight: 650;
+  letter-spacing: -0.012em;
+  line-height: 1.3;
+}
+
+.card p {
+  color: var(--ink-2);
+}
+
+.card > :last-child {
+  margin-block-end: 0;
+}
+
+.card-title a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.card-title a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: inherit;
+}
+
+.card-title a:focus-visible {
+  outline: none;
+}
+
+.card-link:hover,
+.card-link:focus-within {
+  translate: 0 -2px;
+  border-color: var(--accent-line);
+  box-shadow: var(--shadow-2);
+}
+
+.card-link:has(.card-title a:focus-visible) {
+  outline: var(--ring-width) solid var(--accent);
+  outline-offset: var(--ring-offset);
+}
+
+/* The figure: a large number, its unit, a footnote mark and a caption. */
+.figure {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin: 0;
+}
+
+.figure-value {
+  color: var(--ink);
+  font-size: var(--fs-figure);
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.04em;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.figure-unit {
+  margin-inline-start: 0.14em;
+  color: var(--ink-2);
+  font-size: 0.48em;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+/* A word inside a figure's value, such as "under" in "under 1 s". */
+.figure-word {
+  margin-inline-end: 0.2em;
+  color: var(--ink-2);
+  font-size: 0.48em;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+/* A word that stands after the number with a space, as "1 ms alatt". */
+.figure-amount:has(+ .figure-word-after) {
+  margin-inline-end: 0.1em;
+}
+
+/* A figure with a word: where its column is too narrow for both, the word
+   stands on a line of its own over the number, which keeps its unit. */
+.figure-value > bdi:has(> .figure-word) {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+}
+
+.figure-note {
+  margin-inline-start: 0.05rem;
+  font-family: var(--font-mono);
+  font-size: var(--fs-mono-small);
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 1;
+  vertical-align: super;
+  color: var(--accent-text);
+}
+
+.figure-note a {
+  padding-block: 0.15rem;
+  padding-inline: 0.25rem;
+  border-radius: var(--radius-1);
+  color: inherit;
+  text-decoration: none;
+}
+
+.figure-note a:hover {
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+}
+
+.figure-caption {
+  max-inline-size: 18rem;
+  color: var(--ink-2);
+  font-size: 0.9375rem;
+  line-height: 1.45;
+  text-wrap: pretty;
+}
+
+/* A strip of figures between two hairlines, parted by hairlines: two by two
+   on a phone, one row from 48rem. */
+.figures {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-block: 0 var(--space-5);
+  border-block: 1px solid var(--line);
+}
+
+.figures > .figure {
+  padding-block: var(--space-6);
+  padding-inline: var(--space-5) var(--space-3);
+  border-inline-start: 1px solid var(--line);
+}
+
+.figures > .figure:nth-child(odd) {
+  padding-inline: 0 var(--space-4);
+  border-inline-start: 0;
+}
+
+.figures > .figure:nth-child(n + 3) {
+  border-block-start: 1px solid var(--line);
+}
+
+@media (min-width: 48rem) {
+  .figures {
+    grid-template-columns: none;
+    grid-auto-columns: minmax(0, 1fr);
+    grid-auto-flow: column;
+  }
+
+  .figures > .figure,
+  .figures > .figure:nth-child(odd),
+  .figures > .figure:nth-child(n + 3) {
+    padding-inline: var(--space-6);
+    border-block-start: 0;
+    border-inline-start: 1px solid var(--line);
+  }
+
+  .figures > .figure:first-child {
+    padding-inline-start: 0;
+    border-inline-start: 0;
+  }
+}
+
+/* Screenshots: the light and the dark picture, one shown by the theme. */
+.shot {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+}
+
+.shot-dark {
+  display: none;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .shot-light {
+    display: none;
+  }
+
+  :root:not([data-theme="light"]) .shot-dark {
+    display: block;
+  }
+}
+
+:root[data-theme="dark"] .shot-light {
+  display: none;
+}
+
+:root[data-theme="dark"] .shot-dark {
+  display: block;
+}
+
+/* The picture of the first screen (a shot with priority): a <picture>
+   that follows the system's setting and loads at once; where the visitor
+   chose the other theme, the lazy copy of that theme stands in for it. */
+.shot-auto {
+  display: block;
+}
+
+.shot-alt-light,
+.shot-alt-dark {
+  display: none;
+}
+
+@media (prefers-color-scheme: light) {
+  :root[data-theme="dark"] .shot-auto {
+    display: none;
+  }
+
+  :root[data-theme="dark"] .shot-alt-dark {
+    display: block;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root[data-theme="light"] .shot-auto {
+    display: none;
+  }
+
+  :root[data-theme="light"] .shot-alt-light {
+    display: block;
+  }
+}
+
+/* The browser frame: a hairline, a 36 px bar with three quiet dots and an
+   empty address, and the picture filling the rest exactly. */
+.frame-browser {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-3);
+  background: var(--surface);
+  box-shadow: var(--shadow-3);
+}
+
+.frame-bar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr) minmax(0, 1fr);
+  align-items: center;
+  block-size: 36px;
+  padding-inline: 14px;
+  border-block-end: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.frame-dots {
+  display: flex;
+  gap: 6px;
+}
+
+.frame-dots span {
+  inline-size: 9px;
+  block-size: 9px;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--line-strong) 55%, transparent);
+}
+
+.frame-address {
+  block-size: 18px;
+  border-radius: var(--radius-pill);
+  background: var(--sunken);
+}
+
+/* The phone frame: a 10 px bezel, ink in light and black with a hairline
+   in dark, a small pill at the top over the status bar, the picture under
+   it with its own round corners. Its sizes are in em of its own font size,
+   so a smaller phone (in a stack) keeps its shape. */
+.frame-phone {
+  --bezel: light-dark(#0f1a15, #000000);
+  position: relative;
+  inline-size: min(100%, 20em);
+  padding: 0.625em;
+  border-radius: 2.75em;
+  background: var(--bezel);
+  font-size: 1rem;
+  box-shadow:
+    0 0 0 1px light-dark(transparent, rgb(232 240 236 / 0.16)),
+    var(--shadow-3);
+}
+
+.frame-phone::before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  inset-block-start: 1.05em;
+  inset-inline: 0;
+  inline-size: 5.5em;
+  block-size: 1.5em;
+  margin-inline: auto;
+  border-radius: var(--radius-pill);
+  background: var(--bezel);
+}
+
+.frame-phone .frame-screen {
+  overflow: hidden;
+  padding-block-start: 2.6em;
+  border-radius: 2.125em;
+  background: var(--bg);
+}
+
+/* The tablet frame: a tablet on the wall, held landscape. An even bezel of
+   1.125 em, ink in light and black with a hairline in dark, round corners,
+   no buttons, a faint camera dot in the middle of the long top edge, the
+   picture inside with small corners of its own. Its sizes are in em of its
+   own font size, so a smaller tablet keeps its shape. */
+.frame-tablet {
+  --bezel: light-dark(#0f1a15, #000000);
+  position: relative;
+  padding: 1.125em;
+  border-radius: 1.75em;
+  background: var(--bezel);
+  font-size: 1rem;
+  box-shadow:
+    0 0 0 1px light-dark(transparent, rgb(232 240 236 / 0.16)),
+    var(--shadow-3);
+}
+
+.frame-tablet::before {
+  content: "";
+  position: absolute;
+  inset-block-start: 0.375em;
+  inset-inline: 0;
+  inline-size: 0.375em;
+  block-size: 0.375em;
+  margin-inline: auto;
+  border-radius: 50%;
+  background: rgb(232 240 236 / 0.16);
+}
+
+.frame-tablet .frame-screen {
+  overflow: hidden;
+  border-radius: 0.5em;
+  background: var(--bg);
+}
+
+/* A browser frame and the same screen in a phone frame (frame-duo): a
+   phone shows the phone's, so its text can be read. */
+.frame-duo > .frame-phone {
+  inline-size: min(100%, 17rem);
+  margin-inline: auto;
+}
+
+@media (width < 48rem) {
+  .frame-duo > .frame-browser {
+    display: none;
+  }
+}
+
+@media (width >= 48rem) {
+  .frame-duo > .frame-phone {
+    display: none;
+  }
+}
+
+/* A tilted frame leans back a little, for a hero; flat on a phone and when
+   motion is reduced. */
+@media (min-width: 64rem) and (prefers-reduced-motion: no-preference) {
+  .frame-tilt {
+    transform: perspective(2400px) rotateX(5deg) rotateY(-9deg);
+    transform-style: preserve-3d;
+    transition: transform var(--duration-3) var(--ease);
+  }
+
+  .frame-tilt:hover {
+    transform: perspective(2400px) rotateX(2deg) rotateY(-4deg);
+  }
+
+  :dir(rtl) .frame-tilt {
+    transform: perspective(2400px) rotateX(5deg) rotateY(9deg);
+  }
+
+  :dir(rtl) .frame-tilt:hover {
+    transform: perspective(2400px) rotateX(2deg) rotateY(4deg);
+  }
+
+  .frame-stack.frame-tilt > .frame-phone {
+    transform: translateZ(60px);
+  }
+}
+
+/* A browser frame with a phone frame over its lower corner at the end of
+   the line. The phone is sized from the stack's width (cqi). */
+.frame-stack {
+  position: relative;
+  container-type: inline-size;
+  padding-block-end: 9%;
+  padding-inline-end: 9%;
+}
+
+.frame-stack > .frame-phone {
+  position: absolute;
+  inset-block-end: 0;
+  inset-inline-end: 0;
+  font-size: 1.25cqi;
+}
+
+/* The hero: the page's first section. A dot grid that fades out lies behind
+   everything, a soft glow near the visual, and the backdrop slot for a
+   drawing that stands behind the whole hero. It is clipped at its sides
+   only, so the shadow and glow of a frame at its foot fade out below it. */
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow-x: clip;
+  padding-block: clamp(3.5rem, 9vw, 7rem) clamp(2rem, 5vw, 4rem);
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -3;
+  background-image: radial-gradient(circle, light-dark(#c9d3ce, #26332d) 1px, transparent 1.5px);
+  background-position: 50% 0;
+  background-size: 24px 24px;
+  mask-image: radial-gradient(ellipse 80% 75% at 50% 35%, #000 10%, transparent 72%);
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background: radial-gradient(48rem 32rem at 50% 30%, light-dark(var(--glow-faint), var(--glow-soft)), transparent 70%);
+  opacity: 0.8;
+  pointer-events: none;
+}
+
+.hero-backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+  mask-image: radial-gradient(ellipse 70% 70% at 50% 50%, #000 35%, transparent 80%);
+}
+
+.hero-backdrop > * {
+  max-inline-size: 100%;
+  max-block-size: 100%;
+}
+
+.hero-grid {
+  display: grid;
+  gap: clamp(2.5rem, 6vw, 4rem);
+  align-items: center;
+}
+
+.hero-text > :last-child {
+  margin-block-end: 0;
+}
+
+.hero .lead {
+  max-inline-size: 36rem;
+}
+
+.hero-note {
+  margin-block: 0 var(--space-4);
+  color: var(--ink-2);
+}
+
+.hero .actions {
+  margin-block-start: var(--space-6);
+}
+
+.hero-aside {
+  margin-block-start: var(--space-5);
+}
+
+.hero-aside > :last-child {
+  margin-block-end: 0;
+}
+
+.hero-visual {
+  min-inline-size: 0;
+}
+
+@media (min-width: 64rem) {
+  .hero-split .hero-grid {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: var(--space-6);
+  }
+
+  .hero-split .hero-text {
+    grid-column: span 6;
+  }
+
+  .hero-split .hero-visual {
+    grid-column: span 6;
+  }
+
+  /* Beside a visual the headline has half the width: it keeps to the
+     display size, at most 4.75rem, and to its column (14cqi), so a long
+     language does not stand six lines high on a laptop. */
+  .hero-split .hero-text {
+    container-type: inline-size;
+  }
+
+  .hero-split .display {
+    font-size: min(var(--fs-display), 4.75rem, 14cqi);
+  }
+
+  /* The glow sits near the visual, at the end of the line. */
+  .hero-split::after {
+    background: radial-gradient(44rem 34rem at 76% 46%, light-dark(var(--glow-faint), var(--glow-soft)), transparent 70%);
+  }
+
+  .hero-split:dir(rtl)::after {
+    background: radial-gradient(44rem 34rem at 24% 46%, light-dark(var(--glow-faint), var(--glow-soft)), transparent 70%);
+  }
+}
+
+/* Under the hood: the technical layer of a section. A quiet line with a
+   chevron that turns; the body on the sunken colour with an accent line at
+   the start of the line. */
+.hood {
+  margin-block: var(--space-6) 0;
+  interpolate-size: allow-keywords;
+}
+
+.hood > summary {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-block-size: 2.75rem;
+  border-radius: var(--radius-1);
+  color: var(--ink-2);
+  font-family: var(--font-mono);
+  font-size: var(--fs-small);
+  list-style: none;
+  transition: color var(--duration-1) var(--ease);
+}
+
+.hood > summary::-webkit-details-marker {
+  display: none;
+}
+
+.hood > summary::before {
+  content: "";
+  inline-size: 6px;
+  block-size: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.hood > summary:hover {
+  color: var(--ink);
+}
+
+.hood-chevron {
+  inline-size: 1rem;
+  block-size: 1rem;
+  transition: rotate var(--duration-2) var(--ease);
+}
+
+.hood[open] .hood-chevron {
+  rotate: 180deg;
+}
+
+.hood-body {
+  margin-block-start: var(--space-3);
+  padding-block: var(--space-5);
+  padding-inline: var(--space-6);
+  border: 1px solid var(--line);
+  border-inline-start: 2px solid var(--accent);
+  border-start-start-radius: 4px;
+  border-end-start-radius: 4px;
+  border-start-end-radius: var(--radius-3);
+  border-end-end-radius: var(--radius-3);
+  background: var(--sunken);
+}
+
+.hood-body > :last-child {
+  margin-block-end: 0;
+}
+
+@media (max-width: 39.99rem) {
+  .hood-body {
+    padding-inline: var(--space-4);
+  }
+}
+
+.hood-body .code-box,
+.hood-body pre {
+  background: var(--surface);
+}
+
+/* A table or a command wider than the hood scrolls inside its body; the
+   hood clips only its height, as it opens and closes. */
+.hood-body {
+  overflow-x: auto;
+}
+
+@supports selector(::details-content) {
+  .hood::details-content {
+    block-size: 0;
+    overflow-x: visible;
+    overflow-y: clip;
+    transition:
+      block-size var(--duration-2) var(--ease),
+      content-visibility var(--duration-2) allow-discrete;
+  }
+
+  .hood[open]::details-content {
+    block-size: auto;
+  }
+}
+
+/* Segmented controls: the Simple / Technical switch, the tabs and the
+   switch over a stage. A pill track on the sunken colour; the chosen one a
+   raised pill. The switch has its label ("Show:") before it, in the
+   monospace of its options; the switch over a stage is built the same. */
+.depth-switch {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-3);
+}
+
+.depth-label {
+  color: var(--ink-3);
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+}
+
+.depth-options,
+.stage-switch {
+  display: inline-flex;
+  gap: 2px;
+  padding: 3px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-pill);
+  background: var(--sunken);
+}
+
+.depth-options button,
+.stage-tab {
+  min-block-size: 2.125rem;
+  padding-inline: var(--space-4);
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: none;
+  color: var(--ink-2);
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  cursor: pointer;
+  transition: background-color var(--duration-1) var(--ease), color var(--duration-1) var(--ease);
+}
+
+.depth-options button:hover,
+.stage-tab:hover {
+  color: var(--ink);
+}
+
+/* Tabs. Before site.js the tabs are links and the panels stand one under
+   the other; on a phone the track scrolls sideways. */
+.tab-list {
+  display: flex;
+  gap: 2px;
+  inline-size: fit-content;
+  max-inline-size: 100%;
+  margin-block: 0 var(--space-6);
+  padding: 4px;
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-pill);
+  background: var(--sunken);
+  list-style: none;
+  scrollbar-width: none;
+}
+
+.tab-list::-webkit-scrollbar {
+  display: none;
+}
+
+.tab-list > li {
+  flex: none;
+}
+
+.tab {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 2.5rem;
+  padding-inline: 1.1rem;
+  border-radius: var(--radius-pill);
+  color: var(--ink-2);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color var(--duration-1) var(--ease), color var(--duration-1) var(--ease), box-shadow var(--duration-1) var(--ease);
+}
+
+.tab:hover {
+  color: var(--ink);
+}
+
+.tab:focus-visible {
+  outline-offset: -2px;
+}
+
+.tab[aria-selected="true"],
+.depth-options button[aria-pressed="true"],
+.stage-tab[aria-selected="true"] {
+  background: var(--surface-2);
+  color: var(--ink);
+  box-shadow: inset 0 0 0 1px light-dark(transparent, var(--line)), var(--shadow-2);
+}
+
+.tab-panel + .tab-panel {
+  margin-block-start: var(--space-6);
+}
+
+[data-tabs-ready] .tab-panel + .tab-panel {
+  margin-block-start: 0;
+}
+
+[data-tabs-ready] .tab-panel {
+  animation: panel-in var(--duration-2) var(--ease);
+}
+
+.tab-panel:focus-visible {
+  outline-offset: 6px;
+  border-radius: var(--radius-3);
+}
+
+@keyframes panel-in {
+  from {
+    opacity: 0;
+    translate: 0 8px;
+  }
+}
+
+/* A long page's row of links to its parts, each a pill; the one of the part
+   being read is filled (spy.js). It scrolls sideways where it does not fit,
+   and stays under the header on a wide screen. */
+.part-nav {
+  position: relative;
+  z-index: 10;
+  border-block: 1px solid var(--line);
+  background: var(--glass);
+  backdrop-filter: blur(16px);
+}
+
+.part-nav ul {
+  display: flex;
+  gap: var(--space-2);
+  margin: 0;
+  padding: var(--space-2) 0;
+  list-style: none;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.part-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 2.25rem;
+  padding-inline: 1rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  color: var(--ink-2);
+  font-size: var(--fs-small);
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.part-nav a:hover {
+  border-color: var(--accent-line);
+  color: var(--ink);
+}
+
+.part-nav a[aria-current] {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--accent-ink);
+  box-shadow: inset 0 1px 0 var(--highlight);
+}
+
+@media (min-width: 64rem) {
+  .part-nav {
+    position: sticky;
+    inset-block-start: var(--header-height);
+  }
+}
+
+@media (pointer: coarse) {
+  .part-nav a {
+    min-block-size: 2.75rem;
+  }
+}
+
+/* A switch over one stage (stageSwitch(), stage.mjs). Before site.js, and
+   without :has, each state stands with its caption above its picture, one
+   under the other. With script the stage holds every picture in one place
+   and shows the one of the chosen tab, its caption under it. The one
+   leaving fades out while the chosen one fades in, as a block sets with
+   --stage-props and the durations, delays and easing of each
+   (--stage-in-*, --stage-out-*, --stage-easing; --stage-out-opacity, what
+   the one leaving fades to); with reduced motion only the chosen one shows,
+   at once. The stage is a container (stage-show) for its pictures. Where
+   the tabs do not fit, their track scrolls sideways. */
+.stage-show {
+  container: stage-show / inline-size;
+}
+
+.stage-switch {
+  max-inline-size: 100%;
+  margin: 0 0 var(--space-5);
+  overflow-x: auto;
+  list-style: none;
+  scrollbar-width: none;
+}
+
+.stage-switch::-webkit-scrollbar {
+  display: none;
+}
+
+.stage-switch > li {
+  flex: none;
+}
+
+.stage-tab {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.stage-tab:focus-visible {
+  outline-offset: -2px;
+}
+
+.stage {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.stage-caption {
+  max-inline-size: var(--measure);
+  margin: 0;
+  color: var(--ink-2);
+}
+
+@supports selector(:has(*)) {
+  [data-tabs-ready] .stage {
+    grid-template-areas: "pic" "caption";
+    gap: var(--space-5);
+  }
+
+  [data-tabs-ready] .stage-pic {
+    grid-area: pic;
+  }
+
+  [data-tabs-ready] .stage-caption {
+    grid-area: caption;
+  }
+
+  .stage-show:has([data-stage="1"][aria-selected="true"]) .stage-pic:not([data-stage-pic="1"]),
+  .stage-show:has([data-stage="2"][aria-selected="true"]) .stage-pic:not([data-stage-pic="2"]),
+  .stage-show:has([data-stage="3"][aria-selected="true"]) .stage-pic:not([data-stage-pic="3"]) {
+    display: none;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    [data-tabs-ready] .stage-pic {
+      transition-property: var(--stage-props, opacity, visibility);
+      transition-duration: var(--stage-in-duration, var(--duration-2), 0s);
+      transition-delay: var(--stage-in-delay, 0s, 0s);
+      transition-timing-function: var(--stage-easing, linear);
+    }
+
+    [data-tabs-ready] .stage-caption {
+      position: relative;
+      z-index: 1;
+    }
+
+    .stage-show:has([data-stage="1"][aria-selected="true"]) .stage-pic:not([data-stage-pic="1"]),
+    .stage-show:has([data-stage="2"][aria-selected="true"]) .stage-pic:not([data-stage-pic="2"]),
+    .stage-show:has([data-stage="3"][aria-selected="true"]) .stage-pic:not([data-stage-pic="3"]) {
+      display: block;
+      visibility: hidden;
+      opacity: var(--stage-out-opacity, 0);
+      transition-duration: var(--stage-out-duration, var(--duration-2), 0s);
+      transition-delay: var(--stage-out-delay, 0s, var(--duration-2));
+    }
+  }
+}
+
+/* A row or a command that scrolls sideways fades at the end that has more,
+   where the browser ties an animation to scrolling (scroll(self inline)); a
+   row that fits has no scrolling and does not fade. The tabs' track, a
+   command, and a page's row of links to its parts. */
+@property --fade-start {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+
+@property --fade-end {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+
+@keyframes scroll-fade {
+  from {
+    --fade-start: 0px;
+    --fade-end: 2.5rem;
+  }
+
+  12% {
+    --fade-start: 2.5rem;
+  }
+
+  88% {
+    --fade-end: 2.5rem;
+  }
+
+  to {
+    --fade-start: 2.5rem;
+    --fade-end: 0px;
+  }
+}
+
+@supports (animation-timeline: scroll()) {
+  :is(.tab-list, .code-box pre, .part-nav ul) {
+    --fade-angle: 90deg;
+    -webkit-mask-image: linear-gradient(var(--fade-angle), transparent, #000 var(--fade-start), #000 calc(100% - var(--fade-end)), transparent);
+    mask-image: linear-gradient(var(--fade-angle), transparent, #000 var(--fade-start), #000 calc(100% - var(--fade-end)), transparent);
+    animation: scroll-fade linear both;
+    animation-timeline: scroll(self inline);
+  }
+
+  :is(.tab-list, .part-nav ul):dir(rtl) {
+    --fade-angle: 270deg;
+  }
+}
+
+/* A command with its copy button. Also the code of /signed-in/, which one
+   click or tap selects. */
+.code-box {
+  position: relative;
+  margin-block: 0 var(--space-4);
+  padding-block: var(--space-4);
+  padding-inline: var(--space-5);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-3);
+  background: var(--sunken);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.code-box pre {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+}
+
+.code-box code {
+  padding: 0;
+  border: 0;
+  background: none;
+  word-break: break-all;
+  -webkit-user-select: all;
+  user-select: all;
+}
+
+.code-box pre code {
+  word-break: normal;
+}
+
+/* With its copy button the command scrolls in its own box and the button
+   stands beside it, at the end of the line; where the line is too narrow
+   for both, the button stands above it. Neither ever covers the other. */
+.code-box:has(> .copy-button:not([hidden])) {
+  display: flex;
+  flex-wrap: wrap-reverse;
+  align-items: center;
+  gap: var(--space-2) var(--space-3);
+  padding-block: 0.5rem;
+  padding-inline-end: 0.625rem;
+}
+
+.code-box:has(> .copy-button:not([hidden])) > pre {
+  flex: 1 1 12rem;
+  min-inline-size: 0;
+}
+
+.copy-button {
+  display: inline-flex;
+  flex: none;
+  margin-inline-start: auto;
+  align-items: center;
+  gap: var(--space-1);
+  min-block-size: 2.25rem;
+  padding-inline: 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-pill);
+  background: var(--surface-2);
+  color: var(--ink-2);
+  font-size: 0.8125rem;
+  cursor: pointer;
+  transition: color var(--duration-1) var(--ease), border-color var(--duration-1) var(--ease);
+}
+
+.copy-button:hover {
+  border-color: var(--line-strong);
+  color: var(--ink);
+}
+
+.copy-button .icon {
+  inline-size: 1rem;
+  block-size: 1rem;
+}
+
+.copy-button[data-done] {
+  border-color: var(--accent-line);
+  color: var(--accent-text);
+}
+
+/* A notice: something the reader must know, with a warm mark. */
+.notice {
+  position: relative;
+  max-inline-size: 46rem;
+  padding-block: var(--space-4);
+  padding-inline: 2.75rem var(--space-5);
+  border: 1px solid color-mix(in srgb, var(--warm) 45%, var(--line));
+  border-radius: var(--radius-3);
+  background: color-mix(in srgb, var(--warm) 9%, var(--surface));
+  color: var(--ink);
+}
+
+.notice::before {
+  content: "";
+  position: absolute;
+  inset-block-start: calc(var(--space-4) + 0.8em - 4px);
+  inset-inline-start: 1.25rem;
+  inline-size: 8px;
+  block-size: 8px;
+  border-radius: 50%;
+  background: var(--warm);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--warm) 22%, transparent);
+}
+
+.soon-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+  color: var(--ink-2);
+}
+
+/* The demo, loaded inside a frame. */
+.demo-frame {
+  display: block;
+  inline-size: 100%;
+  aspect-ratio: 16 / 10;
+  border: 0;
+}
+
+/* Where a finger touches, every control is at least 44 px. */
+@media (pointer: coarse) {
+  .button.small,
+  .depth-options button,
+  .stage-tab,
+  .tab,
+  .copy-button {
+    min-block-size: 2.75rem;
+  }
+}
+
+/* A text in two versions (byDepth): the simple one by default, the
+   technical one while the visitor chose Technical. */
+.for-technical { display: none; }
+:root[data-depth="technical"] .for-technical { display: revert; }
+:root[data-depth="technical"] .for-simple { display: none; }
+/* A version that is a run of items in a grid (byDepth's contents): its
+   wrapper gives no box of its own, so the items stay the grid's. */
+.for-simple.depth-contents,
+:root[data-depth="technical"] .for-technical.depth-contents { display: contents; }
+
+/* Under the closing band's buttons: the quiet ways on, to the comparison
+   and to the story. */
+.close-more {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-2) var(--space-5);
+  margin-block: var(--space-5) 0;
+  font-size: var(--fs-small);
+}
+
+/* Where a finger touches, each link is 44 px high. */
+@media (pointer: coarse) {
+  .close-more a {
+    display: inline-flex;
+    align-items: center;
+    min-block-size: 2.75rem;
+  }
+}

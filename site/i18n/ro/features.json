@@ -1,0 +1,416 @@
+{
+  "meta": {
+    "title": "Funcții",
+    "description": "Ce face HomeSM într-o casă: o vezi și o controlezi, o automatizezi, întrebi un asistent AI despre ea, împarți ziua familiei, vezi unde merge energia și ajungi la ea de oriunde."
+  },
+  "hero": {
+    "eyebrow": "Funcții",
+    "title": "Ce îi trebuie unei case, fără aglomerație.",
+    "lead": "Vezi și controlează fiecare cameră, automatizeaz-o cu reguli pe care le poți citi și întreabă-ți asistentul AI despre ea. Împarte calendarul, listele și chatul cu toți cei care locuiesc acolo și vezi unde merge energia ta.",
+    "alt": "O cameră în HomeSM: atmosferele ei, luminile care urmează soarele și dispozitivele ei sub formă de carduri."
+  },
+  "nav": {
+    "label": "Grupuri de funcții"
+  },
+  "see": {
+    "name": "Vezi și controlează",
+    "title": "Toată casa ta pe un singur ecran liniștit.",
+    "lead": "Camerele și dispozitivele apar pe măsură ce se adaugă, aranjate la fel de simplu pe un laptop, un telefon sau o tabletă pe perete. Orice opțiune este la un comutator distanță.",
+    "alt": "Ecranul principal al HomeSM pe un telefon, peste fotografia unui lac: cine este acasă, camera video de la intrare, o lampă, încuietoarea și muzica.",
+    "items": {
+      "home": {
+        "name": "Un ecran principal care se construiește singur",
+        "text": "Camerele și dispozitivele își găsesc singure locul. Fixează ce folosești cel mai des și ascunde ce nu atingi niciodată.",
+        "tech": "Ecranul este calculat pornind de la casă; fiecare persoană își păstrează doar propriile modificări, pentru fiecare tip de ecran: telefon, ecran lat și panou de perete. Un comutator pentru mai multe opțiuni arată toate setările și nu schimbă nimic din ce are voie o persoană să facă."
+      },
+      "look": {
+        "name": "Aspectul tău",
+        "text": "Alege o temă și pune o fotografie în spatele ecranului principal. Așază lămpile și jaluzelele pe o fotografie a camerei în care sunt.",
+        "tech": "Fiecare persoană alege o temă gata făcută, o culoare de accent, luminos sau întunecat și o imagine în spatele ecranului principal sau al unei pagini. Un card cu imagine ține dispozitive, valori și butoane acolo unde le pui. Browserul micșorează fiecare imagine, iar casa ta o păstrează."
+      },
+      "attention": {
+        "name": "Întâi, ce are nevoie de tine",
+        "text": "Apa, fumul, o baterie descărcată sau un senzor care a amuțit apar în partea de sus a ecranului principal.",
+        "tech": "O bandă deasupra ecranului principal, prezentă doar cât timp ceva nu e în regulă: alerte pentru alarmă, apă, fum și monoxid de carbon; avertismente pentru dispozitive tăcute, baterii descărcate și reguli care au eșuat."
+      },
+      "rooms": {
+        "name": "Camere și dispozitive",
+        "text": "Fiecare cameră își adună luminile, jaluzelele și climatul. Fiecare dispozitiv arată ce poate face, la fel pentru orice producător.",
+        "tech": "Fiecare dispozitiv este descris prin capabilități tipizate care urmează semnificațiile din Matter. O valoare își poartă unitatea, momentul și calitatea."
+      },
+      "plan": {
+        "name": "Un plan al locuinței",
+        "text": "Desenează-ți etajele o singură dată. Luminile strălucesc pe plan, iar ușile, ferestrele și jaluzelele se mișcă odată cu cele reale.",
+        "tech": "Etajele se desenează în browser și se păstrează în casa ta. O vizualizare a rețelelor pe plan arată cum ajung unele la altele dispozitivele Zigbee, Z-Wave, Thread, Bluetooth și Wi-Fi. Cu un senzor radar, planul arată unde se află cineva în cameră, doar în direct."
+      },
+      "weather": {
+        "name": "Vremea și ploaia care vine",
+        "text": "Prognoza este pe ecranul principal, iar o hartă arată ploaia din jurul casei tale acolo unde un serviciu meteo o oferă.",
+        "tech": "Prognoza vine de la MET Norway. Radarul de ploaie este cel propriu al unui serviciu meteorologic național, printre ele cele din Germania, Slovenia, SUA și Canada; o regulă poate folosi dacă plouă și la ce distanță este cea mai apropiată ploaie."
+      },
+      "panel": {
+        "name": "O tabletă pe perete",
+        "text": "Orice tabletă devine un panou de perete în browserul ei: butoane mai mari, fără meniuri și o pagină care se estompează noaptea. În bucătărie poate arăta calendarul familiei. Cât timp nu o atinge nimeni, poate arăta fotografiile casei tale.",
+        "tech": "Deschide adresa casei tale cu {code} la final sau alege „Fă din el un panou de perete” în setările acelui browser. Pornește pe ecranul principal, pe o pagină, pe plan, pe calendarul familiei, pe ecranul pentru copii sau pe Energie. Ca ecranul să rămână aprins, setează asta chiar pe tabletă. Ca să ieși, ține apăsat lacătul din colț timp de două secunde."
+      },
+      "phone": {
+        "name": "Făcut pentru telefon",
+        "text": "Fiecare ecran funcționează mai întâi pe telefon, în browserul pe care îl ai deja. Aplicația pentru Android îți deschide casa fără parolă, după ce ai scanat o dată un cod.",
+        "tech": "Aplicația web este aranjată mai întâi pentru ecrane mici, luminoasă sau întunecată ca dispozitivul tău, cu ținte mari de atingere, și pentru tastatură și cititor de ecran, și rămâne nemișcată când dispozitivul tău cere mai puțină animație."
+      }
+    }
+  },
+  "automate": {
+    "name": "Automatizează",
+    "title": "Reguli pe care le poți citi și în care poți avea încredere înainte să ruleze.",
+    "lead": "Spune ce trebuie să se întâmple cu carduri în limbaj obișnuit. HomeSM verifică fiecare regulă când o salvezi, te lasă să o încerci pe ziua de ieri și îți spune de ce fiecare rulare a făcut ce a făcut.",
+    "tabs": {
+      "label": "O regulă, două vizualizări",
+      "cards": "Carduri",
+      "flow": "Flow"
+    },
+    "alt": {
+      "cards": "O regulă în vizualizarea simplă a editorului: când senzorul de mișcare din hol vede pe cineva, setează lampa din hol la 70 la sută.",
+      "flow": "Aceeași regulă ca flux: declanșatorul și pasul unite printr-o linie, cu pașii pe care îi poți adăuga listați alături."
+    },
+    "items": {
+      "cards": {
+        "name": "Reguli din carduri în limbaj obișnuit",
+        "text": "Când se întâmplă ceva, doar dacă se potrivește, atunci fă asta. Fără cod și fără limbaj de scripting de învățat.",
+        "tech": "O regulă este un document tipizat cu declanșatoare, condiții, pași și un mod, descris de o JSON Schema. Editorul arată aceeași regulă în patru feluri: simplu, avansat, ca text și ca flux. O regulă poate fi pornită și de o cerere web de la alt serviciu."
+      },
+      "checked": {
+        "name": "Verificată când o salvezi",
+        "text": "O regulă care nu poate funcționa este refuzată înainte să ruleze vreodată și vezi toate problemele deodată.",
+        "tech": "Expresiile sunt verificate după tipuri și unități când regula este salvată; răspunsul numește toate problemele, nu doar pe prima."
+      },
+      "replay": {
+        "name": "Încercată pe ziua de ieri",
+        "text": "Încearcă o regulă cu valori închipuite sau rulează-o din nou pe zilele trecute, înainte să ai încredere în ea.",
+        "tech": "O rulare de probă primește valori și rezultate închipuite și nu trimite nimic; o reluare rulează regula pe istoricul înregistrat."
+      },
+      "why": {
+        "name": "Fiecare rulare explicată",
+        "text": "Fiecare rulare arată ce a declanșat-o și cum a răspuns fiecare dispozitiv. Întreabă orice dispozitiv de ce s-a schimbat.",
+        "tech": "Fiecare rulare păstrează o urmă, iar fiecare schimbare din casă își poartă cauza, așa că activitatea casei poate răspunde la întrebarea „de ce”."
+      },
+      "hunches": {
+        "name": "Reguli pe care le sugerează",
+        "text": "HomeSM observă ce faci în fiecare seară și se oferă să facă din asta o regulă.",
+        "tech": "Se calculează acasă, o dată pe noapte, numărând ce s-a întâmplat în ultimele două săptămâni: fără AI și fără ca ceva să iasă din hub. O sugestie nu face nimic până când nu faci din ea o regulă."
+      },
+      "health": {
+        "name": "Reguli la care trebuie să te uiți",
+        "text": "HomeSM îți spune când o regulă nu mai funcționează sau când două reguli se ceartă pe aceeași lampă.",
+        "tech": "O listă numește fiecare regulă cu o problemă și spune care este: un dispozitiv care nu mai există, rulări care eșuează, o regulă care se pornește singură, două reguli care setează un dispozitiv una împotriva celeilalte."
+      },
+      "scenes": {
+        "name": "Scene, moduri și lumină care urmează soarele",
+        "text": "O atingere pentru seara de film. Modurile Acasă, Plecat, Noapte și Vacanță. Lumină care urmează soarele și ore de liniște noaptea.",
+        "tech": "Scene și atmosfere pentru camere; un singur mod al casei pe care îl poate citi orice regulă, stabilit după cine este acasă; Adaptive Lighting și lumini după mișcare și luminozitate; ore de liniște care estompează și îndulcesc noaptea ce fac regulile. Ajutoare pentru temporizatoare, contoare, programe săptămânale, formule, statistici și zile lucrătoare cu sărbători legale."
+      },
+      "speak": {
+        "name": "Muzică, radio și o voce",
+        "text": "Ascultă un post de radio sau muzica de pe NAS-ul tău și lasă un difuzor să spună că rufele sunt spălate.",
+        "tech": "Posturi de radio și biblioteci media prin UPnP (un NAS, Plex, Jellyfin) pe Sonos, Chromecast și alte playere. Un pas dintr-o regulă rostește o propoziție pe difuzoarele tale, cu o voce de la ElevenLabs și cu propria ta cheie."
+      }
+    }
+  },
+  "ai": {
+    "name": "Cu AI",
+    "title": "Gândit pentru AI de la început.",
+    "lead": "Întreabă despre casa ta cu propriile cuvinte, prin asistenți AI precum {claude}. Ei acționează cu drepturile tale și nimic mai mult, printr-un server MCP local din HomeSM, chiar în casa ta. Acum este în testare.",
+    "items": {
+      "rights": {
+        "name": "Cuvintele tale, drepturile tale",
+        "text": "Asistentul vede și face doar ce ai voie tu să vezi și să faci. Asistentul unui oaspete primește casa unui oaspete.",
+        "tech": "Serverul MCP este local: face parte din HomeSM și răspunde în rețeaua casei, prin {transport} la {code}, cu un token creat în setări. Nu este deschis către internet. Tot ce face un asistent este înregistrat ca fiind al asistentului, în numele persoanei, care îi poate retrage oricând accesul. Instrumentele sunt în [contractul MCP](mcp)."
+      },
+      "confirm": {
+        "name": "Încuietorile, alarmele și garajul au nevoie de confirmarea ta",
+        "text": "Un asistent nu poate descuia o ușă, dezactiva alarma sau mișca ușa garajului până nu confirmi tu.",
+        "tech": "Comenzile către tipurile protejate (încuietori, alarme, uși de garaj și porți) au nevoie de confirmarea persoanei. Un asistent care nu o poate cere este refuzat, la fel ca o comandă pe care persoana nu are voie să o trimită."
+      },
+      "drafts": {
+        "name": "Reguli schițate pentru aprobarea ta",
+        "text": "Un asistent poate schița o regulă, o rutină sau o scenă. Nu face nimic până nu o aprobă o persoană.",
+        "tech": "O schiță este verificată ca orice regulă și așteaptă în editor. Doar o persoană o poate activa."
+      },
+      "step": {
+        "name": "AI ca pas într-o regulă",
+        "text": "O regulă poate pune o întrebare unui model AI, Claude sau Gemini, ca unul dintre pașii ei, cu propria ta cheie.",
+        "tech": "Pasul trimite modelului întrebarea și valorile pe care le alegi, cu propria ta cheie."
+      },
+      "typed": {
+        "name": "O casă pe care un model o înțelege",
+        "text": "Fiecare dispozitiv, cameră și valoare are un tip, așa că un model îți citește casa după tipuri, nu doar după nume.",
+        "tech": "Dispozitivele sunt descrise prin capabilitățile și tipurile lor, iar formatul regulilor este un instrument pe care un asistent îl citește. Programele primesc același lucru prin contractul OpenAPI."
+      },
+      "develop": {
+        "name": "Deschis dezvoltării cu AI",
+        "text": "HomeSM însuși este deschis dezvoltării cu AI: un instrument de programare cu AI găsește contracte, documente și verificări clare cu care să lucreze.",
+        "tech": "Fiecare interfață are un contract care poate fi citit de o mașină, cu exemple verificate, depozitul îi spune unui asistent de programare regulile proiectului, iar o singură comandă rulează toate verificările înainte ca o schimbare să fie integrată."
+      }
+    }
+  },
+  "family": {
+    "name": "Viața de familie",
+    "title": "Ziua familiei tale, într-o singură aplicație.",
+    "lead": "Un calendar pentru toți, liste comune, chat și un ecran făcut pentru copii, lângă lumini și încălzire. Fiecare vede ce e al lui.",
+    "alt": "Săptămâna familiei în calendar: fiecare calendar în culoarea lui și fiecare eveniment cu persoana lui.",
+    "items": {
+      "calendar": {
+        "name": "Un calendar al familiei",
+        "text": "Evenimentele tuturor într-un singur loc, de la zi la lună, și în aplicația de calendar a unui telefon Android. Vezi când două evenimente ale aceleiași persoane se suprapun și vremea acolo unde are loc un eveniment.",
+        "tech": "Zi, Săptămână, Lună și Următoarele, plus seturi precum Familia sau Eu. Scrii un eveniment pe un singur rând, de exemplu Înot @Amy vineri 17:00 săptămânal. Calendare păstrate în HomeSM, pe care un Mac, Thunderbird și Android cu DAVx5 le arată și le modifică în propriile aplicații; calendare sincronizate în ambele sensuri cu orice server CalDAV și citite din linkul lor partajat; sărbători legale și vacanțe școlare; mementouri. Pe un panou de perete este un avizier al familiei: până la șapte zile, cu treburile de azi. O suprapunere este marcată și semnalată, dar niciodată blocată. Vremea vine de la MET Norway pentru circa nouă zile înainte: din casă pleacă doar locul, rotunjit la circa un kilometru. O regulă pornește la un eveniment sau adaugă unul."
+      },
+      "kids": {
+        "name": "Un ecran făcut pentru copii",
+        "text": "Imagini mari și puține cuvinte: ziua ca un drum, ce e acum și ce urmează, sarcini cu stele și câte nopți mai sunt până la o zi de naștere.",
+        "tech": "Ecranul pentru copii pornește implicit pentru un copil, iar un panou de perete poate porni pe el: evenimentul de acum într-un inel care se umple, ce să ia cu el acolo, săptămâna ca bule de zile, treburi din liste cu stele, patru dorințe și „Citește-mi” prin browser sau printr-un difuzor din casă."
+      },
+      "chat": {
+        "name": "Chat cu familia și cu casa",
+        "text": "Vorbește cu toți cei de acasă și trimite poze. Spune-i casei noapte bună, iar ea face ce ai ales și îți răspunde.",
+        "tech": "Conversații ale familiei, ale grupurilor și între două persoane, păstrate pe propriul tău hub; nici măcar un administrator nu poate deschide una din care nu face parte. O regulă aude ce i se spune casei și răspunde, cu butoane și cu așteptarea răspunsului."
+      },
+      "lists": {
+        "name": "Liste comune",
+        "text": "Liste de cumpărături, de sarcini și de treburi pentru toată casa. Spune că pleci la cumpărături, iar familia adaugă ce trebuie cât ești la magazin.",
+        "tech": "Scrie Lapte, 2 l și cantitatea este setată. Secțiuni în ordinea magazinului tău, fotografii, șabloane, treburi făcute pe rând, repetări, mementouri și recompense, plus cine a adăugat ce."
+      },
+      "alarm": {
+        "name": "O alarmă de trezire care îți cunoaște ziua",
+        "text": "Te trezește mai devreme când primul tău eveniment e devreme și sare peste zilele libere. Casa se poate trezi odată cu tine: luminile cresc încet și jaluzelele se deschid.",
+        "tech": "Ore pentru fiecare zi a săptămânii; mai devreme pentru evenimente matinale, implicit cu 45 de minute înainte de primul și niciodată înainte de 05:30; sare peste sărbătorile legale, zilele libere și concedii. Alarma este o alertă cu butoanele Amână și Oprește pe telefonul persoanei, în browserele deschise și pe panoul de perete, iar orele de liniște nu o opresc niciodată. Regula gata făcută „Trezește-te odată cu casa” aprinde încet luminile pornind de la alb cald, deschide jaluzelele, salută printr-un difuzor și încălzește din timp."
+      }
+    }
+  },
+  "energy": {
+    "name": "Energie",
+    "title": "Vezi unde merge energia ta.",
+    "lead": "Electricitate, gaz și apă, cu soarele și bateria acolo unde le ai: ce a folosit fiecare cameră și fiecare dispozitiv, ce e mereu pornit și cele mai bune ore pentru mașina de spălat.",
+    "alt": "Pagina Energie: de unde a venit energia unei zile și unde a mers.",
+    "items": {
+      "flow": {
+        "name": "De unde a venit, unde a mers",
+        "text": "O imagine a zilei: intrări din rețea, de la soare și din baterie, ieșiri către camere și dispozitive.",
+        "tech": "Pagina Energie are o Prezentare generală și file pentru Electricitate, Camere, Gaz, Apă și Acum, pe zi, săptămână, lună, an sau ciclu de facturare, comparate cu perioada dinainte și cu anul trecut. Un rezumat al fiecărei zile este păstrat pentru totdeauna, cu ponderea cu emisii reduse a rețelei. Un panou de perete poate porni pe ea."
+      },
+      "prices": {
+        "name": "La propriile tale prețuri",
+        "text": "Ce a folosit fiecare dispozitiv și fiecare cameră și cât a costat la tariful tău.",
+        "tech": "Tarife pentru fiecare casă, pentru electricitate, energie livrată în rețea, gaz, apă și căldură: fixe, după ora din zi sau prețuri pe sfert de oră cu presetări pentru țări, abonamente fixe și taxe de capacitate. Contoarele sunt întrebate o dată ce măsoară. Adu fișierul furnizorului tău, verifică o factură la electricitate și salvează orice perioadă ca CSV."
+      },
+      "solar": {
+        "name": "Soare și baterie",
+        "text": "Panourile solare și bateria casei în aceeași imagine, cu partea de soare din ce a folosit fiecare dispozitiv.",
+        "tech": "Invertoare solare și baterii: SMA, SolarEdge, KOSTAL și altele prin SunSpec, Fronius, Tesla Powerwall 2 și Powerwall+, Huawei și Sungrow; panouri solare de balcon prin OpenDTU, contoare inteligente prin portul lor P1 și contoare pe Shelly, ESPHome, MQTT, Z-Wave și Matter. Amestecul din baterie este păstrat de la o zi la alta, așa că soarele stocat rămâne soare. Un manager de surplus și COP-ul unei pompe de căldură."
+      },
+      "alerts": {
+        "name": "Afli la timp",
+        "text": "O notificare când ceva a rămas pornit, un contor tace, apa tot curge sau o zi e mult peste obișnuit.",
+        "tech": "Dispozitivul Energie al casei are alerte gata făcute, fiecare pornită doar când o alegi: rămas pornit, contor tăcut, mult peste obișnuit, preț, apă care curge, buget, capacitate și faze. Consumul permanent și puterea constantă sunt găsite singure."
+      },
+      "family": {
+        "name": "Ajută toată familia",
+        "text": "Planul pentru diseară numește cele mai bune ore pentru mașina de spălat, mașina de spălat vase și uscător, iar copiii caută, pentru stele, ce e mereu pornit.",
+        "tech": "Un rând pe săptămână și o scrisoare pe lună; obiective și bugete cu un singur îndemn pe ciclu; vânătoarea de consum cu stelele echipei; o oră de economie pentru toată casa; panouri solare comune într-o clădire, împărțite după o cheie stabilită."
+      }
+    }
+  },
+  "remember": {
+    "name": "Ține minte",
+    "title": "Ce s-a întâmplat și cât a consumat.",
+    "lead": "HomeSM păstrează povestea casei tale: fiecare citire ca grafic și o evidență a fiecărei schimbări, cu o cale de întoarcere.",
+    "alt": "Pagina unui senzor de climat: temperatura și umiditatea de acum și o zi de temperatură ca grafic.",
+    "items": {
+      "history": {
+        "name": "Istoric și grafice",
+        "text": "Vezi orice citire pe o zi, o săptămână sau o lună, desenată ca un grafic clar.",
+        "tech": "Eșantioanele și statisticile la cinci minute sunt păstrate zece zile, iar statisticile orare fără limită. Citirile pot fi copiate și într-o bază InfluxDB proprie, versiunea 1, 2 sau 3, pentru instrumente precum Grafana."
+      },
+      "undo": {
+        "name": "Schimbări pe care le poți anula",
+        "text": "Cele mai multe schimbări ale configurației tale pot fi anulate, așa că poți da înapoi când ceva nu e în regulă.",
+        "tech": "Configurația are versiuni: un an de schimbări, fiecare anulată cu o atingere. Un dispozitiv sau o persoană care a fost ștearsă nu revine pe această cale. Regulile își păstrează versiunile salvate."
+      }
+    }
+  },
+  "together": {
+    "name": "Împreună",
+    "title": "Făcut pentru toți cei care locuiesc acolo.",
+    "lead": "Fiecare persoană vede casa așa cum trebuie. Un oaspete primește o cameră, un copil nu poate deschide ușa de la intrare, iar meniul fiecăruia e al lui.",
+    "alt": "Pagina unei persoane: acasă de când a fost auzită eticheta din ghiozdan, cum știe HomeSM, cine poate vedea asta și grupurile.",
+    "items": {
+      "people": {
+        "name": "Persoane, grupuri și oaspeți",
+        "text": "Dă fiecărei persoane, fiecărui grup sau oaspete drepturi pe cameră și pe dispozitiv, pentru orele pe care le alegi.",
+        "tech": "Drepturi pe cameră și dispozitiv pe singura cale a comenzilor; grupuri în grupuri; orele în care se aplică drepturile; doar rețeaua casei; autentificare cu un al doilea pas dintr-o aplicație de autentificare."
+      },
+      "presence": {
+        "name": "Cine este acasă și unde",
+        "text": "HomeSM știe cine este acasă după telefoane și etichete, iar fiecare persoană hotărăște dacă o urmărește. Fiecare își poate împărtăși locul de pe telefon, iar harta îl arată împreună cu locuri precum serviciul sau școala.",
+        "tech": "Prezența din telefoanele din rețeaua Wi-Fi (pe Linux și pe un SMHUB), etichetele Bluetooth și dispozitivele pe care le vede un router. Cine și-o oprește este singurul care o poate porni din nou. Când o regulă descuie ușa la sosirea ta, telefonul te întreabă mai întâi. Zonele sunt cercuri în jurul locurilor și se păstrează doar ultimul loc, în memorie: HomeSM nu păstrează niciodată un loc pe o hartă. Un telefon își împărtășește locul doar pe adresa securizată a casei, cum este cea a Remote Link."
+      },
+      "menu": {
+        "name": "Un meniu al tău",
+        "text": "Pune primul ce folosești cel mai des, cu un meniu separat pentru telefon, tabletă și calculator.",
+        "tech": "Ordinea și alegerea elementelor fiecărei persoane o urmează în orice browser. Administratorii aleg ce poate conține fiecare meniu, pentru toți sau pentru o singură persoană; drepturile rămân în Persoane, iar o pagină lăsată în afara unui meniu se deschide în continuare de la adresa ei."
+      },
+      "notify": {
+        "name": "Notificări",
+        "text": "Alerte în aplicația deschisă, în aplicația pentru Android, într-o aplicație de chat sau prin e-mail, pentru persoana potrivită, cu o fotografie când ajută.",
+        "tech": "Browserul, cât timp HomeSM e deschis în el, aplicația pentru Android cu butoane de răspuns, Telegram cu cuvinte proprii care pornesc rutine, Slack, Microsoft Teams, Element, e-mail, ntfy, Pushover, o cerere web și mesaje text acolo unde un SMHUB are modem, alese pentru fiecare persoană."
+      }
+    }
+  },
+  "connect": {
+    "name": "Conectează",
+    "title": "Dispozitivele tale, orice limbă ar vorbi.",
+    "lead": "Rețelele radio, Wi-Fi, cablurile și MQTT funcționează unele lângă altele într-o singură casă. O a doua rețea de același tip se adaugă la fel ca prima, pe un radio separat.",
+    "items": {
+      "several": {
+        "name": "Mai multe rețele de același tip",
+        "tech": "Fiecare rețea are propriul radio, canal, chei și backup."
+      },
+      "bring": {
+        "name": "Adu-ți rețeaua Zigbee cu tine",
+        "text": "Vii de la Zigbee2MQTT sau ai un radio care are deja o rețea? HomeSM preia rețeaua, iar dispozitivele tale rămân asociate.",
+        "tech": "Chiar din radio sau din fișierul coordinator_backup.json al Zigbee2MQTT. Apoi adaugă lămpi prin Touchlink sau dispozitive cu cod de instalare, leagă o telecomandă direct de o lampă, fă grupuri, găsește cel mai bun canal și verifică rețeaua."
+      },
+      "replace": {
+        "name": "Înlocuiește un dispozitiv stricat",
+        "text": "O priză nouă sau un senzor nou ia locul celui vechi, chiar și de alt tip: numele, camera, regulile și istoricul rămân.",
+        "tech": "Înainte de înlocuire, o listă arată peste tot unde este folosit dispozitivul vechi și dacă cel nou poate face același lucru. Un dispozitiv care doar a amuțit este readus pas cu pas, cu tot ce avea."
+      },
+      "guide": {
+        "name": "Te conduce pas cu pas",
+        "text": "Spune cum se conectează un dispozitiv, iar HomeSM îl caută în rețeaua ta sau deschide asocierea și te conduce prin restul pașilor.",
+        "tech": "Fiecare integrare are propria configurare ghidată în aplicație. Un dispozitiv care se conectează primește un nume și o cameră și apare pe ecranul principal."
+      },
+      "described": {
+        "name": "Dispozitive descrise fără cod",
+        "text": "Adaugă un dispozitiv simplu care vorbește HTTP, MQTT sau Modbus TCP descriindu-l într-un fișier.",
+        "tech": "O descriere leagă valorile și comenzile dispozitivului de capabilități, iar aplicația are un editor și un tester pentru ea."
+      },
+      "integrations": {
+        "name": "Multe integrări incluse",
+        "text": "Mărci de dispozitive, media, instrumente de rețea și servicii online, toate în aceeași descărcare.",
+        "tech": "Fiecare integrare este un modul al HomeSM, întreținut și actualizat odată cu el."
+      }
+    }
+  },
+  "homes": {
+    "name": "Mai multe case",
+    "title": "O singură aplicație pentru fiecare casă de care ai grijă.",
+    "lead": "O casă și apartamentul de la parter, o casă de vacanță, apartamentul părinților sau o clădire întreagă: HomeSM ține fiecare casă separat și te lasă să ajungi la toate dintr-un singur loc.",
+    "items": {
+      "several": {
+        "name": "Mai multe case într-o singură instalare",
+        "text": "Până la {homes} de case folosesc același HomeSM și aceleași radiouri, fiecare cu propriile camere, reguli, persoane și fus orar.",
+        "tech": "Casele sunt ținute separat în același nucleu. Un dispozitiv se poate muta dintr-o casă în alta, iar o rețea deservește toate casele sau doar pe cele pe care le alegi."
+      },
+      "building": {
+        "name": "Un bloc de apartamente",
+        "text": "Un singur sistem pentru o clădire întreagă. Fiecare apartament rămâne privat, iar intrarea și garajul sunt comune.",
+        "tech": "O instalare cu apartamente și spații comune, cu membri pentru fiecare apartament, coduri pentru mutarea în apartament și o plecare care predă apartamentul mai departe."
+      },
+      "linked": {
+        "name": "Case legate",
+        "text": "Ai grijă de apartamentul părinților din aplicația propriei tale case. Vezi și controlezi ce împart ei și nimic mai mult.",
+        "tech": "O legătură se face cu un cod de unică folosință din cealaltă casă, iar o casă poate avea până la {links} de legături. Dispozitivele alese din acea casă apar apoi live în a ta, pentru reguli, scene și carduri.",
+        "lan": "Prin rețeaua ta sau printr-un VPN",
+        "relay": "Prin Remote Link"
+      }
+    }
+  },
+  "remote": {
+    "name": "De oriunde",
+    "title": "Ajungi la casa ta când nu ești acolo.",
+    "lead": "Folosește Tailscale, integrat în HomeSM, un server WireGuard propriu sau VPN-ul pe care îl ai deja. Sau încearcă Remote Link, conexiunea cu un singur clic la care lucrăm și care este deja disponibilă pentru teste. Niciuna dintre acestea nu are nevoie de vreo schimbare pe router. DNS-ul dinamic, pentru un nume al tău, are nevoie de un port deschis.",
+    "more": "Despre Remote Link"
+  },
+  "trust": {
+    "name": "Încredere",
+    "title": "Merge mai departe de la sine.",
+    "lead": "Casa ta rulează pe propriul tău hardware, cu internetul deconectat și fără cont. O parte care cade pornește din nou singură, iar un singur fișier îți aduce casa înapoi.",
+    "items": {
+      "offline": {
+        "name": "Funcționează offline",
+        "text": "Luminile, regulile și aplicația continuă să funcționeze cu internetul deconectat. Nu ai nevoie de cont.",
+        "tech": "Local întâi: HomeSM accesează internetul doar pentru lucrurile pe care le numește, cum ar fi actualizările și harta, iar fiecare regulă spune dacă are nevoie de internet."
+      },
+      "restart": {
+        "name": "O parte care cade repornește singură",
+        "text": "Fiecare tip de dispozitiv este un program separat. Dacă unul se oprește, pornește din nou, iar restul casei tale merge mai departe.",
+        "tech": "Fiecare modul are propria limită de memorie (nu pe Windows) și repornește după o pauză care crește; unul care tot cade este oprit și numit pe pagina modulelor. Nucleul pornește în modul sigur când nu poate porni normal."
+      },
+      "backup": {
+        "name": "Backupuri cu tot cu rețelele radio",
+        "text": "Un singur fișier conține casa ta, inclusiv rețeaua Zigbee. Restaureaz-o pe un aparat de același fel, cu un radio Zigbee de același tip, iar dispozitivele tale vin după ea fără o nouă asociere.",
+        "tech": "O copie consecventă a fiecărei baze de date și a datelor fiecărui modul, cu un manifest SHA-256. Înaintea fiecărei actualizări se face un backup. Una dintre mai multe case poate fi restaurată sau mutată separat. După o restaurare, Remote Link și telefoanele asociate trebuie conectate din nou; pe alt aparat, și un VPN și conturile de calendar legate."
+      },
+      "path": {
+        "name": "O singură cale pentru fiecare comandă",
+        "text": "O atingere, o regulă, un asistent sau alt program: fiecare comandă trece aceeași verificare a cine ce are voie să facă.",
+        "tech": "Drepturile, tipurile protejate și orele de liniște stau pe singura cale a comenzilor, iar fiecare comandă păstrează cine sau ce a trimis-o."
+      },
+      "updates": {
+        "name": "Actualizări când spui tu",
+        "text": "HomeSM îți spune când există o versiune nouă: ce este nou, cât se descarcă și cam cât durează. Nu se instalează nimic până nu apeși „Actualizează”.",
+        "tech": "HomeSM se uită la propria listă de versiuni de pe GitHub la 24 de ore după ultima dată și îi anunță pe administratori când apare una nouă. După o apăsare pe „Actualizează”, ia fișierul doar din depozitul propriu al HomeSM, îi verifică SHA-512-ul, face un backup al casei, instalează versiunea nouă și repornește. Este la fel pe Linux, în Docker, pe SMHUB, pe Windows și pe macOS; pe Android se descarcă aplicația, iar Android întreabă înainte să o instaleze."
+      },
+      "pq": {
+        "name": "Măsuri de securitate post-cuantice",
+        "text": "Acolo unde HomeSM controlează ambele capete ale unei legături, o metodă clasică și una post-cuantică o protejează împreună, așa că un atacator ar trebui să le spargă pe amândouă.",
+        "tech": "Schimb hibrid de chei, X25519 cu ML-KEM-768 (FIPS 203), între casă și Remote Link și între aplicația HomeSM și casă; prin Remote Link îl primește și un browser care îl oferă. Setările arată, pentru fiecare dispozitiv conectat, dacă legăturile lui din exterior au avut protecție post-cuantică, iar un singur comutator o poate cere. Browserul tău verifică în continuare certificatul casei în mod clasic, dispozitivele își păstrează propria protecție și nimeni din afara HomeSM nu a analizat încă acest design."
+      }
+    }
+  },
+  "build": {
+    "name": "Construiește pe el",
+    "title": "Deschis pentru programele pe care le scrii.",
+    "lead": "Tot ce face aplicația poate face și un program. Cu kitul de module, un modul propriu poate aduce dispozitivele pe care HomeSM nu le cunoaște încă.",
+    "items": {
+      "api": {
+        "name": "API-ul",
+        "text": "REST și evenimente live prin WebSocket, ca programele tale să poată citi și controla casa.",
+        "tech": "[Contractul OpenAPI](api) este sursa de adevăr: tipurile aplicației web sunt generate din el și fiecare răspuns al nucleului este testat pe baza lui. Un webhook permite oricărui serviciu să pornească o regulă."
+      },
+      "kit": {
+        "name": "Kitul de module",
+        "text": "Scrie un modul pentru o nouă familie de dispozitive în Rust, pornind de la un șablon cu un exemplu funcțional și testele lui.",
+        "tech": "Un modul comunică cu nucleul printr-un [contract JSON-RPC](modules) cu versiuni, pe un socket local, și rulează ca program separat."
+      },
+      "market": {
+        "name": "Marketplace-ul",
+        "text": "Aplicații, descrieri de dispozitive și rețete de reguli, de la HomeSM și de la comunitate, instalate din setările aplicației.",
+        "tech": "Descrierile de dispozitive și rețetele sunt date, niciodată cod. O aplicație din marketplace este un program din depozitul GitHub al autorului ei și rulează ca proces separat, cu drepturile pe care HomeSM le are pe calculator. Partajarea se deschide odată cu marketplace-ul: printr-un formular, iar decizia o ia o verificare automată."
+      }
+    },
+    "licence": {
+      "closed": "Nucleul, aplicația web și kitul de module vor fi publicate ca open source sub licența {licence} odată cu prima versiune publică.",
+      "open": "Nucleul, aplicația web și kitul de module sunt open source sub licența {licence}."
+    }
+  },
+  "status": {
+    "eyebrow": "Stadiu",
+    "title": "Unde ne aflăm",
+    "lead": "HomeSM este la versiunea {version}. Nu toate părțile sunt la fel de avansate, așa că iată la ce să te aștepți de la fiecare.",
+    "part": {
+      "label": "Părțile HomeSM și cât de avansată este fiecare",
+      "name": "Parte",
+      "stage": "Etapă",
+      "means": "La ce să te aștepți",
+      "via": "{network} prin aplicația {app}",
+      "core": "Nucleul: aplicația, camerele, regulile, persoanele, istoricul și backupurile"
+    },
+    "means": {
+      "production": "Gata pentru folosirea de zi cu zi.",
+      "candidate": "Complet și la ultimele teste înainte să treacă în etapa „Producție”. Modelele de dispozitive pe care nu le-a încercat încă nimeni mai pot avea nevoie de lucru.",
+      "dev": "Funcționează și este aici ca să fie încercat. Încă se poate schimba și poate eșua."
+    },
+    "unreleased": "Prima versiune publică este în pregătire."
+  }
+}

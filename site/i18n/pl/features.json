@@ -1,0 +1,416 @@
+{
+  "meta": {
+    "title": "Funkcje",
+    "description": "Co HomeSM robi w domu: pozwala go widzieć i sterować nim, automatyzować go, pytać o niego asystenta AI, dzielić dzień rodziny, widzieć, dokąd idzie energia, i łączyć się z nim z dowolnego miejsca."
+  },
+  "hero": {
+    "eyebrow": "Funkcje",
+    "title": "Wszystko, czego potrzebuje dom, bez bałaganu.",
+    "lead": "Oglądaj każde pomieszczenie i steruj nim, automatyzuj je regułami, które da się przeczytać, i pytaj o nie swojego asystenta AI. Dziel kalendarz, listy i czat ze wszystkimi domownikami i zobacz, dokąd idzie twoja energia.",
+    "alt": "Pomieszczenie w HomeSM: jego nastroje, światła, które podążają za słońcem, i jego urządzenia jako karty."
+  },
+  "nav": {
+    "label": "Grupy funkcji"
+  },
+  "see": {
+    "name": "Podgląd i sterowanie",
+    "title": "Cały dom na jednym spokojnym ekranie.",
+    "lead": "Pomieszczenia i urządzenia pojawiają się w miarę dołączania, ułożone w ten sam prosty sposób na laptopie, telefonie czy tablecie na ścianie. Każda opcja jest o jeden przełącznik dalej.",
+    "alt": "Ekran główny HomeSM na telefonie, na zdjęciu jeziora: kto jest w domu, kamera przy drzwiach wejściowych, lampa, zamek i muzyka.",
+    "items": {
+      "home": {
+        "name": "Ekran główny, który układa się sam",
+        "text": "Pomieszczenia i urządzenia same znajdują swoje miejsce. Przypnij to, czego używasz najczęściej, i ukryj to, czego nigdy nie dotykasz.",
+        "tech": "Ekran jest wyznaczany na podstawie domu; każda osoba zachowuje tylko własne zmiany, osobno dla każdego rodzaju ekranu: telefonu, szerokiego ekranu i panelu ściennego. Przełącznik dodatkowych opcji pokazuje każde ustawienie i nie zmienia niczego w tym, co dana osoba może robić."
+      },
+      "look": {
+        "name": "Twój własny wygląd",
+        "text": "Wybierz motyw i ustaw zdjęcie w tle ekranu głównego. Umieść lampy i rolety na zdjęciu pokoju, w którym są.",
+        "tech": "Każda osoba wybiera gotowy motyw, kolor wyróżnienia, jasny lub ciemny tryb oraz obraz w tle ekranu głównego albo strony. Karta z obrazem ma urządzenia, wartości i przyciski tam, gdzie je umieścisz. Przeglądarka zmniejsza każdy obraz, a twój dom go przechowuje."
+      },
+      "attention": {
+        "name": "Najpierw to, co cię potrzebuje",
+        "text": "Woda, dym, słaba bateria lub czujnik, który zamilkł, pokazują się na górze ekranu głównego.",
+        "tech": "Pasek nad ekranem głównym, widoczny tylko wtedy, gdy coś jest nie tak: alarmy dotyczące systemu alarmowego, wody, dymu i tlenku węgla; ostrzeżenia o milczących urządzeniach, słabych bateriach i regułach, które się nie powiodły."
+      },
+      "rooms": {
+        "name": "Pomieszczenia i urządzenia",
+        "text": "Każde pomieszczenie zbiera swoje światła, rolety i klimat. Każde urządzenie pokazuje, co potrafi, w ten sam sposób niezależnie od producenta.",
+        "tech": "Każde urządzenie jest opisane typowanymi możliwościami, które podążają za znaczeniami z Matter. Wartość niesie swoją jednostkę, czas i jakość."
+      },
+      "plan": {
+        "name": "Plan piętra",
+        "text": "Narysuj swoje piętra raz. Światła świecą na planie, a drzwi, okna i rolety poruszają się razem z prawdziwymi.",
+        "tech": "Piętra rysuje się w przeglądarce i przechowuje w twoim domu. Widok sieci na planie pokazuje, jak urządzenia Zigbee, Z-Wave, Thread, Bluetooth i Wi-Fi łączą się ze sobą. Z czujnikiem radarowym plan pokazuje, gdzie w pomieszczeniu ktoś jest, tylko na żywo."
+      },
+      "weather": {
+        "name": "Pogoda i nadchodzący deszcz",
+        "text": "Prognoza jest na ekranie głównym, a mapa pokazuje deszcz wokół twojego domu tam, gdzie udostępnia to służba meteorologiczna.",
+        "tech": "Prognoza pochodzi z MET Norway. Radar deszczu należy do krajowej służby meteorologicznej, wśród nich służb Niemiec, Słowenii, USA i Kanady; reguła może korzystać z tego, czy pada i jak daleko jest najbliższy deszcz."
+      },
+      "panel": {
+        "name": "Tablet na ścianie",
+        "text": "Każdy tablet staje się w swojej przeglądarce panelem ściennym: większe przyciski, bez menu i strona, która przyciemnia się w nocy. W kuchni może pokazywać kalendarz rodzinny. Gdy nikt go nie dotyka, może pokazywać zdjęcia twojego domu.",
+        "tech": "Otwórz adres swojego domu z {code} na końcu albo wybierz „Zmień w panel ścienny” w ustawieniach tej przeglądarki. Panel startuje na ekranie głównym, stronie, planie, kalendarzu rodzinnym, widoku dla dzieci lub Energii. Ustaw sam tablet tak, by jego ekran pozostawał włączony. Aby wyjść, przytrzymaj kłódkę w rogu przez dwie sekundy."
+      },
+      "phone": {
+        "name": "Stworzony dla telefonu",
+        "text": "Każdy ekran działa przede wszystkim na telefonie, w przeglądarce, którą już masz. Aplikacja na Androida otwiera twój dom bez hasła, gdy raz zeskanujesz kod.",
+        "tech": "Aplikacja webowa jest projektowana najpierw na małe ekrany, jasna lub ciemna jak twoje urządzenie, z dużymi polami dotyku, także dla klawiatury i czytnika ekranu, i ogranicza animacje, gdy urządzenie prosi o mniej ruchu."
+      }
+    }
+  },
+  "automate": {
+    "name": "Automatyzacja",
+    "title": "Reguły, które da się przeczytać i którym możesz zaufać, zanim zadziałają.",
+    "lead": "Powiedz, co ma się dziać, za pomocą kart opisanych zwykłymi słowami. HomeSM sprawdza każdą regułę przy zapisie, pozwala ją wypróbować na wczorajszym dniu i mówi, dlaczego każde uruchomienie zrobiło to, co zrobiło.",
+    "tabs": {
+      "label": "Jedna reguła, dwa widoki",
+      "cards": "Karty",
+      "flow": "Przepływ"
+    },
+    "alt": {
+      "cards": "Reguła w prostym widoku edytora: gdy czujnik ruchu w przedpokoju kogoś wykryje, ustaw lampę w przedpokoju na 70 procent.",
+      "flow": "Ta sama reguła jako przepływ: wyzwalacz i krok połączone linią, z krokami, które można dodać, wymienionymi obok."
+    },
+    "items": {
+      "cards": {
+        "name": "Reguły z kart opisanych zwykłymi słowami",
+        "text": "Gdy coś się stanie, tylko jeśli pasuje, zrób to. Bez kodu i bez języka skryptowego do nauki.",
+        "tech": "Reguła to typowany dokument wyzwalaczy, warunków, kroków i trybu, opisany przez JSON Schema. Edytor pokazuje tę samą regułę na cztery sposoby: prosto, zaawansowanie, jako tekst i jako przepływ. Regułę może też uruchomić żądanie internetowe z innej usługi."
+      },
+      "checked": {
+        "name": "Sprawdzane przy zapisie",
+        "text": "Reguła, która nie może zadziałać, jest odrzucana, zanim kiedykolwiek się uruchomi, a ty widzisz wszystkie problemy naraz.",
+        "tech": "Wyrażenia są sprawdzane pod kątem typów i jednostek przy zapisie reguły; odpowiedź wymienia każdy problem, nie tylko pierwszy."
+      },
+      "replay": {
+        "name": "Wypróbowane na wczorajszym dniu",
+        "text": "Wypróbuj regułę na udawanych wartościach albo odtwórz ją na minionych dniach, zanim jej zaufasz.",
+        "tech": "Przebieg próbny przyjmuje udawane wartości i wyniki i niczego nie wysyła; odtworzenie uruchamia regułę na zapisanej historii."
+      },
+      "why": {
+        "name": "Każde uruchomienie wyjaśnione",
+        "text": "Każde uruchomienie pokazuje, co je wywołało i jak odpowiedziało każde urządzenie. Zapytaj dowolne urządzenie, dlaczego się zmieniło.",
+        "tech": "Każde uruchomienie zachowuje ślad, a każda zmiana w domu niesie swoją przyczynę, więc aktywność domu potrafi odpowiedzieć „dlaczego”."
+      },
+      "hunches": {
+        "name": "Reguły, które podpowiada",
+        "text": "HomeSM zauważa, co robisz każdego wieczoru, i proponuje zrobić z tego regułę.",
+        "tech": "Wyliczane w domu raz na noc, przez zliczanie tego, co wydarzyło się w ostatnich dwóch tygodniach: bez AI, a nic nie opuszcza centralki. Propozycja nic nie robi, dopóki nie zrobisz z niej reguły."
+      },
+      "health": {
+        "name": "Reguły, na które warto spojrzeć",
+        "text": "HomeSM mówi ci, gdy reguła przestaje działać albo gdy dwie reguły walczą o jedną lampę.",
+        "tech": "Lista wymienia każdą regułę z problemem i sam problem: urządzenie, którego już nie ma, nieudane uruchomienia, reguła, która uruchamia samą siebie, dwie reguły, które ustawiają jedno urządzenie wbrew sobie."
+      },
+      "scenes": {
+        "name": "Sceny, tryby i światło, które podąża za słońcem",
+        "text": "Jedno stuknięcie na wieczór filmowy. Tryby W domu, Poza domem, Noc i Urlop. Światło, które podąża za słońcem, i cisza nocna.",
+        "tech": "Sceny i nastroje pomieszczeń; jeden tryb domu, który może odczytać każda reguła, wyznaczany na podstawie tego, kto jest w domu; Adaptive Lighting oraz światła według ruchu i jasności; cisza nocna, która w nocy przyciemnia i łagodzi działania reguł. Pomocniki do timerów, liczników, harmonogramów tygodniowych, formuł, statystyk oraz dni roboczych ze świętami."
+      },
+      "speak": {
+        "name": "Muzyka, radio i głos",
+        "text": "Włącz stację radiową albo muzykę ze swojego NAS-a i niech głośnik powie, że pranie jest gotowe.",
+        "tech": "Stacje radiowe i biblioteki multimediów przez UPnP (NAS, Plex, Jellyfin) na Sonos, Chromecast i innych odtwarzaczach. Krok reguły wypowiada zdanie na twoich głośnikach, głosem ElevenLabs z twoim własnym kluczem."
+      }
+    }
+  },
+  "ai": {
+    "name": "Z AI",
+    "title": "Od początku zbudowany z myślą o AI.",
+    "lead": "Pytaj o swój dom własnymi słowami, przez asystentów AI, takich jak {claude}. Działają z twoimi uprawnieniami i niczym więcej, przez lokalny serwer MCP wewnątrz HomeSM, w twoim własnym domu. Jest teraz w fazie testów.",
+    "items": {
+      "rights": {
+        "name": "Twoje słowa, twoje uprawnienia",
+        "text": "Asystent widzi i robi tylko to, co ty możesz widzieć i robić. Asystent gościa dostaje dom gościa.",
+        "tech": "Serwer MCP jest lokalny: jest częścią HomeSM i odpowiada w twojej sieci domowej, przez {transport} pod {code}, z tokenem utworzonym w ustawieniach. Nie jest otwarty na internet. Wszystko, co robi asystent, jest zapisywane jako działanie asystenta, w imieniu osoby, która w każdej chwili może cofnąć mu dostęp. Narzędzia opisuje [kontrakt MCP](mcp)."
+      },
+      "confirm": {
+        "name": "Zamki, alarmy i brama garażowa wymagają twojego potwierdzenia",
+        "text": "Asystent nie otworzy zamka, nie wyłączy alarmu ani nie poruszy bramą garażową, dopóki tego nie potwierdzisz.",
+        "tech": "Polecenia dla rodzajów chronionych (zamki, alarmy, bramy garażowe i wjazdowe) wymagają potwierdzenia osoby. Asystent, który nie może zapytać, zostaje odrzucony, podobnie jak polecenie, którego dana osoba nie może wysłać."
+      },
+      "drafts": {
+        "name": "Szkice reguł do twojej akceptacji",
+        "text": "Asystent może przygotować szkic reguły, rutyny lub sceny. Nic się nie dzieje, dopóki człowiek go nie zatwierdzi.",
+        "tech": "Szkic jest sprawdzany jak każda reguła i czeka w edytorze. Włączyć go może tylko człowiek."
+      },
+      "step": {
+        "name": "AI jako krok reguły",
+        "text": "Reguła może w jednym ze swoich kroków zadać pytanie modelowi AI, Claude lub Gemini, z twoim własnym kluczem.",
+        "tech": "Krok wysyła modelowi pytanie i wybrane przez ciebie wartości, z twoim własnym kluczem."
+      },
+      "typed": {
+        "name": "Dom zrozumiały dla modelu",
+        "text": "Każde urządzenie, pomieszczenie i wartość ma typ, więc model czyta twój dom z typów, a nie tylko z nazw.",
+        "tech": "Urządzenia są opisane przez swoje możliwości i rodzaje, a format reguł jest narzędziem, które asystent czyta. Programy dostają to samo przez kontrakt OpenAPI."
+      },
+      "develop": {
+        "name": "Otwarty na programowanie z AI",
+        "text": "Sam HomeSM jest otwarty na programowanie z AI: narzędzie AI do programowania znajdzie w nim jasne kontrakty, dokumenty i testy, z którymi może pracować.",
+        "tech": "Każdy interfejs ma kontrakt czytelny dla maszyn, ze sprawdzonymi przykładami, repozytorium podaje asystentowi programowania zasady projektu, a jedno polecenie uruchamia wszystkie testy, zanim zmiana zostanie scalona."
+      }
+    }
+  },
+  "family": {
+    "name": "Życie rodzinne",
+    "title": "Dzień twojej rodziny w jednej aplikacji.",
+    "lead": "Kalendarz dla wszystkich, wspólne listy, czat i widok dla dzieci, obok świateł i ogrzewania. Każdy widzi to, co jego.",
+    "alt": "Tydzień rodziny w kalendarzu: każdy kalendarz w swoim kolorze, a przy każdym wydarzeniu osoba, której dotyczy.",
+    "items": {
+      "calendar": {
+        "name": "Kalendarz rodzinny",
+        "text": "Wydarzenia wszystkich w jednym miejscu, od dnia po miesiąc, także w aplikacji kalendarza w telefonie z Androidem. Zobacz, kiedy dwa wydarzenia jednej osoby się pokrywają, i pogodę tam, gdzie odbywa się wydarzenie.",
+        "tech": "Dzień, Tydzień, Miesiąc i Nadchodzące oraz zestawy takie jak Rodzina czy Ja. Wpisz wydarzenie w jednym wierszu, na przykład Basen @Amy pt 17:00 co tydzień. Kalendarze przechowywane w HomeSM, które Mac, Thunderbird i Android z DAVx5 pokazują i zmieniają we własnych aplikacjach; kalendarze synchronizowane w obie strony z dowolnym serwerem CalDAV i odczytywane z udostępnionego linku; święta państwowe i ferie szkolne; przypomnienia. Na panelu ściennym to rodzinna tablica: do siedmiu dni, z dzisiejszymi obowiązkami. Kolizja jest zaznaczana i zgłaszana ostrzeżeniem, ale nigdy blokowana. Pogoda pochodzi z MET Norway na około dziewięć dni naprzód: dom opuszcza tylko miejsce, zaokrąglone do około kilometra. Reguła uruchamia się na wydarzenie lub je dodaje."
+      },
+      "kids": {
+        "name": "Widok dla dzieci",
+        "text": "Duże obrazki i mało słów: dzień jako droga, co jest teraz i co dalej, zadania z gwiazdkami i liczba nocy do urodzin.",
+        "tech": "Widok dla dzieci uruchamia się domyślnie u dziecka, a panel ścienny może na nim startować: trwające wydarzenie w wypełniającym się pierścieniu, co zabrać tam, gdzie się odbywa, tydzień jako bąbelki dni, obowiązki z list z gwiazdkami, cztery życzenia i „Przeczytaj mi” przez przeglądarkę lub głośnik w domu."
+      },
+      "chat": {
+        "name": "Czat z rodziną i z domem",
+        "text": "Rozmawiaj ze wszystkimi w domu i wysyłaj zdjęcia. Powiedz domowi dobranoc, a zrobi to, co wybierzesz, i odpowie.",
+        "tech": "Rozmowy całej rodziny, grup i dwóch osób, przechowywane na twojej własnej centralce; nawet administrator nie może otworzyć rozmowy, w której nie uczestniczy. Reguła słyszy to, co powiedziano do domu, i na to odpowiada, z przyciskami i czekaniem na odpowiedź."
+      },
+      "lists": {
+        "name": "Wspólne listy",
+        "text": "Listy zakupów, zadań i obowiązków dla całego domu. Powiedz, że idziesz na zakupy, a rodzina dopisze, czego potrzebujecie, gdy ty już tam jesteś.",
+        "tech": "Wpisz Mleko, 2 l, a ilość jest ustawiona. Sekcje w kolejności twojego sklepu, zdjęcia, szablony, dyżury, powtórzenia, przypomnienia i nagrody oraz informacja, kto co dodał."
+      },
+      "alarm": {
+        "name": "Budzik, który zna twój dzień",
+        "text": "Budzi cię wcześniej, gdy twoje pierwsze wydarzenie jest wcześnie, i pomija dni wolne. Dom może budzić się razem z tobą: światła powoli się rozjaśniają, a rolety się otwierają.",
+        "tech": "Godziny na każdy dzień tygodnia; wcześniej przy wczesnych wydarzeniach, domyślnie 45 minut przed pierwszym i nigdy przed 05:30; pomija święta, dni wolne i urlopy. Budzik to alert z przyciskami „Drzemka” i „Zatrzymaj” na telefonie, w otwartych przeglądarkach i na panelu ściennym danej osoby, a cisza nocna nigdy go nie wstrzymuje. Gotowa reguła „Budź się razem z domem” rozjaśnia światła od ciepłej bieli, otwiera rolety, wita przez głośnik i wcześniej zaczyna grzać."
+      }
+    }
+  },
+  "energy": {
+    "name": "Energia",
+    "title": "Zobacz, dokąd idzie twoja energia.",
+    "lead": "Prąd, gaz i woda, a także słońce i bateria, jeśli je masz: ile zużyło każde pomieszczenie i urządzenie, co działa cały czas i najlepsze godziny na pranie.",
+    "alt": "Strona Energia: skąd przyszła energia danego dnia i dokąd poszła.",
+    "items": {
+      "flow": {
+        "name": "Skąd przyszła, dokąd poszła",
+        "text": "Obraz dnia: na wejściu sieć, słońce i bateria, na wyjściu pomieszczenia i urządzenia.",
+        "tech": "Strona Energia ma Przegląd i karty Prąd, Pomieszczenia, Gaz, Woda i Teraz, według dnia, tygodnia, miesiąca, roku lub okresu rozliczeniowego, w porównaniu z poprzednim okresem i z zeszłym rokiem. Podsumowanie każdego dnia jest przechowywane na zawsze, z udziałem energii niskoemisyjnej w sieci. Panel ścienny może startować na tej stronie."
+      },
+      "prices": {
+        "name": "Według twoich własnych cen",
+        "text": "Ile zużyło każde urządzenie i pomieszczenie i ile to kosztowało według twojej taryfy.",
+        "tech": "Taryfy dla każdego domu, za prąd, oddawanie do sieci, gaz, wodę i ciepło: stałe, zależne od pory dnia lub ceny co kwadrans z ustawieniami dla poszczególnych krajów, opłaty stałe i opłaty mocowe. Liczniki są pytane raz, co mierzą. Wczytaj plik od swojego dostawcy, sprawdź rachunek za prąd i zapisz dowolny okres jako CSV."
+      },
+      "solar": {
+        "name": "Słońce i bateria",
+        "text": "Panele słoneczne i domowa bateria na tym samym obrazie, z udziałem słońca w tym, co zużyło każde urządzenie.",
+        "tech": "Falowniki fotowoltaiczne i magazyny energii: SMA, SolarEdge, KOSTAL i inne przez SunSpec, Fronius, Tesla Powerwall 2 i Powerwall+, Huawei i Sungrow; fotowoltaika balkonowa przez OpenDTU, liczniki inteligentne przez port P1 oraz liczniki na Shelly, ESPHome, MQTT, Z-Wave i Matter. Skład energii w baterii jest zachowywany z dnia na dzień, więc zmagazynowane słońce pozostaje słońcem. Menedżer nadwyżek i COP pompy ciepła."
+      },
+      "alerts": {
+        "name": "Informacja na czas",
+        "text": "Powiadomienie, gdy coś zostało włączone, licznik milknie, woda ciągle leci albo dzień jest daleko ponad normę.",
+        "tech": "Urządzenie Energia w domu ma gotowe alerty, każdy włączony, gdy go wybierzesz: pozostawione włączone, licznik milczy, daleko ponad normę, cena, płynąca woda, budżet, limit mocy i fazy. Stały pobór w tle i stałe obciążenie są wykrywane samodzielnie."
+      },
+      "family": {
+        "name": "Pomaga cała rodzina",
+        "text": "Plan na dziś wieczór podaje najlepsze godziny dla pralki, zmywarki i suszarki, a dzieci za gwiazdki szukają tego, co działa cały czas.",
+        "tech": "Cotygodniowe podsumowanie w jednym zdaniu i comiesięczny list; cele i budżety z jednym przypomnieniem na cykl; polowanie na prąd z gwiazdkami drużyny; godzina oszczędzania prądu dla domowników; wspólna fotowoltaika w budynku, dzielona według ustalonego klucza."
+      }
+    }
+  },
+  "remember": {
+    "name": "Pamięć",
+    "title": "Co się wydarzyło i ile to zużyło.",
+    "lead": "HomeSM przechowuje historię twojego domu: każdy odczyt jako wykres i zapis każdej zmiany, z możliwością powrotu.",
+    "alt": "Strona czujnika klimatu: aktualna temperatura i wilgotność oraz temperatura z całego dnia na wykresie.",
+    "items": {
+      "history": {
+        "name": "Historia i wykresy",
+        "text": "Zobacz dowolny odczyt z dnia, tygodnia lub miesiąca na czytelnym wykresie.",
+        "tech": "Próbki i statystyki pięciominutowe są przechowywane przez dziesięć dni, a statystyki godzinowe bez limitu. Odczyty można też kopiować do własnej bazy InfluxDB w wersji 1, 2 lub 3, dla narzędzi takich jak Grafana."
+      },
+      "undo": {
+        "name": "Zmiany, które możesz cofnąć",
+        "text": "Większość zmian konfiguracji można cofnąć, więc możesz zrobić krok wstecz, gdy coś jest nie tak.",
+        "tech": "Konfiguracja jest wersjonowana: rok zmian, każda do cofnięcia jednym stuknięciem. Usunięte urządzenie lub osoba nie wraca tą drogą. Reguły zachowują swoje zapisane wersje."
+      }
+    }
+  },
+  "together": {
+    "name": "Razem w domu",
+    "title": "Dla wszystkich, którzy tu mieszkają.",
+    "lead": "Każda osoba widzi dom tak, jak powinna. Gość dostaje jedno pomieszczenie, dziecko nie otworzy drzwi wejściowych, a każdy ma własne menu.",
+    "alt": "Strona osoby: w domu, odkąd usłyszano znacznik w plecaku, skąd HomeSM to wie, kto może to widzieć, i grupy.",
+    "items": {
+      "people": {
+        "name": "Osoby, grupy i goście",
+        "text": "Nadaj każdej osobie, grupie lub gościowi uprawnienia do pomieszczeń i urządzeń, w wybranych przez ciebie godzinach.",
+        "tech": "Uprawnienia do pomieszczeń i urządzeń na jednej ścieżce poleceń; grupy w grupach; godziny, w których uprawnienia obowiązują; tylko sieć domowa; logowanie z drugim krokiem z aplikacji uwierzytelniającej."
+      },
+      "presence": {
+        "name": "Kto jest w domu i gdzie",
+        "text": "HomeSM wie, kto jest w domu, dzięki telefonom i znacznikom, a każda osoba decyduje, czy ma za nią podążać. Każdy może udostępniać swoją lokalizację z telefonu, a mapa pokazuje go razem z miejscami, takimi jak praca czy szkoła.",
+        "tech": "Obecność na podstawie telefonów w Wi-Fi (na Linuksie i na SMHUB), znaczników Bluetooth i urządzeń widocznych dla routera. Osoba, która ją dla siebie wyłączy, jako jedyna może ją ponownie włączyć. Gdy reguła otwiera zamek w drzwiach, kiedy wracasz, telefon najpierw cię pyta. Strefy to okręgi wokół miejsc, a przechowywane jest tylko ostatnie miejsce, w pamięci: HomeSM nigdy nie zapisuje miejsca na mapie. Telefon udostępnia swoje miejsce tylko przez bezpieczny adres domu, taki jak adres Remote Link."
+      },
+      "menu": {
+        "name": "Twoje własne menu",
+        "text": "Umieść na początku to, czego używasz najczęściej, z osobnym menu na telefon, tablet i komputer.",
+        "tech": "Kolejność i wybór pozycji każdej osoby podążają za nią do każdej przeglądarki. Administratorzy decydują, co może zawierać każde menu, dla wszystkich lub dla jednej osoby; uprawnienia pozostają w sekcji Osoby, a strona pominięta w menu nadal otwiera się pod swoim adresem."
+      },
+      "notify": {
+        "name": "Powiadomienia",
+        "text": "Alerty w otwartej aplikacji, w aplikacji na Androida, w komunikatorze lub na e-mail, dla właściwej osoby, ze zdjęciem, gdy się przyda.",
+        "tech": "Przeglądarka, dopóki HomeSM jest w niej otwarty, aplikacja na Androida z przyciskami do odpowiedzi, Telegram z własnymi słowami, które uruchamiają rutyny, Slack, Microsoft Teams, Element, e-mail, ntfy, Pushover, żądanie internetowe oraz SMS-y tam, gdzie SMHUB ma modem, wybierane dla każdej osoby."
+      }
+    }
+  },
+  "connect": {
+    "name": "Łączność",
+    "title": "Twoje urządzenia, w jakimkolwiek języku mówią.",
+    "lead": "Sieci radiowe, Wi-Fi, kable i MQTT działają obok siebie w jednym domu. Drugą sieć tego samego rodzaju dodaje się tak samo jak pierwszą, na osobnym radiu.",
+    "items": {
+      "several": {
+        "name": "Kilka sieci jednego rodzaju",
+        "tech": "Każda sieć ma własne radio, kanał, klucze i kopię zapasową."
+      },
+      "bring": {
+        "name": "Zabierz ze sobą swoją sieć Zigbee",
+        "text": "Przechodzisz z Zigbee2MQTT albo masz radio, które ma już sieć? HomeSM przejmuje sieć, a twoje urządzenia pozostają sparowane.",
+        "tech": "Z samego radia albo z pliku coordinator_backup.json z Zigbee2MQTT. Potem dołączaj lampy przez Touchlink lub urządzenia kodem instalacyjnym, powiąż pilota bezpośrednio z lampą, twórz grupy, znajdź najlepszy kanał i sprawdź sieć."
+      },
+      "replace": {
+        "name": "Wymień zepsute urządzenie",
+        "text": "Nowe gniazdko lub czujnik zajmuje miejsce starego urządzenia, nawet jeśli jest innego rodzaju: nazwa, pomieszczenie, reguły i historia zostają.",
+        "tech": "Przed wymianą lista pokazuje wszystko, co korzysta ze starego urządzenia, i czy nowe też to potrafi. Urządzenie, które tylko zamilkło, jest przywracane krok po kroku, ze wszystkim, co miało."
+      },
+      "guide": {
+        "name": "Z przewodnikiem, krok po kroku",
+        "text": "Powiedz, jak łączy się urządzenie, a HomeSM poszuka go w twojej sieci albo otworzy parowanie i poprowadzi cię przez resztę.",
+        "tech": "Każda integracja ma w aplikacji własną konfigurację krok po kroku. Urządzenie, które dołącza, dostaje nazwę i pomieszczenie i pojawia się na ekranie głównym."
+      },
+      "described": {
+        "name": "Urządzenia opisane bez kodu",
+        "text": "Dodaj proste urządzenie, które mówi HTTP, MQTT lub Modbus TCP, opisując je w pliku.",
+        "tech": "Opis przypisuje wartości i polecenia urządzenia do możliwości, a aplikacja ma do tego edytor i tester."
+      },
+      "integrations": {
+        "name": "Wiele wbudowanych integracji",
+        "text": "Marki urządzeń, multimedia, narzędzia sieciowe i usługi online, wszystko w jednym pliku do pobrania.",
+        "tech": "Każda integracja jest modułem HomeSM, utrzymywanym i aktualizowanym razem z nim."
+      }
+    }
+  },
+  "homes": {
+    "name": "Wiele domów",
+    "title": "Jedna aplikacja dla każdego domu, którym się opiekujesz.",
+    "lead": "Dom z mieszkaniem w ogrodzie, dom letniskowy, mieszkanie twoich rodziców albo cały budynek: HomeSM trzyma każdy dom osobno i pozwala dotrzeć do wszystkich z jednego miejsca.",
+    "items": {
+      "several": {
+        "name": "Kilka domów w jednej instalacji",
+        "text": "Nawet {homes} domów może dzielić jeden HomeSM i jego radia, każdy z własnymi pomieszczeniami, regułami, osobami i strefą czasową.",
+        "tech": "Domy są od siebie oddzielone w jednym rdzeniu. Urządzenie może przejść z jednego domu do drugiego, a sieć obsługuje każdy dom albo te, które wybierzesz."
+      },
+      "building": {
+        "name": "Budynek z mieszkaniami",
+        "text": "Jeden system dla całego budynku. Każde mieszkanie pozostaje prywatne, a wejście i garaż są wspólne.",
+        "tech": "Instalacja mieszkań i części wspólnych, z członkami każdego mieszkania, kodami na wprowadzenie się i wyprowadzką, która przekazuje mieszkanie dalej."
+      },
+      "linked": {
+        "name": "Połączone domy",
+        "text": "Opiekuj się mieszkaniem rodziców z aplikacji własnego domu. Widzisz i sterujesz tym, co udostępniają, i niczym więcej.",
+        "tech": "Połączenie tworzy się jednorazowym kodem z drugiego domu, a dom może mieć do {links} połączeń. Wybrane urządzenia tamtego domu pojawiają się wtedy na żywo w twoim, do reguł, scen i kart.",
+        "lan": "Przez twoją sieć lub VPN",
+        "relay": "Przez Remote Link"
+      }
+    }
+  },
+  "remote": {
+    "name": "Z dowolnego miejsca",
+    "title": "Łącz się z domem z daleka.",
+    "lead": "Użyj Tailscale, wbudowanego w HomeSM, własnego serwera WireGuard lub VPN, którego już używasz. Albo wypróbuj Remote Link, połączenie jednym kliknięciem, nad którym pracujemy i które jest już dostępne do testów. Żadne z nich nie wymaga zmian na routerze. Dynamiczny DNS, dla własnej nazwy, potrzebuje otwartego portu.",
+    "more": "O Remote Link"
+  },
+  "trust": {
+    "name": "Niezawodność",
+    "title": "Działa dalej sam z siebie.",
+    "lead": "Twój dom działa na twoim własnym sprzęcie, bez internetu i bez konta. Część, która zawiedzie, sama uruchamia się ponownie, a jeden plik przywraca twój dom.",
+    "items": {
+      "offline": {
+        "name": "Działa offline",
+        "text": "Światła, reguły i aplikacja działają dalej bez internetu. Konto nie jest potrzebne.",
+        "tech": "Najpierw lokalnie: HomeSM łączy się z internetem tylko w sprawach, które wymienia, takich jak aktualizacje i mapa, a każda reguła mówi, czy potrzebuje internetu."
+      },
+      "restart": {
+        "name": "Część, która zawiedzie, sama się uruchamia ponownie",
+        "text": "Każdy rodzaj urządzeń to osobny program. Jeśli jeden się zatrzyma, uruchamia się ponownie, a reszta domu działa dalej.",
+        "tech": "Każdy moduł ma własny limit pamięci (nie w systemie Windows) i uruchamia się ponownie po rosnącej przerwie; ten, który stale zawodzi, jest zatrzymywany i wskazywany na stronie modułów. Rdzeń startuje w trybie awaryjnym, gdy nie może uruchomić się normalnie."
+      },
+      "backup": {
+        "name": "Kopie zapasowe razem z sieciami radiowymi",
+        "text": "Jeden plik zawiera twój dom, razem z siecią Zigbee. Przywróć go na urządzeniu tego samego rodzaju, z radiem Zigbee tego samego typu, a twoje urządzenia przejdą za nim bez ponownego parowania.",
+        "tech": "Spójna kopia każdej bazy danych i danych każdego modułu, z manifestem SHA-256. Kopia zapasowa powstaje przed każdą aktualizacją. Jeden z kilku domów można przywrócić lub przenieść osobno. Po przywróceniu trzeba ponownie połączyć Remote Link i sparowane telefony; na innym urządzeniu także VPN i połączone konta kalendarzy."
+      },
+      "path": {
+        "name": "Jedna ścieżka dla każdego polecenia",
+        "text": "Stuknięcie, reguła, asystent czy inny program: każde polecenie przechodzi to samo sprawdzenie, kto może co robić.",
+        "tech": "Uprawnienia, rodzaje chronione i cisza nocna znajdują się na jednej ścieżce poleceń, a każde polecenie zachowuje informację, kto lub co je wysłało."
+      },
+      "updates": {
+        "name": "Aktualizacje, gdy ty zdecydujesz",
+        "text": "HomeSM mówi ci, gdy jest nowa wersja: co nowego, ile trzeba pobrać i ile to mniej więcej potrwa. Nic się nie instaluje, dopóki nie naciśniesz „Aktualizuj”.",
+        "tech": "HomeSM zagląda do własnej listy wersji na GitHubie 24 godziny po ostatnim razie i informuje administratorów o nowej. Po naciśnięciu „Aktualizuj” bierze plik tylko z własnego repozytorium HomeSM, sprawdza jego SHA-512, robi kopię zapasową domu, instaluje nową wersję i uruchamia się ponownie. Tak samo jest na Linuksie, w Dockerze, na SMHUB oraz w systemach Windows i macOS; na Androidzie pobierana jest aplikacja, a Android pyta przed jej instalacją."
+      },
+      "pq": {
+        "name": "Postkwantowe środki bezpieczeństwa",
+        "text": "Tam, gdzie HomeSM kontroluje oba końce połączenia, chronią je razem metoda klasyczna i postkwantowa, więc atakujący musiałby złamać obie.",
+        "tech": "Hybrydowa wymiana kluczy, X25519 z ML-KEM-768 (FIPS 203), między domem a Remote Link oraz między aplikacją HomeSM a domem; przez Remote Link dostaje ją też przeglądarka, która ją oferuje. Ustawienia pokazują dla każdego zalogowanego urządzenia, czy jego połączenia z zewnątrz były chronione postkwantowo, a jeden przełącznik może tego wymagać. Twoja przeglądarka nadal sprawdza certyfikat domu w klasyczny sposób, urządzenia zachowują własne zabezpieczenia i nikt spoza HomeSM nie ocenił jeszcze tego projektu."
+      }
+    }
+  },
+  "build": {
+    "name": "Rozbudowa",
+    "title": "Otwarty na programy, które piszesz.",
+    "lead": "Wszystko, co robi aplikacja, może zrobić też program. Dzięki zestawowi do tworzenia modułów twój własny moduł może dodać urządzenia, których HomeSM jeszcze nie zna.",
+    "items": {
+      "api": {
+        "name": "API",
+        "text": "REST i zdarzenia na żywo przez WebSocket, aby twoje własne programy mogły odczytywać dom i nim sterować.",
+        "tech": "[Kontrakt OpenAPI](api) jest źródłem prawdy: z niego powstają typy aplikacji webowej, a każda odpowiedź rdzenia jest z nim sprawdzana. Webhook pozwala dowolnej usłudze uruchomić regułę."
+      },
+      "kit": {
+        "name": "Zestaw do tworzenia modułów",
+        "text": "Napisz w Rust moduł dla nowej rodziny urządzeń, z szablonu z działającym przykładem i jego testami.",
+        "tech": "Moduł rozmawia z rdzeniem przez wersjonowany [kontrakt JSON-RPC](modules) na lokalnym gnieździe i działa jako osobny program."
+      },
+      "market": {
+        "name": "Marketplace",
+        "text": "Aplikacje, opisy urządzeń i przepisy na reguły, od HomeSM i od społeczności, instalowane z ustawień aplikacji.",
+        "tech": "Opisy urządzeń i przepisy to dane, nigdy kod. Aplikacja z Marketplace to program z repozytorium jej autora na GitHubie, który działa jako osobny proces z uprawnieniami, jakie HomeSM ma na komputerze. Udostępnianie ruszy wraz z otwarciem Marketplace: przez formularz, a decyduje automatyczna kontrola."
+      }
+    },
+    "licence": {
+      "closed": "Rdzeń, aplikacja webowa i zestaw do tworzenia modułów zostaną opublikowane jako open source na licencji {licence} wraz z pierwszym publicznym wydaniem.",
+      "open": "Rdzeń, aplikacja webowa i zestaw do tworzenia modułów są open source na licencji {licence}."
+    }
+  },
+  "status": {
+    "eyebrow": "Status",
+    "title": "Na jakim etapie jesteśmy",
+    "lead": "HomeSM jest w wersji {version}. Nie każda część jest równie zaawansowana, więc oto czego możesz się spodziewać po każdej z nich.",
+    "part": {
+      "label": "Części HomeSM i etap, na którym jest każda z nich",
+      "name": "Część",
+      "stage": "Etap",
+      "means": "Czego się spodziewać",
+      "via": "{network} przez aplikację {app}",
+      "core": "Rdzeń: aplikacja, pomieszczenia, reguły, osoby, historia i kopie zapasowe"
+    },
+    "means": {
+      "production": "Gotowe do codziennego użytku.",
+      "candidate": "Kompletne i w trakcie ostatnich testów przed przejściem do etapu „Produkcja”. Modele urządzeń, których nikt jeszcze nie wypróbował, mogą wymagać pracy.",
+      "dev": "Działa i czeka na wypróbowanie. Może się jeszcze zmieniać i zawodzić."
+    },
+    "unreleased": "Pierwsze publiczne wydanie jest w przygotowaniu."
+  }
+}

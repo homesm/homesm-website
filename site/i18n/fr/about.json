@@ -1,0 +1,245 @@
+{
+  "meta": {
+    "title": "À propos",
+    "description": "L'histoire de HomeSM, un projet open source indépendant de maison connectée : comment il a commencé, qui en prendra soin, ce qu'il défend, et comment HomeSM Remote Link et ce site traitent vos données."
+  },
+  "hero": {
+    "eyebrow": "À propos",
+    "title": "Tout a commencé par un petit hub",
+    "lead": "{product} signifie {name}. C'est un système de maison connectée indépendant et open source, gratuit à la maison."
+  },
+  "story": {
+    "eyebrow": "Notre histoire",
+    "title": "Comment {product} est né",
+    "hub": {
+      "title": "Un hub, un projet modeste",
+      "first": "Tout est parti d'un petit hub pour la maison connectée, le SMHUB, et d'une envie simple : un logiciel capable d'y faire tourner une maison à lui seul. Le projet était modeste : allumer les lumières, lire les capteurs, et tenir dans la mémoire d'une toute petite carte.",
+      "second": "Ce dernier point a façonné tout le reste. Quand la mémoire est comptée, on réfléchit à deux fois à chaque chose qu'on ajoute, et on la fait bien du premier coup."
+    },
+    "appetite": {
+      "title": "De fil en aiguille",
+      "first": "Puis les lumières ont marché, et nous avons voulu des règles qui disent pourquoi elles se sont exécutées. Les règles ont marché, et nous avons voulu un plan de la maison pour les y voir. Après le plan sont venues les listes de courses, puis un calendrier, parce qu'une maison doit aussi savoir à quelle heure commence l'école, un chat pour la famille, une vue faite pour les enfants, et une page qui montre où va l'énergie.",
+      "second": "Personne n'avait prévu tout cela. Chaque chose qui marchait nous montrait la suivante, celle qui manquait encore."
+    },
+    "whole": {
+      "title": "Il est devenu plus grand que son hub",
+      "first": "Un jour, ce n'était plus le logiciel d'un seul hub. Il tournait aussi sur un PC, il parlait aux appareils de nombreux fabricants, et il était devenu un système de maison connectée à part entière. Il a donc reçu un nom à lui : {product}."
+    }
+  },
+  "join": {
+    "eyebrow": "Participez",
+    "title": "La porte est ouverte",
+    "lead": "Chacun peut aider {product} à avancer, d'où qu'il soit, avec les compétences qu'il a. Pas besoin de savoir programmer.",
+    "build": {
+      "title": "Construire",
+      "body": "Écrivez du code, décrivez un appareil que {product} ne connaît pas encore, ou concevez un circuit imprimé ou un boîtier."
+    },
+    "shape": {
+      "title": "Façonner",
+      "body": "Dessinez un écran, simplifiez une phrase, ou rendez l'app claire dans votre propre langue."
+    },
+    "try": {
+      "title": "Essayer",
+      "body": "Utilisez-le chez vous, dites-nous ce qui n'a pas marché, et ce que votre famille aimerait avoir."
+    },
+    "share": {
+      "title": "Partager",
+      "body": "Écrivez un guide, aidez un voisin à installer sa première lampe, ou apportez ce que vous savez de l'énergie, de la sécurité ou de la conduite d'un projet à plusieurs."
+    },
+    "state": "Vous aimeriez aider, ou vous avez une idée ? Le projet vit sur GitHub, et c'est là qu'il faut le dire."
+  },
+  "values": {
+    "eyebrow": "Valeurs",
+    "title": "Ce qu'il défend",
+    "lead": "Une idée porte {product} : une grande maison sur une toute petite empreinte. Six choses la rendent réelle.",
+    "lean": {
+      "title": "Tourne avec presque rien",
+      "body": "Une maison entière avec moins de {memory} de mémoire. Un petit hub ou un ordinateur que vous avez déjà suffit."
+    },
+    "own": {
+      "title": "Tourne sur ce que vous avez déjà",
+      "body": "Un portable, un PC, un Raspberry Pi ou un {smhub}, et un NAS avec {docker}. Un seul fichier de sauvegarde emporte les pièces, les règles et l'historique de la maison de l'un à l'autre."
+    },
+    "friendly": {
+      "title": "Facile pour toute la maison",
+      "body": "Simple par défaut, chaque option à un interrupteur près. L'écran d'accueil se construit tout seul, et les règles naissent de cartes en langage courant."
+    },
+    "more": {
+      "title": "Fait ce que les autres contournent",
+      "body": "Plusieurs réseaux {zigbee}, {zwave} et {thread} à la fois, plusieurs maisons dans une seule app, des règles testées sur la journée d'hier, et chaque action expliquée."
+    },
+    "ai": {
+      "title": "Conçu pour l'IA dès le départ",
+      "body": "Chaque appareil et chaque valeur a un type, si bien qu'un modèle d'IA peut lire la maison. Un assistant a vos droits et rien de plus, et les serrures, les alarmes et le garage demandent d'abord votre confirmation. Le projet lui-même est ouvert au développement avec l'IA."
+    },
+    "itself": {
+      "title": "Se gère tout seul",
+      "body": "Chaque partie est un programme à part et redémarre seule. Il fonctionne sans internet, et rien ne peut l'éteindre : pas de vérification de licence, pas de compte. Il vérifie chaque règle avant qu'elle ne s'exécute, et fait une sauvegarde avant chaque mise à jour."
+    }
+  },
+  "source": {
+    "eyebrow": "Le code",
+    "title": "Open source",
+    "lead": "Le cœur, l'app web et le kit de modules de {product} seront open source sous la licence {licence}.",
+    "leadPublic": "Le cœur, l'app web et le kit de modules de {product} sont open source sous la licence {licence}.",
+    "code": {
+      "title": "Le cœur, l'app web et le kit de modules",
+      "soon": "Leurs dépôts ouvrent avec la première version publique. Vous pourrez alors lire chaque ligne et le compiler vous-même.",
+      "public": "Leurs dépôts sont publics : lisez chaque ligne, et compilez-le vous-même."
+    },
+    "market": {
+      "title": "La place de marché",
+      "body": "La liste des apps, des descriptions d'appareils et des recettes pour {product}, dans un dépôt public. Le partage par formulaire sera possible à l'ouverture de la place de marché.",
+      "link": "La place de marché sur GitHub"
+    }
+  },
+  "association": {
+    "title": "L'association",
+    "first": "Nous créons une association à but non lucratif pour gérer {product} et des projets similaires : {association} ({site}).",
+    "second": "Chaque abonnement à Remote Link aide le projet à grandir : il va entièrement, à cent pour cent, à son développement."
+  },
+  "remote": {
+    "eyebrow": "Accès à distance",
+    "title": "Ce qu'est {link}",
+    "lead": "{product} fait fonctionner votre maison sans Remote Link, gratuitement et sans compte. Remote Link est un plus pour les moments où vous n'êtes pas chez vous.",
+    "first": "C'est une connexion en un clic à votre maison, de partout dans le monde. Vous appuyez sur « Connecter cette maison », vous confirmez votre e-mail, et votre maison reçoit sa propre adresse. Il n'y a rien à régler sur le routeur.",
+    "second": "Votre maison ouvre elle-même la connexion, et un relais la transmet sans pouvoir la lire. Un échange de clés post-quantique s'ajoute à l'échange classique. Nous travaillons encore sur Remote Link, et il est déjà disponible pour des tests.",
+    "more": "Comment fonctionne Remote Link",
+    "date": "Version du {date}.",
+    "privacy": {
+      "title": "Confidentialité",
+      "lead": "En une phrase : votre maison reste chez vous, et nous ne gardons que ce qu'il faut pour la connecter.",
+      "home": {
+        "title": "Ce qui reste chez vous",
+        "text": "Vos appareils, votre historique, vos règles, les personnes de votre maison et leurs mots de passe restent sur votre propre machine. Rien de tout cela ne nous parvient."
+      },
+      "keep": {
+        "title": "Ce que nous gardons",
+        "text": "Votre adresse e-mail et, pour chaque maison que vous reliez, son nom, le modèle de sa machine, sa version de {product}, son adresse, son abonnement et la quantité de trafic qu'elle a utilisée en un mois. Quand vous payez, aussi le pays de votre adresse de facturation."
+      },
+      "relay": {
+        "title": "Ce que voit le relais",
+        "text": "Quelle maison est demandée, combien de données passent et, tant qu'une connexion dure, l'adresse internet d'où elle vient. Le contenu est chiffré sur tout le chemin jusqu'à votre maison. Le relais ne peut ni le lire ni le modifier. Il ne garde que deux chiffres : la quantité de données et le nombre de connexions."
+      },
+      "helpers": {
+        "title": "Qui travaille pour nous",
+        "text": "{aws} fait fonctionner le service des comptes en Allemagne et envoie les codes de connexion ; une demande peut passer par l'une de ses implantations dans un autre pays. {hetzner} fait fonctionner les relais en Allemagne. {stripe} encaisse les paiements, si bien que les données de votre carte ne nous parviennent jamais."
+      },
+      "cookies": {
+        "title": "Cookies",
+        "text": "Les pages de compte ne déposent que les cookies nécessaires pour se connecter et payer. Personne n'est pisté, aucune donnée n'est vendue, et il n'y a pas de publicité. Contre les abus, nous comptons les tentatives de connexion pendant environ une heure, sans enregistrer votre adresse internet."
+      },
+      "public": {
+        "title": "Ce que tout le monde peut voir",
+        "text": "L'adresse de votre maison est un nom aléatoire avec un certificat de {letsencrypt}. Comme tout certificat sur le web, il figure dans une liste publique. La liste montre l'adresse, et rien sur les personnes qui y vivent."
+      },
+      "long": {
+        "title": "Combien de temps nous gardons ces données",
+        "text": "Jusqu'à ce que vous supprimiez votre compte : votre adresse e-mail et vos maisons sont alors effacées aussitôt. Les journaux techniques disparaissent après 30 jours et les sauvegardes après 35. Une trace de ce qui a été fait, sans votre adresse e-mail, reste deux ans, et le nom aléatoire d'une maison retirée, un an. {stripe} garde les factures aussi longtemps que la loi le demande. Si un code de connexion n'a pas pu vous être remis, ou si vous l'avez marqué comme spam, {aws} garde votre adresse e-mail sur sa liste des adresses auxquelles il n'écrit plus."
+      },
+      "rights": {
+        "title": "Vos droits",
+        "text": "Vous pouvez demander ce qui est conservé sur vous, le faire corriger ou supprimer, l'emporter avec vous, ou vous opposer à son utilisation. Vous pouvez aussi déposer une plainte auprès de l'autorité de protection des données du pays où vous vivez."
+      },
+      "who": {
+        "title": "Qui est responsable",
+        "text": "Tant que le projet {product} n'a pas sa propre forme juridique, nous proposons Remote Link par l'intermédiaire de notre partenaire. Ce partenaire, la société {company}, est responsable de ces données. Le courrier lui parvient à cette adresse : {address}."
+      }
+    },
+    "terms": {
+      "title": "Conditions d'utilisation",
+      "lead": "Ces conditions ne concernent que Remote Link. {product} lui-même est couvert par sa licence open source.",
+      "what": {
+        "title": "Ce que vous obtenez",
+        "text": "Votre maison reçoit sa propre adresse, et vous la joignez de partout tant qu'elle est en marche et en ligne. Remote Link est là pour être testé en ce moment : il peut donc encore changer, s'interrompre ou tomber en panne."
+      },
+      "account": {
+        "title": "Votre compte",
+        "text": "Vous vous connectez avec votre adresse e-mail et un code envoyé à cette adresse. Prenez soin de cette boîte mail : toute personne qui peut la lire peut se connecter. Ne reliez que des maisons qui sont à vous ou dont le propriétaire est d'accord, 20 au maximum."
+      },
+      "price": {
+        "title": "Ce que cela coûte",
+        "text": "Vous payez pour chaque maison, au mois ou à l'année. [Le prix](price) est sur la page de Remote Link, et vous voyez le montant total avec les taxes avant de payer. Un abonnement se renouvelle de lui-même tant que vous ne le résiliez pas."
+      },
+      "cancel": {
+        "title": "Résilier",
+        "text": "Vous pouvez résilier à tout moment sur les pages de compte. Remote Link fonctionne alors jusqu'à la fin de la période que vous avez payée, et rien de plus n'est débité. Si vous retirez la maison ou supprimez le compte, il s'arrête aussitôt, et le reste de la période n'est pas remboursé, sauf dans les 14 jours indiqués ci-dessous. Votre maison elle-même continue comme avant."
+      },
+      "withdraw": {
+        "title": "Si vous changez d'avis",
+        "text": "Les consommateurs de l'Union européenne peuvent se rétracter dans les 14 jours qui suivent leur abonnement, sans donner de raison, et être remboursés. Si vous nous avez demandé de commencer tout de suite, vous ne payez que les jours écoulés jusque-là. Une lettre à l'adresse ci-dessous suffit."
+      },
+      "failed": {
+        "title": "Si un paiement échoue",
+        "text": "Il est tenté de nouveau, et votre maison reste joignable pendant 14 jours. Ensuite, l'accès à distance s'arrête jusqu'à ce qu'un paiement aboutisse."
+      },
+      "fair": {
+        "title": "Utilisation raisonnable",
+        "text": "Chaque maison dispose de 50 Go de trafic par mois. Au-delà, la connexion est plus lente jusqu'à la fin du mois, et elle n'est jamais coupée. Merci de ne pas attaquer ni surcharger le service, et de ne pas l'utiliser pour quoi que ce soit de contraire à la loi."
+      },
+      "promise": {
+        "title": "Ce que nous ne pouvons pas promettre",
+        "text": "Remote Link peut être interrompu. Ne comptez pas sur lui seul pour des alarmes, des besoins médicaux ou toute situation où quelqu'un pourrait être blessé. Nous sommes pleinement responsables des dommages que nous causons intentionnellement ou par faute lourde, et partout où la loi le prévoit. Pour le reste, dans la mesure où la loi le permet, nous ne sommes pas responsables en cas de faute légère, de dommages indirects ou de manque à gagner."
+      },
+      "changes": {
+        "title": "Si ces conditions changent",
+        "text": "Les conditions en vigueur sont toujours ici. Avant qu'un changement des conditions ou du prix ne s'applique à votre abonnement, nous vous prévenons à temps pour que vous puissiez résilier. Une période que vous avez payée reste comme elle était."
+      },
+      "law": {
+        "title": "Votre protection",
+        "text": "Les lois qui protègent les consommateurs dans le pays où vous vivez s'appliquent toujours."
+      },
+      "who": {
+        "title": "Qui le fournit",
+        "text": "Tant que le projet {product} n'a pas sa propre forme juridique, nous proposons Remote Link par l'intermédiaire de notre partenaire. Vous concluez ce contrat avec ce partenaire : {company}, {address}."
+      }
+    }
+  },
+  "website": {
+    "eyebrow": "Ce site",
+    "title": "Il ne recueille rien sur vous",
+    "lead": "Pas de compte, pas de cookies, pas de formulaires, pas de comptage des visiteurs, et rien n'est chargé depuis d'autres sites sans que vous le demandiez.",
+    "visit": {
+      "title": "Ce qui se passe quand vous venez ici",
+      "choices": {
+        "title": "Vos choix restent chez vous",
+        "text": "Ce que vous choisissez ici, comme le mode clair ou sombre, ou une langue, est retenu par votre propre navigateur. Cela ne nous est jamais envoyé."
+      },
+      "language": {
+        "title": "La langue de votre navigateur",
+        "text": "Les pages s'ouvrent dans la langue que demande votre navigateur, ou en anglais si nous ne l'avons pas. Cela se décide dans votre navigateur : nous ne recueillons pas cette langue et ne la conservons pas."
+      },
+      "host": {
+        "title": "L'envoi des pages",
+        "text": "Les pages sont livrées par {aws}, qui a besoin de votre adresse internet pour vous répondre, comme tout site web. Nous ne gardons aucun journal des visites."
+      },
+      "demo": {
+        "title": "La démo en direct",
+        "text": "Tant que vous n'avez pas appuyé sur le bouton du mot de passe de la semaine, rien n'est demandé. Ensuite, votre navigateur demande ce mot de passe au serveur de la démo, qui a besoin de votre adresse internet pour vous répondre, comme tout site web. La page ne garde le mot de passe nulle part."
+      },
+      "city": {
+        "title": "Votre ville dans la démo",
+        "text": "La démo se déroule à Londres tant que vous n'avez pas choisi votre ville sur sa première page. Le serveur de la démo la cherche dans sa liste et ne la conserve pas. Votre navigateur retient la ville que vous choisissez."
+      },
+      "app": {
+        "title": "{product} lui-même",
+        "text": "Sans Remote Link, {product} ne nous envoie rien. Ses mises à jour et la liste de la place de marché sont des fichiers qu'il va chercher sur {github}, qui voit l'adresse internet d'où vient la demande. Aucun compte n'est nécessaire, et rien dans la demande ne vous désigne, ni vous ni votre maison."
+      }
+    },
+    "terms": {
+      "title": "Conditions d'utilisation de ce site",
+      "use": {
+        "title": "Utilisez-le librement",
+        "text": "Lisez-le, faites des liens vers lui, citez-le et partagez-le."
+      },
+      "care": {
+        "title": "Écrit avec soin",
+        "text": "Nous veillons à ce que les pages soient exactes, mais il peut y avoir des erreurs, et {product} a pu évoluer depuis qu'une page a été écrite."
+      },
+      "others": {
+        "title": "Noms et liens",
+        "text": "Les noms de produits appartiennent à leurs propriétaires. Les liens mènent à des sites tenus par d'autres, qui ont leurs propres règles."
+      }
+    }
+  }
+}

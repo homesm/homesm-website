@@ -1,0 +1,557 @@
+/* The comparison page: the marks, the short version in the hero, the tables
+   of the groups and the notes. In both kinds of table HomeSM's column is the
+   one that stands out: a raised panel behind its cells, from the head of the
+   table to its foot. */
+
+/* The marks: a full disc, a half-filled ring, an empty ring with a cross,
+   and a broken ring for what is in testing. The ring of "partly" is the warm
+   colour mixed down until it keeps 3 to 1 on the surface. */
+.cp-mark {
+  flex: none;
+  inline-size: 1.25rem;
+  block-size: 1.25rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vertical-align: middle;
+}
+
+.cp-disc {
+  fill: currentColor;
+  stroke: none;
+}
+
+.cp-yes,
+.cp-test {
+  color: var(--accent);
+}
+
+.cp-yes path {
+  stroke: var(--accent-ink);
+  stroke-width: 1.9;
+}
+
+.cp-part {
+  color: color-mix(in srgb, var(--warm) 56%, var(--warm-text));
+}
+
+.cp-no {
+  color: var(--line-strong);
+}
+
+/* Both tables: fixed columns, so the panel behind HomeSM's column
+   (the table's ::before) stands exactly where its cells do. --what is the
+   width of the first column, --ours that of HomeSM's. */
+.cp-short table,
+.cp-table {
+  position: relative;
+  isolation: isolate;
+  inline-size: 100%;
+  margin: 0;
+  border-collapse: separate;
+  border-spacing: 0;
+  table-layout: fixed;
+}
+
+.cp-short table::before,
+.cp-table::before {
+  content: "";
+  position: absolute;
+  inset-block: 0;
+  inset-inline-start: var(--what);
+  z-index: -1;
+  inline-size: var(--ours);
+  border: 1px solid var(--accent-line);
+  border-radius: var(--radius-3);
+  background: linear-gradient(color-mix(in srgb, var(--accent) 13%, var(--surface)), color-mix(in srgb, var(--accent) 5%, var(--surface)) 12rem);
+  box-shadow: inset 0 0 1.5rem -0.5rem var(--glow-soft);
+}
+
+.cp-short :is(th, td),
+.cp-table :is(th, td) {
+  min-inline-size: 0;
+}
+
+.cp-short thead th:first-child,
+.cp-table thead th:first-child {
+  inline-size: var(--what);
+}
+
+.cp-short thead .cp-ours,
+.cp-table thead .cp-ours {
+  inline-size: var(--ours);
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.cp-short tbody tr:last-child > *,
+.cp-table tbody tr:last-child > * {
+  border-block-end: 0;
+}
+
+/* The short version: a card beside the headline, marks alone. Each row
+   leads to the full one. */
+.cp-short {
+  --what: 56%;
+  --ours: 14%;
+  padding: var(--space-4);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-card);
+  background: var(--surface);
+  box-shadow: var(--shadow-3);
+}
+
+.cp-short table::before {
+  box-shadow: 0 0 2.5rem -0.75rem var(--glow-soft);
+}
+
+.cp-short thead th {
+  padding: var(--space-3) 0;
+  font-size: 0.75rem;
+  line-height: 1.25;
+  text-align: center;
+  vertical-align: bottom;
+  word-break: keep-all;
+  hyphens: auto;
+  hyphenate-limit-chars: 12 4 4;
+}
+
+.cp-short thead .logo-mark {
+  display: block;
+  inline-size: 1.25rem;
+  block-size: 1.25rem;
+  margin: 0 auto var(--space-1);
+}
+
+.cp-short tbody th {
+  padding: 0;
+  color: var(--ink);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  line-height: 1.3;
+  vertical-align: middle;
+}
+
+.cp-short tbody a {
+  display: block;
+  padding-block: 0.625rem;
+  padding-inline: var(--space-2) var(--space-3);
+  border-radius: var(--radius-1);
+  color: inherit;
+  text-decoration: none;
+  text-wrap: pretty;
+  hyphens: auto;
+  hyphenate-limit-chars: 12 4 4;
+}
+
+.cp-short tbody td {
+  padding: var(--space-1);
+  text-align: center;
+  vertical-align: middle;
+}
+
+.cp-short tbody tr {
+  transition: background-color var(--duration-1) var(--ease);
+}
+
+.cp-short tbody tr:hover {
+  background: color-mix(in srgb, var(--ink) 4%, transparent);
+}
+
+.cp-short tbody tr:hover a {
+  color: var(--accent-text);
+}
+
+.cp-legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-2) var(--space-5);
+  margin-block: var(--space-4) 0;
+  color: var(--ink-2);
+  font-size: 0.8125rem;
+}
+
+.cp-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.cp-legend .cp-mark {
+  inline-size: 1rem;
+  block-size: 1rem;
+}
+
+.cp-all {
+  margin-block: var(--space-4) 0;
+  padding-block-start: var(--space-3);
+  border-block-start: 1px solid var(--line);
+  text-align: center;
+}
+
+.cp-all a {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-block-size: 2.75rem;
+  color: var(--ink);
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.cp-all a:hover {
+  color: var(--accent-text);
+}
+
+.cp-all .icon {
+  inline-size: 1rem;
+  block-size: 1rem;
+}
+
+.cp-aside {
+  max-inline-size: 36rem;
+  color: var(--ink-2);
+  font-size: var(--fs-small);
+}
+
+/* The tables of the groups. */
+.cp-group .section-head {
+  margin-block-end: var(--space-5);
+}
+
+.cp-group .headline {
+  max-inline-size: none;
+}
+
+.cp-fold > summary {
+  display: none;
+}
+
+.cp-table {
+  --what: 27%;
+  --ours: 29%;
+}
+
+.cp-table thead th {
+  padding-block: var(--space-4);
+  color: var(--ink-2);
+  vertical-align: middle;
+}
+
+.cp-table thead th:first-child {
+  padding-inline-start: 0;
+}
+
+.cp-table thead .cp-ours > * {
+  vertical-align: middle;
+}
+
+.cp-table thead .logo-mark {
+  inline-size: 1.25rem;
+  block-size: 1.25rem;
+  margin-inline-end: var(--space-2);
+}
+
+.cp-table tbody th {
+  padding-inline-start: 0;
+  color: var(--ink);
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.4;
+  text-wrap: pretty;
+}
+
+.cp-cell {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.625rem;
+  font-size: 0.9375rem;
+  line-height: 1.45;
+}
+
+/* The mark stands in the middle of the first line. */
+.cp-cell > .cp-mark {
+  margin-block-start: 0.05rem;
+}
+
+.cp-cell p {
+  min-inline-size: 0;
+  margin: 0;
+  color: var(--ink-2);
+}
+
+.cp-table .cp-ours p {
+  color: var(--ink);
+}
+
+.cp-cell .chip {
+  margin-block-start: var(--space-2);
+}
+
+.cp-words {
+  display: block;
+  hyphens: auto;
+  hyphenate-limit-chars: 16 5 5;
+}
+
+/* A name with a hyphen of its own stays whole. */
+.cp-name {
+  white-space: nowrap;
+}
+
+/* The row the address names: a wash behind it, once it is found. */
+.cp-table tr:target > th {
+  color: var(--accent-text);
+}
+
+.cp-how .card {
+  box-shadow: none;
+}
+
+.cp-how .card p {
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+
+.cp-wrong {
+  color: var(--ink-2);
+}
+
+.cp-notes {
+  max-inline-size: var(--measure);
+  margin: 0;
+  padding-inline-start: 1.1rem;
+  color: var(--ink-3);
+  font-size: 0.8125rem;
+}
+
+/* A wide window: the head of a table stays under the header and the row of
+   links while its rows pass. */
+@media (min-width: 64rem) {
+  .cp-who {
+    display: none;
+  }
+
+  .cp-table tbody tr:hover > * {
+    background: color-mix(in srgb, var(--ink) 3%, transparent);
+  }
+
+  /* The short version is higher than the window: the headline stands at
+     its head, not at its middle, and stays beside it while it passes. */
+  .page-compare .hero-grid {
+    align-items: start;
+  }
+
+  .page-compare .hero-text {
+    position: sticky;
+    inset-block-start: var(--header-height);
+    padding-block-start: var(--space-6);
+  }
+
+  .cp-group h2 {
+    scroll-margin-block-start: calc(var(--header-height) + 6rem);
+  }
+
+  .cp-table tbody tr {
+    scroll-margin-block-start: calc(var(--header-height) + 7.5rem);
+  }
+
+  .cp-table thead th {
+    position: sticky;
+    inset-block-start: calc(var(--header-height) + 3.375rem);
+    z-index: 1;
+    background: var(--bg);
+  }
+
+  /* The head of HomeSM's column is round at its top; while it is stuck,
+     its own ground hides the panel's straight sides at its corners. */
+  .cp-table thead .cp-ours::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border: 1px solid var(--accent-line);
+    border-block-end: 0;
+    border-start-start-radius: var(--radius-3);
+    border-start-end-radius: var(--radius-3);
+    background: color-mix(in srgb, var(--accent) 13%, var(--surface));
+  }
+
+  /* The grounds of the last two heads overlap by a pixel: in a zoomed window
+     a hairline of what is behind them would show between them. */
+  .cp-table thead th:last-child::before {
+    content: "";
+    position: absolute;
+    inset-block: 0;
+    inset-inline-start: -1px;
+    z-index: -1;
+    inline-size: 2px;
+    background: var(--bg);
+  }
+}
+
+/* Beside the text on a window that is not yet wide, the card is narrow. */
+@media (min-width: 64rem) and (max-width: 79.99rem) {
+  .cp-short {
+    --what: 46%;
+    --ours: 17%;
+    padding: var(--space-3);
+  }
+
+  .cp-short thead th {
+    font-size: 0.6875rem;
+  }
+}
+
+/* Where a finger touches, a row of the short version is a link 44 px high,
+   its text in the middle. */
+@media (pointer: coarse) {
+  .cp-short tbody a {
+    align-content: center;
+    min-block-size: 2.75rem;
+  }
+}
+
+/* Where a finger touches, the row of links is higher (.part-nav). */
+@media (min-width: 64rem) and (pointer: coarse) {
+  .cp-table thead th {
+    inset-block-start: calc(var(--header-height) + 3.875rem);
+  }
+}
+
+/* No room for four columns: no head and no panel; every row is a block of
+   its own, HomeSM's cell a tinted box, and each cell says whose it is. */
+@media (max-width: 63.99rem) {
+  .cp-table::before {
+    content: none;
+  }
+
+  .cp-table,
+  .cp-table :is(tbody, tr, th, td) {
+    display: block;
+  }
+
+  .cp-table thead {
+    display: none;
+  }
+
+  .cp-table tbody tr {
+    padding-block: var(--space-5);
+    border-block-end: 1px solid var(--line);
+  }
+
+  .cp-table tbody tr:last-child {
+    border-block-end: 0;
+  }
+
+  .cp-table tbody :is(th, td) {
+    padding: 0;
+    border: 0;
+  }
+
+  .cp-table tbody th {
+    font-size: 1.0625rem;
+  }
+
+  .cp-table tbody tr > .cp-ours {
+    padding: var(--space-3);
+    border: 1px solid var(--accent-line);
+    border-radius: var(--radius-2);
+    background: color-mix(in srgb, var(--accent) 8%, var(--surface));
+  }
+
+  .cp-who {
+    display: block;
+    color: var(--ink-3);
+    font-size: 0.8125rem;
+    font-weight: 600;
+  }
+
+  .cp-ours .cp-who {
+    color: var(--accent-text);
+  }
+}
+
+/* A tablet: the three cells side by side under the name of the row. */
+@media (min-width: 48rem) and (max-width: 63.99rem) {
+  .cp-table tbody tr {
+    display: grid;
+    grid-template-columns: 1.25fr 1fr 1fr;
+    gap: var(--space-3) var(--space-4);
+  }
+
+  .cp-table tbody th {
+    grid-column: 1 / -1;
+  }
+
+  .cp-table tbody td {
+    padding-block: calc(var(--space-3) + 1px);
+  }
+}
+
+/* A phone: the cells below each other, and the groups fold away. */
+@media (max-width: 47.99rem) {
+  .cp-short {
+    --what: 40%;
+    --ours: 18%;
+    padding: var(--space-2);
+  }
+
+  .cp-short thead th {
+    font-size: 0.6875rem;
+    overflow-wrap: break-word;
+  }
+
+  .cp-short tbody th {
+    font-size: 0.875rem;
+  }
+
+  .cp-group {
+    padding-block: var(--space-5);
+  }
+
+  .cp-group .section-head {
+    margin-block-end: var(--space-3);
+  }
+
+  .cp-fold > summary {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    min-block-size: 2.75rem;
+    padding-inline: var(--space-4) var(--space-3);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-pill);
+    background: var(--surface);
+    color: var(--ink);
+    font-size: var(--fs-small);
+    font-weight: 600;
+    list-style: none;
+  }
+
+  .cp-fold > summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .cp-fold > summary .icon {
+    inline-size: 1rem;
+    block-size: 1rem;
+    transition: rotate var(--duration-2) var(--ease);
+  }
+
+  .cp-fold[open] > summary .icon {
+    rotate: 180deg;
+  }
+
+  .cp-table tbody th {
+    margin-block-end: var(--space-3);
+  }
+
+  .cp-table tbody td:not(.cp-ours) {
+    margin-block-start: var(--space-3);
+    padding-inline: var(--space-3);
+  }
+}

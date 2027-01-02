@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "title": "Allalaadimine",
+    "description": "Kus HomeSM töötab, mida alla laadid, millist riistvara on vaja ja kuidas allalaaditud faili kontrollida."
+  },
+  "hero": {
+    "eyebrow": "Allalaadimine",
+    "title": "Töötab sellel, mis sul juba on",
+    "lead": "Ühes arhiivis on kogu HomeSM: programm, selle raadioprogrammid ja veebirakendus. Muud tarkvara pole vaja paigaldada. Pane see keskseadmesse või arvutisse, mis sul juba on, ja ava oma kodu brauseris. Kontot pole vaja. Maci jaoks on raadioprogrammid veel tulemas.",
+    "version": "Versioon {version}",
+    "released": "Avaldatud: {date}",
+    "notes": "Mis on uut",
+    "notYet": "Esimest avalikku väljalaset valmistatakse ette. [Paigaldusjuhend](install) näitab, kuidas selle paigaldamine käib."
+  },
+  "platforms": {
+    "eyebrow": "Platvormid",
+    "title": "Vali oma platvorm",
+    "lead": "Vali üks ja näed, mida alla laadida, millised on sammud ja mis on seal teisiti.",
+    "elsewhere": "Oled telefonis? Ava oma kodu telefoni brauseris. HomeSM ise töötab igal platvormil, mille juures on siin märge {ready}, ka vanas Androidi telefonis.",
+    "label": "Platvormid",
+    "yours": "Sinu süsteem",
+    "get": "Mida alla laadid",
+    "file": "Fail",
+    "size": "Suurus",
+    "download": "Laadi alla",
+    "github": "Allalaadimine: {github}",
+    "sizes": "Failide suurused seisuga {date}; avaldatud failid võivad erineda.",
+    "steps": "Sammud",
+    "different": "Mis on siin teisiti",
+    "guide": "Kõik käsud on paigaldusjuhendis",
+    "docs": "Loe lisa: HomeSM-i käitamine",
+    "image": "Väga väike tõmmis x86-64 ja 64-bitise ARM-i jaoks, iga versiooniga GitHubi avalikus registris.",
+    "imageLink": "Vaata käsku",
+    "nothing": "Midagi pole vaja alla laadida. Seinapaneel on veebirakendus, mis on avatud tahvelarvuti brauseris.",
+    "later": "Rohkem platvorme"
+  },
+  "docker": {
+    "eyebrow": "Konteinerid",
+    "title": "Käivita Dockeris",
+    "lead": "Väga väike tõmmis: HomeSM ja selle veebirakendus ning ei midagi muud, isegi mitte käsukesta. See töötab tavakasutajana ja hoiab sinu kodu andmeköites.",
+    "registry": "Alates esimesest avaldatakse iga versiooni tõmmis GitHubi avalikus registris. Allalaadimiseks pole kontot vaja.",
+    "label": "Dockeri käsk",
+    "image": "{image} on uusim stabiilne tõmmis. Sinu kodu hoitakse andmeköites {volume}, mis jääb alles ka siis, kui konteiner eemaldatakse.",
+    "network": "Avaldatud pordi taga ei kuule HomeSM seadmeid, mis endast ise teada annavad. Linuxi arvutis lahendab selle {host}, kui kirjutad selle {port} asemele.",
+    "more": "HomeSM Dockeris"
+  },
+  "hardware": {
+    "eyebrow": "Riistvara",
+    "title": "Millel see töötab",
+    "lead": "Piisab väikesest keskseadmest, arvutist või vanast telefonist, mis sul juba on.",
+    "caption": "Arvutid ja seadmed, millel HomeSM töötab",
+    "machine": "Seade",
+    "chip": "Kiip",
+    "memory": "Mälu",
+    "none": "Pole teada",
+    "radios": "Mida raadio vajab",
+    "radiosLead": "HomeSM saab seadmetega ühendust raadio kaudu: see on keskseadmesse sisse ehitatud, USB-raadioadapter või koordinaator sinu võrgus. Androidis on see alati koordinaator võrgus. WiFi- ja Ethernet-seadmed ei vaja midagi lisaks.",
+    "linux": "Thread ja Matter-seadmete lisamine Bluetoothi kaudu vajavad Linuxit."
+  },
+  "box": {
+    "eyebrow": "Karbis",
+    "title": "Mis on karbis",
+    "lead": "Kõik on ühes arhiivis. Pole kontot ega pilve.",
+    "core": {
+      "title": "Tuum",
+      "text": "Üks programm hoiab kogu sinu kodu: seadmed, ruumid, reeglid, inimesed ja nende õigused, ajalugu ja varukoopiad."
+    },
+    "app": {
+      "title": "Veebirakendus",
+      "text": "Rakendus iga ekraani jaoks, otse tuumast. Ava see telefoni, tahvelarvuti või arvuti brauseris."
+    },
+    "radios": {
+      "title": "Raadioprogrammid",
+      "text": "Zigbee, Z-Wave, Matter ja Thread ning Tailscale ja WireGuard, et pääseksid koju ligi ka eemalt. Igaüks töötab omaette programmina ja kui mõni seiskub, käivitatakse see uuesti. Maci versioonis neid veel pole."
+    },
+    "account": {
+      "title": "Kontot pole",
+      "text": "Sead oma kodu üles oma arvutis. Esimene inimene, kelle lood, on selle administraator."
+    },
+    "cloud": {
+      "title": "Pilve pole",
+      "text": "Sinu kodu töötab sinu arvutis ja töötab edasi ka siis, kui internet on lahti ühendatud."
+    },
+    "updates": {
+      "title": "Uuendused",
+      "text": "HomeSM annab uuest versioonist teada: mis on uut, kui palju laaditakse alla ja kui kaua see umbes aega võtab. Midagi ei paigaldata enne, kui vajutad nuppu „Uuenda“. Siis teeb HomeSM sinu kodust varukoopia, paigaldab uue versiooni ja taaskäivitub. Androidis laaditakse alla uus rakendus ja Android küsib sinult enne selle paigaldamist."
+    }
+  },
+  "verify": {
+    "eyebrow": "Kontrollsummad",
+    "title": "Kontrolli allalaaditud faili",
+    "lead": "Iga versiooni failide kõrval on fail {sums}, milles on iga faili kontrollsumma. Käivita allalaaditud failide kaustas:",
+    "label": "Kontrolli kontrollsummasid",
+    "ok": "Iga klappiva faili kõrvale kirjutatakse {ok}.",
+    "windows": "Windowsis näitab faili kontrollsummat PowerShell. Võrdle seda faili reaga failis {sums}.",
+    "windowsLabel": "Faili kontrollsumma Windowsis",
+    "origin": "GitHub paneb kirja ka selle, kus iga fail ehitati. GitHubi enda käsureatööriistaga saad kontrollida, et fail on tehtud HomeSM-i lähtekoodist HomeSM-i väljalaske töövooga:",
+    "originLabel": "Kontrolli, kus fail ehitati",
+    "updates": "Kui HomeSM paigaldab uuenduse ise, pole sul seda kõike vaja: see võtab faili ainult oma GitHubi hoidlast, kontrollib selle SHA-512 kontrollsummat ega paigalda midagi, mis ei klapi."
+  },
+  "needs": {
+    "eyebrow": "Nõuded",
+    "title": "Kui palju mälu ja ruumi on vaja",
+    "lead": "Terve kodu võtab vähem kui {memory} mälu ja programmi, mida sa ei kasuta, ei laadita. Tüüpiline avatud koduautomaatika süsteem soovib arvutit, milles on vähemalt {gb}{note}.",
+    "memory": "Terve kodu mälu, kui kõik raadioprogrammid on sees",
+    "disk": "Kettaruum koos kõigi raadioprogrammidega",
+    "download": "Allalaaditav fail, olenevalt süsteemist"
+  }
+}

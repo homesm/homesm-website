@@ -1,0 +1,391 @@
+{
+  "platforms": {
+    "smhub": {
+      "name": "SMHUB",
+      "note": "Pavyzdinis valdiklis. HomeSM jame yra programėlė.",
+      "steps": [
+        "Įjunk savo SMHUB.",
+        "Jo puslapyje atidaryk „Programos“ ir įdiek HomeSM.",
+        "Atidaryk {address} ir nustatyk savo namus."
+      ],
+      "different": "HomeSM atsako per prievadą {port}, greta paties valdiklio puslapių, ir pasileidžia kartu su valdikliu. Jei valdiklyje veikia zeesm arba Zigbee2MQTT, pirmiausia išjunk jį programėlių puslapyje: HomeSM naudoja tą patį Zigbee radijo adapterį."
+    },
+    "linux-x86-64": {
+      "name": "Linux, x86-64",
+      "note": "Vienas archyvas, jokių priklausomybių.",
+      "steps": [
+        "Išpakuok archyvą į /opt.",
+        "Pridėk sistemos naudotoją homesm.",
+        "Nukopijuok du systemd vienetus ir paleisk juos.",
+        "Atidaryk {address}."
+      ],
+      "different": "Radijo ryšio programos yra archyve. Be systemd HomeSM gali paleisti bet kuri paslaugų tvarkyklė. Jei nori tik išbandyti, išpakuok archyvą ir dukart spustelėk homesm."
+    },
+    "windows-x64": {
+      "name": "Windows, x64",
+      "note": "Išpakuok ir paleisk: viena programa, diegti nereikia.",
+      "steps": [
+        "Išpakuok zip failą.",
+        "Dukart spustelėk homesm.exe.",
+        "Naršyklė atidaro {address}."
+      ],
+      "different": "Iš pradžių HomeSM atsako tik šiame kompiuteryje. Paleisk ją komanda {command}, ir ją galės atidaryti ir telefonai bei planšetės namuose. Savo lango ji neturi: jos piktograma atsiranda šalia laikrodžio, su meniu, iš kurio HomeSM atidaroma arba uždaroma. Pirmą kartą paleista ji klausia, ar pasileisti kartu su Windows, kad kompiuteriui pasileidus iš naujo tavo namai vėl būtų pasiekiami. Ji veikia tik tol, kol prie Windows yra prisijungta. Nėra nei diegimo programos, nei paslaugos. Tavo namai saugomi duomenų aplanke greta programos, o moduliai veikia be atminties ribų. Thread ir Matter įrenginių sąrankai per Bluetooth reikia Linux."
+    },
+    "docker-x86-64": {
+      "name": "Docker",
+      "note": "Minimalus atvaizdas, skirtas x86-64 ir 64 bitų ARM, skelbiamas GitHub su kiekviena nauja versija.",
+      "steps": [
+        "Atsisiųsk atvaizdą iš GitHub registro.",
+        "Paleisk jį su tomu, kuriame bus saugomi tavo namų duomenys.",
+        "Atidaryk {address}."
+      ],
+      "different": "Atvaizde yra HomeSM ir nieko daugiau, net komandų apvalkalo, ir jis veikia paprasto naudotojo teisėmis. Ir čia HomeSM atnaujini programėlėje: nauja versija laikoma tome kartu su tavo namais. Per paskelbtą prievadą HomeSM negirdi įrenginių, kurie patys apie save praneša; Linux sistemoje tai išsprendžia pagrindinio kompiuterio tinklas (host networking)."
+    },
+    "linux-arm64": {
+      "name": "Linux, 64 bitų ARM",
+      "note": "Vienas archyvas 64 bitų ARM, pavyzdžiui, Raspberry Pi 3, 4 ar 5, su radijo ryšio programomis."
+    },
+    "linux-armv7": {
+      "name": "Linux, 32 bitų ARM",
+      "note": "Vienas archyvas 32 bitų ARM, pavyzdžiui, senesniam Raspberry Pi, su radijo ryšio programomis."
+    },
+    "riscv-generic": {
+      "name": "Linux, RISC-V",
+      "note": "Vienas archyvas 64 bitų RISC-V plokštėms, tokioms kaip Milk-V Duo S, su radijo ryšio programomis."
+    },
+    "macos": {
+      "name": "macOS",
+      "note": "Versija Mac kompiuteriams su Apple ir Intel procesoriais. Radijo ryšio programos atsiras vėliau.",
+      "steps": [
+        "Išpakuok archyvą.",
+        "Vieną kartą Terminale duok programai leidimą veikti, kaip parašyta jos README faile, ir paleisk homesm.",
+        "Naršyklė atidaro {address}."
+      ],
+      "different": "Mac versijoje dar nėra Zigbee, Z-Wave, Matter, Thread, Tailscale ir WireGuard; tavo tinklo įrenginiai veikia. Pirmą kartą macOS paprašo leidimo paleisti programą. Tavo namai saugomi duomenų aplanke greta programos, o vienas atsarginės kopijos failas perkelia juos į bet kurį kitą kompiuterį."
+    },
+    "android-hub": {
+      "name": "Android telefonas arba planšetė",
+      "note": "Programėlė HomeSM Server Android telefoną ar planšetę, net ir seną, paverčia tavo namų valdikliu. Tinka Android 8 ir naujesnės versijos. Jos radijo adapteriai yra tinkle, pavyzdžiui, SLZB; USB adapteriai ir Bluetooth nepasiekiami."
+    },
+    "wall-panel": {
+      "name": "Android planšetė kaip sieninis ekranas",
+      "note": "Planšetės naršyklėje, su ?panel. Nieko nereikia diegti.",
+      "steps": [
+        "Prisijunk planšetėje.",
+        "Atidaryk „Nustatymai › Ši naršyklė › Sieninis ekranas“ ir paliesk „Paversti sieniniu ekranu“.",
+        "Arba atidaryk savo namų adresą su ?panel gale."
+      ],
+      "different": "Sieninis ekranas rodo vieną pradžios ekrano puslapį su didesniais mygtukais ir be meniu. Jis neleidžia ekranui užgesti ir naktį jį pritemdo. Kad išeitum, dvi sekundes palaikyk spyną kampe."
+    }
+  },
+  "boards": {
+    "smhub-nano": {
+      "note": "Vienas įmontuotas radijo adapteris. Tas pats lustas ir sistema kaip SMHUB Essentials."
+    },
+    "smhub-essentials": {
+      "note": "Įmontuoti Zigbee ir Thread radijo adapteriai ir vieta Z-Wave moduliui."
+    },
+    "milk-v-duo-s": {
+      "note": "Tas pats lustas kaip SMHUB."
+    },
+    "luckfox-pico-ultra": {
+      "note": "Mažytė plokštė su 32 bitų ARM procesoriumi."
+    },
+    "laptop": {
+      "name": "Nešiojamasis kompiuteris",
+      "note": "Linux arba Windows, 64 bitų. Toks, kuris namuose lieka įjungtas."
+    },
+    "pc": {
+      "name": "Kompiuteris",
+      "note": "Linux arba Windows, 64 bitų. Stalinis kompiuteris, kuris namuose lieka įjungtas."
+    },
+    "mini-pc": {
+      "name": "Mini kompiuteris",
+      "note": "Linux arba Windows, 64 bitų. Mažas ir tylus, sukurtas nuolat veikti."
+    },
+    "single-board": {
+      "name": "Vienos plokštės kompiuteris"
+    },
+    "android-tablet": {
+      "name": "Android telefonas arba planšetė",
+      "note": "Pati HomeSM Android telefone ar planšetėje, net ir sename įrenginyje."
+    },
+    "macbook": {
+      "note": "macOS su Apple procesoriumi."
+    }
+  },
+  "footprint": {
+    "core": {
+      "label": "Branduolys"
+    },
+    "zigbee": {
+      "label": "Zigbee"
+    },
+    "matter": {
+      "label": "Matter"
+    },
+    "zwave": {
+      "label": "Z-Wave"
+    },
+    "thread": {
+      "label": "Thread"
+    },
+    "tailscale": {
+      "label": "Tailscale"
+    },
+    "phones": {
+      "label": "Telefonai"
+    },
+    "all": {
+      "label": "Viskas kartu"
+    },
+    "values": {
+      "memory": "~{mb} MB"
+    }
+  },
+  "remote-access": {
+    "tailscale": {
+      "title": "Tailscale",
+      "what": "Įjunk jį nustatymuose, tada patvirtink valdiklį savo Tailscale tinkle (tailnet).",
+      "how": "HomeSM turi savo Tailscale klientą, todėl valdiklyje neveikia jokia Tailscale programėlė. SMHUB jis užima apie {own} atminties, o pačios Tailscale programėlė – apie {app}{note}. Jis skirtas Tailscale valdymo serveriui ir Headscale, o išbandytas su Headscale. Su įrenginiais, kuriuose veikia Tailscale 1.106 ar naujesnė versija, jis naudoja pačios Tailscale postkvantinį ryšio užmezgimą."
+    },
+    "remote-link": {
+      "title": "Remote Link",
+      "what": "Alternatyva įrankiams, kuriuos nustatai savarankiškai: ryšys vienu paspaudimu, kurį dabar kuriame. Jis leidžia pasiekti namus iš bet kurios pasaulio vietos, su postkvantiniu saugumu. Jį jau galima bandyti.",
+      "how": "Paspausk „Prijungti šiuos namus“, patvirtink el. paštą, ir tavo namai gaus savo adresą. Valdiklis atidaro išeinančius tunelius į tarpinį serverį, kuris perduoda srautą ir negali jo perskaityti. Maršrutizatoriuje nieko nustatyti nereikia. Ryšiai naudoja postkvantinį apsikeitimą raktais greta klasikinio."
+    },
+    "wireguard": {
+      "title": "WireGuard",
+      "what": "Prijunk HomeSM prie savo WireGuard serverio ir atidaryk namus iš kiekvieno prie jo prijungto įrenginio.",
+      "how": "HomeSM pati jungiasi prie tavo serverio ir laiko tunelį atvirą, todėl maršrutizatoriuje nieko nereikia atverti. Tunelis veikia pačioje HomeSM, greta bet kokio kompiuteryje jau esančio VPN, o iš anksto bendrinamas raktas jam sukuriamas automatiškai."
+    },
+    "ddns": {
+      "title": "Dinaminis DNS",
+      "what": "Pasiek namus savo pasirinktu vardu, maršrutizatoriuje atvėrus prievadą.",
+      "how": "Tavo namai išlaiko vieną vardą, nors interneto tiekėjo suteiktas adresas keičiasi: DuckDNS, Cloudflare, deSEC, No-IP, Dynu ar kita paslauga. Šiuo keliu HomeSM savo puslapio nešifruoja, todėl prieš ją pastatyk atvirkštinį tarpinį serverį su sertifikatu arba rinkis kitą būdą."
+    },
+    "own-vpn": {
+      "title": "Tavo VPN",
+      "what": "Jau turi VPN? HomeSM veikia ir per jį.",
+      "how": "HomeSM atsako tavo namų tinkle, todėl kiekvienas VPN, kuris pasiekia tavo tinklą, pasiekia ir HomeSM."
+    }
+  },
+  "networks": {
+    "zigbee": {
+      "name": "Zigbee",
+      "gets": "Šviestuvai, lizdai, jutikliai, mygtukai, žaliuzės, termostatai ir radiatorių termostatai, spynos, ventiliatoriai ir sirenos iš daugelio gamintojų.",
+      "needs": "Zigbee radijo adapteris su Texas Instruments arba Silicon Labs lustu: esantis SMHUB, USB adapteris arba tinklo koordinatorius, toks kaip SLZB.",
+      "several": "Iki {networks} Zigbee tinklų greta, po vieną kiekvienam radijo adapteriui, iš viso iki {devices} įrenginių."
+    },
+    "zwave": {
+      "name": "Z-Wave",
+      "gets": "Lizdai, jungikliai, šviesos reguliatoriai, žaliuzės, termostatai, spynos, jutikliai ir pulteliai, pridedami jų QR kodu.",
+      "needs": "Z-Wave valdiklis per USB arba tas, kurį tinkle pateikia SLZB.",
+      "several": "Vienas Z-Wave tinklas kiekvienam Z-Wave valdikliui, keli greta."
+    },
+    "matter": {
+      "name": "Matter",
+      "gets": "Įrenginiai su Matter logotipu per Wi-Fi, Ethernet ir Thread, taip pat įrenginiai, bendrinami iš kitų Matter programėlių sąrankos kodu. Kodu gali bendrinti ir savuosius.",
+      "needs": "Wi-Fi ir Ethernet įrenginiams nieko. Naujiems įrenginiams nustatyti – Bluetooth adapteris Linux sistemoje, o Thread įrenginiams – Thread radijo adapteris.",
+      "several": "Keli Matter tinklai, kiekvienas su savo raktais."
+    },
+    "thread": {
+      "name": "Thread",
+      "gets": "HomeSM yra tavo Thread kraštinis maršrutizatorius, todėl Matter įrenginiai Thread tinkle prisijungia prie tavo namų.",
+      "needs": "Thread radijo adapteris: esantis SMHUB, pateikiamas per SLZB arba USB adapteris. Thread reikia Linux.",
+      "several": "Iki {networks} Thread tinklų, po vieną kiekvienam radijo adapteriui."
+    },
+    "bluetooth": {
+      "name": "Bluetooth",
+      "gets": "Jutikliai ir žymekliai, kurie patys siunčia duomenis, pavyzdžiui, Xiaomi, Govee, Ruuvi ir SwitchBot: termometrai, durų, judesio ir vandens nuotėkio jutikliai, mygtukai ir žymekliai, kurie parodo, kas netoliese.",
+      "needs": "Bluetooth adapteris Linux sistemoje arba Bluetooth tarpininkai tinkle. SMHUB turi savo."
+    },
+    "wifi": {
+      "name": "Wi-Fi įrenginiai",
+      "gets": "Shelly, WLED, ESPHome, Tasmota, TP-Link Kasa ir Tapo, televizoriai, garsiakalbiai ir kameros tavo Wi-Fi tinkle.",
+      "needs": "Nieko. Jie tik turi būti tame pačiame tinkle."
+    },
+    "ethernet": {
+      "name": "Ethernet įrenginiai",
+      "gets": "Hue Bridge, maršrutizatoriai, UniFi konsolės, NAS ir UPS, spausdintuvai ir kiti kabeliu prijungti įrenginiai.",
+      "needs": "Nieko. Jie tik turi būti tame pačiame tinkle."
+    },
+    "mqtt": {
+      "name": "MQTT",
+      "gets": "Pačios HomeSM MQTT brokeris ir įrenginiai, apie kuriuos per MQTT praneša kitos programos, pavyzdžiui, Zigbee2MQTT tiltai.",
+      "needs": "Nieko papildomo. Naudok HomeSM brokerį arba tą, kurį jau turi."
+    },
+    "infrared": {
+      "name": "Infraraudonieji spinduliai",
+      "gets": "Išmokyk HomeSM savo nuotolinio valdymo pultų mygtukų ir siųsk jų signalus iš programėlės ir taisyklių. Su Broadlink – ir 433 bei 315 MHz radijo pultelių.",
+      "needs": "SMHUB Essentials arba Premium infraraudonųjų spindulių siųstuvas arba universalus Broadlink pultas tinkle."
+    }
+  },
+  "integrations": {
+    "zigbee": {
+      "summary": "Zigbee šviestuvai, lizdai, jutikliai, mygtukai, žaliuzės, termostatai, spynos, ventiliatoriai ir sirenos iš daugelio gamintojų."
+    },
+    "zwave": {
+      "summary": "Z-Wave lizdai, jungikliai, šviesos reguliatoriai, žaliuzės, termostatai, spynos, jutikliai ir pulteliai, su SmartStart."
+    },
+    "matter": {
+      "summary": "Matter įrenginiai per Wi-Fi, Ethernet ir Thread."
+    },
+    "thread": {
+      "summary": "Thread kraštinis maršrutizatorius kiekviename radijo adapteryje, skirtas Matter įrenginiams Thread tinkle."
+    },
+    "bluetooth": {
+      "summary": "Bluetooth jutikliai, švyturėliai ir žymekliai, kurie patys siunčia duomenis, pavyzdžiui, Xiaomi, Govee, Ruuvi ir SwitchBot; juos girdi valdiklis arba Bluetooth tarpininkai."
+    },
+    "mqttsm": {
+      "summary": "Pačios HomeSM MQTT brokeris, kuriame susitinka įrenginiai, tiltai ir kitos sistemos."
+    },
+    "mqtt": {
+      "summary": "Įrenginiai, apie kuriuos per MQTT praneša Zigbee2MQTT, Z-Wave JS UI, OpenMQTTGateway, ebusd ir kitos programos."
+    },
+    "described": {
+      "summary": "Paprasti HTTP, MQTT ir Modbus TCP įrenginiai, aprašyti faile, be kodo."
+    },
+    "hub": {
+      "summary": "Paties SMHUB šviesos žiedas, zirzeklis ir mygtukai, Essentials ir Premium modelių infraraudonieji spinduliai ir SMS žinutės, kai įdėtas modemas."
+    },
+    "smlight": {
+      "summary": "SLZB koordinatoriai ir SMHUB valdikliai: jų būklė, radijo adapteriai ir programinė įranga."
+    },
+    "wled": {
+      "summary": "Šviestuvai ir LED juostos su WLED."
+    },
+    "shelly": {
+      "summary": "Visų kartų Shelly įrenginiai per jų vietines sąsajas."
+    },
+    "esphome": {
+      "summary": "Įrenginiai su ESPHome programine įranga, su šifravimu arba be jo."
+    },
+    "tasmota": {
+      "summary": "Lizdai, jungikliai, šviestuvai, energijos skaitikliai ir jutikliai su Tasmota programine įranga."
+    },
+    "hue": {
+      "summary": "Philips Hue šviestuvai, jutikliai ir jungikliai per Hue Bridge, iki 8 vienetų."
+    },
+    "tplink": {
+      "summary": "TP-Link Kasa ir Tapo lizdai, jungikliai, lemputės ir juostos, tavo tinkle."
+    },
+    "broadlink": {
+      "summary": "Universalūs Broadlink pultai: išmoksta ir siunčia infraraudonųjų spindulių ir radijo mygtukų signalus."
+    },
+    "camera": {
+      "summary": "Reolink ir ONVIF kameros ir bet kuri kamera pagal adresą: judesys, žmonės ir durų skambučio paspaudimai tavo taisyklėms, nuotraukos pranešimuose. Be tiesioginio vaizdo ir be įrašymo."
+    },
+    "fritz": {
+      "summary": "FRITZ!Box kaip maršrutizatorius ir jo FRITZ!SmartHome įrenginiai."
+    },
+    "unifi": {
+      "summary": "UniFi Network ir Protect: prieigos taškai, PoE prievadai, buvimas namie, kameros ir jutikliai."
+    },
+    "servers": {
+      "summary": "Synology NAS, UPS per Network UPS Tools ir AdGuard Home."
+    },
+    "nettools": {
+      "summary": "Ar kompiuteris atsako, Wake on LAN ir interneto spartos testas."
+    },
+    "printer": {
+      "summary": "Tinklo spausdintuvai: ką jie veikia, rašalas ir toneris, išspausdinti puslapiai."
+    },
+    "phones": {
+      "summary": "Kas namie, pagal telefonus tavo Wi-Fi tinkle, Linux ir SMHUB."
+    },
+    "upnp": {
+      "summary": "Sonos, UPnP ir DLNA grotuvai, Denon ir Marantz imtuvai, muzika iš NAS, Plex ar Jellyfin, taip pat maršrutizatoriai su UPnP."
+    },
+    "cast": {
+      "summary": "Chromecast, Google ir Nest garsiakalbiai bei ekranai ir garsiakalbių grupės."
+    },
+    "tv": {
+      "summary": "LG webOS, Samsung Tizen, Android TV ir Google TV įrenginiai."
+    },
+    "spotify": {
+      "summary": "Ką Spotify paskyra groja savo Spotify Connect įrenginiuose."
+    },
+    "p1": {
+      "summary": "Išmanieji skaitikliai, skaitomi per P1 prievadą USB kabeliu, per tinklo tiltą arba HomeWizard P1 skaitiklį, kartu su prie jų prijungtais dujų ir vandens skaitikliais."
+    },
+    "solar": {
+      "summary": "Saulės inverteriai, hibridiniai inverteriai ir namų kaupikliai tavo tinkle: SMA, SolarEdge, KOSTAL ir kiti per SunSpec, Fronius, Tesla Powerwall 2 ir Powerwall+, Huawei ir Sungrow."
+    },
+    "charging": {
+      "summary": "Įkrovimo stotelės, kurios kalba OCPP 1.6J, ir įkrovimo tvarkyklė evcc."
+    },
+    "cars": {
+      "summary": "Tesla, Volvo, Škoda, BMW ir MINI automobiliai per gamintojų paslaugas."
+    },
+    "influxdb": {
+      "summary": "Kopijuoja tavo namų rodmenis ir statistiką į tavo InfluxDB, 1, 2 arba 3 versijos."
+    },
+    "online": {
+      "summary": "Orai, lietaus radaras, saulės energijos prognozė, anglies dioksido intensyvumas, elektros kainos, radijo stotys, reikšmė iš žiniatinklio adreso, balsas ir DI modeliai Claude ir Gemini."
+    },
+    "calsync": {
+      "summary": "Kalendoriai, abiem kryptimis sinchronizuojami su bet kuriuo CalDAV serveriu, pavyzdžiui, Nextcloud ar iCloud, ir kalendoriai, skaitomi iš bendrinamos nuorodos."
+    },
+    "messages": {
+      "summary": "Žinutės į Telegram, Slack, Teams, Element, el. paštą, ntfy, Pushover arba žiniatinklio adresu, pavyzdžiui, Discord ar Gotify."
+    },
+    "alexa": {
+      "summary": "Echo garsiakalbiai ir ekranai: pranešimai balsu, netrukdymo režimas, kas grojama."
+    },
+    "tuya": {
+      "summary": "Smart Life ir Tuya Smart programėlių įrenginiai."
+    },
+    "smartthings": {
+      "summary": "SmartThings namų įrenginiai."
+    },
+    "homeconnect": {
+      "summary": "Home Connect programėlės buitinė technika: Bosch, Siemens, Neff ir kitų gamintojų."
+    },
+    "thinq": {
+      "summary": "LG buitinė technika, kurią prijungia programėlė LG ThinQ."
+    },
+    "ring": {
+      "summary": "Ring durų skambučiai, kameros ir Ring Alarm."
+    },
+    "roborock": {
+      "summary": "Roborock dulkių siurbliai robotai, jų kambariai ir grindų plovimas."
+    },
+    "commands": {
+      "summary": "Kompiuterio programos kaip komandos, jutikliai ir jungikliai."
+    },
+    "homes": {
+      "summary": "Pasirinkti kitų tavo namų įrenginiai, tiesiogiai matomi šiuose namuose."
+    },
+    "tailscale": {
+      "summary": "Prijungia valdiklį prie tavo Tailscale tinklo, per Tailscale arba Headscale."
+    },
+    "wireguard": {
+      "summary": "Prijungia HomeSM prie tavo WireGuard serverio, kad prie jo prijungti įrenginiai atidarytų tavo namus iš bet kur."
+    },
+    "ddns": {
+      "summary": "Rūpinasi, kad tavo pasirinktas vardas visada rodytų į tavo namus: DuckDNS, Cloudflare, deSEC, No-IP, Dynu ir kiti."
+    }
+  },
+  "catalogue": {
+    "kinds": {
+      "module": "Programėlė",
+      "device_descriptions": "Įrenginio aprašas",
+      "recipe": "Receptas"
+    },
+    "levels": {
+      "official": "Oficialu · kuria ir prižiūri HomeSM",
+      "community": "Bendruomenė · {author}"
+    }
+  },
+  "footnotes": {
+    "memory": "Išmatuota {date} įrenginyje {machine} ({board}), bandomuosiuose namuose, kuriuose įrenginių yra {devices}: branduolio, telefonų programos ir Zigbee, Z-Wave, Matter bei Thread programų užimama atmintis – {all}, {product} {version}. Tik su Zigbee – {zigbee}. Tailscale programa, skirta pasiekti namus iš išorės, prideda {outside}.",
+    "fresh": "Nauji namai be įrenginių užima {fresh}. Programa įkeliama tik tada, kai ją įjungi.",
+    "sizes": "Atsisiunčiamo failo dydis priklauso nuo sistemos; jis nurodytas aukščiau prie kiekvieno failo. Vieta diske yra įvertis pagal programos failų dydžius, o ne matavimas.",
+    "context": "Skelbiami mažiausi tipiškos atviros namų automatikos sistemos reikalavimai Raspberry Pi arba virtualiajai mašinai: {gb}. Skaityta {date}.",
+    "tailscale": "Išmatuota {date} įrenginyje {machine}: HomeSM Tailscale programos ir pačios Tailscale programėlės užimama atmintis."
+  },
+  "appLanguages": {
+    "line": "Pati programėlė moka daugiau nei {count} kalbų."
+  }
+}

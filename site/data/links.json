@@ -1,0 +1,31 @@
+{
+  "about": [
+    "The addresses on other hosts that a page of the site may link to, besides the live demo and the one mailbox, which are always allowed.",
+    "An entry that starts with https:// allows that address (with or without a slash at its end); an entry that is a host name, such as github.com, allows every https address on that host; an entry that ends with /* allows every address under it.",
+    "Links inside the rendered documents are not held to this list. tools/check.mjs refuses every other link to another host.",
+    "What each is for: the project's source and marketplace on GitHub; the files and the pages of HomeSM's releases there; HomeSM's own places (site.json's social); the service's account pages; the makers' pages of the boards in boards.json; the projects' pages of remote-access.json; the sources the footnotes of a page cite."
+  ],
+  "links": [
+    "https://github.com/homesm",
+    "https://github.com/homesm/homesm",
+    "https://github.com/homesm/homesm-marketplace",
+    "https://github.com/homesm/homesm/releases",
+    "https://github.com/homesm/homesm/releases/download/*",
+    "https://github.com/homesm/homesm/releases/tag/*",
+    "https://www.youtube.com/@HomeSMofficial",
+    "https://www.facebook.com/profile.php?id=61596825753576",
+    "https://www.instagram.com/homesm.official/",
+    "https://x.com/HomeSMofficial",
+    "https://t.me/homesmofficial",
+    "https://whatsapp.com/channel/0029VbDqkP7Bvvsmtigrja17",
+    "https://account.home-sm.com",
+    "https://smlight.tech/products/smhub",
+    "https://smlight.tech/products/smhub-nano-mg24",
+    "https://milkv.io/duo-s",
+    "https://wiki.luckfox.com/Luckfox-Pico-Ultra/",
+    "https://www.raspberrypi.com/",
+    "https://tailscale.com",
+    "https://www.wireguard.com",
+    "https://www.trendforce.com/presscenter/news/20261111-13303.html"
+  ]
+}

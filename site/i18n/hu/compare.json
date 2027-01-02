@@ -1,0 +1,509 @@
+{
+  "meta": {
+    "title": "Okosotthon-rendszerek összehasonlítása",
+    "description": "Mi van beépítve a HomeSM-be, egy tipikus zárt és egy tipikus nyílt forráskódú okosotthon-rendszerrel összevetve: beállítás, képernyők, családi élet, szabályok, energia, jogosultságok, eszközök és frissítések, sorról sorra."
+  },
+  "hero": {
+    "eyebrow": "Összehasonlítás",
+    "title": "Nézd meg, mit tud a {product} a többihez képest.",
+    "lead": "Mi van beépítve a {product}-be, az első estétől a villanyszámláig, egy tipikus zárt és egy tipikus nyílt forráskódú rendszerrel összevetve.",
+    "note": "A másik két oszlop egy-egy tipikus rendszert mutat a maga fajtájából. [Így készült az összehasonlítás](how)"
+  },
+  "short": {
+    "label": "Röviden: mi van beépítve az egyes rendszerekbe",
+    "rules": "Szabályok biztonságos kipróbálása és a vitatkozók megtalálása",
+    "all_one": "{count} összehasonlítás",
+    "all_other": "Mind a {count} összehasonlítás"
+  },
+  "cols": {
+    "what": "Funkció",
+    "closed": "Zárt forráskódú rendszerek",
+    "open": "Más nyílt forráskódú rendszerek",
+    "closedShort": "Zárt",
+    "openShort": "Más nyílt forráskódú"
+  },
+  "marks": {
+    "yes": "Beépítve",
+    "part": "Részben vagy korlátokkal",
+    "no": "Nincs beépítve"
+  },
+  "nav": {
+    "label": "Funkciócsoportok"
+  },
+  "fold_one": "{count} összehasonlítás",
+  "fold_other": "{count} összehasonlítás",
+  "groups": {
+    "start": {
+      "name": "Első lépések",
+      "title": "Min fut, és mit kér tőled."
+    },
+    "screens": {
+      "name": "Képernyők",
+      "title": "A telefon, a tablet, a fal."
+    },
+    "family": {
+      "name": "Családi élet",
+      "title": "Több mint kapcsolgatás."
+    },
+    "rules": {
+      "name": "Szabályok",
+      "title": "Rakd össze, ellenőrizd, értsd meg őket."
+    },
+    "energy": {
+      "name": "Energia",
+      "title": "Nemcsak az, mennyit fogyasztasz, hanem az is, mennyibe kerül."
+    },
+    "people": {
+      "name": "Lakók",
+      "title": "Ki mit tehet, hol és mikor."
+    },
+    "homes": {
+      "name": "Sok otthon",
+      "title": "A hétvégi ház, a szülők, egy társasház."
+    },
+    "devices": {
+      "name": "Eszközök",
+      "title": "Évekre készült, nem egy szezonra."
+    },
+    "safe": {
+      "name": "Hosszú távra",
+      "title": "Ha valami félremegy."
+    },
+    "remote": {
+      "name": "Bárhonnan",
+      "title": "Távolról és MI-vel, a te feltételeid szerint."
+    },
+    "build": {
+      "name": "Fejlesztőknek",
+      "title": "Építs rá."
+    }
+  },
+  "rows": {
+    "runs": {
+      "what": "Fut a már meglévő számítógépeden",
+      "ours": "Egyetlen kis program Linuxra, Windowsra vagy Dockerre",
+      "closed": "Fizetős licenccel; Windowson virtuális gépben",
+      "open": "Windowson csak virtuális gépben"
+    },
+    "phone": {
+      "what": "Régi androidos telefon vagy tablet hubként",
+      "ours": "Egy alkalmazás, Android 8-tól; a rádiók a hálózaton át"
+    },
+    "memory": {
+      "what": "Elég egy miniszámítógép {board} memóriával",
+      "ours": "A HomeSM-nek ebből {memory} sem kell",
+      "closed": "{needs} szabad memória kell",
+      "open": "Legalább {asks} memóriát kér"
+    },
+    "processors": {
+      "what": "Támogatott processzorok"
+    },
+    "notext": {
+      "what": "Eszközök, szobák és szabályok beállítása az alkalmazásban",
+      "ours": "Nem kell szövegfájlt szerkeszteni",
+      "open": "Egyes eszközökhöz és funkciókhoz szövegfájl kell"
+    },
+    "account": {
+      "what": "Online fiók nélkül is működik",
+      "ours": "Név és jelszó, otthon tárolva",
+      "closed": "A beállításához fiók kell",
+      "open": "Otthon tárolt fiókkal"
+    },
+    "offline": {
+      "what": "Internet nélkül is tovább működik",
+      "ours": "Az otthoni eszközök, a szabályok és az alkalmazás",
+      "closed": "Otthon igen; a felhős változata leáll"
+    },
+    "free": {
+      "what": "Minden ingyenes, ami otthon fut",
+      "ours": "Nincs pénzért feloldható korlát, a mentés is ingyenes",
+      "closed": "A felhőjében {devices} eszközig ingyenes; egyébként fizetős"
+    },
+    "open": {
+      "what": "Nyílt forráskód",
+      "ours": "A rádiók programjai is"
+    },
+    "homescreen": {
+      "what": "Kezdőképernyő, amely magától felépül a szobáidból",
+      "ours": "Már az első nap kész, és kedvedre alakíthatod",
+      "closed": "A szobalista magától elkészül; a kezdőképernyőt te állítod össze"
+    },
+    "plan": {
+      "what": "Élő alaprajz",
+      "ours": "Az alkalmazásban rajzolod: bútorok, világító lámpák, napfény az ablakokon át",
+      "closed": "Csak közösségi alkalmazásokkal",
+      "open": "Te adod a képet, és minden ikont kézzel helyezel el"
+    },
+    "radar": {
+      "what": "Mozgó emberek az alaprajzon",
+      "ours": "Élőben, radarérzékelővel, sosem rögzítve"
+    },
+    "wall": {
+      "what": "Régi tablet fali panelként",
+      "ours": "Bármely böngészőben: PIN-kód, óra, családi fotók, és éjjel elsötétül",
+      "closed": "Teljes képernyős mód tabletre, vagy a gyártó saját vezérlője",
+      "open": "Teljes kioszkmód csak iPaden és iPhone-on"
+    },
+    "menu": {
+      "what": "Saját menü minden személynek, csoportnak és képernyőtípusnak",
+      "closed": "Minden telefonnak saját kezdőképernyője van",
+      "open": "Mindenki a saját oldalsávját rendezi"
+    },
+    "chat": {
+      "what": "Családi chat, benne az otthonnal",
+      "ours": "Az otthon szól, kérdez és válaszol, külső szolgáltatás nélkül",
+      "closed": "Csak értesítések, amelyekre válaszolhatsz"
+    },
+    "calendar": {
+      "what": "Családi naptár",
+      "ours": "Jelzi az ütköző eseményeket, és mutatja a helyszín időjárását",
+      "closed": "Csak közösségi alkalmazásokkal",
+      "open": "Események felvétele, szerkesztése, ismétlése; ütközésnél nem szól"
+    },
+    "caldav": {
+      "what": "Az otthon naptárai a telefonod saját naptáralkalmazásában",
+      "ours": "Androidon egy ingyenes alkalmazással; iPhone-on még tesztelés alatt"
+    },
+    "lists": {
+      "what": "Bevásárlás és házimunka",
+      "ours": "Bevásárlómód a boltban; házimunka felváltva, csillagokért és jutalmakért",
+      "closed": "Csak közösségi alkalmazásokkal",
+      "open": "Egyszerű teendőlisták"
+    },
+    "kids": {
+      "what": "Gyerekek nézet",
+      "ours": "Nagy képek, csillagot érő mai feladatok és felolvasott napi program"
+    },
+    "holidays": {
+      "what": "Ünnepnapok és iskolai szünetek",
+      "ours": "Beépítve, {countries} ország iskolai szüneteivel",
+      "closed": "Csak közösségi alkalmazásokkal",
+      "open": "Ünnepnapok; iskolai szünetek csak néhány országhoz"
+    },
+    "wake": {
+      "what": "Ébresztő, amely a naptárhoz igazodik",
+      "ours": "Korai eseménynél korábban szól, szabadnapon hallgat",
+      "closed": "Ébresztők a hét napjai szerint; a naptárat nem figyelik"
+    },
+    "flow": {
+      "what": "Szabály megrajzolása folyamat­ábraként, telefonon is",
+      "ours": "Azt is mutatja, hogyan futott le egy próbán vagy tegnap este",
+      "closed": "A webes alkalmazásában igen, a telefonosban nem",
+      "open": "Folyamatábrán csak a korábbi futások láthatók"
+    },
+    "views": {
+      "what": "Ugyanaz a szabály több nézetben",
+      "ours": "Egyszerű, haladó, folyamatábra és szöveg; bármelyikben változtatsz, mindben látszik",
+      "closed": "Két külön szerkesztő",
+      "open": "Vizuális szerkesztő és szöveg"
+    },
+    "checked": {
+      "what": "Szabályok ellenőrzése mentés előtt",
+      "ours": "Hiányzó eszközök, hibás értékek és mértékegységek, mind a helyén megjelölve",
+      "closed": "Jelzi a hibás kártyákat és összekötéseket",
+      "open": "A mezőket ellenőrzi; a hiányzó eszköz csak a szabály futásakor derül ki"
+    },
+    "dry": {
+      "what": "Szabály kipróbálása úgy, hogy semmi sem kapcsol",
+      "ours": "Minden lépést megmutat, semmit sem küld el",
+      "closed": "A próbafutás a valódi eszközöket kapcsolja",
+      "open": "A feltételek élőben látszanak; a próbafutás a valódi eszközöket kapcsolja"
+    },
+    "replay": {
+      "what": "Szabály kipróbálása az elmúlt heteden",
+      "ours": "Az otthon feljegyzéseiből mutatja, mikor futott volna"
+    },
+    "versions": {
+      "what": "Egy szabály korábbi változatai",
+      "ours": "Mondatokban leírja, mi változott, és van visszaút",
+      "closed": "Csak egy közösségi alkalmazással"
+    },
+    "waits": {
+      "what": "A várakozó szabály túléli az újraindítást",
+      "ours": "Onnan folytatja, ahol tartott",
+      "closed": "A várakozás elvész",
+      "open": "A várakozás elvész"
+    },
+    "fight": {
+      "what": "Észreveszi, ha két szabály egy eszközön vitatkozik",
+      "ours": "Megnevezi mindkettőt, az eszközt és a gyakoriságot"
+    },
+    "skip": {
+      "what": "„Ma este ne”: egy tervezett futás, például az autótöltés kihagyása",
+      "ours": "Egy koppintás a ma esti energiatervben, visszavonható",
+      "closed": "Kapcsold ki a szabályt, és ne felejtsd el visszakapcsolni",
+      "open": "Kapcsold ki a szabályt, és ne felejtsd el visszakapcsolni"
+    },
+    "hunches": {
+      "what": "Szabályokat javasol a szokásaid alapján",
+      "ours": "Otthon, éjjel dolgozza ki, MI nélkül"
+    },
+    "mode": {
+      "what": "Az otthon módja: Otthon, Távol, Éjszaka vagy Szabadság",
+      "ours": "A lakókat követi; a szabadságot egy naptár is elindíthatja",
+      "closed": "Személyenként: otthon, távol vagy alszik",
+      "open": "Személyenként: otthon vagy távol; módok csak riasztóval"
+    },
+    "emptying": {
+      "what": "Aki telefon nélkül van otthon, nem számít távollévőnek",
+      "ours": "Az otthon megvárhatja, amíg elcsendesednek az érzékelői",
+      "closed": "Csak közösségi alkalmazásokkal",
+      "open": "Magadnak kell összeraknod"
+    },
+    "quiet": {
+      "what": "Csendes órák az egész otthonban",
+      "ours": "A szabályok tompítják a fényt, lehalkítják a hangot, és némán üzennek"
+    },
+    "adaptive": {
+      "what": "A nappali fényhez igazodó lámpák",
+      "ours": "Kiválasztod a lámpákat, szabály nem kell",
+      "closed": "Csak közösségi alkalmazásokkal",
+      "open": "Régi funkció, szövegfájlban kell beállítani"
+    },
+    "roomlight": {
+      "what": "Mozgásra kapcsoló lámpák, szabályírás nélkül",
+      "ours": "Szobánként egy oldalon beállítható",
+      "closed": "Időzítés mozgásfeltétellel",
+      "open": "Sablon egy egyszerű szabályhoz"
+    },
+    "needsnet": {
+      "what": "Megmondja, melyik szabályhoz kell internet",
+      "open": "Csak az integrációkat jelöli"
+    },
+    "why": {
+      "what": "Választ ad erre: „Miért történt ez?”",
+      "ours": "A mögötte álló szabály, személy vagy gomb",
+      "closed": "A szabályt megnevezi, a lépéseit nem"
+    },
+    "devcost": {
+      "what": "Mennyibe kerülnek az egyes eszközök és szobák",
+      "ours": "Pénzben, az adott órában érvényes áron",
+      "closed": "Eszközönként igen, szobánként nem",
+      "open": "Az otthon pénzben, az eszközök kWh-ban"
+    },
+    "alwayson": {
+      "what": "Az otthon éjjel-nappali fogyasztása",
+      "ours": "Az állandó fogyasztás, és hogy egy évben mennyibe kerül",
+      "closed": "Egyes eszközök készenléti fogyasztása"
+    },
+    "bill": {
+      "what": "Ellenőrzi a szolgáltató villanyszámláját",
+      "ours": "Beírod, és látod, hol tér el"
+    },
+    "budget": {
+      "what": "Havi költségkeret",
+      "ours": "Időben jelzi, merre tart a hónap",
+      "closed": "Csak közösségi alkalmazásokkal",
+      "open": "Csak előrejelzés, néhány szolgáltatótól"
+    },
+    "tariffs": {
+      "what": "A valódi tarifád",
+      "ours": "Fix, napszakos vagy negyedórás ár, alapdíj, teljesítménydíj, visszatáplálás",
+      "closed": "Fix vagy óránként változó ár, és visszatáplálás",
+      "open": "Egy ár vagy árat adó érzékelő, és fix költségek"
+    },
+    "besttime": {
+      "what": "A legjobb időpont ma este a mosógépnek, a mosogatógépnek és a szárítónak",
+      "ours": "A napelemeid előrejelzése vagy az óránkénti árak alapján",
+      "closed": "Feltételek az olcsó áramú órákra, szabályépítéshez",
+      "open": "Csak a legolcsóbb áramú órát jelző érzékelők, néhány szolgáltatótól"
+    },
+    "estimates": {
+      "what": "Mérő nélküli eszközök fogyasztása",
+      "ours": "Megméri: ki- és bekapcsolja őket, és leolvassa az otthon mérőjét",
+      "closed": "Ismert modellek, vagy a wattot te írod be"
+    },
+    "letter": {
+      "what": "Hetente egy sor, havonta egy levél",
+      "ours": "Mi változott, és melyik két eszköz áll mögötte",
+      "closed": "Csak diagramok; nem küld semmit"
+    },
+    "alerts": {
+      "what": "Kész figyelmeztetések az energiáról",
+      "ours": "Kapcsold be, ami kell: valami bekapcsolva maradt, folyik a víz, gyenge a napelem",
+      "closed": "Túlterhelt fázis, elhallgatott mérő",
+      "open": "Ajtókra és füstre van, energiára nincs"
+    },
+    "import": {
+      "what": "Korábbi fogyasztás a szolgáltatód fájljából",
+      "ours": "Beolvassa az ügyfélportál fájlját, legfeljebb {years} évre visszamenőleg",
+      "open": "Néhány szolgáltató online fiókjából igen, fájlból nem"
+    },
+    "correct": {
+      "what": "Hibás mérőállás javítása",
+      "ours": "Nullázod vagy szétosztod, visszavonhatóan",
+      "closed": "Törlöd az egész napot",
+      "open": "Beírod a helyes értéket"
+    },
+    "games": {
+      "what": "Energiatakarékosság családi játékként",
+      "ours": "Áramvadászat a gyerekeknek, egy óra spórolás mindenkinek"
+    },
+    "rights": {
+      "what": "Jogosultságok szobánként és eszközönként",
+      "ours": "Látás, használat, beállítás vagy minden",
+      "closed": "Négy szerepkör az egész otthonra",
+      "open": "Rendszergazda vagy sem"
+    },
+    "protected": {
+      "what": "Zárakhoz, riasztókhoz és garázskapukhoz külön jogosultság kell",
+      "ours": "A gyerekek a lámpát kapcsolhatják, az ajtózárat nem",
+      "open": "Legfeljebb kód, ahol a zárnak van ilyen"
+    },
+    "hours": {
+      "what": "Jogosultság bizonyos napokra és órákra",
+      "ours": "A takarító: csak kedd délelőttönként",
+      "closed": "Csak vendégeknek, az egész otthonra",
+      "open": "Csak ajtókódok Matter-zárakon"
+    },
+    "groups": {
+      "what": "Lakók csoportjai és alcsoportjai, öröklődő jogosult­ságokkal",
+      "ours": "Hétvégi vendégek: ami minden vendégnek szabad, és még több",
+      "closed": "Négy rögzített szerepkör"
+    },
+    "places": {
+      "what": "A lakók térképe nem hagy nyomot",
+      "ours": "Csak a legutóbbi helyet tartja észben, sosem tárolja el",
+      "closed": "Nincs térkép; a telefon csak annyit jelez: otthon vagy távol",
+      "open": "Otthon tárolja, de {days} napig az előzményekben marad"
+    },
+    "unlock": {
+      "what": "Zárnyitás, amikor valaki hazaér",
+      "ours": "Megkérdezi az érkezőt; az ő igenje nélkül semmi sem nyílik ki",
+      "closed": "A kérdést magadnak kell összeraknod",
+      "open": "Sablon a kérdéshez; a többit magadnak kell összeraknod"
+    },
+    "homes": {
+      "what": "Váltás több otthon között az alkalmazásban",
+      "ours": "Vezéreld az irodát, a nyaralót vagy a szüleid lakását; egy hubon legfeljebb {homes} közeli otthon osztozhat",
+      "closed": "Igen, de minden otthonhoz külön hub vagy licenc kell",
+      "open": "Igen, a telefonos alkalmazásban; minden otthonhoz külön telepítés kell"
+    },
+    "flats": {
+      "what": "Társasház",
+      "ours": "Beköltözés, kiköltözés és az egész ház közös eszközei"
+    },
+    "linked": {
+      "what": "Kiválasztott eszközöket megosztó otthonok",
+      "ours": "Élőben, a másik otthonnak adott jogosultságokkal",
+      "closed": "A saját hubjai között, kevesebb funkcióval",
+      "open": "MQTT-n át, szövegfájlban beállítva"
+    },
+    "replace": {
+      "what": "Elromlott eszköz cseréje",
+      "ours": "Az új átveszi a nevét, szobáját, szabályait, előzményeit és helyét a képernyőkön",
+      "closed": "Csak azonos modellű Zigbee-eszközöknél",
+      "open": "Egy eszközcsaládnál magától, a többinél kézzel"
+    },
+    "networks": {
+      "what": "Egyszerre legfeljebb {networks} Zigbee-hálózat",
+      "ours": "Mindegyik saját rádión, például szintenként egy",
+      "closed": "Egy hálózat",
+      "open": "Egy beépítve; továbbiakhoz külön szerverek kellenek"
+    },
+    "takeover": {
+      "what": "Zigbee-hálózat áthozása másik rendszerből, újrapárosítás nélkül",
+      "ours": "Magáról a rádiós USB-stickről vagy a régi rendszer mentéséből",
+      "closed": "Csak ugyanazon gyártó régebbi hubjáról",
+      "open": "Csak a saját maga készítette mentésből"
+    },
+    "netmap": {
+      "what": "Megmutatja a rádiós hálózat kapcsolatait",
+      "ours": "Zigbee és Thread, az alaprajzon",
+      "closed": "Táblázat a fejlesztői eszközökben",
+      "open": "Zigbee és Z-Wave, hálózati ábraként"
+    },
+    "describe": {
+      "what": "Ismeretlen eszköz hozzáadása programozás nélkül",
+      "ours": "HTTP, MQTT vagy Modbus, egy szerkesztőben, amely ki is próbálja az eszközön",
+      "closed": "Csak általános Zigbee és Z-Wave",
+      "open": "MQTT az alkalmazásban; HTTP és Modbus szövegfájlban"
+    },
+    "silent": {
+      "what": "Segítség, ha egy eszköz már nem válaszol",
+      "ours": "Végigvezet a lépéseken, vagy felsorolja, mit nézz meg",
+      "closed": "Figyelmeztet; a javítást te indítod el",
+      "open": "Mutatja, miért és mióta"
+    },
+    "undo": {
+      "what": "Visszavonás",
+      "ours": "A legtöbb változtatás az otthonban, legfeljebb egy évre vissza",
+      "closed": "Csak amíg a szerkesztő nyitva van",
+      "open": "Csak amíg a szerkesztő nyitva van"
+    },
+    "crash": {
+      "what": "Ha egy integráció összeomlik, a többi fut tovább",
+      "ours": "Mindegyik külön fut, és ha leáll, újraindul",
+      "closed": "Minden alkalmazás külön fut",
+      "open": "A legtöbb hiba elszigetelt marad, de minden egy közös programban fut"
+    },
+    "backup": {
+      "what": "Ingyenes mentés a rádiós hálózatokkal együtt",
+      "ours": "Egy koppintás, egy fájl",
+      "closed": "Kézzel, USB-n át; az éjszakai mentésért külön fizetsz",
+      "open": "A Zigbee is; a Z-Wave-sticket külön kell menteni"
+    },
+    "updates": {
+      "what": "Frissítés csak akkor, amikor te mondod",
+      "ours": "Semmi sem frissül magától",
+      "closed": "Automatikus, amíg ki nem kapcsolod",
+      "open": "Igen, kivéve egy rendszerrészt, amely magától frissül"
+    },
+    "vpn": {
+      "what": "Az otthon elérése távolról, előfizetés nélkül",
+      "ours": "Tailscale, saját WireGuard-szerver vagy dinamikus DNS, az alkalmazásban beállítva",
+      "closed": "A gyártó felhőjén át",
+      "open": "A dinamikus DNS beépített, a VPN-hez külön program kell"
+    },
+    "aidraft": {
+      "what": "Az MI által írt szabályok a jóváhagyásodra várnak",
+      "ours": "A tervezet semmit sem tesz, amíg jóvá nem hagyod",
+      "closed": "Azonnal életbe lépnek",
+      "open": "Azonnal életbe lépnek"
+    },
+    "airights": {
+      "what": "MI-asszisztens, csak a te jogosultságaiddal",
+      "ours": "A zárakhoz, riasztókhoz és garázskapukhoz a megerősítésed is kell",
+      "closed": "A te fiókoddal bejelentkezve",
+      "open": "Ellenőrzi a fiókodat, de csak két szintet ismer"
+    },
+    "anylang": {
+      "what": "Integráció írása bármilyen programnyelven",
+      "ours": "Önálló program egy dokumentált protokoll mögött",
+      "closed": "JavaScript, TypeScript vagy Python",
+      "open": "Python; más nyelvek MQTT-n vagy az API-n át"
+    },
+    "openapi": {
+      "what": "Az API OpenAPI-fájlként",
+      "ours": "A futó programmal összevetve",
+      "closed": "Dokumentált, saját formátumban"
+    },
+    "cards": {
+      "what": "Mások által készített kártyák",
+      "ours": "Mindegyik külön keretben, amely semmi máshoz nem fér hozzá",
+      "closed": "Widgetek a saját alkalmazásboltjából",
+      "open": "Az egész oldalhoz hozzáférnek"
+    }
+  },
+  "how": {
+    "eyebrow": "Így készült az összehasonlítás",
+    "title": "Mi számít bele, és mi nem.",
+    "one": {
+      "title": "Fajtánként egy tipikus rendszer",
+      "text": "A másik két oszlop egy-egy tipikus rendszert ír le a maga fajtájából, a {date} napján érvényes állapotában. Más rendszerek többet vagy kevesebbet is tudhatnak."
+    },
+    "addons": {
+      "title": "Csak az, ami be van építve",
+      "text": "A közösségi bővítmények mindegyik rendszernél pótolhatnak néhány hiányt. Ezeket nem számoltuk bele."
+    },
+    "doubt": {
+      "title": "Kétség esetén a többiek javára",
+      "text": "Ahol egy jelölést kétféleképpen lehetett érteni, ott a másik rendszer a jobbikat kapta."
+    },
+    "off": {
+      "title": "Van, ami rád vár",
+      "text": "A {product} néhány beépített része, például a chat és az Energia, ki van kapcsolva, amíg be nem kapcsolod."
+    },
+    "wrong": "Hibás vagy elavult itt valami? [Szólj nekünk a GitHubon](github)."
+  }
+}

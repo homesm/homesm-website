@@ -1,0 +1,416 @@
+{
+  "meta": {
+    "title": "Funkcie",
+    "description": "Čo HomeSM v domácnosti robí: zobrazí ju a ovláda, automatizuje ju, odpovedá cez asistenta AI, zdieľa deň rodiny, ukáže, kam ide energia, a dosiahnete naň odkiaľkoľvek."
+  },
+  "hero": {
+    "eyebrow": "Funkcie",
+    "title": "Čo domácnosť potrebuje, bez zbytočností.",
+    "lead": "Vidieť a ovládať každú miestnosť, automatizovať ju pravidlami, ktoré si prečítate, a pýtať sa na ňu svojho asistenta AI. Zdieľajte kalendár, zoznamy a chat so všetkými, ktorí v domácnosti žijú, a pozrite sa, kam ide vaša energia.",
+    "alt": "Miestnosť v HomeSM: jej nálady, svetlá, ktoré sa riadia slnkom, a jej zariadenia ako karty."
+  },
+  "nav": {
+    "label": "Skupiny funkcií"
+  },
+  "see": {
+    "name": "Prehľad a ovládanie",
+    "title": "Celý domov na jednej pokojnej obrazovke.",
+    "lead": "Miestnosti a zariadenia sa objavia hneď, ako sa pripoja, a rovnako jednoducho usporiadané na notebooku, telefóne aj tablete na stene. Každá možnosť je na jeden prepínač.",
+    "alt": "Domovská obrazovka HomeSM v telefóne na fotke jazera: kto je doma, kamera pri vchodových dverách, lampa, zámok a hudba.",
+    "items": {
+      "home": {
+        "name": "Domovská obrazovka, ktorá sa poskladá sama",
+        "text": "Miestnosti a zariadenia si nájdu miesto samy. Pripnite si, čo používate najčastejšie, a skryte, čoho sa nikdy nedotknete.",
+        "tech": "Obrazovka sa odvodí z domácnosti; každá osoba si uchováva len vlastné zmeny, pre každý druh obrazovky: telefón, široká obrazovka a nástenný panel. Prepínač ďalších možností zobrazí každé nastavenie a nemení nič na tom, čo osoba smie robiť."
+      },
+      "look": {
+        "name": "Váš vlastný vzhľad",
+        "text": "Vyberte si motív a dajte za domovskú obrazovku fotku. Umiestnite lampy a žalúzie na fotku miestnosti, v ktorej sú.",
+        "tech": "Každý si vyberie hotový motív, farbu zvýraznenia, svetlý alebo tmavý režim a obrázok za domovskou obrazovkou alebo za stránkou. Karta s obrázkom má zariadenia, hodnoty a tlačidlá tam, kam ich dáte. Prehliadač každý obrázok zmenší a váš domov si ho uchová."
+      },
+      "attention": {
+        "name": "Najprv to, čo vás potrebuje",
+        "text": "Voda, dym, slabá batéria alebo senzor, ktorý sa odmlčal, sa ukážu hore na domovskej obrazovke.",
+        "tech": "Pás nad domovskou obrazovkou, len kým niečo nie je v poriadku: výstrahy pri alarme, vode, dyme a oxide uhoľnatom; varovania pri zariadeniach, ktoré mlčia, slabých batériách a pravidlách, ktoré zlyhali."
+      },
+      "rooms": {
+        "name": "Miestnosti a zariadenia",
+        "text": "Každá miestnosť združuje svoje svetlá, žalúzie a klímu. Každé zariadenie ukazuje, čo dokáže, rovnako pri každom výrobcovi.",
+        "tech": "Každé zariadenie je popísané typovanými schopnosťami, ktoré sa riadia významami z Matter. Hodnota nesie svoju jednotku, čas a kvalitu."
+      },
+      "plan": {
+        "name": "Pôdorys",
+        "text": "Nakreslite svoje podlažia raz. Svetlá na pôdoryse svietia a dvere, okná a žalúzie sa hýbu so skutočnými.",
+        "tech": "Podlažia sa kreslia v prehliadači a uchovávajú vo vašej domácnosti. Zobrazenie sietí na pôdoryse ukazuje, ako sa zariadenia Zigbee, Z-Wave, Thread, Bluetooth a Wi-Fi navzájom dosahujú. S radarovým senzorom pôdorys ukazuje, kde v miestnosti niekto je, len naživo."
+      },
+      "weather": {
+        "name": "Počasie a dážď, ktorý sa blíži",
+        "text": "Predpoveď je na domovskej obrazovke a mapa ukazuje dážď okolo vášho domova tam, kde ho meteorologická služba ponúka.",
+        "tech": "Predpoveď pochádza z MET Norway. Zrážkový radar je vždy od národnej meteorologickej služby, okrem iných z Nemecka, Slovinska, USA a Kanady; pravidlo môže použiť, či prší a ako ďaleko je najbližší dážď."
+      },
+      "panel": {
+        "name": "Tablet na stene",
+        "text": "Z každého tabletu sa v jeho prehliadači stane nástenný panel: väčšie tlačidlá, žiadne menu a stránka, ktorá sa v noci stlmí. V kuchyni môže ukazovať rodinný kalendár. Keď sa ho nikto nedotýka, môže ukazovať fotky vášho domova.",
+        "tech": "Otvorte adresu svojej domácnosti s {code} na konci alebo v nastaveniach daného prehliadača vyberte „Urobiť z tohto nástenný panel“. Začína na domovskej obrazovke, vlastnej stránke, pôdoryse, rodinnom kalendári, pohľade pre deti alebo na Energii. Aby obrazovka zostala zapnutá, nastavte to v samotnom tablete. Panel opustíte, keď podržíte zámok v rohu dve sekundy."
+      },
+      "phone": {
+        "name": "Stavaný pre telefón",
+        "text": "Každá obrazovka funguje predovšetkým na telefóne, v prehliadači, ktorý už máte. Aplikácia pre Android otvorí váš domov bez hesla, keď raz naskenujete kód.",
+        "tech": "Webová aplikácia je usporiadaná najprv pre malé obrazovky, svetlá alebo tmavá podľa vášho zariadenia, s veľkými dotykovými plochami, aj pre klávesnicu a čítačku obrazovky, a zostane pokojná, keď vaše zariadenie žiada menej pohybu."
+      }
+    }
+  },
+  "automate": {
+    "name": "Automatizácia",
+    "title": "Pravidlá, ktoré si prečítate a ktorým dôverujete skôr, než sa spustia.",
+    "lead": "Povedzte, čo sa má stať, pomocou kariet v bežnej reči. HomeSM skontroluje každé pravidlo pri uložení, dovolí vám vyskúšať ho na včerajšku a povie vám, prečo každé spustenie urobilo to, čo urobilo.",
+    "tabs": {
+      "label": "Jedno pravidlo, dve zobrazenia",
+      "cards": "Karty",
+      "flow": "Flow"
+    },
+    "alt": {
+      "cards": "Pravidlo v jednoduchom zobrazení editora: keď senzor pohybu na chodbe niekoho zachytí, nastaviť lampu na chodbe na 70 percent.",
+      "flow": "To isté pravidlo ako tok: spúšťač a krok spojené čiarou a vedľa nich kroky, ktoré môžete pridať."
+    },
+    "items": {
+      "cards": {
+        "name": "Pravidlá z kariet v bežnej reči",
+        "text": "Keď sa niečo stane, len ak to sedí, potom urob toto. Žiadny kód a žiadny skriptovací jazyk na učenie.",
+        "tech": "Pravidlo je typovaný dokument spúšťačov, podmienok, krokov a režimu, popísaný schémou JSON Schema. Editor ukazuje to isté pravidlo štyrmi spôsobmi: jednoducho, rozšírene, ako text a ako tok. Pravidlo môže spustiť aj webová požiadavka z inej služby."
+      },
+      "checked": {
+        "name": "Kontrola pri uložení",
+        "text": "Pravidlo, ktoré nemôže fungovať, sa odmietne skôr, než sa vôbec spustí, a vy uvidíte všetky problémy naraz.",
+        "tech": "Výrazy sa pri uložení pravidla kontrolujú na typy a jednotky; odpoveď menuje každý problém, nielen prvý."
+      },
+      "replay": {
+        "name": "Vyskúšané na včerajšku",
+        "text": "Vyskúšajte pravidlo s vymyslenými hodnotami alebo ho prehrajte na minulých dňoch skôr, než mu budete dôverovať.",
+        "tech": "Skúšobné spustenie berie vymyslené hodnoty a výsledky a nič neposiela; prehrávanie spustí pravidlo na zaznamenanej histórii."
+      },
+      "why": {
+        "name": "Každé spustenie vysvetlené",
+        "text": "Každé spustenie ukazuje, čo ho vyvolalo a ako odpovedalo každé zariadenie. Opýtajte sa ktoréhokoľvek zariadenia, prečo sa zmenilo.",
+        "tech": "Každé spustenie si uchováva stopu a každá zmena v domácnosti nesie svoju príčinu, takže aktivita domácnosti vie odpovedať prečo."
+      },
+      "hunches": {
+        "name": "Pravidlá, ktoré vám navrhne",
+        "text": "HomeSM si všimne, čo robíte každý večer, a ponúkne, že z toho urobí pravidlo.",
+        "tech": "Počíta sa doma, raz za noc, z toho, čo sa stalo za posledné dva týždne: žiadna AI a nič neopúšťa centrálu. Návrh nerobí nič, kým z neho neurobíte pravidlo."
+      },
+      "health": {
+        "name": "Pravidlá, na ktoré sa treba pozrieť",
+        "text": "HomeSM vám povie, keď pravidlo prestane fungovať alebo keď sa dve pravidlá naťahujú o jednu lampu.",
+        "tech": "Zoznam uvádza každé pravidlo, ktoré má problém, a aký: zariadenie, ktoré už nie je, behy, ktoré zlyhávajú, pravidlo, ktoré spúšťa samo seba, dve pravidlá, ktoré nastavujú jedno zariadenie proti sebe."
+      },
+      "scenes": {
+        "name": "Scény, režimy a svetlo, ktoré sa riadi slnkom",
+        "text": "Jedno ťuknutie na filmový večer. Režimy Doma, Preč, Noc a Dovolenka. Svetlo, ktoré sa riadi slnkom, a nočný pokoj.",
+        "tech": "Scény a nálady miestností; jeden režim domácnosti, ktorý môže čítať každé pravidlo, odvodený z toho, kto je doma; Adaptive Lighting a svetlá podľa pohybu a jasu; nočný pokoj, ktorý v noci stlmí a zjemní, čo pravidlá robia. Pomocníci pre časovače, počítadlá, týždenné rozvrhy, vzorce, štatistiky a pracovné dni so štátnymi sviatkami."
+      },
+      "speak": {
+        "name": "Hudba, rádio a hlas",
+        "text": "Pustite si rozhlasovú stanicu alebo hudbu zo svojho NAS a nechajte reproduktor povedať, že je doprané.",
+        "tech": "Rozhlasové stanice a knižnice médií cez UPnP (NAS, Plex, Jellyfin) na zariadeniach Sonos, Chromecast a iných prehrávačoch. Krok pravidla povie vetu na vašich reproduktoroch, hlasom od ElevenLabs s vaším vlastným kľúčom."
+      }
+    }
+  },
+  "ai": {
+    "name": "S AI",
+    "title": "Od začiatku stavaný pre AI.",
+    "lead": "Pýtajte sa na svoj domov vlastnými slovami cez asistentov AI, napríklad {claude}. Konajú s vašimi právami a nič viac, cez lokálny server MCP vnútri HomeSM, u vás doma. Teraz sa testuje.",
+    "items": {
+      "rights": {
+        "name": "Vaše slová, vaše práva",
+        "text": "Asistent vidí a robí len to, čo smiete vidieť a robiť vy. Asistent hosťa dostane domácnosť hosťa.",
+        "tech": "Server MCP je lokálny: je súčasťou HomeSM a odpovedá vo vašej domácej sieti, cez {transport} na {code}, s tokenom vytvoreným v nastaveniach. Nie je otvorený do internetu. Všetko, čo asistent urobí, sa zaznamená ako jeho činnosť v mene danej osoby, ktorá mu môže kedykoľvek odobrať prístup. Nástroje sú v [kontrakte MCP](mcp)."
+      },
+      "confirm": {
+        "name": "Zámky, alarmy a garáž potrebujú vaše potvrdenie",
+        "text": "Asistent nemôže odomknúť dvere, vypnúť alarm ani pohnúť garážovou bránou, kým to nepotvrdíte.",
+        "tech": "Príkazy pre chránené druhy (zámky, alarmy, garážové brány a vráta) potrebujú potvrdenie osoby. Asistent, ktorý sa nevie opýtať, je odmietnutý, rovnako ako príkaz, ktorý osoba nesmie poslať."
+      },
+      "drafts": {
+        "name": "Návrhy pravidiel na vaše schválenie",
+        "text": "Asistent môže navrhnúť pravidlo, rutinu alebo scénu. Nerobí nič, kým to človek neschváli.",
+        "tech": "Návrh sa kontroluje ako každé pravidlo a čaká v editore. Zapnúť ho môže len človek."
+      },
+      "step": {
+        "name": "AI ako krok pravidla",
+        "text": "Pravidlo môže ako jeden zo svojich krokov položiť otázku modelu AI, Claude alebo Gemini, s vaším vlastným kľúčom.",
+        "tech": "Krok pošle modelu otázku a hodnoty, ktoré vyberiete, s vaším vlastným kľúčom."
+      },
+      "typed": {
+        "name": "Domácnosť, ktorej model rozumie",
+        "text": "Každé zariadenie, miestnosť a hodnota má typ, takže model číta váš domov podľa typov, nielen podľa názvov.",
+        "tech": "Zariadenia sú popísané svojimi schopnosťami a druhmi a formát pravidiel je nástroj, ktorý asistent číta. Programy dostanú to isté cez kontrakt OpenAPI."
+      },
+      "develop": {
+        "name": "Otvorený pre vývoj s AI",
+        "text": "Aj samotný HomeSM je otvorený pre vývoj s AI: programovací nástroj s AI v ňom nájde jasné kontrakty, dokumenty a kontroly, s ktorými môže pracovať.",
+        "tech": "Každé rozhranie má strojovo čitateľný kontrakt s overenými príkladmi, repozitár oznámi programovaciemu asistentovi pravidlá projektu a jeden príkaz spustí všetky kontroly pred zlúčením zmeny."
+      }
+    }
+  },
+  "family": {
+    "name": "Rodinný život",
+    "title": "Deň vašej rodiny v jednej aplikácii.",
+    "lead": "Kalendár pre všetkých, zdieľané zoznamy, chat a pohľad pre deti, vedľa svetiel a kúrenia. Každý vidí to, čo je jeho.",
+    "alt": "Týždeň rodiny v kalendári: každý kalendár vo svojej farbe a pri každej udalosti osoba, ktorej sa týka.",
+    "items": {
+      "calendar": {
+        "name": "Rodinný kalendár",
+        "text": "Udalosti všetkých na jednom mieste, od dňa po mesiac, aj v kalendárovej aplikácii telefónu s Androidom. Uvidíte, keď sa dve udalosti jednej osoby prekrývajú, a počasie tam, kde sa udalosť koná.",
+        "tech": "Deň, Týždeň, Mesiac a Najbližšie a sady ako Rodina alebo Ja. Udalosť napíšete do jedného riadka, napríklad Plávanie @Amy pi 17:00 týždenne. Kalendáre vedené v HomeSM, ktoré Mac, Thunderbird a Android s DAVx5 ukazujú a menia vo svojich vlastných aplikáciách; kalendáre synchronizované oboma smermi s ľubovoľným serverom CalDAV a čítané z ich zdieľaného odkazu; štátne sviatky a školské prázdniny; pripomienky. Na nástennom paneli je to rodinná nástenka: až sedem dní, s dnešnými domácimi prácami. Kolízia sa označí a upozorní sa na ňu, nikdy sa nezablokuje. Počasie pochádza z MET Norway asi na deväť dní dopredu: domácnosť opúšťa len miesto, zaokrúhlené asi na kilometer. Pravidlo sa spustí pri udalosti alebo ju pridá."
+      },
+      "kids": {
+        "name": "Pohľad pre deti",
+        "text": "Veľké obrázky a málo slov: deň ako cesta, čo je teraz a čo bude ďalej, úlohy s hviezdami a počet spaní do narodenín.",
+        "tech": "Pohľad pre deti sa predvolene spustí dieťaťu a nástenný panel na ňom môže začínať: práve prebiehajúca udalosť v kruhu, ktorý sa plní, čo si na ňu vziať so sebou, týždeň ako bubliny dní, domáce práce zo zoznamov s hviezdami, štyri želania a „Prečítaj mi“ cez prehliadač alebo reproduktor v domácnosti."
+      },
+      "chat": {
+        "name": "Chat s rodinou aj s domovom",
+        "text": "Hovorte so všetkými doma a zdieľajte fotky. Zaželajte domovu dobrú noc, a on urobí, čo ste vybrali, a odpovie.",
+        "tech": "Konverzácie rodiny, skupín a dvoch osôb, uložené na vašej vlastnej centrále; ani správca nemôže otvoriť takú, v ktorej nie je. Pravidlo počuje, čo sa povie domovu, a odpovie na to, s tlačidlami a čakaním na odpoveď."
+      },
+      "lists": {
+        "name": "Zdieľané zoznamy",
+        "text": "Nákupné zoznamy, zoznamy úloh a domácich prác pre celú domácnosť. Dajte vedieť, že idete nakupovať, a rodina pripíše, čo treba, kým ste v obchode.",
+        "tech": "Napíšte Mlieko, 2 l a množstvo je nastavené. Sekcie v poradí vášho obchodu, fotky, šablóny, striedanie, opakovania, pripomienky a odmeny a pri všetkom, kto čo pridal."
+      },
+      "alarm": {
+        "name": "Budík, ktorý pozná váš deň",
+        "text": "Zobudí vás skôr, keď je vaša prvá udalosť zavčasu, a vynechá voľné dni. Domov sa môže prebúdzať s vami: svetlá sa pomaly rozsvietia a žalúzie sa otvoria.",
+        "tech": "Časy pre každý deň v týždni; skôr kvôli skorým udalostiam, predvolene 45 minút pred prvou a nikdy pred 05:30; vynechá štátne sviatky, voľné dni a dovolenky. Budík je upozornenie s tlačidlami Odložiť a Zastaviť na telefóne danej osoby, v otvorených prehliadačoch a na nástennom paneli a nočný pokoj ho nikdy nezadrží. Hotové pravidlo „Vstávať spolu s domovom“ pomaly rozsvieti svetlá od teplej bielej, otvorí žalúzie, pozdraví z reproduktora a vopred zakúri."
+      }
+    }
+  },
+  "energy": {
+    "name": "Energia",
+    "title": "Pozrite sa, kam ide vaša energia.",
+    "lead": "Elektrina, plyn a voda, a kde ich máte, aj slnko a batéria: čo spotrebovala každá miestnosť a každé zariadenie, čo beží stále a najlepšie hodiny pre práčku.",
+    "alt": "Stránka Energia: odkiaľ energia jedného dňa prišla a kam išla.",
+    "items": {
+      "flow": {
+        "name": "Odkiaľ prišla, kam išla",
+        "text": "Obraz dňa: dnu zo siete, zo slnka a z batérie, von do miestností a zariadení.",
+        "tech": "Stránka Energia má Prehľad a karty Elektrina, Miestnosti, Plyn, Voda a Teraz, po dňoch, týždňoch, mesiacoch, rokoch alebo zúčtovacích obdobiach, v porovnaní s predchádzajúcim obdobím aj s minulým rokom. Súhrn každého dňa sa uchováva navždy, s nízkouhlíkovým podielom siete. Nástenný panel na nej môže začínať."
+      },
+      "prices": {
+        "name": "Podľa vašich vlastných cien",
+        "text": "Čo spotrebovalo každé zariadenie a každá miestnosť a koľko to stálo podľa vašej tarify.",
+        "tech": "Tarify pre každú domácnosť, pre elektrinu, dodávku do siete, plyn, vodu a teplo: pevné, podľa dennej doby alebo ceny po štvrťhodinách s predvoľbami pre jednotlivé krajiny, pevné poplatky a poplatky za rezervovanú kapacitu. Meračov sa raz opýta, čo merajú. Nahrajte súbor od svojho dodávateľa, skontrolujte vyúčtovanie elektriny a uložte ľubovoľné obdobie ako CSV."
+      },
+      "solar": {
+        "name": "Slnko a batéria",
+        "text": "Solárne panely a domáca batéria v tom istom obraze, s podielom slnka v tom, čo spotrebovalo každé zariadenie.",
+        "tech": "Solárne meniče a batérie: SMA, SolarEdge, KOSTAL a ďalšie cez SunSpec, Fronius, Tesla Powerwall 2 a Powerwall+, Huawei a Sungrow; balkónová fotovoltika cez OpenDTU, inteligentné elektromery cez ich port P1 a merače na Shelly, ESPHome, MQTT, Z-Wave a Matter. Zloženie energie v batérii sa uchováva naprieč dňami, takže uložené slnko zostane slnkom. Správca prebytkov a COP tepelného čerpadla."
+      },
+      "alerts": {
+        "name": "Upozornenie včas",
+        "text": "Upozornenie, keď niečo zostane zapnuté, merač stíchne, voda stále tečie alebo je deň ďaleko nad obvyklou spotrebou.",
+        "tech": "Zariadenie Energia v domácnosti má hotové upozornenia, každé zapnuté, až keď si ho zvolíte: zostalo zapnuté, merač mlčí, ďaleko nad obvyklou spotrebou, cena, tečúca voda, rozpočet, kapacita a fázy. Trvalý odber a konštantný príkon sa nájdu samy."
+      },
+      "family": {
+        "name": "Pomáha celá rodina",
+        "text": "Dnešný večerný plán uvádza najlepšie hodiny pre práčku, umývačku riadu a sušičku a deti za hviezdy hľadajú, čo beží stále.",
+        "tech": "Týždenný súhrn na jeden riadok a mesačný list; ciele a rozpočty s jedným pripomenutím za obdobie; hon na spotrebu s hviezdami tímu; hodina úspor pre celú domácnosť; zdieľaná fotovoltika v dome, rozdelená podľa stanoveného kľúča."
+      }
+    }
+  },
+  "remember": {
+    "name": "Pamäť",
+    "title": "Čo sa stalo a koľko to spotrebovalo.",
+    "lead": "HomeSM uchováva príbeh vašej domácnosti: každé meranie ako graf a záznam každej zmeny s cestou späť.",
+    "alt": "Stránka senzora klímy: teplota a vlhkosť teraz a teplota za deň ako graf.",
+    "items": {
+      "history": {
+        "name": "História a grafy",
+        "text": "Pozrite si akékoľvek meranie za deň, týždeň alebo mesiac, nakreslené ako prehľadný graf.",
+        "tech": "Vzorky a päťminútové štatistiky sa uchovávajú desať dní, hodinové štatistiky bez obmedzenia. Merania sa dajú kopírovať aj do vašej vlastnej InfluxDB, verzie 1, 2 alebo 3, pre nástroje ako Grafana."
+      },
+      "undo": {
+        "name": "Zmeny, ktoré sa dajú vrátiť",
+        "text": "Väčšinu zmien nastavenia možno vrátiť, takže môžete urobiť krok späť, keď niečo nie je v poriadku.",
+        "tech": "Konfigurácia má verzie: rok zmien, každú vrátite jedným ťuknutím. Odobraté zariadenie alebo osoba sa touto cestou nevráti. Pravidlá si uchovávajú svoje uložené verzie."
+      }
+    }
+  },
+  "together": {
+    "name": "Spolužitie",
+    "title": "Pre všetkých, ktorí v nej žijú.",
+    "lead": "Každá osoba vidí domácnosť tak, ako má. Hosť dostane jednu miestnosť, dieťa neotvorí vchodové dvere a každý má svoje vlastné menu.",
+    "alt": "Stránka osoby: doma odvtedy, ako bolo počuť značku v školskej taške, ako to HomeSM vie, kto to smie vidieť a skupiny.",
+    "items": {
+      "people": {
+        "name": "Ľudia, skupiny a hostia",
+        "text": "Dajte každej osobe, skupine alebo hosťovi práva podľa miestností a zariadení, na hodiny, ktoré si zvolíte.",
+        "tech": "Práva podľa miestnosti a zariadenia na jedinej ceste príkazov; skupiny v skupinách; hodiny, keď práva platia; len domáca sieť; prihlásenie s druhým krokom z overovacej aplikácie."
+      },
+      "presence": {
+        "name": "Kto je doma a kde",
+        "text": "HomeSM vie, kto je doma, podľa telefónov a značiek, a každý sám rozhoduje, či ho má sledovať. Každý môže zo svojho telefónu zdieľať, kde je, a mapa ho ukáže spolu s miestami, ako je práca alebo škola.",
+        "tech": "Prítomnosť podľa telefónov na Wi-Fi (v Linuxe a na SMHUB), značiek Bluetooth a zariadení, ktoré vidí router. Kto ju pre seba vypne, môže ju ako jediný znova zapnúť. Keď pravidlo pri vašom príchode odomyká dvere, telefón sa vás najprv opýta. Zóny sú kruhy okolo miest a uchováva sa len posledné miesto, v pamäti: HomeSM nikdy neukladá miesto na mape. Telefón zdieľa svoje miesto len na zabezpečenej adrese domácnosti, napríklad na adrese z Remote Link."
+      },
+      "menu": {
+        "name": "Vlastné menu",
+        "text": "Dajte na prvé miesto to, čo používate najčastejšie, s vlastným menu pre telefón, tablet a počítač.",
+        "tech": "Poradie a výber položiek každej osoby ju nasledujú do každého prehliadača. Správcovia určujú, čo smie každé menu obsahovať, pre všetkých alebo pre jednu osobu; práva zostávajú v časti Ľudia a stránka vynechaná z menu sa stále otvorí zo svojej adresy."
+      },
+      "notify": {
+        "name": "Upozornenia",
+        "text": "Upozornenia v otvorenej aplikácii, v aplikácii pre Android, v chatovacej aplikácii alebo e-mailom, pre správnu osobu, s fotkou, keď pomôže.",
+        "tech": "Prehliadač, kým je v ňom HomeSM otvorený, aplikácia pre Android s tlačidlami na odpoveď, Telegram s vlastnými slovami, ktoré spúšťajú rutiny, Slack, Microsoft Teams, Element, e-mail, ntfy, Pushover, webová požiadavka a SMS správy tam, kde má SMHUB modem, zvolené pre každú osobu."
+      }
+    }
+  },
+  "connect": {
+    "name": "Pripojenie",
+    "title": "Vaše zariadenia, nech hovoria akýmkoľvek jazykom.",
+    "lead": "Rádiové siete, Wi-Fi, káble a MQTT bežia v jednej domácnosti vedľa seba. Druhá sieť rovnakého druhu sa pridáva rovnako ako prvá, na vlastnom rádiu.",
+    "items": {
+      "several": {
+        "name": "Viac sietí jedného druhu",
+        "tech": "Každá sieť má vlastné rádio, kanál, kľúče a zálohu."
+      },
+      "bring": {
+        "name": "Vezmite svoju sieť Zigbee so sebou",
+        "text": "Prechádzate zo Zigbee2MQTT alebo máte rádio, ktoré už sieť má? HomeSM sieť prevezme a vaše zariadenia zostanú spárované.",
+        "tech": "Priamo z rádia alebo zo súboru coordinator_backup.json zo Zigbee2MQTT. Potom pripájajte lampy cez Touchlink alebo zariadenia inštalačným kódom, zviažte ovládač priamo s lampou, tvorte skupiny, nájdite najlepší kanál a skontrolujte sieť."
+      },
+      "replace": {
+        "name": "Výmena pokazeného zariadenia",
+        "text": "Nová zásuvka alebo senzor nastúpi na miesto starého zariadenia, aj keď je iného druhu: názov, miestnosť, pravidlá a história zostanú.",
+        "tech": "Pred výmenou zoznam ukáže, kde všade sa staré zariadenie používa a či to nové zvládne tiež. Zariadenie, ktoré sa len odmlčalo, vrátite krok za krokom, so všetkým, čo malo."
+      },
+      "guide": {
+        "name": "Prevedie vás krok za krokom",
+        "text": "Povedzte, ako sa zariadenie pripája, a HomeSM ho vyhľadá vo vašej sieti alebo otvorí párovanie a zvyškom vás prevedie.",
+        "tech": "Každá integrácia má v aplikácii vlastného sprievodcu nastavením. Zariadenie, ktoré sa pripojí, dostane názov a miestnosť a ukáže sa na domovskej obrazovke."
+      },
+      "described": {
+        "name": "Zariadenia popísané bez kódu",
+        "text": "Pridajte jednoduché zariadenie, ktoré hovorí HTTP, MQTT alebo Modbus TCP, tak, že ho popíšete v súbore.",
+        "tech": "Popis priradí hodnoty a príkazy zariadenia k schopnostiam a aplikácia má preň editor a tester."
+      },
+      "integrations": {
+        "name": "Veľa zabudovaných integrácií",
+        "text": "Značky zariadení, médiá, sieťové nástroje a online služby, všetko v jednom stiahnutí.",
+        "tech": "Každá integrácia je modul HomeSM, udržiavaný a aktualizovaný spolu s ním."
+      }
+    }
+  },
+  "homes": {
+    "name": "Viac domácností",
+    "title": "Jedna aplikácia pre každý domov, o ktorý sa staráte.",
+    "lead": "Dom so samostatným bytom, chata, byt vašich rodičov alebo celý bytový dom: HomeSM drží každú domácnosť oddelene a dovolí vám dosiahnuť na všetky z jedného miesta.",
+    "items": {
+      "several": {
+        "name": "Viac domácností v jednej inštalácii",
+        "text": "Až {homes} domácností zdieľa jeden HomeSM a jeho rádiá, každá s vlastnými miestnosťami, pravidlami, ľuďmi a časovým pásmom.",
+        "tech": "Domácnosti sú v jednom jadre držané oddelene. Zariadenie sa môže presunúť z jednej domácnosti do druhej a sieť slúži každej domácnosti alebo tým, ktoré zvolíte."
+      },
+      "building": {
+        "name": "Bytový dom",
+        "text": "Jeden systém pre celý bytový dom. Každý byt zostáva súkromný a vchod a garáž sú spoločné.",
+        "tech": "Inštalácia bytov a spoločných priestorov, s členmi pre každý byt, kódmi na nasťahovanie a odsťahovaním, ktoré byt odovzdá ďalej."
+      },
+      "linked": {
+        "name": "Prepojené domácnosti",
+        "text": "Starajte sa o byt rodičov z aplikácie vlastnej domácnosti. Vidíte a ovládate to, čo zdieľajú, a nič viac.",
+        "tech": "Prepojenie sa vytvára jednorazovým kódom z druhej domácnosti a domácnosť môže mať až {links} prepojení. Vybrané zariadenia tej domácnosti sa potom naživo zobrazia vo vašej, pre pravidlá, scény a karty.",
+        "lan": "Cez vašu sieť alebo VPN",
+        "relay": "Cez Remote Link"
+      }
+    }
+  },
+  "remote": {
+    "name": "Odkiaľkoľvek",
+    "title": "Dosiahnite na svoj domov na diaľku.",
+    "lead": "Použite Tailscale, zabudovaný v HomeSM, vlastný server WireGuard alebo VPN, ktorú už prevádzkujete. Alebo vyskúšajte Remote Link, pripojenie jedným kliknutím, na ktorom pracujeme a ktoré je už dostupné na testovanie. Žiadna z týchto možností nevyžaduje zmenu na routeri. Dynamické DNS, pre vlastný názov, potrebuje otvorený port.",
+    "more": "O Remote Link"
+  },
+  "trust": {
+    "name": "Spoľahlivosť",
+    "title": "Funguje ďalej sám od seba.",
+    "lead": "Vaša domácnosť beží na vašom vlastnom hardvéri, s odpojeným internetom a bez účtu. Časť, ktorá zlyhá, sa sama znova spustí, a jeden súbor vráti vašu domácnosť späť.",
+    "items": {
+      "offline": {
+        "name": "Funguje offline",
+        "text": "Svetlá, pravidlá a aplikácia fungujú aj s odpojeným internetom. Netreba žiadny účet.",
+        "tech": "Lokálne na prvom mieste: HomeSM sa pripája na internet len pre veci, ktoré uvádza, napríklad aktualizácie a mapu, a každé pravidlo uvádza, či internet potrebuje."
+      },
+      "restart": {
+        "name": "Časť, ktorá zlyhá, sa reštartuje sama",
+        "text": "Každý druh zariadenia je samostatný program. Ak sa jeden zastaví, znova sa spustí a zvyšok domácnosti funguje ďalej.",
+        "tech": "Každý modul má vlastný limit pamäte (nie vo Windows) a reštartuje sa po pauze, ktorá sa predlžuje; modul, ktorý stále zlyháva, sa zastaví a uvedie na stránke modulov. Jadro sa spustí v núdzovom režime, keď sa nemôže spustiť normálne."
+      },
+      "backup": {
+        "name": "Zálohy aj s rádiovými sieťami",
+        "text": "Jeden súbor obsahuje vašu domácnosť vrátane siete Zigbee. Obnovte ho na počítači rovnakého druhu s rádiom Zigbee rovnakého typu a vaše zariadenia budú fungovať bez nového párovania.",
+        "tech": "Konzistentná kópia každej databázy a údajov každého modulu s manifestom SHA-256. Pred každou aktualizáciou sa urobí záloha. Jednu z viacerých domácností možno obnoviť alebo presunúť samostatne. Po obnovení treba znova pripojiť Remote Link a spárované telefóny; na inom počítači aj VPN a prepojené účty kalendárov."
+      },
+      "path": {
+        "name": "Jedna cesta pre každý príkaz",
+        "text": "Ťuknutie, pravidlo, asistent alebo iný program: každý príkaz prejde tou istou kontrolou, kto smie čo robiť.",
+        "tech": "Práva, chránené druhy a nočný pokoj sú na jedinej ceste príkazov a každý príkaz si uchováva, kto alebo čo ho poslal."
+      },
+      "updates": {
+        "name": "Aktualizácie, keď poviete",
+        "text": "HomeSM vám oznámi, keď je k dispozícii nová verzia: čo je nové, koľko sa stiahne a ako dlho to asi potrvá. Nič sa nenainštaluje, kým nestlačíte „Aktualizovať“.",
+        "tech": "HomeSM sa do vlastného zoznamu verzií na GitHube pozrie 24 hodín po poslednej kontrole a o novej verzii povie správcom. Po stlačení „Aktualizovať“ berie súbor len z vlastného repozitára HomeSM, skontroluje jeho SHA-512, zálohuje domácnosť, nainštaluje novú verziu a reštartuje sa. Rovnaké je to na Linuxe, v Dockeri, na SMHUB, vo Windows aj v macOS; v Androide sa stiahne aplikácia a Android sa opýta, skôr než ju nainštaluje."
+      },
+      "pq": {
+        "name": "Postkvantové bezpečnostné opatrenia",
+        "text": "Tam, kde HomeSM ovláda oba konce spojenia, ho chránia spolu klasická a postkvantová metóda, takže útočník by musel prelomiť obe.",
+        "tech": "Hybridná výmena kľúčov, X25519 s ML-KEM-768 (FIPS 203), medzi domácnosťou a Remote Link a medzi aplikáciou HomeSM a domácnosťou; cez Remote Link ju dostane aj prehliadač, ktorý ju ponúka. Nastavenia ukazujú pri každom prihlásenom zariadení, či boli jeho spojenia zvonku chránené postkvantovo, a jeden prepínač to môže vyžadovať. Váš prehliadač stále overuje certifikát domácnosti klasickým spôsobom, zariadenia si ponechávajú vlastnú ochranu a nikto mimo HomeSM tento návrh zatiaľ neposúdil."
+      }
+    }
+  },
+  "build": {
+    "name": "Stavajte na ňom",
+    "title": "Otvorený programom, ktoré napíšete.",
+    "lead": "Všetko, čo robí aplikácia, dokáže aj program. So sadou pre moduly môže váš vlastný modul priniesť zariadenia, ktoré HomeSM ešte nepozná.",
+    "items": {
+      "api": {
+        "name": "API",
+        "text": "REST a živé udalosti cez WebSocket, takže vaše vlastné programy môžu domácnosť čítať a ovládať.",
+        "tech": "[Kontrakt OpenAPI](api) je zdrojom pravdy: typy webovej aplikácie sa z neho vytvárajú a každá odpoveď jadra sa voči nemu testuje. Cez webhook môže pravidlo spustiť ktorákoľvek služba."
+      },
+      "kit": {
+        "name": "Sada pre moduly",
+        "text": "Napíšte modul pre novú rodinu zariadení v jazyku Rust zo šablóny s funkčným príkladom a jeho testami.",
+        "tech": "Modul komunikuje s jadrom cez verzovaný [kontrakt JSON-RPC](modules) na lokálnom sockete a beží ako samostatný program."
+      },
+      "market": {
+        "name": "Trhovisko",
+        "text": "Aplikácie, popisy zariadení a recepty pravidiel, od HomeSM a od komunity, inštalované z nastavení aplikácie.",
+        "tech": "Popisy zariadení a recepty sú údaje, nikdy kód. Aplikácia z trhoviska je program z vlastného repozitára svojho autora na GitHube a beží ako samostatný proces s právami, ktoré má na počítači HomeSM. Zdieľať bude možné od otvorenia trhoviska: cez formulár a rozhoduje automatická kontrola."
+      }
+    },
+    "licence": {
+      "closed": "Jadro, webová aplikácia a sada pre moduly budú s prvým verejným vydaním zverejnené ako otvorený zdrojový kód pod licenciou {licence}.",
+      "open": "Jadro, webová aplikácia a sada pre moduly majú otvorený zdrojový kód pod licenciou {licence}."
+    }
+  },
+  "status": {
+    "eyebrow": "Stav",
+    "title": "Ako to vyzerá",
+    "lead": "HomeSM je vo verzii {version}. Nie každá časť je rovnako ďaleko, preto tu nájdete, čo od ktorej očakávať.",
+    "part": {
+      "label": "Časti HomeSM a ako ďaleko je každá z nich",
+      "name": "Časť",
+      "stage": "Fáza",
+      "means": "Čo očakávať",
+      "via": "{network} cez aplikáciu {app}",
+      "core": "Jadro: aplikácia, miestnosti, pravidlá, ľudia, história a zálohy"
+    },
+    "means": {
+      "production": "Pripravené na každodenné používanie.",
+      "candidate": "Kompletné a v posledných testoch, skôr než prejde do fázy „Produkcia“. Modely zariadení, ktoré zatiaľ nikto nevyskúšal, môžu ešte potrebovať prácu.",
+      "dev": "Funguje a je tu na vyskúšanie. Ešte sa môže meniť a zlyhávať."
+    },
+    "unreleased": "Prvé verejné vydanie sa pripravuje."
+  }
+}

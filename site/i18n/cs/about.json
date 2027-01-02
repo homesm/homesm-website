@@ -1,0 +1,245 @@
+{
+  "meta": {
+    "title": "O projektu",
+    "description": "Příběh HomeSM, nezávislého projektu s otevřeným zdrojovým kódem pro chytrou domácnost: jak začal, kdo se o něj bude starat, co představuje a jak HomeSM Remote Link a tento web zacházejí s vašimi údaji."
+  },
+  "hero": {
+    "eyebrow": "O projektu",
+    "title": "Začalo to jedním malým hubem",
+    "lead": "Název {product} znamená {name}. Je to nezávislý systém pro chytrou domácnost s otevřeným zdrojovým kódem, pro domácí použití zdarma."
+  },
+  "story": {
+    "eyebrow": "Náš příběh",
+    "title": "Jak {product} vznikl",
+    "hub": {
+      "title": "Jeden hub, jeden skromný plán",
+      "first": "Začalo to malým hubem pro chytrou domácnost, SMHUBem, a jednoduchým přáním: mít software, který na něm zvládne řídit domov sám. Plán byl skromný: spínat světla, číst senzory a vejít se do paměti velmi malé desky.",
+      "second": "Právě to poslední ovlivnilo všechno, co přišlo potom. Když je paměti málo, každou věc, kterou přidáváte, si dvakrát rozmyslíte a uděláte ji pořádně hned napoprvé."
+    },
+    "appetite": {
+      "title": "Jedno vedlo k druhému",
+      "first": "Pak světla fungovala a my jsme chtěli pravidla, která řeknou, proč se spustila. Pravidla fungovala a my jsme je chtěli vidět na půdorysu. Po plánu přišly nákupní seznamy, pak kalendář, protože domov musí taky vědět, kdy začíná škola, chat pro rodinu, pohled pro děti a stránka, která ukazuje, kam jde energie.",
+      "second": "Tohle všechno nikdo neplánoval. Každá věc, která fungovala, nám ukázala další, která nám chyběla."
+    },
+    "whole": {
+      "title": "Přerostl svůj hub",
+      "first": "Jednoho dne už to nebyl software pro jeden hub. Běžel i na PC, mluvil se zařízeními mnoha výrobců a stal se z něj celý systém pro chytrou domácnost. A tak dostal vlastní jméno: {product}."
+    }
+  },
+  "join": {
+    "eyebrow": "Přidejte se",
+    "title": "Dveře jsou otevřené",
+    "lead": "S {product} může pomáhat kdokoli, odkudkoli a s tím, co umí. Nemusíte být programátor.",
+    "build": {
+      "title": "Stavějte",
+      "body": "Pište kód, popište zařízení, které {product} ještě nezná, nebo navrhněte desku plošných spojů či krabičku."
+    },
+    "shape": {
+      "title": "Vylepšujte",
+      "body": "Nakreslete obrazovku, zjednodušte větu nebo pomozte, aby aplikace mluvila srozumitelně i vaším jazykem."
+    },
+    "try": {
+      "title": "Zkoušejte",
+      "body": "Používejte ho doma a řekněte nám, co se pokazilo a co by si přála vaše rodina."
+    },
+    "share": {
+      "title": "Podělte se",
+      "body": "Napište návod, pomozte sousedovi s první lampou nebo přineste, co víte o energii, bezpečnosti nebo o tom, jak společně vést projekt."
+    },
+    "state": "Chcete pomoct, nebo máte nápad? Projekt žije na GitHubu a právě tam je místo, kde to říct."
+  },
+  "values": {
+    "eyebrow": "Hodnoty",
+    "title": "Co představuje",
+    "lead": "{product} nese jedna myšlenka: velký domov s malými nároky. Skutečností ji dělá šest věcí.",
+    "lean": {
+      "title": "Běží skoro na ničem",
+      "body": "Celý domov s méně než {memory} paměti. Stačí malý hub nebo počítač, který už máte."
+    },
+    "own": {
+      "title": "Běží na tom, co už vlastníte",
+      "body": "Notebook, PC, Raspberry Pi nebo {smhub} a také NAS s {docker}. Jeden soubor zálohy přenese místnosti, pravidla a historii domova z jednoho na druhý."
+    },
+    "friendly": {
+      "title": "Přívětivý pro všechny doma",
+      "body": "Ve výchozím stavu jednoduchý, každá možnost na jeden přepínač. Domovská obrazovka se sestaví sama a pravidla vznikají z karet v běžném jazyce."
+    },
+    "more": {
+      "title": "Umí to, co jiní obcházejí",
+      "body": "Několik sítí {zigbee}, {zwave} a {thread} najednou, mnoho domovů v jedné aplikaci, pravidla vyzkoušená na včerejšku a každá akce vysvětlená."
+    },
+    "ai": {
+      "title": "Od začátku stavěný pro AI",
+      "body": "Každé zařízení a každá hodnota má typ, takže model AI dokáže domov přečíst. Asistent má vaše oprávnění a nic víc a zámky, alarmy a garáž nejdřív potřebují vaše potvrzení. Samotný projekt je otevřený pro vývoj s AI."
+    },
+    "itself": {
+      "title": "Stará se sám o sebe",
+      "body": "Každá část je samostatný program a restartuje se sama. Funguje i s odpojeným internetem a nic ho nevypne: žádná kontrola licence, žádný účet. Každé pravidlo zkontroluje, než ho spustí, a před každou aktualizací udělá zálohu."
+    }
+  },
+  "source": {
+    "eyebrow": "Kód",
+    "title": "Otevřený zdrojový kód",
+    "lead": "Jádro, webová aplikace a sada pro moduly {product} budou mít otevřený zdrojový kód pod licencí {licence}.",
+    "leadPublic": "Jádro, webová aplikace a sada pro moduly {product} mají otevřený zdrojový kód pod licencí {licence}.",
+    "code": {
+      "title": "Jádro, webová aplikace a sada pro moduly",
+      "soon": "Jejich repozitáře se otevřou s prvním veřejným vydáním. Pak si můžete přečíst každý řádek a sestavit si je sami.",
+      "public": "Jejich repozitáře jsou veřejné: přečtěte si každý řádek a sestavte si je sami."
+    },
+    "market": {
+      "title": "Tržiště",
+      "body": "Seznam aplikací, popisů zařízení a receptů pro {product} ve veřejném repozitáři. Sdílení přes formulář se otevře spolu s tržištěm.",
+      "link": "Tržiště na GitHubu"
+    }
+  },
+  "association": {
+    "title": "Spolek",
+    "first": "Zakládáme neziskový spolek, který bude spravovat {product} a podobné projekty: {association} ({site}).",
+    "second": "Každé předplatné Remote Link pomáhá projektu růst: celé, stoprocentně, jde na jeho vývoj."
+  },
+  "remote": {
+    "eyebrow": "Přístup na dálku",
+    "title": "Co je {link}",
+    "lead": "{product} řídí váš domov i bez něj, zdarma a bez účtu. Remote Link je doplněk pro dobu, kdy jste pryč.",
+    "first": "Je to připojení k vašemu domovu jedním kliknutím, odkudkoli na světě. Stisknete „Připojit tento domov“, potvrdíte svůj e-mail a váš domov dostane vlastní adresu. Na routeru není co nastavovat.",
+    "second": "Váš domov otevírá spojení sám a přenosový server ho předává dál, aniž by ho mohl číst. Vedle klasické výměny klíčů funguje i postkvantová. Na Remote Link ještě pracujeme a už je dostupný k testování.",
+    "more": "Jak Remote Link funguje",
+    "date": "Verze z {date}.",
+    "privacy": {
+      "title": "Soukromí",
+      "lead": "Jednou větou: váš domov zůstává doma a my uchováváme jen to, co je potřeba k jeho připojení.",
+      "home": {
+        "title": "Co zůstává u vás doma",
+        "text": "Vaše zařízení, vaše historie, vaše pravidla, údaje o lidech ve vaší domácnosti i jejich hesla zůstávají na vašem vlastním hardwaru. Nic z toho se k nám nedostane."
+      },
+      "keep": {
+        "title": "Co uchováváme",
+        "text": "Vaši e-mailovou adresu a u každého domova, který připojíte, jeho název, model počítače, na kterém běží, verzi {product}, adresu, předplatné a kolik dat za měsíc přenesl. Když platíte, také zemi z vaší fakturační adresy."
+      },
+      "relay": {
+        "title": "Co vidí přenosový server",
+        "text": "Ke kterému domovu se někdo připojuje, kolik dat prochází a po dobu spojení také IP adresu, ze které spojení přichází. Obsah je šifrovaný po celé cestě až k vám domů. Přenosový server ho nemůže přečíst ani změnit. Uchovává jen dvě čísla: množství dat a počet spojení."
+      },
+      "helpers": {
+        "title": "Kdo pro nás pracuje",
+        "text": "{aws} provozuje službu účtů v Německu a posílá přihlašovací kódy; požadavek může projít přes některé z míst této společnosti v jiné zemi. {hetzner} provozuje přenosové servery v Německu. {stripe} přijímá platby, takže údaje o vaší kartě se k nám nikdy nedostanou."
+      },
+      "cookies": {
+        "title": "Cookies",
+        "text": "Stránky účtu ukládají jen cookies, které jsou potřeba k přihlášení a placení. Nikdo není sledován, žádná data se neprodávají a nejsou tu reklamy. Proti zneužití počítáme zhruba hodinu pokusy o přihlášení, aniž bychom ukládali vaši IP adresu."
+      },
+      "public": {
+        "title": "Co může vidět kdokoli",
+        "text": "Adresa vašeho domova je náhodný název s certifikátem, který vydává {letsencrypt}. Jako každý certifikát na webu je i tento ve veřejném seznamu. Seznam ukazuje adresu a nic o tom, kdo tam bydlí."
+      },
+      "long": {
+        "title": "Jak dlouho to uchováváme",
+        "text": "Dokud nesmažete svůj účet: tím se vaše e-mailová adresa a vaše domovy hned odstraní. Technické záznamy se mažou po 30 dnech a zálohy po 35. Záznam o tom, co se udělalo, bez vaší e-mailové adresy, zůstává dva roky a náhodný název odstraněného domova jeden rok. {stripe} uchovává faktury tak dlouho, jak to vyžaduje zákon. Pokud vám nebylo možné doručit přihlašovací kód nebo jste ho označili jako spam, {aws} si ponechá vaši e-mailovou adresu na svém seznamu adres, na které už nepíše."
+      },
+      "rights": {
+        "title": "Vaše práva",
+        "text": "Můžete se zeptat, jaké údaje se o vás uchovávají, nechat je opravit nebo smazat, vzít si je s sebou nebo vznést námitku proti jejich používání. Můžete si také stěžovat u úřadu pro ochranu osobních údajů v zemi, kde žijete."
+      },
+      "who": {
+        "title": "Kdo za to odpovídá",
+        "text": "Dokud projekt {product} nemá vlastní právní formu, nabízíme Remote Link prostřednictvím svého partnera. Tento partner, společnost {company}, za tyto údaje odpovídá. Poštovní adresa: {address}."
+      }
+    },
+    "terms": {
+      "title": "Podmínky používání",
+      "lead": "Tyto podmínky platí jen pro Remote Link. Na samotný {product} se vztahuje jeho open source licence.",
+      "what": {
+        "title": "Co dostanete",
+        "text": "Váš domov dostane vlastní adresu a vy se k němu dostanete odkudkoli, dokud běží a je online. Remote Link je teď k testování, takže se ještě může změnit, pozastavit nebo selhat."
+      },
+      "account": {
+        "title": "Váš účet",
+        "text": "Přihlašujete se svou e-mailovou adresou a kódem, který na ni přijde. Tuto schránku si dobře hlídejte: kdo ji může číst, může se i přihlásit. Připojujte jen domovy, které jsou vaše nebo jejichž vlastník souhlasí, nejvýše 20."
+      },
+      "price": {
+        "title": "Kolik to stojí",
+        "text": "Platíte za každý domov, měsíčně nebo ročně. [Cena](price) je na stránce Remote Link a celou částku i s daní vidíte před zaplacením. Předplatné se samo obnovuje, dokud ho nezrušíte."
+      },
+      "cancel": {
+        "title": "Zrušení",
+        "text": "Předplatné můžete kdykoli zrušit na stránkách účtu. Remote Link pak funguje do konce zaplaceného období a nic dalšího se neúčtuje. Pokud domov odeberete nebo účet smažete, služba končí hned a peníze za zbytek období se nevracejí, s výjimkou 14 dnů uvedených níže. Samotný domov běží dál jako předtím."
+      },
+      "withdraw": {
+        "title": "Když si to rozmyslíte",
+        "text": "Spotřebitelé v Evropské unii mohou do 14 dnů od sjednání předplatného odstoupit od smlouvy bez udání důvodu a dostat své peníze zpět. Pokud jste nás požádali, abychom začali hned, zaplatíte jen za dny do odstoupení. Stačí dopis na adresu uvedenou níže."
+      },
+      "failed": {
+        "title": "Když platba neprojde",
+        "text": "Platba se zkusí znovu a váš domov zůstane dostupný 14 dní. Potom se přístup na dálku zastaví, dokud některá platba neprojde."
+      },
+      "fair": {
+        "title": "Férové používání",
+        "text": "Každý domov má 50 GB přenesených dat za měsíc. Nad tento objem je spojení do konce měsíce pomalejší, ale nikdy se neodpojí. Na službu prosím neútočte, nepřetěžujte ji a nepoužívejte ji k ničemu protizákonnému."
+      },
+      "promise": {
+        "title": "Co nemůžeme slíbit",
+        "text": "Remote Link může mít výpadky. Nespoléhejte jen na něj, pokud jde o alarmy, zdravotní potřeby nebo cokoli, při čem by se někomu mohlo něco stát. Plně odpovídáme za škodu, kterou způsobíme úmyslně nebo hrubou nedbalostí, a všude tam, kde to stanoví zákon. Jinak v rozsahu, v jakém to zákon dovoluje, neodpovídáme za lehkou nedbalost, nepřímé škody ani ušlý zisk."
+      },
+      "changes": {
+        "title": "Když se tyto podmínky změní",
+        "text": "Aktuální podmínky jsou vždy zde. Než se změna podmínek nebo ceny dotkne vašeho předplatného, dáme vám vědět včas, abyste ho mohli zrušit. Období, které jste zaplatili, zůstává, jak bylo."
+      },
+      "law": {
+        "title": "Vaše ochrana",
+        "text": "Zákony, které chrání spotřebitele v zemi, kde žijete, platí vždy."
+      },
+      "who": {
+        "title": "Kdo službu poskytuje",
+        "text": "Dokud projekt {product} nemá vlastní právní formu, nabízíme Remote Link prostřednictvím svého partnera. Tuto smlouvu uzavíráte s tímto partnerem: {company}, {address}."
+      }
+    }
+  },
+  "website": {
+    "eyebrow": "Tento web",
+    "title": "Nic o vás neshromažďuje",
+    "lead": "Žádný účet, žádné cookies, žádné formuláře, žádné počítání návštěvníků a nic načteného z jiných webů, pokud si o to neřeknete.",
+    "visit": {
+      "title": "Co se děje při vaší návštěvě",
+      "choices": {
+        "title": "Vaše volby zůstávají u vás",
+        "text": "Co si tu zvolíte, například světlý nebo tmavý motiv nebo jazyk, si pamatuje váš vlastní prohlížeč. Nám se to nikdy neposílá."
+      },
+      "language": {
+        "title": "Jazyk vašeho prohlížeče",
+        "text": "Stránky se otevřou v jazyce, o který žádá váš prohlížeč, nebo v angličtině, pokud takový jazyk nemáme. Rozhoduje se o tom ve vašem prohlížeči: my tento údaj neshromažďujeme ani neukládáme."
+      },
+      "host": {
+        "title": "Jak se k vám stránky dostanou",
+        "text": "Stránky posílá {aws} a k odpovědi potřebuje vaši IP adresu, jako každý web. Žádné záznamy o návštěvách nevedeme."
+      },
+      "demo": {
+        "title": "Živé demo",
+        "text": "Dokud nestisknete tlačítko pro heslo na tento týden, váš prohlížeč se serveru dema na nic neptá. Teprve potom si od něj vyžádá heslo a server k odpovědi potřebuje vaši IP adresu, jako každý web. Stránka heslo nikam neukládá."
+      },
+      "city": {
+        "title": "Vaše město v demu",
+        "text": "Demo se odehrává v Londýně, dokud si na jeho první stránce nevyberete své město. Server dema je vyhledá ve svém seznamu a neukládá je. Vybrané město si pamatuje váš prohlížeč."
+      },
+      "app": {
+        "title": "Samotný {product}",
+        "text": "Bez Remote Link nám {product} nic neposílá. Jeho aktualizace a seznam tržiště jsou soubory, které si stahuje ze služby {github}, a ta vidí IP adresu, ze které požadavek přichází. Účet není potřeba a nic v požadavku nejmenuje vás ani váš domov."
+      }
+    },
+    "terms": {
+      "title": "Podmínky používání tohoto webu",
+      "use": {
+        "title": "Používejte ho volně",
+        "text": "Čtěte ho, odkazujte na něj, citujte ho a sdílejte."
+      },
+      "care": {
+        "title": "Psáno s péčí",
+        "text": "Dbáme na to, aby stránky byly správné, ale mohou se v nich objevit chyby a {product} se od napsání stránky mohl změnit."
+      },
+      "others": {
+        "title": "Názvy a odkazy",
+        "text": "Názvy produktů patří svým vlastníkům. Odkazy vedou na cizí weby, které mají vlastní pravidla."
+      }
+    }
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "site": {
+    "skip": "İçeriğe geç",
+    "title": "{page} · {product}",
+    "meaning": "{product}, {name} sözcüklerinin kısaltmasıdır."
+  },
+  "nav": {
+    "label": "Ana menü",
+    "menu": "Menü",
+    "home": "Ana sayfa",
+    "features": "Özellikler",
+    "download": "İndir",
+    "marketplace": "Pazar yeri",
+    "demo": "Canlı demo",
+    "docs": "Belgeler",
+    "github": "GitHub'da HomeSM",
+    "close": "Menüyü kapat"
+  },
+  "language": {
+    "menu": "Dil",
+    "offer": "Bu sayfa Türkçe olarak da var.",
+    "offerLink": "Türkçe okuyun",
+    "dismiss": "Hayır, teşekkürler"
+  },
+  "theme": {
+    "dark": "Koyu tema"
+  },
+  "depth": {
+    "simple": "Basit",
+    "technical": "Teknik",
+    "show": "Görünüm:"
+  },
+  "status": {
+    "available": "Mevcut",
+    "ready": "Hazır",
+    "testing": "Şimdilik test için",
+    "soon": "Yakında",
+    "planned": "Planlandı"
+  },
+  "stage": {
+    "production": "Üretim",
+    "candidate": "Sürüm adayı",
+    "dev": "Geliştirme sürümü"
+  },
+  "release": {
+    "ready": "HomeSM ilk sürümüyle herkese açılıyor. Hazır, bu sürüm için yapılmış olanları gösterir."
+  },
+  "cta": {
+    "tour": "Turu başlatın",
+    "demo": "Canlı demoyu deneyin",
+    "download": "İndir",
+    "docs": "Belgeleri okuyun",
+    "compare": "HomeSM'i karşılaştırın"
+  },
+  "close": {
+    "eyebrow": "Başlayın",
+    "title": "Daha az donanım. Daha çok ev.",
+    "lead": {
+      "soon": "Uygulamanın turuna şimdi katılın. Canlı demo ve indirme ilk herkese açık sürümle açılıyor.",
+      "demo": "Canlı demoda bir evi şimdi gezin. İndirme ilk herkese açık sürümle açılıyor.",
+      "release": "Uygulamanın turuna katılın ya da HomeSM'i zaten sahip olduğunuz bir bilgisayara kurun.",
+      "both": "Canlı demoda bir evi gezin ya da HomeSM'i zaten sahip olduğunuz bir bilgisayara kurun."
+    },
+    "story": "HomeSM'in hikâyesi"
+  },
+  "hood": {
+    "label": "Perde arkası"
+  },
+  "copy": {
+    "copy": "Kopyala",
+    "copied": "Kopyalandı",
+    "failed": "Kopyalanamadı"
+  },
+  "figure": {
+    "note": "Not {mark}",
+    "about": "yaklaşık {value}",
+    "under": "{value} altında",
+    "plus": "{value}+"
+  },
+  "footer": {
+    "tagline": "HomeSM'in yaptığı yalın ev otomasyonu.",
+    "product": "Ürün",
+    "explore": "Keşfedin",
+    "project": "Proje",
+    "features": "Özellikler",
+    "compare": "Karşılaştırma",
+    "download": "İndir",
+    "install": "Kurulum kılavuzu",
+    "releases": "Sürüm notları",
+    "demo": "Canlı demo",
+    "marketplace": "Pazar yeri",
+    "docs": "Belgeler",
+    "remoteLink": "Remote Link",
+    "about": "Hakkında",
+    "github": "GitHub",
+    "provided": "{product}, bağımsız ve açık kaynaklı bir projedir.",
+    "trademarks": "Ürün adları sahiplerinin ticari markalarıdır. HomeSM'in onlarla bir bağlantısı yoktur ve onlar tarafından desteklenmez."
+  },
+  "art": {
+    "memory": {
+      "label": "HomeSM programlarının belleği, yan yana: Toplam yaklaşık {total} MB.",
+      "added": "Yalnızca siz açınca yüklenir",
+      "running": "temel programları çalışırken",
+      "mb": "{mb} MB"
+    },
+    "compare": {
+      "label": "Temel programları çalışırken HomeSM yaklaşık {ours} MB kullanır. Tipik bir açık kaynaklı ev otomasyon sistemi ise {gb} GB veya daha fazla belleği olan bir makine ister.",
+      "theirs": "Tipik bir açık kaynaklı ev otomasyon sisteminin istediği makine",
+      "theirsValue": "{gb} GB veya daha fazla"
+    },
+    "homes": {
+      "label": "Tek bir uygulama iki eve ve bir apartmana ulaşır. İlk evde iki Zigbee ağı ve bir Z-Wave ağı yan yana çalışır.",
+      "app": "Tek uygulama",
+      "home": "Ev",
+      "second": "İkinci ev",
+      "building": "Apartman"
+    },
+    "arch": {
+      "label": "HomeSM nasıl yapılmıştır: Çekirdek modeli, kuralları ve izinleri tutar. Web uygulaması, API ve webhook'lar onunla konuşur. Her cihaz ailesi kendi başına bir modüldür, çekirdeğe yerel bir soket üzerinden JSON-RPC ile bağlanır ve çöken bir modül kendiliğinden yeniden başlatılır.",
+      "ui": "Web uygulaması",
+      "uiNote": "her ekranda",
+      "api": "API",
+      "webhooks": "her hizmet bir kuralı başlatabilir",
+      "core": "Çekirdek",
+      "model": "Model",
+      "rules": "Kurallar",
+      "permissions": "İzinler",
+      "contract": "Yerel soket üzerinden JSON-RPC",
+      "restarting": "yeniden başlıyor",
+      "more": "Diğer modüller",
+      "restart": "Bir çökme yalnızca o parçayı yeniden başlatır, asla evi değil."
+    }
+  }
+}

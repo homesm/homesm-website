@@ -1,0 +1,146 @@
+{
+  "meta": {
+    "title": "Integrări și marketplace",
+    "description": "Cum îți conectează HomeSM dispozitivele prin integrările incluse, ce este marketplace-ul, cum instalezi ceva din el și cum împărtășești ce ai făcut."
+  },
+  "hero": {
+    "eyebrow": "Marketplace",
+    "title": "Multe sunt deja incluse, iar oricine poate adăuga ceva.",
+    "lead": "Integrările îți conectează dispozitivele și serviciile. Fac parte din HomeSM, așa că nu ai nimic de căutat și nimic de instalat. Marketplace-ul este deschis tuturor: împărtășește ce ai făcut și folosește ce au făcut alții."
+  },
+  "parts": {
+    "eyebrow": "Două părți",
+    "title": "Incluse sau din marketplace.",
+    "questions": {
+      "what": "Ce este",
+      "who": "Cine le face",
+      "run": "Cum funcționează",
+      "get": "Cum le obții",
+      "update": "Cum se actualizează"
+    },
+    "builtin": {
+      "title": "Integrări incluse",
+      "what": "Partea din HomeSM care vorbește cu un singur fel de dispozitive sau servicii: un standard wireless precum Bluetooth, luminile unui producător sau un calendar online.",
+      "who": "Proiectul HomeSM. Vin cu fiecare versiune.",
+      "run": "Fiecare este un mic program separat și rulează doar când este pornită. Dacă una se blochează, regulile tale și aplicația funcționează mai departe.",
+      "get": "Sunt deja acolo. Alege ce dispozitiv vrei să adaugi, iar HomeSM pornește tot ce trebuie.",
+      "update": "Odată cu HomeSM."
+    },
+    "market": {
+      "title": "Marketplace-ul",
+      "what": "Lucruri utile făcute pentru alții: o aplicație, descrierea unui dispozitiv sau o regulă gata făcută.",
+      "who": "Oricine. La fiecare element scrie cine l-a făcut și dacă vine de la HomeSM sau de la comunitate.",
+      "run": "HomeSM citește o descriere sau o rețetă și face singur toată treaba. O aplicație din marketplace este un program care rulează alături de HomeSM.",
+      "get": "În aplicație, deschide {path}, alege un element și apasă {install}.",
+      "update": "Aplicația îți propune versiunea nouă, iar tu decizi."
+    }
+  },
+  "builtin": {
+    "eyebrow": "Incluse",
+    "title": "Un standard, mulți producători.",
+    "lead": "Un dispozitiv care folosește un standard comun, precum Matter, Zigbee, {zwave} sau MQTT, nu are nevoie de o integrare proprie, oricine l-ar fi fabricat. Dispozitivele și serviciile care vorbesc propria limbă au aici integrarea lor.",
+    "groups": {
+      "standards": "Standarde",
+      "home": "Prin casă",
+      "media": "Muzică și TV",
+      "energy": "Energie",
+      "network": "Rețeaua ta",
+      "services": "Servicii"
+    },
+    "kinds": {
+      "lights": "Lumini și benzi LED",
+      "plugs": "Prize și întrerupătoare",
+      "sensors": "Senzori",
+      "cameras": "Camere video",
+      "infrared": "Telecomenzi cu infraroșu",
+      "speakers": "Boxe",
+      "tvs": "Televizoare",
+      "music": "Colecții de muzică",
+      "solar": "Invertoare solare",
+      "batteries": "Baterii de casă",
+      "meters": "Contoare inteligente",
+      "chargers": "Stații de încărcare auto",
+      "routers": "Routere",
+      "servers": "Servere de acasă",
+      "printers": "Imprimante",
+      "vpn": "VPN",
+      "presence": "Telefoane în rețeaua Wi-Fi",
+      "calendars": "Calendare",
+      "weather": "Vremea",
+      "prices": "Prețurile energiei electrice",
+      "messages": "Mesaje",
+      "radio": "Posturi de radio"
+    },
+    "more": "[Documentația](docs) numește producătorii și modelele și spune cum se conectează fiecare.",
+    "later": "Alte câteva sunt construite și se deschid mai târziu: unele așteaptă o înregistrare la producător, altele o verificare a condițiilor acestuia."
+  },
+  "market": {
+    "eyebrow": "Din marketplace",
+    "title": "Învață-ți casa ceva nou.",
+    "lead": "Descrierile și rețetele sunt informații pe care HomeSM le citește. O aplicație din marketplace este un program făcut de altcineva: instaleaz-o doar dacă ai încredere în cine a făcut-o.",
+    "descriptions": {
+      "title": "Descrieri de dispozitive",
+      "text": "Adaugă un dispozitiv pe care HomeSM nu îl cunoaște încă. O descriere spune cum poate fi citit și controlat dispozitivul prin rețeaua ta de acasă.",
+      "example": "De exemplu: un contor de energie din tabloul electric."
+    },
+    "recipes": {
+      "title": "Rețete",
+      "text": "O rețetă este o regulă cu spații libere. Completeaz-o cu luminile, senzorii și orele tale și va funcționa în casa ta.",
+      "example": "De exemplu: lumina se aprinde când se mișcă cineva."
+    },
+    "code": {
+      "title": "Aplicații",
+      "text": "Programe scrise de alții, care adaugă dispozitive în casa ta. O aplicație poate face pe hubul sau calculatorul tău tot ce poate face HomeSM, iar HomeSM îți spune asta înainte să o instalezi. Aplicațiile rulează pe Linux pe 64 de biți, de exemplu pe un SMHUB sau un Raspberry Pi."
+    }
+  },
+  "how": {
+    "eyebrow": "Cum funcționează",
+    "title": "Dintr-o casă în toate celelalte.",
+    "lead": "Marketplace-ul este o listă publică pe GitHub. Nu are plăți, iar ca să instalezi ceva din el nu ai nevoie de cont.",
+    "make": {
+      "title": "Creare",
+      "text": "Descrie un dispozitiv sau construiește o regulă în aplicație și încearcă totul acasă."
+    },
+    "share": {
+      "title": "Partajare",
+      "text": "Apasă {share}. Aplicația verifică elementul și deschide pe GitHub un formular deja completat. Bifează căsuța și trimite-l."
+    },
+    "review": {
+      "title": "Verificare",
+      "text": "Decide o verificare automată. Dacă ceva nu este în regulă, sub formularul tău scrie ce trebuie corectat."
+    },
+    "publish": {
+      "title": "Publicare",
+      "text": "Elementul apare în marketplace cu numele tău."
+    },
+    "install": {
+      "title": "Instalare",
+      "text": "Un administrator al casei îl alege în aplicație. Casa mai verifică o dată fișierul și adaugă elementul."
+    },
+    "repo": "Depozitul marketplace-ului",
+    "hood": "Casa ta descarcă fișierul elementului de la adresa dată de catalog, nu citește mai mult decât mărimea indicată și nu folosește nimic din el dacă SHA-256 și lungimea lui nu sunt cele din catalog. Citește arhiva în memorie și nu o dezarhivează niciodată. O descriere este examinată de modulul pentru dispozitive descrise, care refuză un protocol pe care nu îl rulează, cum ar fi Zigbee sau Matter. O rețetă trece verificarea pe care o trece orice regulă. Casa înregistrează fiecare fișier pe care l-a instalat, așa că o actualizare sau o eliminare atinge doar acele fișiere, iar ce ai schimbat tu rămâne al tău.",
+    "formats": "Cum se scrie un element: [formatul marketplace-ului](marketplace) și [descrierile de dispozitive](descriptions)."
+  },
+  "own": {
+    "eyebrow": "Fă ceva al tău",
+    "title": "Adaugă ce lipsește.",
+    "lead": "Există o cale pentru fiecare, de la completarea unui fișier scurt până la scrierea unui program.",
+    "describe": {
+      "title": "Descrie un dispozitiv",
+      "text": "Fără programare. Pentru un dispozitiv din rețeaua ta care vorbește HTTP, MQTT sau Modbus. Descrierea o poți împărtăși în marketplace."
+    },
+    "program": {
+      "title": "Conectează-ți programul",
+      "text": "În orice limbaj de programare. Programul își anunță dispozitivele prin MQTT, iar ele apar în aplicație ca toate celelalte."
+    },
+    "module": {
+      "title": "Scrie o integrare",
+      "text": "Pentru o nouă familie de dispozitive, cu kitul nostru de module. Ruleaz-o în casa ta sau partajeaz-o în marketplace ca aplicație."
+    },
+    "api": {
+      "title": "Folosește API-ul",
+      "text": "Scriptul sau instrumentul tău citește și controlează casa doar cu drepturile pe care i le dai."
+    },
+    "guide": "Toate căile, pas cu pas"
+  }
+}

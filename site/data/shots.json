@@ -1,0 +1,836 @@
+{
+  "capturedFrom": "HomeSM 0.90.0, demo mode, a simulated home; a shot with \"from\" comes from where it says",
+  "asOf": "2026-12-30",
+  "banner": "banner hidden",
+  "note": "banner hidden: the demo's banner (\"Demo: a simulated home...\") and its panel \"Look around\" are hidden by an added style rule",
+  "shots": [
+    {
+      "id": "home",
+      "kind": "desktop",
+      "route": "/",
+      "about": "The home screen over a photo of a lake: the plan of the ground floor, a map with everyone on it, the cameras in the garden and at the front door, the warmth, a lamp and the home battery",
+      "from": "the demo's family home with the home screen of tools/shots/stage-home.mjs, its clock on Saturday 12 June 2027: 15:30 in light, 21:50 in dark",
+      "width": 1440,
+      "height": 900,
+      "files": {
+        "light": {
+          "1x": "img/shots/home-light-1440.webp",
+          "2x": "img/shots/home-light-2880.webp"
+        },
+        "dark": {
+          "1x": "img/shots/home-dark-1440.webp",
+          "2x": "img/shots/home-dark-2880.webp"
+        }
+      }
+    },
+    {
+      "id": "home-garden",
+      "kind": "desktop",
+      "route": "/page/garden",
+      "about": "The page Garden: a photo of the house and its garden with the lamps, the awning, the speaker, the watering, the temperature and a button for the evening where they are",
+      "from": "the demo's family home with the home screen of tools/shots/stage-home.mjs, its clock on Saturday 12 June 2027: 15:30 in light, 21:50 in dark",
+      "width": 1440,
+      "height": 900,
+      "files": {
+        "dark": {
+          "1x": "img/shots/home-garden-dark-1440.webp",
+          "2x": "img/shots/home-garden-dark-2880.webp"
+        },
+        "light": {
+          "1x": "img/shots/home-garden-light-1440.webp",
+          "2x": "img/shots/home-garden-light-2880.webp"
+        }
+      }
+    },
+    {
+      "id": "device",
+      "kind": "desktop",
+      "route": "/device/{device:Living room climate}",
+      "about": "A climate sensor: its values and 24 hours of temperature drawn from the demo's history",
+      "width": 1440,
+      "height": 900,
+      "files": {
+        "light": {
+          "1x": "img/shots/device-light-1440.webp",
+          "2x": "img/shots/device-light-2880.webp"
+        },
+        "dark": {
+          "1x": "img/shots/device-dark-1440.webp",
+          "2x": "img/shots/device-dark-2880.webp"
+        }
+      }
+    },
+    {
+      "id": "devices",
+      "kind": "desktop",
+      "route": "/devices",
+      "about": "Every device as tiles, with its room",
+      "width": 1440,
+      "height": 900,
+      "files": {
+        "light": {
+          "1x": "img/shots/devices-light-1440.webp",
+          "2x": "img/shots/devices-light-2880.webp"
+        },
+        "dark": {
+          "1x": "img/shots/devices-dark-1440.webp",
+          "2x": "img/shots/devices-dark-2880.webp"
+        }
+      }
+    },
+    {
+      "id": "automations",
+      "kind": "desktop",
+      "route": "/automation",
+      "about": "The rules list: three rules, their state and last run",
+      "width": 1440,
+      "height": 900,
+      "files": {
+        "light": {
+          "1x": "img/shots/automations-light-1440.webp",
+          "2x": "img/shots/automations-light-2880.webp"
+        },
+        "dark": {
+          "1x": "img/shots/automations-dark-1440.webp",
+          "2x": "img/shots/automations-dark-2880.webp"
+        }
+      }
+    },
+    {
+      "id": "rule",
+      "kind": "desktop",
+      "route": "/automation/rules/demo_hall_light_on",
+      "about": "A rule in the editor's simple view: when, only if, then",
+      "width": 1440,
+      "height": 900,
+      "files": {
+        "light": {
+          "1x": "img/shots/rule-light-1440.webp",
+          "2x": "img/shots/rule-light-2880.webp"
+        },
+        "dark": {
+          "1x": "img/shots/rule-dark-1440.webp",
+          "2x": "img/shots/rule-dark-2880.webp"
+        }
+      }
+    },
+    {
+      "id": "rule-flow",
+      "kind": "desktop",
+      "route": "/automation/rules/demo_hall_light_on",
+      "about": "The same rule in the Flow view, with the steps to add on the left",
+      "width": 1440,
+      "height": 900,
+      "files": {
+        "light": {
+          "1x": "img/shots/rule-flow-light-1440.webp",
+          "2x": "img/shots/rule-flow-light-2880.webp"
+        },
+        "dark": {
+          "1x": "img/shots/rule-flow-dark-1440.webp",
+          "2x": "img/shots/rule-flow-dark-2880.webp"
+        }
+      }
+    },
+    {
+      "id": "runs",
+      "kind": "desktop",
+      "route": "/automation/rules/demo_hall_light_on/runs",
+      "about": "The runs of a rule: what started each run and how each device answered",
+      "width": 1440,
+      "height": 900,
+      "files": {
+        "light": {
+          "1x": "img/shots/runs-light-1440.webp",
+          "2x": "img/shots/runs-light-2880.webp"
+        },
+        "dark": {
+          "1x": "img/shots/runs-dark-1440.webp",
+          "2x": "img/shots/runs-dark-2880.webp"
+        }
+      }
+    },
+    {
+      "id": "person",
+      "kind": "desktop",
+      "route": "/people/{person:Mark}",
+      "about": "A person: presence from a tag, who may see it, groups",
+      "width": 1440,
+      "height": 900,
+      "files": {
+        "light": {
+          "1x": "img/shots/person-light-1440.webp",
+          "2x": "img/shots/person-light-2880.webp"
+        },
+        "dark": {
+          "1x": "img/shots/person-dark-1440.webp",
+          "2x": "img/shots/person-dark-2880.webp"
+        }
+      }
+    },
+    {
+      "id": "home-look",
+      "kind": "desktop",
+      "route": "/",
+      "about": "The home screen as Mia has it: violet, over a child's drawing of a dinosaur, with the chores, what is next, her room and her lamps",
+      "from": "the demo's family home with the home screen of tools/shots/stage-home.mjs, its clock on Saturday 12 June 2027: 15:30 in light, 21:50 in dark",
+      "width": 1440,
+      "height": 900,
+      "files": {
+        "dark": {
+          "1x": "img/shots/home-look-dark-1440.webp",
+          "2x": "img/shots/home-look-dark-2880.webp"
+        },
+        "light": {
+          "1x": "img/shots/home-look-light-1440.webp",
+          "2x": "img/shots/home-look-light-2880.webp"
+        }
+      }
+    },
+    {
+      "id": "phone-look",
+      "kind": "phone",
+      "route": "/",
+      "about": "The home screen as Mia has it, on a phone: violet, over a child's drawing of a dinosaur",
+      "from": "the demo's family home with the home screen of tools/shots/stage-home.mjs, its clock on Saturday 12 June 2027: 15:30 in light, 21:50 in dark",
+      "width": 390,
+      "height": 844,
+      "files": {
+        "light": {
+          "1x": "img/shots/phone-look-light-390.webp",
+          "2x": "img/shots/phone-look-light-780.webp"
+        },
+        "dark": {
+          "1x": "img/shots/phone-look-dark-390.webp",
+          "2x": "img/shots/phone-look-dark-780.webp"
+        }
+      }
+    },
+    {
+      "id": "phone-device",
+      "kind": "phone",
+      "route": "/device/{device:Bedroom air quality}",
+      "about": "An air-quality sensor on a phone: eight values with their ratings",
+      "width": 390,
+      "height": 844,
+      "files": {
+        "light": {
+          "1x": "img/shots/phone-device-light-390.webp",
+          "2x": "img/shots/phone-device-light-780.webp"
+        },
+        "dark": {
+          "1x": "img/shots/phone-device-dark-390.webp",
+          "2x": "img/shots/phone-device-dark-780.webp"
+        }
+      }
+    },
+    {
+      "id": "room",
+      "kind": "desktop",
+      "route": "/room/{place:Living room}",
+      "about": "The living room: moods, lighting by the sun and the sensors, its lamps, the thermostat, the speaker and the TV",
+      "from": "the demo's family home with the home screen of tools/shots/stage-home.mjs, its clock on Saturday 12 June 2027: 15:30 in light, 21:50 in dark",
+      "width": 1440,
+      "height": 900,
+      "files": {
+        "light": {
+          "1x": "img/shots/room-light-1440.webp",
+          "2x": "img/shots/room-light-2880.webp"
+        },
+        "dark": {
+          "1x": "img/shots/room-dark-1440.webp",
+          "2x": "img/shots/room-dark-2880.webp"
+        }
+      }
+    },
+    {
+      "id": "phone-home",
+      "kind": "phone",
+      "route": "/",
+      "about": "The home screen on a phone: who is home, the camera at the front door, a lamp, the lock and the music",
+      "from": "the demo's family home with the home screen of tools/shots/stage-home.mjs, its clock on Saturday 12 June 2027: 15:30 in light, 21:50 in dark",
+      "width": 390,
+      "height": 844,
+      "files": {
+        "light": {
+          "1x": "img/shots/phone-home-light-390.webp",
+          "2x": "img/shots/phone-home-light-780.webp"
+        },
+        "dark": {
+          "1x": "img/shots/phone-home-dark-390.webp",
+          "2x": "img/shots/phone-home-dark-780.webp"
+        }
+      }
+    },
+    {
+      "id": "plan-day",
+      "kind": "desktop",
+      "route": "/plan",
+      "about": "The plan of the ground floor by day, fitted to the screen: the garage on its own beside the house, with the car inside and its door part open over the driveway, sunlight through the house's windows on the garden side, the terrace door open, every lamp off, and the letterbox by the street open. Taken on 2026-11-20 at 16:47 UTC with the home's location set to Denver (39.74 N, 104.99 W), where the sun stood 24 degrees high in the south-south-east, and the plan's north at 238 degrees.",
+      "from": "a house staged by tools/shots/stage-plan.mjs --scene day, signed in (no demo)",
+      "width": 1440,
+      "height": 900,
+      "files": {
+        "light": {
+          "1x": "img/shots/plan-day-light-1440.webp",
+          "2x": "img/shots/plan-day-light-2880.webp"
+        },
+        "dark": {
+          "1x": "img/shots/plan-day-dark-1440.webp",
+          "2x": "img/shots/plan-day-dark-2880.webp"
+        }
+      }
+    },
+    {
+      "id": "phone-plan-day",
+      "kind": "phone",
+      "route": "/plan",
+      "about": "The same plan by day on a phone, with the smaller device icons, zoomed in on the house: the kitchen, the living room, the hall, the office and the letterbox by the street. Taken on 2026-11-20 at 16:47 UTC with the home's location set to Denver (39.74 N, 104.99 W), where the sun stood 24 degrees high in the south-south-east, and the plan's north at 238 degrees.",
+      "from": "a house staged by tools/shots/stage-plan.mjs --scene day, signed in (no demo)",
+      "width": 390,
+      "height": 844,
+      "files": {
+        "light": {
+          "1x": "img/shots/phone-plan-day-light-390.webp",
+          "2x": "img/shots/phone-plan-day-light-780.webp"
+        },
+        "dark": {
+          "1x": "img/shots/phone-plan-day-dark-390.webp",
+          "2x": "img/shots/phone-plan-day-dark-780.webp"
+        }
+      }
+    },
+    {
+      "id": "plan-night",
+      "kind": "desktop",
+      "route": "/plan",
+      "about": "The plan of the ground floor at night: the lamps on in warm white, orange, violet and turquoise, each lighting the floor around it, the garage's lamp too, the plan darkened, the living room's shutter down, the kitchen window open, the garage door shut and the letterbox closed. Taken on 2026-11-20 at 16:47 UTC with the home's location set to Singapore (1.35 N, 103.82 E), where it was night, the sun 72 degrees below the horizon.",
+      "from": "a house staged by tools/shots/stage-plan.mjs --scene night, signed in (no demo)",
+      "width": 1440,
+      "height": 900,
+      "files": {
+        "light": {
+          "1x": "img/shots/plan-night-light-1440.webp",
+          "2x": "img/shots/plan-night-light-2880.webp"
+        },
+        "dark": {
+          "1x": "img/shots/plan-night-dark-1440.webp",
+          "2x": "img/shots/plan-night-dark-2880.webp"
+        }
+      }
+    },
+    {
+      "id": "phone-plan",
+      "kind": "phone",
+      "route": "/plan",
+      "about": "The same plan at night on a phone, with the smaller device icons, zoomed in on the house: the kitchen, the living room, the hall, the office and the letterbox by the street. Taken on 2026-11-20 at 16:47 UTC with the home's location set to Singapore (1.35 N, 103.82 E), where it was night, the sun 72 degrees below the horizon.",
+      "from": "a house staged by tools/shots/stage-plan.mjs --scene night, signed in (no demo)",
+      "width": 390,
+      "height": 844,
+      "files": {
+        "light": {
+          "1x": "img/shots/phone-plan-light-390.webp",
+          "2x": "img/shots/phone-plan-light-780.webp"
+        },
+        "dark": {
+          "1x": "img/shots/phone-plan-dark-390.webp",
+          "2x": "img/shots/phone-plan-dark-780.webp"
+        }
+      }
+    },
+    {
+      "id": "phone-room",
+      "kind": "phone",
+      "route": "/room/{place:Living room}",
+      "about": "The living room on a phone",
+      "from": "the demo's family home with the home screen of tools/shots/stage-home.mjs, its clock on Saturday 12 June 2027: 15:30 in light, 21:50 in dark",
+      "width": 390,
+      "height": 844,
+      "files": {
+        "light": {
+          "1x": "img/shots/phone-room-light-390.webp",
+          "2x": "img/shots/phone-room-light-780.webp"
+        },
+        "dark": {
+          "1x": "img/shots/phone-room-dark-390.webp",
+          "2x": "img/shots/phone-room-dark-780.webp"
+        }
+      }
+    },
+    {
+      "id": "editor-rule",
+      "kind": "desktop",
+      "route": "/automation/rules/evening_at_home",
+      "about": "The rule Evening at home in the Flow view, zoomed out to show it whole: at sunset, if someone is home, dim the living room lamps, wait 10 minutes, then close every shutter and tell everyone at home, both at once; the step palette on the left, its group In this rule closed",
+      "from": "a house staged by tools/shots/stage-plan.mjs, signed in as its administrator, with More options on (no demo)",
+      "width": 1440,
+      "height": 900,
+      "files": {
+        "light": {
+          "1x": "img/shots/editor-rule-light-1440.webp",
+          "2x": "img/shots/editor-rule-light-2880.webp"
+        },
+        "dark": {
+          "1x": "img/shots/editor-rule-dark-1440.webp",
+          "2x": "img/shots/editor-rule-dark-2880.webp"
+        }
+      }
+    },
+    {
+      "id": "editor-plan",
+      "kind": "desktop",
+      "route": "/plan",
+      "about": "The plan editor (Edit the plan) with the furniture tool chosen: the drawing tools, every furniture piece, the ground floor fitted to its frame with the lamps on, and the devices not on the plan yet; scrolled down to the tools",
+      "from": "a house staged by tools/shots/stage-plan.mjs, signed in as its administrator, with More options on (no demo)",
+      "width": 1440,
+      "height": 900,
+      "files": {
+        "light": {
+          "1x": "img/shots/editor-plan-light-1440.webp",
+          "2x": "img/shots/editor-plan-light-2880.webp"
+        },
+        "dark": {
+          "1x": "img/shots/editor-plan-dark-1440.webp",
+          "2x": "img/shots/editor-plan-dark-2880.webp"
+        }
+      }
+    },
+    {
+      "id": "calendar",
+      "kind": "desktop",
+      "route": "/calendar",
+      "about": "The family's calendar, the Week view from 08:00: the children's school every weekday, Eva's team meeting, Mark's dentist, the cleaning, bin day, and today, Sunday, with Mia's piano lesson, swimming and library visit and Leo's football, each person's events in their own colour; the calendars (Bins, Family, School and clubs, Holidays) above",
+      "from": "HomeSM 0.90.0, the launch film's staged family home (homesm-social, tech/stage/stage-family.mjs) staged anew on 2026-12-30 in London, its events laid out around 2026-12-13; signed in as Eva, the browser's clock set to 2026-12-13 14:53 Europe/London",
+      "width": 1440,
+      "height": 900,
+      "files": {
+        "light": {
+          "1x": "img/shots/calendar-light-1440.webp",
+          "2x": "img/shots/calendar-light-2880.webp"
+        },
+        "dark": {
+          "1x": "img/shots/calendar-dark-1440.webp",
+          "2x": "img/shots/calendar-dark-2880.webp"
+        }
+      }
+    },
+    {
+      "id": "phone-calendar",
+      "kind": "phone",
+      "route": "/calendar",
+      "about": "The calendar on a phone, Upcoming: today's events by time with the person, the place and the person's colour, then tomorrow's; scrolled to the view switcher",
+      "from": "HomeSM 0.90.0, the launch film's staged family home (homesm-social, tech/stage/stage-family.mjs) staged anew on 2026-12-30 in London, its events laid out around 2026-12-13; signed in as Eva, the browser's clock set to 2026-12-13 14:53 Europe/London",
+      "width": 390,
+      "height": 844,
+      "files": {
+        "light": {
+          "1x": "img/shots/phone-calendar-light-390.webp",
+          "2x": "img/shots/phone-calendar-light-780.webp"
+        },
+        "dark": {
+          "1x": "img/shots/phone-calendar-dark-390.webp",
+          "2x": "img/shots/phone-calendar-dark-780.webp"
+        }
+      }
+    },
+    {
+      "id": "chat",
+      "kind": "desktop",
+      "route": "/chat/{cv:Family}",
+      "about": "The Family conversation in Chat: Mark, Mia, Eva and Leo about the pool, pizza and football, with a heart and a thumbs up; scrolled to the newest messages",
+      "from": "HomeSM 0.90.0, the launch film's staged family home (homesm-social, tech/stage) staged anew on 2026-12-30, the messages written by stage-chat.mjs; signed in as Eva, the home's clock at 15:12, in a time zone where it was afternoon",
+      "width": 1440,
+      "height": 900,
+      "files": {
+        "light": {
+          "1x": "img/shots/chat-light-1440.webp",
+          "2x": "img/shots/chat-light-2880.webp"
+        },
+        "dark": {
+          "1x": "img/shots/chat-dark-1440.webp",
+          "2x": "img/shots/chat-dark-2880.webp"
+        }
+      }
+    },
+    {
+      "id": "phone-chat",
+      "kind": "phone",
+      "route": "/chat/{cv:Family}",
+      "about": "The same Family conversation on a phone, with the reactions, scrolled to the newest messages",
+      "from": "HomeSM 0.90.0, the launch film's staged family home (homesm-social, tech/stage) staged anew on 2026-12-30, the messages written by stage-chat.mjs; signed in as Eva, the home's clock at 15:12, in a time zone where it was afternoon",
+      "width": 390,
+      "height": 844,
+      "files": {
+        "light": {
+          "1x": "img/shots/phone-chat-light-390.webp",
+          "2x": "img/shots/phone-chat-light-780.webp"
+        },
+        "dark": {
+          "1x": "img/shots/phone-chat-dark-390.webp",
+          "2x": "img/shots/phone-chat-dark-780.webp"
+        }
+      }
+    },
+    {
+      "id": "kids",
+      "kind": "desktop",
+      "route": "/calendar",
+      "about": "The Kids view as Mia sees it: Hi Mia!, swimming on now and the library next in 54 minutes, today's jobs with their stars (one done, two stars earned), and the start of her day's road",
+      "from": "HomeSM main cb9fd0f6 (Windows test build), the launch film's staged family home (homesm-social, tech/stage/stage-family.mjs) on a copy of its data, its events laid out anew and the chores moved to the day on 2026-12-13; signed in as Mia, 2026-12-13 15:11 home time",
+      "width": 1440,
+      "height": 900,
+      "files": {
+        "light": {
+          "1x": "img/shots/kids-light-1440.webp",
+          "2x": "img/shots/kids-light-2880.webp"
+        },
+        "dark": {
+          "1x": "img/shots/kids-dark-1440.webp",
+          "2x": "img/shots/kids-dark-2880.webp"
+        }
+      }
+    },
+    {
+      "id": "phone-kids",
+      "kind": "phone",
+      "route": "/calendar",
+      "about": "The Kids view on Mia's phone: swimming on now, the library next, and today's jobs with their stars; scrolled past the greeting",
+      "from": "HomeSM main cb9fd0f6 (Windows test build), the launch film's staged family home (homesm-social, tech/stage/stage-family.mjs) on a copy of its data, its events laid out anew and the chores moved to the day on 2026-12-13; signed in as Mia, 2026-12-13 15:11 home time",
+      "width": 390,
+      "height": 844,
+      "files": {
+        "light": {
+          "1x": "img/shots/phone-kids-light-390.webp",
+          "2x": "img/shots/phone-kids-light-780.webp"
+        },
+        "dark": {
+          "1x": "img/shots/phone-kids-dark-390.webp",
+          "2x": "img/shots/phone-kids-dark-780.webp"
+        }
+      }
+    },
+    {
+      "id": "lists",
+      "kind": "desktop",
+      "route": "/lists/{list:Shopping}",
+      "about": "The shopping list open: the shop's sections, what to buy with its amount, the field to add an item, and I'm going shopping",
+      "from": "HomeSM main cb9fd0f6 (Windows test build), the launch film's staged family home (homesm-social, tech/stage/stage-family.mjs) on a copy of its data; signed in as Eva, 2026-12-13 14:53 home time",
+      "width": 1440,
+      "height": 900,
+      "files": {
+        "light": {
+          "1x": "img/shots/lists-light-1440.webp",
+          "2x": "img/shots/lists-light-2880.webp"
+        },
+        "dark": {
+          "1x": "img/shots/lists-dark-1440.webp",
+          "2x": "img/shots/lists-dark-2880.webp"
+        }
+      }
+    },
+    {
+      "id": "phone-lists",
+      "kind": "phone",
+      "route": "/lists/{list:Shopping}",
+      "about": "The shopping list on a phone: the shop's sections, what to buy with its amount, the field to add an item, and I'm going shopping",
+      "from": "HomeSM main cb9fd0f6 (Windows test build), the launch film's staged family home (homesm-social, tech/stage/stage-family.mjs) on a copy of its data; signed in as Eva, 2026-12-13 14:53 home time",
+      "width": 390,
+      "height": 844,
+      "files": {
+        "light": {
+          "1x": "img/shots/phone-lists-light-390.webp",
+          "2x": "img/shots/phone-lists-light-780.webp"
+        },
+        "dark": {
+          "1x": "img/shots/phone-lists-dark-390.webp",
+          "2x": "img/shots/phone-lists-dark-780.webp"
+        }
+      }
+    },
+    {
+      "id": "energy",
+      "kind": "desktop",
+      "route": "/energy",
+      "about": "The Energy view, Overview, one whole day, Saturday 12 December: \"Where the energy went\", 13.7 kWh from the grid, 13.1 kWh from the sun, 6.1 kWh of it into the home battery and 5.5 kWh back out, and the 26.2 kWh the house used: the heat pump, the fridge, the kettle and everything else; gas and water beside it. The line under the title and the cards with costs (above and below the picture) are hidden by an added style rule",
+      "from": "HomeSM main cb9fd0f6 (Windows test build) on a copy of the energy demo home, its person and its home renamed Eva and Our house; the day lived by its simulated meters, whose hourly powers were set for a sunny winter day, on a clock 120 times as fast, and counted by HomeSM; the TV left out of energy in the settings; signed in as Eva, 2026-12-13 16:26 home time",
+      "width": 1440,
+      "height": 900,
+      "files": {
+        "light": {
+          "1x": "img/shots/energy-light-1440.webp",
+          "2x": "img/shots/energy-light-2880.webp"
+        },
+        "dark": {
+          "1x": "img/shots/energy-dark-1440.webp",
+          "2x": "img/shots/energy-dark-2880.webp"
+        }
+      }
+    },
+    {
+      "id": "phone-energy",
+      "kind": "phone",
+      "route": "/energy",
+      "about": "The same day's picture on a phone, the views of the page (Overview, Electricity, Rooms) above it, gas and water under it; scrolled to the views. The cards with costs (above and below the picture) are hidden by an added style rule",
+      "from": "HomeSM main cb9fd0f6 (Windows test build) on a copy of the energy demo home, its person and its home renamed Eva and Our house; the day lived by its simulated meters, whose hourly powers were set for a sunny winter day, on a clock 120 times as fast, and counted by HomeSM; the TV left out of energy in the settings; signed in as Eva, 2026-12-13 16:26 home time",
+      "width": 390,
+      "height": 844,
+      "files": {
+        "light": {
+          "1x": "img/shots/phone-energy-light-390.webp",
+          "2x": "img/shots/phone-energy-light-780.webp"
+        },
+        "dark": {
+          "1x": "img/shots/phone-energy-dark-390.webp",
+          "2x": "img/shots/phone-energy-dark-780.webp"
+        }
+      }
+    },
+    {
+      "id": "demo-home",
+      "kind": "desktop",
+      "route": "/",
+      "about": "The home screen of Our house: the plan of the ground floor, the cameras at the front door and in the garden, the weather, who is home",
+      "from": "the demo's family of four homes (homesm --demo with the story in the folder demo), its clock at 17:10 on 30 December 2026",
+      "width": 1440,
+      "height": 900,
+      "files": {
+        "light": {
+          "1x": "img/shots/demo-home-light-1440.webp",
+          "2x": "img/shots/demo-home-light-2880.webp"
+        },
+        "dark": {
+          "1x": "img/shots/demo-home-dark-1440.webp",
+          "2x": "img/shots/demo-home-dark-2880.webp"
+        }
+      }
+    },
+    {
+      "id": "demo-room",
+      "kind": "desktop",
+      "route": "/room/{place:Living room}",
+      "about": "The living room after a visitor chose the mood Sunset: two lamps in its colours",
+      "from": "the demo's family of four homes (homesm --demo with the story in the folder demo), its clock at 17:10 on 30 December 2026",
+      "width": 1440,
+      "height": 900,
+      "files": {
+        "light": {
+          "1x": "img/shots/demo-room-light-1440.webp",
+          "2x": "img/shots/demo-room-light-2880.webp"
+        },
+        "dark": {
+          "1x": "img/shots/demo-room-dark-1440.webp",
+          "2x": "img/shots/demo-room-dark-2880.webp"
+        }
+      }
+    },
+    {
+      "id": "demo-plan",
+      "kind": "desktop",
+      "route": "/plan",
+      "about": "The plan of the ground floor with the garage, its furniture and devices",
+      "from": "the demo's family of four homes (homesm --demo with the story in the folder demo), its clock at 17:10 on 30 December 2026",
+      "width": 1440,
+      "height": 900,
+      "files": {
+        "light": {
+          "1x": "img/shots/demo-plan-light-1440.webp",
+          "2x": "img/shots/demo-plan-light-2880.webp"
+        },
+        "dark": {
+          "1x": "img/shots/demo-plan-dark-1440.webp",
+          "2x": "img/shots/demo-plan-dark-2880.webp"
+        }
+      }
+    },
+    {
+      "id": "demo-energy",
+      "kind": "phone",
+      "route": "/energy",
+      "about": "Where the energy of the day came from and where it went; on a phone; the sums of money above and below it are scrolled away",
+      "from": "the demo's family of four homes (homesm --demo with the story in the folder demo), its clock at 17:10 on 30 December 2026",
+      "width": 390,
+      "height": 844,
+      "files": {
+        "light": {
+          "1x": "img/shots/demo-energy-light-390.webp",
+          "2x": "img/shots/demo-energy-light-780.webp"
+        },
+        "dark": {
+          "1x": "img/shots/demo-energy-dark-390.webp",
+          "2x": "img/shots/demo-energy-dark-780.webp"
+        }
+      }
+    },
+    {
+      "id": "demo-kids",
+      "kind": "phone",
+      "route": "/calendar?view=kids",
+      "about": "The calendar's view for children, on a phone",
+      "from": "the demo's family of four homes (homesm --demo with the story in the folder demo), 30 December 2026, in the evening",
+      "width": 390,
+      "height": 844,
+      "files": {
+        "light": {
+          "1x": "img/shots/demo-kids-light-390.webp",
+          "2x": "img/shots/demo-kids-light-780.webp"
+        },
+        "dark": {
+          "1x": "img/shots/demo-kids-dark-390.webp",
+          "2x": "img/shots/demo-kids-dark-780.webp"
+        }
+      }
+    },
+    {
+      "id": "demo-chat",
+      "kind": "phone",
+      "route": "/chat",
+      "about": "The family's conversation, on a phone",
+      "from": "the demo's family of four homes (homesm --demo with the story in the folder demo), its clock at 17:10 on 30 December 2026",
+      "width": 390,
+      "height": 844,
+      "files": {
+        "light": {
+          "1x": "img/shots/demo-chat-light-390.webp",
+          "2x": "img/shots/demo-chat-light-780.webp"
+        },
+        "dark": {
+          "1x": "img/shots/demo-chat-dark-390.webp",
+          "2x": "img/shots/demo-chat-dark-780.webp"
+        }
+      }
+    },
+    {
+      "id": "demo-mia",
+      "kind": "desktop",
+      "route": "/",
+      "about": "The home screen as Mia has it: the children's chores, what comes next, her room and her lamp",
+      "from": "the demo's family of four homes (homesm --demo with the story in the folder demo), its clock at 17:10 on 30 December 2026",
+      "width": 1440,
+      "height": 900,
+      "files": {
+        "light": {
+          "1x": "img/shots/demo-mia-light-1440.webp",
+          "2x": "img/shots/demo-mia-light-2880.webp"
+        },
+        "dark": {
+          "1x": "img/shots/demo-mia-dark-1440.webp",
+          "2x": "img/shots/demo-mia-dark-2880.webp"
+        }
+      }
+    },
+    {
+      "id": "demo-flow",
+      "kind": "desktop",
+      "route": "/automation/rules/good_morning#flow",
+      "about": "The rule Good morning in the Flow view, small enough to show its three paths and where they meet",
+      "from": "the demo's family of four homes (homesm --demo with the story in the folder demo), its clock at 17:10 on 30 December 2026",
+      "width": 1440,
+      "height": 900,
+      "files": {
+        "light": {
+          "1x": "img/shots/demo-flow-light-1440.webp",
+          "2x": "img/shots/demo-flow-light-2880.webp"
+        },
+        "dark": {
+          "1x": "img/shots/demo-flow-dark-1440.webp",
+          "2x": "img/shots/demo-flow-dark-2880.webp"
+        }
+      }
+    },
+    {
+      "id": "demo-why",
+      "kind": "desktop",
+      "route": "/automation/rules/hall_light_on/runs",
+      "about": "The runs of the rule Hall light when the door opens: what started one, what it checked, how the lamp answered",
+      "from": "the demo's family of four homes (homesm --demo with the story in the folder demo), 30 December 2026, in the evening",
+      "width": 1440,
+      "height": 900,
+      "files": {
+        "light": {
+          "1x": "img/shots/demo-why-light-1440.webp",
+          "2x": "img/shots/demo-why-light-2880.webp"
+        },
+        "dark": {
+          "1x": "img/shots/demo-why-dark-1440.webp",
+          "2x": "img/shots/demo-why-dark-2880.webp"
+        }
+      }
+    },
+    {
+      "id": "demo-homes",
+      "kind": "desktop",
+      "route": "/homes",
+      "about": "The four homes on one page, each with its networks and devices",
+      "from": "the demo's family of four homes (homesm --demo with the story in the folder demo), 30 December 2026, in the evening",
+      "width": 1440,
+      "height": 900,
+      "files": {
+        "light": {
+          "1x": "img/shots/demo-homes-light-1440.webp",
+          "2x": "img/shots/demo-homes-light-2880.webp"
+        },
+        "dark": {
+          "1x": "img/shots/demo-homes-dark-1440.webp",
+          "2x": "img/shots/demo-homes-dark-2880.webp"
+        }
+      }
+    },
+    {
+      "id": "panel",
+      "kind": "tablet",
+      "route": "/?panel",
+      "about": "The wall panel on a tablet: the time, the weather, the plan, what is next today and a few lamps, no menus, the lock in the corner",
+      "from": "the demo's family home with the home screen of tools/shots/stage-home.mjs, its clock at 15:30 on Saturday 12 June 2027",
+      "width": 1280,
+      "height": 800,
+      "files": {
+        "light": {
+          "1x": "img/shots/panel-light-1280.webp",
+          "2x": "img/shots/panel-light-2560.webp"
+        },
+        "dark": {
+          "1x": "img/shots/panel-dark-1280.webp",
+          "2x": "img/shots/panel-dark-2560.webp"
+        }
+      }
+    },
+    {
+      "id": "panel-idle",
+      "kind": "tablet",
+      "route": "/?panel",
+      "about": "The wall panel after two minutes untouched, by day: one of the home's photos, with the time and the date over it",
+      "from": "the demo's family home with the home screen of tools/shots/stage-home.mjs, its clock at 15:30 on Saturday 12 June 2027",
+      "width": 1280,
+      "height": 800,
+      "files": {
+        "light": {
+          "1x": "img/shots/panel-idle-light-1280.webp",
+          "2x": "img/shots/panel-idle-light-2560.webp"
+        },
+        "dark": {
+          "1x": "img/shots/panel-idle-dark-1280.webp",
+          "2x": "img/shots/panel-idle-dark-2560.webp"
+        }
+      }
+    },
+    {
+      "id": "editor-home",
+      "kind": "desktop",
+      "route": "/",
+      "about": "The home screen in edit mode, and Add a card open at Every kind of card: what is next, a camera, a floor of the plan, a map, a picture with controls, a web page and cards made by others",
+      "from": "the demo's family home with the home screen of tools/shots/stage-home.mjs, its clock on Saturday 12 June 2027: 15:30 in light, 21:50 in dark",
+      "width": 1440,
+      "height": 900,
+      "files": {
+        "light": {
+          "1x": "img/shots/editor-home-light-1440.webp",
+          "2x": "img/shots/editor-home-light-2880.webp"
+        },
+        "dark": {
+          "1x": "img/shots/editor-home-dark-1440.webp",
+          "2x": "img/shots/editor-home-dark-2880.webp"
+        }
+      }
+    }
+  ]
+}

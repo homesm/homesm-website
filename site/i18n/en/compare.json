@@ -1,0 +1,509 @@
+{
+  "meta": {
+    "title": "Smart home systems compared",
+    "description": "What is built into HomeSM, beside a typical proprietary smart home system and a typical open-source one: setting up, screens, family life, rules, energy, rights, devices and updates, row by row."
+  },
+  "hero": {
+    "eyebrow": "Compare",
+    "title": "See how {product} compares.",
+    "lead": "What {product} has built in, from the first evening to the electricity bill, beside a typical proprietary system and a typical open-source one.",
+    "note": "Each of the other two columns stands for a typical system of its kind. [How we compared](how)"
+  },
+  "short": {
+    "label": "The short version: what is built into each system",
+    "rules": "Try a rule safely, and find rules that fight",
+    "all_one": "{count} comparison",
+    "all_other": "All {count} comparisons"
+  },
+  "cols": {
+    "what": "Feature",
+    "closed": "Proprietary systems",
+    "open": "Other open-source systems",
+    "closedShort": "Proprietary",
+    "openShort": "Other open source"
+  },
+  "marks": {
+    "yes": "Built in",
+    "part": "Partly, or with limits",
+    "no": "Not built in"
+  },
+  "nav": {
+    "label": "Groups of features"
+  },
+  "fold_one": "{count} comparison",
+  "fold_other": "{count} comparisons",
+  "groups": {
+    "start": {
+      "name": "Getting started",
+      "title": "What it runs on, and what it asks of you."
+    },
+    "screens": {
+      "name": "Screens",
+      "title": "The phone, the tablet, the wall."
+    },
+    "family": {
+      "name": "Family life",
+      "title": "More than switches."
+    },
+    "rules": {
+      "name": "Rules",
+      "title": "Build them, check them, understand them."
+    },
+    "energy": {
+      "name": "Energy",
+      "title": "Not only what you use, but what it costs."
+    },
+    "people": {
+      "name": "People",
+      "title": "Who may do what, where and when."
+    },
+    "homes": {
+      "name": "Many homes",
+      "title": "The cabin, the parents, a block of flats."
+    },
+    "devices": {
+      "name": "Devices",
+      "title": "Made for years, not for a season."
+    },
+    "safe": {
+      "name": "Made to last",
+      "title": "When something goes wrong."
+    },
+    "remote": {
+      "name": "From anywhere",
+      "title": "From outside and with AI, on your terms."
+    },
+    "build": {
+      "name": "For developers",
+      "title": "Build on it."
+    }
+  },
+  "rows": {
+    "runs": {
+      "what": "Runs on a computer you already have",
+      "ours": "One small program for Linux, Windows or Docker",
+      "closed": "A paid licence; on Windows inside a virtual machine",
+      "open": "On Windows only inside a virtual machine"
+    },
+    "phone": {
+      "what": "An old Android phone or tablet as the hub",
+      "ours": "One app, from Android 8; radios over the network"
+    },
+    "memory": {
+      "what": "A small board with {board} of memory is enough",
+      "ours": "HomeSM takes under {memory} of it",
+      "closed": "Needs {needs} free",
+      "open": "Asks for at least {asks}"
+    },
+    "processors": {
+      "what": "Processors it is built for"
+    },
+    "notext": {
+      "what": "Devices, rooms and rules are set up in the app",
+      "ours": "No text files to edit",
+      "open": "Some devices and features need a text file"
+    },
+    "account": {
+      "what": "Works without an online account",
+      "ours": "A name and a password, kept at home",
+      "closed": "Needed to set it up",
+      "open": "With an account kept at home"
+    },
+    "offline": {
+      "what": "Keeps working without the internet",
+      "ours": "The devices at home, the rules and the app",
+      "closed": "At home yes; its cloud version stops"
+    },
+    "free": {
+      "what": "Everything in the home is free",
+      "ours": "No limits to pay for, backups included",
+      "closed": "Free for {devices} devices in its cloud; otherwise paid"
+    },
+    "open": {
+      "what": "Open source",
+      "ours": "The programs for the radios too"
+    },
+    "homescreen": {
+      "what": "A home screen that builds itself from your rooms",
+      "ours": "Ready on the first day, yours to change",
+      "closed": "Rooms list themselves; you fill the home screen"
+    },
+    "plan": {
+      "what": "A live floor plan",
+      "ours": "Drawn in the app: furniture, lamps that glow, sun through the windows",
+      "closed": "Only through community apps",
+      "open": "Bring a picture and place every icon by hand"
+    },
+    "radar": {
+      "what": "People moving on the floor plan",
+      "ours": "Live from a radar sensor, never recorded"
+    },
+    "wall": {
+      "what": "An old tablet as a wall panel",
+      "ours": "In any browser: a PIN, the clock, family photos, dimmed at night",
+      "closed": "A full-screen mode for tablets, or its own controller",
+      "open": "A full kiosk mode on iPad and iPhone only"
+    },
+    "menu": {
+      "what": "A menu of its own for each person, group and kind of screen",
+      "closed": "Each phone keeps its own home screen",
+      "open": "Each person sorts their own sidebar"
+    },
+    "chat": {
+      "what": "A family chat with the home in it",
+      "ours": "The home reports, asks and answers, with no outside service",
+      "closed": "Only push messages you can answer"
+    },
+    "calendar": {
+      "what": "A family calendar",
+      "ours": "Marks events that clash, and shows the weather at the place",
+      "closed": "Only through community apps",
+      "open": "Add, edit and repeat events; no warning when they clash"
+    },
+    "caldav": {
+      "what": "The home's calendars in your phone's own calendar app",
+      "ours": "On Android through a free app; the iPhone is still in testing"
+    },
+    "lists": {
+      "what": "Shopping and chores",
+      "ours": "A trip mode for the shop; turns, stars and rewards for chores",
+      "closed": "Only through community apps",
+      "open": "Plain to-do lists"
+    },
+    "kids": {
+      "what": "A Kids view",
+      "ours": "Big pictures, today's jobs with stars, and the day read aloud"
+    },
+    "holidays": {
+      "what": "Public and school holidays",
+      "ours": "Built in, with the school holidays of {countries} countries",
+      "closed": "Only through community apps",
+      "open": "Public holidays; school holidays in few countries"
+    },
+    "wake": {
+      "what": "A wake-up alarm that follows the calendar",
+      "ours": "Earlier for an early event, silent on a day off",
+      "closed": "Alarms by weekday; they ignore the calendar"
+    },
+    "flow": {
+      "what": "Draw a rule as a flow chart, on a phone too",
+      "ours": "It also shows how a test or last night's run went",
+      "closed": "In its web app, not in its phone app",
+      "open": "Its chart only shows past runs"
+    },
+    "views": {
+      "what": "The same rule in several views",
+      "ours": "Simple, advanced, flow chart and text; a change in one shows in all",
+      "closed": "Two separate editors",
+      "open": "A visual editor and text"
+    },
+    "checked": {
+      "what": "Rules checked before they are saved",
+      "ours": "Missing devices, wrong values and units, each marked where it is",
+      "closed": "Marks broken cards and connections",
+      "open": "Fields are checked; a missing device shows only when the rule runs"
+    },
+    "dry": {
+      "what": "Try a rule without switching anything",
+      "ours": "Shows each step, sends nothing",
+      "closed": "A test run switches the real devices",
+      "open": "Conditions show live; a test run switches the real devices"
+    },
+    "replay": {
+      "what": "Try a rule on your past week",
+      "ours": "Shows when it would have run, from what the home recorded"
+    },
+    "versions": {
+      "what": "Older versions of a rule",
+      "ours": "What changed, in sentences, and a way back",
+      "closed": "Only through a community app"
+    },
+    "waits": {
+      "what": "A waiting rule survives a restart",
+      "ours": "It goes on where it was",
+      "closed": "The wait is lost",
+      "open": "The wait is lost"
+    },
+    "fight": {
+      "what": "Finds two rules that fight over a device",
+      "ours": "Names both, the device and how often"
+    },
+    "skip": {
+      "what": "\"Not tonight\" for one planned run, such as charging the car",
+      "ours": "One press in tonight's energy plan, with undo",
+      "closed": "Turn the rule off, and remember to turn it on again",
+      "open": "Turn the rule off, and remember to turn it on again"
+    },
+    "hunches": {
+      "what": "Suggests rules from your habits",
+      "ours": "Worked out at home at night, without AI"
+    },
+    "mode": {
+      "what": "A mode for the home: home, away, night or holiday",
+      "ours": "Follows the people who live there; a calendar can start the holiday",
+      "closed": "Home, away or asleep for each person",
+      "open": "Home or away for each person; modes only with an alarm"
+    },
+    "emptying": {
+      "what": "Someone at home without a phone is not taken for gone",
+      "ours": "The home can wait until its sensors are quiet",
+      "closed": "Only through community apps",
+      "open": "Build it yourself"
+    },
+    "quiet": {
+      "what": "Quiet hours for the whole home",
+      "ours": "Rules dim the lights, lower the sound and send silently"
+    },
+    "adaptive": {
+      "what": "Lights that follow the daylight",
+      "ours": "Choose the lights, no rule needed",
+      "closed": "Only through community apps",
+      "open": "An old feature, set up in a text file"
+    },
+    "roomlight": {
+      "what": "Lights that follow motion, without writing a rule",
+      "ours": "One screen for each room",
+      "closed": "A schedule with a motion condition",
+      "open": "A template for a simple rule"
+    },
+    "needsnet": {
+      "what": "Says which rules need the internet",
+      "open": "Marks integrations only"
+    },
+    "why": {
+      "what": "Answers \"why did this happen?\"",
+      "ours": "The rule, the person or the button behind it",
+      "closed": "Names the rule, not its steps"
+    },
+    "devcost": {
+      "what": "What each device and each room costs",
+      "ours": "In money, at the price of each hour",
+      "closed": "For devices, not for rooms",
+      "open": "Money for the home, kWh for devices"
+    },
+    "alwayson": {
+      "what": "What the home uses around the clock",
+      "ours": "Its always-on power, and what that costs in a year",
+      "closed": "Standby of single devices"
+    },
+    "bill": {
+      "what": "Checks the supplier's electricity bill",
+      "ours": "Type it in and see where it differs"
+    },
+    "budget": {
+      "what": "A monthly budget",
+      "ours": "Says early where the month is heading",
+      "closed": "Only through community apps",
+      "open": "Only a forecast from a few suppliers"
+    },
+    "tariffs": {
+      "what": "Your real tariff",
+      "ours": "Fixed, by time of day, by quarter-hour, standing charge, capacity fee, feed-in",
+      "closed": "A fixed or an hourly price, and feed-in",
+      "open": "A price or a price sensor, and fixed costs"
+    },
+    "besttime": {
+      "what": "The best time tonight for the washing machine, dishwasher and dryer",
+      "ours": "From your solar forecast or hourly prices",
+      "closed": "Conditions for cheap hours, to build with",
+      "open": "Only cheapest-hour sensors from a few suppliers"
+    },
+    "estimates": {
+      "what": "Energy of devices without a meter",
+      "ours": "Measured: switches them off and on, and reads the home's meter",
+      "closed": "Known models, or watts you type in"
+    },
+    "letter": {
+      "what": "A line each week, a letter each month",
+      "ours": "What changed, and the two devices behind it",
+      "closed": "Charts only; nothing is sent"
+    },
+    "alerts": {
+      "what": "Ready-made energy warnings",
+      "ours": "Turn on the ones you want: left on, water running, weak solar",
+      "closed": "Overloaded phase, silent meter",
+      "open": "For doors and smoke, not for energy"
+    },
+    "import": {
+      "what": "Past energy use from your supplier's file",
+      "ours": "Reads the file from their portal, up to {years} years back",
+      "open": "From a few suppliers' online accounts, not from a file"
+    },
+    "correct": {
+      "what": "Correct a wrong meter reading",
+      "ours": "Zero it or spread it, with undo",
+      "closed": "Delete the whole day",
+      "open": "Type the right value"
+    },
+    "games": {
+      "what": "Saving energy as a family game",
+      "ours": "A power hunt for children, a power-down hour for all"
+    },
+    "rights": {
+      "what": "Rights for each room and device",
+      "ours": "See, use, set up, or everything",
+      "closed": "Four roles for the whole home",
+      "open": "Administrator or not"
+    },
+    "protected": {
+      "what": "Locks, alarms and garage doors need a right of their own",
+      "ours": "Children switch the lamps, not the door lock",
+      "open": "A code at most, where the lock has one"
+    },
+    "hours": {
+      "what": "Rights for certain days and hours",
+      "ours": "The cleaner: only on Tuesday mornings",
+      "closed": "Guests only, for the whole home",
+      "open": "Only door codes on Matter locks"
+    },
+    "groups": {
+      "what": "Groups and nested groups of people, with inherited rights",
+      "ours": "Weekend guests may do what all guests may, and more",
+      "closed": "Four fixed roles"
+    },
+    "places": {
+      "what": "The map of people leaves no trail",
+      "ours": "Only the latest place is held, never stored",
+      "closed": "No map; the phone reports only home or away",
+      "open": "Kept at home, but stays {days} days in the history"
+    },
+    "unlock": {
+      "what": "Unlocking when someone comes home",
+      "ours": "Asks the person arriving; nothing opens without their yes",
+      "closed": "Build the question yourself",
+      "open": "A template for the question; the rest is yours to build"
+    },
+    "homes": {
+      "what": "Switch between several homes in the app",
+      "ours": "Control your office, summer house or parents' flat; up to {homes} nearby homes can share one hub",
+      "closed": "Yes, but each home needs its own hub or licence",
+      "open": "Yes, in the phone app; each home needs its own installation"
+    },
+    "flats": {
+      "what": "A building with flats",
+      "ours": "Moving in and out, and devices the whole building shares"
+    },
+    "linked": {
+      "what": "Homes that share chosen devices",
+      "ours": "Live, with the rights you give the other home",
+      "closed": "Between its own hubs, with fewer functions",
+      "open": "Over MQTT, set up in a text file"
+    },
+    "replace": {
+      "what": "Swap a broken device for a new one",
+      "ours": "The new one takes over name, room, rules, screens and history",
+      "closed": "Zigbee devices of the same model only",
+      "open": "Automatic for one family of devices, by hand for the rest"
+    },
+    "networks": {
+      "what": "Up to {networks} Zigbee networks at once",
+      "ours": "Each on its own radio, for example one for each floor",
+      "closed": "One",
+      "open": "One built in; more need extra servers"
+    },
+    "takeover": {
+      "what": "Bring a Zigbee network over from another system without pairing again",
+      "ours": "From the radio stick itself, or a backup of the old system",
+      "closed": "Only from an older hub of the same make",
+      "open": "Only from a backup it made itself"
+    },
+    "netmap": {
+      "what": "See how the radio network is linked",
+      "ours": "Zigbee and Thread, on the floor plan",
+      "closed": "A table in the developer tools",
+      "open": "Zigbee and Z-Wave, as a graph"
+    },
+    "describe": {
+      "what": "Add an unknown device without programming",
+      "ours": "HTTP, MQTT or Modbus, in an editor that tries it on the device",
+      "closed": "Generic Zigbee and Z-Wave only",
+      "open": "MQTT in the app; HTTP and Modbus in a text file"
+    },
+    "silent": {
+      "what": "Help when a device stops answering",
+      "ours": "Guided steps, or a list of what to check",
+      "closed": "Warns; you start the repair yourself",
+      "open": "Shows the reason and since when"
+    },
+    "undo": {
+      "what": "Undo",
+      "ours": "Most changes to the home, up to a year back",
+      "closed": "Only while the editor is open",
+      "open": "Only while the editor is open"
+    },
+    "crash": {
+      "what": "One integration that crashes does not stop the rest",
+      "ours": "Each runs on its own and is started again",
+      "closed": "Each app runs on its own",
+      "open": "Most errors are contained, but all share one process"
+    },
+    "backup": {
+      "what": "A free backup with the radio networks in it",
+      "ours": "One press, one file",
+      "closed": "By hand over USB; nightly ones cost extra",
+      "open": "Zigbee too; the Z-Wave stick is saved separately"
+    },
+    "updates": {
+      "what": "Updates only when you say so",
+      "ours": "Nothing updates by itself",
+      "closed": "Automatic until you turn that off",
+      "open": "Yes, except one system part that updates itself"
+    },
+    "vpn": {
+      "what": "Reach the home from outside, without a subscription",
+      "ours": "Tailscale, your own WireGuard server or Dynamic DNS, set up in the app",
+      "closed": "Through its maker's cloud",
+      "open": "Dynamic DNS is built in, a VPN is extra software"
+    },
+    "aidraft": {
+      "what": "Rules written by an AI wait for your approval",
+      "ours": "A draft does nothing until you approve it",
+      "closed": "They take effect at once",
+      "open": "They take effect at once"
+    },
+    "airights": {
+      "what": "An AI assistant with only your own rights",
+      "ours": "And locks, alarms and garage doors need your confirmation",
+      "closed": "Signed in as you",
+      "open": "Checks your account, but knows only two levels"
+    },
+    "anylang": {
+      "what": "Write an integration in any language",
+      "ours": "A program of its own behind a documented protocol",
+      "closed": "JavaScript, TypeScript or Python",
+      "open": "Python; other languages through MQTT or the API"
+    },
+    "openapi": {
+      "what": "The API as an OpenAPI file",
+      "ours": "Checked against the running program",
+      "closed": "Documented, in a format of its own"
+    },
+    "cards": {
+      "what": "Cards made by others",
+      "ours": "Each in a frame that reaches nothing else",
+      "closed": "Widgets from its app store",
+      "open": "Run with full access to the page"
+    }
+  },
+  "how": {
+    "eyebrow": "How we compared",
+    "title": "What is counted, and what is not.",
+    "one": {
+      "title": "A typical system of each kind",
+      "text": "Each of the other two columns describes a typical system of its kind as it stood on {date}. Others may do more, or less."
+    },
+    "addons": {
+      "title": "Only what is built in",
+      "text": "Community add-ons can fill some gaps, on every side. They are not counted."
+    },
+    "doubt": {
+      "title": "In doubt, for the others",
+      "text": "Where a mark could be read two ways, the other system has the better one."
+    },
+    "off": {
+      "title": "Some things wait for you",
+      "text": "Some of what {product} has built in, such as the chat and Energy, is off until you turn it on."
+    },
+    "wrong": "Something here is wrong or out of date? [Tell us on GitHub](github)."
+  }
+}

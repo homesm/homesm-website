@@ -1,0 +1,270 @@
+/* The elements themselves: the page, text, links, focus, code and tables. */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  scroll-padding-block-start: calc(var(--header-height) + var(--space-5));
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-block-size: 100vh;
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: var(--fs-text);
+  line-height: var(--lh-text);
+  overflow-wrap: break-word;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-synthesis-weight: none;
+}
+
+main {
+  flex: 1 0 auto;
+}
+
+a {
+  color: var(--accent-text);
+  text-decoration-line: underline;
+  text-decoration-color: color-mix(in srgb, currentColor 40%, transparent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+  transition: text-decoration-color var(--duration-1) var(--ease), color var(--duration-1) var(--ease);
+}
+
+a:hover {
+  text-decoration-color: currentColor;
+}
+
+/* Focus: a 2 px accent ring, 3 px off every control, in both themes. */
+:focus-visible {
+  outline: var(--ring-width) solid var(--accent);
+  outline-offset: var(--ring-offset);
+}
+
+[tabindex="-1"]:focus {
+  outline: none;
+}
+
+/* Headlines and paragraphs break their lines with care: only the style of
+   the wrapping is set (text-wrap-style), so a white-space: nowrap that a
+   page sets on them or around them still holds. */
+h1,
+h2,
+h3,
+h4 {
+  line-height: 1.2;
+  margin-block: 1.6em 0.5em;
+  font-weight: 650;
+  text-wrap-style: balance;
+}
+
+h1 {
+  font-size: clamp(2rem, 1.2rem + 2.6vw, 2.9rem);
+  letter-spacing: -0.025em;
+  line-height: 1.08;
+  margin-block-start: 0;
+}
+
+h2 {
+  font-size: 1.55rem;
+  letter-spacing: -0.015em;
+}
+
+h3 {
+  font-size: var(--fs-card);
+  letter-spacing: -0.01em;
+}
+
+h4 {
+  font-size: 1rem;
+}
+
+p {
+  text-wrap-style: pretty;
+}
+
+p,
+ul,
+ol,
+dl,
+table,
+pre,
+blockquote,
+figure {
+  margin-block: 0 var(--space-4);
+}
+
+figure {
+  margin-inline: 0;
+}
+
+img,
+svg {
+  max-inline-size: 100%;
+}
+
+img {
+  block-size: auto;
+}
+
+/* Hidden stays hidden, also where a class gives a display of its own. */
+[hidden] {
+  display: none !important;
+}
+
+code,
+pre,
+kbd,
+samp {
+  font-family: var(--font-mono);
+  font-size: 0.88em;
+}
+
+/* Code in a sentence is written left to right on every page and keeps to
+   itself in a right-to-left one (an isolate). */
+code {
+  padding-block: 0.12em;
+  padding-inline: 0.38em;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--sunken);
+  direction: ltr;
+  unicode-bidi: isolate;
+  overflow-wrap: anywhere;
+}
+
+kbd {
+  padding-block: 0.08em;
+  padding-inline: 0.4em;
+  border: 1px solid var(--line-strong);
+  border-block-end-width: 2px;
+  border-radius: 6px;
+  background: var(--surface);
+}
+
+pre {
+  padding: var(--space-4) var(--space-5);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-3);
+  background: var(--sunken);
+  overflow: auto;
+  line-height: 1.55;
+  tab-size: 2;
+}
+
+pre code {
+  padding: 0;
+  border: 0;
+  background: none;
+  font-size: inherit;
+  overflow-wrap: normal;
+}
+
+blockquote {
+  margin-inline: 0;
+  padding-block: 0.1rem;
+  padding-inline: var(--space-4) 0;
+  border-inline-start: 2px solid var(--accent);
+  color: var(--ink-2);
+}
+
+hr {
+  border: 0;
+  border-block-start: 1px solid var(--line);
+  margin-block: var(--space-7);
+}
+
+table {
+  margin: 0;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+  font-variant-numeric: tabular-nums;
+}
+
+th,
+td {
+  min-inline-size: min(7rem, 30vw);
+  padding-block: var(--space-3);
+  padding-inline: var(--space-4);
+  border-block-end: 1px solid var(--line);
+  text-align: start;
+  vertical-align: top;
+}
+
+/* A header may wrap: a long one must not push its table wider than a
+   phone. */
+th {
+  color: var(--ink-2);
+  font-size: var(--fs-small);
+  font-weight: 600;
+}
+
+strong,
+b {
+  font-weight: 650;
+}
+
+details > summary {
+  cursor: pointer;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--glow) 32%, transparent);
+}
+
+/* Text for a screen reader only. */
+.visually-hidden {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Pages cross-fade (requirements 6.5), short, and not at all when motion is
+   reduced. */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto;
+  }
+
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation-duration: var(--duration-1);
+    animation-timing-function: var(--ease);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

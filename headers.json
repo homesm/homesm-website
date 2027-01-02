@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "about": [
+    "Response headers for every host that serves this site. What the edge does with a request besides (the preview gate) is in edge.json.",
+    "'headers' is a flat list, header name to value. They go on every file that is served. There is no X-Robots-Tag while site.json's index is open; a page that is not for search engines says so in its own <meta name=\"robots\">. A host may leave the headers off the page of a missing file.",
+    "'cache' gives Cache-Control for a file that is served: the first rule whose prefix starts the request path applies.",
+    "'cacheWithoutFile' gives Cache-Control for every other answer: a redirect, the 404 page."
+  ],
+  "headers": {
+    "Content-Security-Policy": "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src https://demo.home-sm.com; worker-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+    "X-Content-Type-Options": "nosniff",
+    "Referrer-Policy": "no-referrer",
+    "Cross-Origin-Opener-Policy": "same-origin",
+    "Strict-Transport-Security": "max-age=63072000; includeSubDomains",
+    "Permissions-Policy": "accelerometer=(), autoplay=(), camera=(), display-capture=(), encrypted-media=(), fullscreen=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), midi=(), payment=(), picture-in-picture=(), publickey-credentials-get=(), screen-wake-lock=(), usb=(), xr-spatial-tracking=()"
+  },
+  "cache": [
+    { "prefix": "/assets/", "Cache-Control": "public, max-age=31536000, immutable" },
+    { "prefix": "/signed-in/assets/", "Cache-Control": "public, max-age=31536000, immutable" },
+    { "prefix": "/", "Cache-Control": "public, max-age=300, must-revalidate" }
+  ],
+  "cacheWithoutFile": "public, max-age=300, must-revalidate"
+}

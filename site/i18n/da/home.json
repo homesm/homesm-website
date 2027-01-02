@@ -1,0 +1,780 @@
+{
+  "meta": {
+    "title": "{product} · Et smart hjem, som alle derhjemme kan bruge",
+    "description": "{product} samler dit lys, dine sensorer og dine enheder i én enkel app. Det kører på én lille hub eller en pc, du allerede har, virker videre, når internettet er nede, og er bygget til AI fra starten."
+  },
+  "hero": {
+    "eyebrow": "Et smart hjem for alle",
+    "eyebrowTech": "Slank hjemmeautomatisering",
+    "title": "Et smart hjem, som alle derhjemme kan bruge",
+    "titleTech": "Et helt smart hjem på under {memory}",
+    "lead": "{product} samler dit lys, dine sensorer og dine enheder i én enkel app. Det kører på en pc, du allerede har, eller på én lille hub, og virker videre, når internettet er nede.",
+    "leadTech": "Behold din nuværende pc: du behøver ingen server. {product} kører uden skærm og åbnes i enhver browser, på den pc eller på en Mac, en Raspberry Pi, en lille hub, ja selv på den gamle Android-telefon i din skuffe. Det er skrevet i Rust og oppe at køre på omkring et sekund, uden sky og uden konto.",
+    "pause": "Sæt animationen på pause",
+    "tags": {
+      "hub": "Hub",
+      "car": "Bil på vej ind",
+      "garage": "Garageport · åbner",
+      "porch": "Udelys · tændt",
+      "post": "Post er kommet",
+      "you": "Dig",
+      "door": "Hoveddør · åben",
+      "hall": "Entrélys · tændt",
+      "evening": "Aftenscene",
+      "blinds": "Persienner · lukker",
+      "heating": "Varme · {warm}",
+      "vacuum": "Støvsuger · kører hjem",
+      "livingRoom": "Stue · {warm}",
+      "kitchen": "Køkken",
+      "hallRoom": "Entré",
+      "bedroom": "Soveværelse · {cool}",
+      "bathroom": "Badeværelse",
+      "garageRoom": "Garage"
+    }
+  },
+  "film": {
+    "eyebrow": "Filmen",
+    "title": "En dag derhjemme med {product}",
+    "titleTech": "{product} for dem, der bygger og driver det",
+    "lead": "En kort film uden lyd: en familie, deres hjem og den ene app, de deler.",
+    "leadTech": "En kort film uden lyd: den rigtige app, dens tal og hvordan den er bygget.",
+    "alt": "Et lyst hus uden forvæg, med familien i sine værelser.",
+    "altTech": "Et helt smart hjem på under {memory}, ved siden af appens startskærm.",
+    "controls": {
+      "play": "Afspil filmen",
+      "pause": "Pause",
+      "replay": "Afspil igen",
+      "time": "Tid i filmen"
+    },
+    "story": "Hvad filmen viser",
+    "family": [
+      "Huset bygger sig selv, og familien dukker op; lamper, lister, kalender, chat, børn og energi svarer på skift.",
+      "En bærbar installerer det i tre trin, og det kører på det, du allerede har.",
+      "Et tryk på telefonen tænder lampen; en regel tager tre tryk.",
+      "Familiens kalender, indkøbsliste og chat, ens på hver skærm.",
+      "Mias egen visning: hendes dag, opgaver og stjerner, hendes stjernelampe. Låsene bliver hos de voksne.",
+      "Tabletten på væggen viser, hvor dagens energi gik hen: ind fra sol, net og batteri, ud til komfuret, køleskabet og resten.",
+      "Enheder af mange slags, så andre hjem, alt i én app.",
+      "En AI-assistent tjekker lyset og låser døren efter at have spurgt.",
+      "Aftenen kommer, huset forbliver oplyst, der skal ingen sky til, og postkvante-sikkerhedstiltag er indbygget."
+    ],
+    "tech": [
+      "Et helt smart hjem på under {memory}, open source, derhjemme.",
+      "De computere, systemer og processorer, det kører på.",
+      "Dets hukommelse, program for program.",
+      "Hvor hurtigt det starter og svarer, og downloadet.",
+      "Appen på hver skærm: startskærm, plan, vægskærm.",
+      "Hvor energien bliver af: strømmen, effekten nu, et år måned for måned og målere, der bliver spurgt én gang, hvad de er.",
+      "Kalender og lister, som regler kan bruge.",
+      "Chat med familien og med hjemmet.",
+      "Et barns egen kalender.",
+      "Rettigheder pr. gruppe.",
+      "Mange hjem i én installation.",
+      "Flere netværk af hver slags.",
+      "Én regel i fire visninger.",
+      "Afprøv en regel, før den kører.",
+      "Hvad hver kørsel gjorde.",
+      "Én kerne med moduler omkring.",
+      "Postkvante-sikkerhedstiltag, indbygget: hybrid nøgleudveksling på de egne forbindelser og én kontakt, der kræver det udefra.",
+      "Skrevet i Rust, og talt op.",
+      "Mindre hardware. Mere hjem."
+    ]
+  },
+  "numbers": {
+    "title": "Hvor lidt det kræver",
+    "simple": {
+      "title": "Nemt for alle derhjemme",
+      "oneApp": {
+        "title": "Én app til det hele",
+        "text": "Lys, sensorer og enheder fra mange mærker, samlet ét sted."
+      },
+      "noCode": {
+        "title": "Regler uden kode",
+        "text": "Byg det, dit hjem gør, af kort i et almindeligt sprog."
+      },
+      "anyScreen": {
+        "title": "På enhver skærm",
+        "text": "Din telefon, en tablet på væggen eller en computer, direkte i browseren."
+      },
+      "offline": {
+        "title": "Virker uden internet",
+        "text": "Dit hjem kører videre, når forbindelsen falder ud."
+      }
+    },
+    "memory": "Hukommelsen til et helt hjem, med alle radioprogrammer kørende",
+    "download": "Downloaden, afhængigt af systemet",
+    "latency": "Fra en sensors melding til en regels kommando",
+    "start": "Den tid, det tager at starte",
+    "note": "Målt {date} på en {machine} ({board}) i et testhjem med {devices} enheder: den residente hukommelse for kernen, telefonprogrammet og Zigbee-, Z-Wave-, Matter- og Thread-programmerne, {all}, i {product} {version}. Med Zigbee alene er den {zigbee}. Tailscale-programmet, en vej ind udefra, lægger {outside} oveni. Downloadens størrelse afhænger af systemet. Tiden fra en melding til en kommando er medianen inde i {product}. Starten er kernens, fra opstart til dens første svar, når den starter igen."
+  },
+  "hardware": {
+    "eyebrow": "Hardware",
+    "title": "Kører på næsten ingenting",
+    "lead": "De kort, det kører på, og den bærbare, pc, mini-pc, telefon eller tablet, du måske allerede har. Hver enkelts chip og hukommelse står på [siden Download](download).",
+    "examples": "{first}, {second} og andre",
+    "pause": "Sæt den roterende række af kort på pause",
+    "simple": {
+      "title": "En lille boks er alt, det kræver",
+      "lead": "Sæt en lille hub på en hylde, eller brug en bærbar eller pc, du allerede har.",
+      "hub": {
+        "title": "En lille hub",
+        "text": "En SMHUB har radioerne til dit lys og dine sensorer indbygget. Sæt den på en hylde, og lad den stå tændt."
+      },
+      "pc": {
+        "title": "En computer, du allerede har",
+        "text": "En bærbar eller pc, der står tændt derhjemme, kan også styre dit hjem, med Linux, Windows eller macOS."
+      }
+    },
+    "built": "{product} er skrevet i Rust. Her er versionerne, uden anden software at installere:",
+    "start": {
+      "title": "Den hurtigste måde at komme i gang på",
+      "pause": "Sæt skiftet mellem de to på pause",
+      "pc": {
+        "tab": "Din nuværende pc",
+        "title": "Kør det på din nuværende pc",
+        "get": "Hent {product} til Windows, Linux eller macOS, og pak det ud.",
+        "run": "Dobbeltklik på det, så åbner dit hjem i browseren.",
+        "radios": "Enheder på Wi-Fi og Ethernet kræver intet ekstra. Til Zigbee-, Z-Wave- og Thread-enheder skal du bruge en USB-radio.",
+        "note": "USB-radioer virker på Windows og Linux, men endnu ikke på en Mac. Thread kræver Linux."
+      },
+      "smhub": {
+        "title": "Få en SMHUB, og kør det på den",
+        "radios": "Alt til et helt smart hjem i én lille boks: Zigbee, Thread, infrarød, Z-Wave og endda 4G.",
+        "note": "Infrarød og plads til en Z-Wave-radio og et 4G-modem findes i Essentials og Premium. Nano har én radio, til Zigbee eller Thread.",
+        "models": "Se SMHUB-modellerne"
+      },
+      "on": "Tænd din SMHUB.",
+      "install": "Åbn {apps}, og installer {product}.",
+      "word": {
+        "apps": "Apps",
+        "install": "Installer",
+        "start": "Start"
+      },
+      "kind": "Smart hjem"
+    }
+  },
+  "footprint": {
+    "eyebrow": "Fodaftryk",
+    "title": "Hukommelse er blevet dyr. {product} bruger næsten ingen.",
+    "lead": "Prisen på hukommelse steg kraftigt i {year}{n1}, og et typisk åbent system til hjemmeautomatisering kræver en maskine med {gb} eller mere{n2}. {product} kører et helt hjem på under {memory}{n3}, så en lille eller en gammel maskine er nok.",
+    "prices": "{source}, pressemeddelelse om kontraktpriser på PC DRAM, {date}.",
+    "timing": "Start: kernen fra opstart til dens første svar, når den starter igen og allerede har sine data; den allerførste start tager {first}. Processor: kernen alene over {minutes} minutter i et testhjem med {devices} enheder. Begge med en release-version af {product} {version} den {date}.",
+    "caption": "Målt på en {machine}{n4}",
+    "start": "Start, fra opstart til den svarer",
+    "startValue": "{seconds} s",
+    "cpu": "Kernens processorforbrug i et typisk hjem",
+    "cpuValue": "{percent} % af én kerne",
+    "installed": "Installeret, alle radioprogrammer medregnet",
+    "installedValue": "~{mb} MB",
+    "download": "Downloaden, afhængigt af systemet",
+    "downloadValue": "~{mb} MB",
+    "simple": {
+      "eyebrow": "Dit, derhjemme",
+      "title": "Dit hjem forbliver dit",
+      "lead": "Alt kører i dit hjem, på din egen hub eller computer.",
+      "offline": {
+        "title": "Virker, når internettet er nede",
+        "text": "Lyset, varmen og dine regler bliver ved med at virke uden internet."
+      },
+      "private": {
+        "title": "Dine data bliver hjemme",
+        "text": "Det, der sker derhjemme, gemmes på din egen hub eller computer."
+      },
+      "account": {
+        "title": "Ingen konto nødvendig",
+        "text": "Intet kan slukke det udefra: intet licenstjek og ingen konto."
+      },
+      "quick": {
+        "title": "Svarer med det samme",
+        "text": "Lys og regler svarer med det samme, fordi intet venter på en server langt væk."
+      }
+    }
+  },
+  "platforms": {
+    "eyebrow": "Platforme",
+    "title": "Kører på det, du allerede ejer",
+    "lead": "Hver version er ét arkiv uden andet at installere. Hver platform herunder med sin processor og sin version; én sikkerhedskopi tager dine rum, regler, personer og historik med fra den ene til den anden.",
+    "arch": "{arch}, version {build}",
+    "noBuild": "{arch}, ingen version endnu",
+    "simple": {
+      "title": "Brug det på alle dine skærme",
+      "lead": "Kør det én gang derhjemme, og åbn så dit hjem på din telefon, en tablet på væggen eller en hvilken som helst computer.",
+      "phone": {
+        "title": "Din telefon",
+        "text": "Åbn dit hjem i din telefons browser. Intet at installere."
+      },
+      "wall": {
+        "title": "En tablet på væggen",
+        "text": "Enhver tablet bliver en skærm på væggen for hele familien. Intet at installere."
+      },
+      "browser": {
+        "title": "Enhver computer derhjemme",
+        "text": "Åbn dit hjem i browseren, på enhver computer i huset."
+      },
+      "move": {
+        "title": "Flyt, når du vil",
+        "text": "Start på din bærbare eller pc, og flyt til en lille hub senere. Én sikkerhedskopi tager dine rum, regler, personer og historik med."
+      }
+    },
+    "yours": "Dit system",
+    "more": "Vælg din platform",
+    "releases": "Alle udgivelser på GitHub"
+  },
+  "screens": {
+    "eyebrow": "Hver dag",
+    "title": "Venligt for alle derhjemme",
+    "lead": "Enkelt som standard. Hver mulighed én kontakt væk.",
+    "label": "Skærme i HomeSM",
+    "tabs": {
+      "home": {
+        "tab": "Hjem",
+        "title": "Hele dit hjem på én skærm.",
+        "text": "Plantegningen, kameraerne, varmen og hvor alle er, oven på et billede, du vælger.",
+        "alt": "Startskærmen oven på et foto af en sø: plantegningen af stueetagen, et kort med familien på, kameraerne i haven og ved hoveddøren, en termostat og en lampe."
+      },
+      "garden": {
+        "tab": "På et foto",
+        "title": "Styr tingene lige der, hvor de er.",
+        "text": "Tag et foto af et rum eller haven, og sæt dets lamper, persienner og værdier på det.",
+        "alt": "Et foto af et hus og dets have med runde knapper på: lamperne, markisen, højttaleren, vandingen og temperaturen udenfor."
+      },
+      "look": {
+        "tab": "Dit eget udseende",
+        "title": "Alle gør den til deres egen.",
+        "text": "Hver person vælger farverne, billedet bag skærmen og kortene på den.",
+        "alt": "Et barns startskærm i violet oven på en farvekridttegning af en dinosaur: pligterne, det næste, soveværelset og dets lamper."
+      },
+      "rule": {
+        "tab": "En regel",
+        "title": "Regler af kort i et almindeligt sprog.",
+        "text": "Når dette sker, kun hvis det er sandt, så gør dette. Ingen kode at skrive.",
+        "alt": "En regel i den enkle visning: når, kun hvis, så."
+      },
+      "flow": {
+        "tab": "Som flow",
+        "title": "Den samme regel som et flow.",
+        "text": "Hvert trin, og hvor det fører hen, med de trin, du kan tilføje, ved siden af.",
+        "alt": "Den samme regel som et flow, med trinene til at tilføje ved siden af."
+      },
+      "history": {
+        "tab": "Historik",
+        "title": "Hver enhed husker.",
+        "text": "Dens værdier nu, og hvordan de har ændret sig det seneste døgn.",
+        "alt": "En klimasensor med sine værdier og 24 timers temperatur."
+      },
+      "phone": {
+        "tab": "På telefon",
+        "title": "Lavet til telefonen først.",
+        "text": "Det samme hjem i lommen, i enhver browser.",
+        "alt": "Stuen på en telefon: dens stemninger, dens lys og dens enheder."
+      }
+    },
+    "points": {
+      "builds": {
+        "title": "Startskærmen bygger sig selv",
+        "text": "Dit hjem dukker op rum for rum. Intet at arrangere først."
+      },
+      "rules": {
+        "title": "Regler af kort i et almindeligt sprog, ingen kode",
+        "text": "Vælg når, kun hvis og så. HomeSM tjekker reglen, når du gemmer den."
+      },
+      "people": {
+        "title": "Alle får deres egne rettigheder",
+        "text": "En gæst får ét rum. Et barn kan ikke åbne døren."
+      }
+    },
+    "pointsTech": {
+      "builds": {
+        "title": "Lagt an ud fra rummene og enhederne",
+        "text": "Startskærmen lægger hvert rum an ud fra enhederne i det. Hver person har sit eget layout til telefonen, en bred skærm og vægskærmen."
+      },
+      "rules": {
+        "title": "Regler tjekket, når du gemmer dem",
+        "text": "En regel, der ikke kan virke, afvises, før den kører, med hvert problem nævnt. Den samme regel åbner i fire visninger: enkel, avanceret, tekst og flow."
+      },
+      "people": {
+        "title": "Rettigheder for hver person, rum for rum",
+        "text": "Gæster, børn og administratorer får hver deres egne rettigheder, og hver ændring registrerer den regel, den person eller den knap, der stod bag."
+      }
+    },
+    "plan": {
+      "title": "Dit hjem set oppefra",
+      "lead": "Tegn hver etage én gang. Fra da af viser planen dit hjem, som det er lige nu.",
+      "label": "Tid på døgnet på planen",
+      "day": {
+        "tab": "Dag",
+        "text": "Om dagen kommer solen ind gennem de vinduer, der vender mod den.",
+        "alt": "Planen over et hus om dagen: garagen for sig selv ved siden af huset med en bil indenfor, køkkenet, stuen og entréen, sollys gennem vinduerne, terrassedøren åben, alle lamper slukket og postkassen ved vejen åben."
+      },
+      "night": {
+        "tab": "Nat",
+        "text": "Om natten lyser hver tændt lampe gulvet omkring sig op i sin egen farve.",
+        "alt": "Den samme etage om natten: lamperne tændt i varmhvid, orange, violet og turkis, skodden i stuen nede, køkkenvinduet åbent, garageporten lukket og postkassen lukket."
+      },
+      "points": {
+        "tap": {
+          "title": "Tryk på en lampe for at tænde eller slukke",
+          "text": "Tryk på en lampe på planen for at tænde eller slukke den. Hold på en enhed for at se, hvad den melder."
+        },
+        "state": {
+          "title": "Døre og vinduer, som de er",
+          "text": "Døre, vinduer, persienner og garageporten viser deres rigtige tilstand: åben eller lukket, hvor langt nede, låst eller ej. En sensor i postkassen viser, når posten er kommet."
+        },
+        "sun": {
+          "title": "Solen, hvor den virkelig er",
+          "text": "Angiv, hvor nord er, så kommer solen ind gennem de rigtige vinduer, efter dit hjems placering og tiden på døgnet. Fra skumringen bliver planen mørkere, så de tændte lamper træder frem."
+        }
+      },
+      "hood": {
+        "rooms": "Alle rum på en etage er på én plan: du ser dem alle på én gang og styrer hvert af dem derfra.",
+        "drawn": "Alle skærme og alle sikkerhedskopier har den samme plan.",
+        "place": "Du placerer en enhed ved at trække den fra listen over enheder, der ikke er på planen endnu. Rum, vægge, døre, vinduer, møbler og tekster tegnes på et gitter.",
+        "network": "En enheds kort kan vise dens netværk på planen: en linje fra der, hvor netværket starter, til hver af dets enheder, i farven for dens signal. Det virker for {zigbee}, {zwave}, {thread}, {bluetooth} og {wifi}.",
+        "floors": "Tegn så mange etager, som dit hjem har, hver med sin egen plan."
+      }
+    },
+    "wall": {
+      "title": "Enhver tablet bliver en vægskærm",
+      "lead": "Sæt en tablet op på væggen, så viser den én side af din startskærm og intet andet. En gæst kan tænde og slukke lyset, men kan ikke komme til indstillingerne.",
+      "label": "Hvor startskærmen vises",
+      "app": {
+        "tab": "I appen",
+        "text": "I appen har startskærmen menuen ved siden af sig, og alle dele af dit hjem er ét tryk væk.",
+        "alt": "Startskærmen i en browser: menuen ved siden af og plantegningen, kortet, kameraerne og en lampe oven på et foto af en sø."
+      },
+      "wall": {
+        "tab": "På væggen",
+        "text": "På væggen fylder startskærmen hele tabletten, med sin egen opstilling, større knapper og uden menuer. Låsen i hjørnet er vejen ud.",
+        "alt": "Vægskærmen på en tablet: klokken, vejret, plantegningen, det næste i dag og to lamper, ingen menu og en lås i det nederste hjørne."
+      },
+      "idle": {
+        "caption": "Når ingen rører den",
+        "alt": "Vægskærmen, når ingen rører den: et foto af en hytte ved en sø med klokkeslæt og dato i hjørnet."
+      },
+      "how": "Sådan bruger du det",
+      "steps": {
+        "start": "Log ind på tabletten, og åbn {settings} › {browser} › {panel}. Vælg, hvad det skal vise, {home} eller en side, du selv har lavet, og tryk på {make}. Eller åbn dit hjems adresse med {code} til sidst.",
+        "startSimple": "Log ind på tabletten, og åbn {settings} › {browser} › {panel}. Vælg, hvad det skal vise, {home} eller en side, du selv har lavet, og tryk på {make}.",
+        "use": "Det fylder skærmen ved første berøring og holder den tændt. Kort og knapper er større, og der er ingen menuer. Efter to minutter uden berøring viser det klokkeslæt og dato i stort format, eller om dagen dit hjems fotos ét efter ét. Mellem solnedgang og solopgang er det dæmpet, og et tryk gør det lysere i et minut.",
+        "leave": "Hold låsen i det nederste hjørne i to sekunder, og log ind for at forlade det. Eller indtast den pinkode, en administrator har givet panelet."
+      },
+      "hood": {
+        "address": "Åbn {home} for et panel med startskærmen eller {page} for en side, du selv har lavet. Indstillingerne viser den præcise adresse.",
+        "home": "http://<maskine>:{port}/?panel",
+        "page": "http://<maskine>:{port}/?panel=<side>",
+        "known": "En administrator kan gøre det til et panel, hubben kender, med et navn, sit eget layout og en pinkode på 4 til 8 cifre. Det kan starte på startskærmen, en side eller planen, og uret kan slås fra.",
+        "layouts": "I startskærmens editor kan hver slags skærm have sit eget layout: {phone}, {wide} og {panel}.",
+        "app": "Panelet er den samme webapp, i enhver moderne browser. Der er ingen separat app at installere."
+      }
+    }
+  },
+  "family": {
+    "eyebrow": "Familieliv",
+    "title": "Din families dag, i én app",
+    "lead": "Kalenderen, indkøbslisten og familiechatten bor ved siden af lyset og varmen. Alle ser det, der er deres.",
+    "leadTech": "Kalendere, lister og chat gemmes i selve hjemmet, på din egen hub, og regler kan bruge dem.",
+    "label": "Skærmbilleder fra familiens dag",
+    "tabs": {
+      "calendar": {
+        "tab": "Kalender",
+        "text": "Familiens uge: hver kalender i sin egen farve, hver begivenhed med sin person.",
+        "alt": "Kalenderens uge: skole, en tandlægetid, et teammøde, klaver, svømning og fodbold, hver kalender i sin egen farve og hver begivenhed med sin person."
+      },
+      "kids": {
+        "tab": "Børn",
+        "text": "Et barns egen visning: dagen som en vej, opgaver og stjerner.",
+        "alt": "Mias visning af sin dag: hvad der sker nu og bagefter, hendes dag som en vej og hendes opgaver med stjerner."
+      },
+      "chat": {
+        "tab": "Chat",
+        "text": "Familien snakker, og hjemmet kan også svare.",
+        "alt": "Familiens samtale i appens chat, med reaktioner på beskederne."
+      },
+      "lists": {
+        "tab": "Lister",
+        "text": "Én indkøbsliste til alle, opdelt i sektioner.",
+        "alt": "Indkøbslisten, opdelt i sektioner som frugt og grønt, med mængden af hver vare."
+      }
+    },
+    "points": {
+      "calendar": {
+        "title": "Én kalender til hele familien",
+        "text": "Alles begivenheder ét sted. Forbind de kalendere, du allerede bruger, og se, når to begivenheder støder sammen, før de gør det."
+      },
+      "kids": {
+        "title": "En visning lavet til børn",
+        "text": "Store billeder og få ord: hvad der sker nu og bagefter, opgaver med stjerner, og hvor mange gange man skal sove til en fødselsdag."
+      },
+      "chat": {
+        "title": "Chat med familien, og med hjemmet",
+        "text": "Snak med alle hjemme. Sig godnat til hjemmet, så gør det, hvad du har valgt, og svarer."
+      },
+      "alarm": {
+        "title": "Et vækkeur, der kender din dag",
+        "text": "Det vækker dig tidligere, når din første begivenhed er tidlig: din telefon viser alarmen, og lyset tændes langsomt."
+      }
+    },
+    "pointsTech": {
+      "calendar": {
+        "title": "Kalendere hjemme, holdt ens",
+        "text": "Dag, Uge, Måned og Kommende. Enhver CalDAV-server begge veje, din telefons egen kalenderapp, kalendere fra et delt link, helligdage og skoleferier, sammenstød markeret, og vejret, hvor en begivenhed finder sted."
+      },
+      "kids": {
+        "title": "Børnevisningen",
+        "text": "Den starter for et barn, og en vægskærm kan starte på den: nu og bagefter i en ring, der fyldes, pligter fra listerne med stjerner, og ”Læs højt for mig” på en højttaler i hjemmet."
+      },
+      "chat": {
+        "title": "Chat, som regler kan svare på",
+        "text": "Samtaler i familien, i grupper og mellem to, gemt på din hub. En regel hører en besked til hjemmet og svarer på den, med knapper, og venter på svaret."
+      },
+      "alarm": {
+        "title": "Et vækkeur med en færdig regel",
+        "text": "En alarm med Snooze og Stop, tidligere ved tidlige begivenheder, helligdage og ferier sprunget over, aldrig holdt tilbage af stille timer. ”Vågn sammen med hjemmet” tænder lyset langsomt, åbner persiennerne og varmer op på forhånd."
+      }
+    }
+  },
+  "energy": {
+    "eyebrow": "Energi",
+    "title": "Se, hvor din energi bliver af",
+    "lead": "El, gas og vand, dag for dag, med solen og batteriet, hvor du har dem.",
+    "leadTech": "Hver måler spørges én gang om, hvad den måler, og en opsummering af hver dag gemmes i hjemmet for altid: pr. enhed, pr. rum og pr. kilde, med din egen tarif.",
+    "alt": "Energisiden: en dags energi, ind fra nettet, solen og batteriet og ud til enhederne.",
+    "points": {
+      "where": {
+        "title": "Hvor den gik hen",
+        "text": "Et billede af dagen: ind fra nettet, solen og batteriet, ud til rummene og enhederne."
+      },
+      "most": {
+        "title": "Hvad der brugte mest",
+        "text": "De enheder og rum, der brugte mest, hvad der altid er tændt, og en besked, når noget står tændt."
+      },
+      "sun": {
+        "title": "Solen og batteriet",
+        "text": "Hvor meget af din energi der kom fra dit eget tag, og hvad batteriet gemte til om aftenen."
+      },
+      "hours": {
+        "title": "Bedre timer",
+        "text": "Aftenens plan nævner de bedste timer til vaskemaskinen, opvaskemaskinen og tørretumbleren."
+      }
+    },
+    "pointsTech": {
+      "where": {
+        "title": "Strømmen og totalerne",
+        "text": "Overblik, El, Rum, Gas, Vand og Nu, pr. dag, uge, måned, år eller afregningsperiode, sammenlignet med sidste år, med nettets andel med lavt CO₂-aftryk."
+      },
+      "most": {
+        "title": "Alarmer og grundforbrug",
+        "text": "Færdige alarmer, hver af dem først slået til, når du vælger den: efterladt tændt, måler stille, langt over det normale, vand løber, budget, effekt og faser. Grundforbruget findes af sig selv."
+      },
+      "sun": {
+        "title": "Sol, batterier og målere",
+        "text": "SMA, SolarEdge, KOSTAL og andre via SunSpec, Fronius, Tesla Powerwall 2 og Powerwall+, Huawei og Sungrow, OpenDTU, smarte P1-elmålere, og målere på Shelly, ESPHome, MQTT, Z-Wave og Matter."
+      },
+      "hours": {
+        "title": "Tariffer og planer",
+        "text": "Faste, efter tid på dagen eller pr. kvarter, med effektgebyrer; de bedste timer til hvidevarerne, mål og budgetter, og en strømjagt for børn."
+      }
+    }
+  },
+  "editors": {
+    "eyebrow": "Editorer",
+    "title": "Gør det til dit",
+    "lead": "Hver editor viser alt, hvad du kan tilføje, ét tryk væk.",
+    "label": "Editorer i HomeSM",
+    "home": {
+      "tab": "Startskærm",
+      "text": "Startskærmen i redigeringstilstand, med {add} åben.",
+      "alt": "Startskærmen i redigeringstilstand med galleriet med kort åbent: pligter, en regnradar, et kort over husstanden, det næste, et kamerabillede, en etage af plantegningen, et billede med betjening, en webside og kort lavet af andre.",
+      "figure": "Slags kort at tilføje",
+      "note": "Talt i kildekoden til {product} den {date}: de slags kort, der er i galleriet, chatkortet, som vises, mens chatten er slået til, og filterkortet, som {more} tilføjer.",
+      "points": {
+        "cards": {
+          "title": "Et kort til alt",
+          "text": "Enheder, rum, kameraer, et kort, plantegningen, et foto med betjening, prognosen, energi, lister og mere."
+        },
+        "pages": {
+          "title": "Dine egne sider og favoritter",
+          "text": "Tilføj en side til hver del af din dag, og sæt stjerne ved de kort, du vil have øverst."
+        },
+        "own": {
+          "title": "Alle indretter deres egen",
+          "text": "Hver person har sin egen skærm, med et layout til telefonen, en bred skærm og vægskærmen."
+        }
+      }
+    },
+    "rules": {
+      "tab": "Regler",
+      "text": "En regel i visningen {flow}, med alle slags trin at tilføje ved siden af.",
+      "textSimple": "En regel tegnet som et billede af dens trin, med alle slags trin, du kan tilføje, ved siden af.",
+      "alt": "En regel i visningen Forløb: ved solnedgang, hvis nogen er hjemme, dæmp lamperne i stuen, vent 10 minutter, luk så skodderne og giv besked til alle derhjemme. Trinene, der kan tilføjes, står til venstre.",
+      "figure": "Slags udløsere, betingelser og trin",
+      "note": "Talt i kildekoden til {product} den {date}: det, regeleditoren tilbyder at tilføje, de avancerede slags medregnet.",
+      "points": {
+        "views": {
+          "title": "Fire visninger af én regel",
+          "text": "Skift én regel mellem fire visninger: {simple}, {advanced}, {text} og {flow}."
+        },
+        "viewsSimple": {
+          "title": "Enkelt først, mere når du vil",
+          "text": "Start med en enkel visning af reglen. Skift til flere detaljer eller til et billede af dens trin, når du har lyst."
+        },
+        "blocks": {
+          "title": "Færdige byggeklodser",
+          "text": "Start fra en færdig regel, såsom lys der følger bevægelse, og udfyld de tomme felter."
+        },
+        "checked": {
+          "title": "Tjekket, mens du bygger",
+          "text": "HomeSM tjekker reglen, mens du bygger den, og nævner hvert problem, før den kører."
+        }
+      }
+    },
+    "plan": {
+      "tab": "Plantegning",
+      "text": "Planen efter {edit}: tegneværktøjerne og møblerne, der kan placeres.",
+      "alt": "Planeditoren: værktøjerne til at tegne rum, vægge, døre, vinduer, møbler, tekster og skraverede områder, møblerne, der kan placeres, såsom en seng, en sofa, en bil og en postkasse, husets stueetage og enhederne, der ikke er på planen endnu.",
+      "figure": "Møbler",
+      "note": "Talt i kildekoden til {product} den {date}: de møbler, planeditoren tilbyder.",
+      "points": {
+        "draw": {
+          "title": "Tegn på centimeteren",
+          "text": "Tegn rum og vægge på et gitter i centimeter. Hvert rum viser sit areal, mens du tegner."
+        },
+        "drawSimple": {
+          "title": "Tegn dit hjem",
+          "text": "Tegn rum, vægge, døre og vinduer på hver etage. Hvert rum viser sin størrelse, mens du tegner."
+        },
+        "follow": {
+          "title": "Døre og vinduer, der følger med",
+          "text": "Forbind en dør eller et vindue med sin sensor, og en persienne, en skodde eller garageporten med sin motor."
+        },
+        "followSimple": {
+          "title": "Døre og vinduer, som de er",
+          "text": "Par en dør eller et vindue med sin sensor og en persienne eller garageporten med sin motor, så viser planen dem åbne eller lukkede."
+        },
+        "drag": {
+          "title": "Træk enheder ind på den",
+          "text": "Enheder, der ikke er på planen endnu, venter i en liste ved siden af. Træk hver enkelt hen, hvor den er."
+        }
+      }
+    }
+  },
+  "unique": {
+    "eyebrow": "Ud over det sædvanlige",
+    "title": "Klarer det, andre går udenom",
+    "networks": {
+      "title": "Flere netværk af hver slags på én gang",
+      "text": "Op til {networks} Zigbee-netværk, ét pr. radio, med op til {devices} enheder i alt; op til {thread} Thread-netværk; ét Z-Wave-netværk pr. controller, flere side om side; flere Matter-netværk, hvert med sine egne nøgler."
+    },
+    "homes": {
+      "title": "Mange hjem i én app",
+      "text": "Op til {homes} hjem i én installation, hvert privat, såsom lejlighederne i en ejendom. Et hjem forbinder til hjem, der kører på andre maskiner, op til {links} forbindelser."
+    },
+    "diagram": "Én app når to hjem og en etageejendom. I det første hjem kører flere netværk af enheder side om side.",
+    "pause": "Sæt animationen af mange hjem på pause",
+    "drawing": {
+      "hub": "Hub",
+      "title": "Hjem",
+      "home": "Hjemme",
+      "cabin": "Sommerhus",
+      "parents": "Forældres lejlighed",
+      "office": "Kontor",
+      "building": "Ejendom",
+      "buildingTag_one": "Ejendom med {count} lejlighed",
+      "buildingTag_other": "Ejendom med {count} lejligheder",
+      "evening": "Aftenscene",
+      "heating": "Varme til {temp}",
+      "lightsOn": "Lys tændt",
+      "lightsOff": "Lys slukket",
+      "flats_one": "{count} lejlighed",
+      "flats_other": "{count} lejligheder"
+    },
+    "simple": {
+      "title": "Vokser med dit hjem og din familie",
+      "homes": {
+        "title": "Alle dine hjem i én app",
+        "text": "Dit hus, dine forældres lejlighed og et sommerhus, hver på sin egen hub, side om side i én app."
+      },
+      "devices": {
+        "title": "Plads til alle enheder",
+        "text": "Tilføj lamper, sensorer og kontakter, efterhånden som dit hjem vokser. En etageejendom passer også, hver lejlighed privat."
+      },
+      "replay": {
+        "title": "Prøv en regel på i går",
+        "text": "Se, hvad en ny regel ville have gjort i går, før du lader den køre."
+      },
+      "explain": {
+        "title": "Spørg hvorfor",
+        "text": "Spørg enhver lampe, hvorfor den tændte, og se den regel, den person eller den knap, der stod bag."
+      }
+    },
+    "replay": {
+      "title": "Test en regel mod i går",
+      "text": "Afspil en ny regel mod det, der virkelig skete, og se, hvad den ville have gjort, før du stoler på den."
+    },
+    "explain": {
+      "title": "Hver handling forklaret",
+      "text": "Spørg enhver enhed, hvorfor den ændrede sig. HomeSM viser den regel, den person eller den knap, der stod bag."
+    },
+    "linked": "Forbind et hjem, der kører på en anden maskine, såsom dine forældres lejlighed. Du ser og styrer det, det deler, og dets enheder kan være med i dine regler.",
+    "lan": "Over dit hjemmenetværk eller dit eget VPN",
+    "relay": "Via HomeSM Remote Link"
+  },
+  "ai": {
+    "eyebrow": "AI først",
+    "title": "Bygget til AI fra starten",
+    "lead": "{product} har en lokal MCP-server indbygget: en AI-assistent på dit hjemmenetværk arbejder med dit hjem via {count} værktøjer, med dine rettigheder og intet mere. Serveren er i testfasen nu.",
+    "simple": {
+      "title": "Spørg dit hjem med dine egne ord",
+      "lead": "Tal med en AI-assistent om dit hjem, som du ville tale med et menneske. Den gør kun det, du må, og spørger dig, før den låser en dør op eller åbner garagen. Det er i testfasen nu.",
+      "words": {
+        "title": "Kun det, du må",
+        "text": "Assistenten ser og gør kun det, du må, og du kan til enhver tid tage dens adgang fra den."
+      },
+      "ask": {
+        "title": "Den spørger, før den åbner",
+        "text": "Den spørger dig først, før den låser en dør op, slår alarmen fra eller åbner garagen."
+      },
+      "drafts": {
+        "title": "Idéer venter på dit ja",
+        "text": "Den kan foreslå en ny regel til dig. Intet sker, før du godkender den."
+      },
+      "step": {
+        "title": "Regler, der kan spørge en AI",
+        "text": "En regel kan stille en AI et spørgsmål som et af sine trin, med din egen AI-konto."
+      }
+    },
+    "chat": {
+      "label": "En eksempelsamtale med en AI-assistent om hjemmet",
+      "head": "Et eksempel med din AI-assistent",
+      "you": "Dig",
+      "assistant": "Assistent",
+      "tools": "Brugte værktøjer",
+      "q1": "Er der noget, der stadig er tændt nedenunder?",
+      "a1": "To ting er stadig tændt nedenunder: lyset i køkkenet og tv'et. Skal jeg slukke dem?",
+      "q2": "Åbn garagen.",
+      "a2": "Det kræver din bekræftelse at åbne garagen. HomeSM spørger dig nu.",
+      "confirm": "Åbn garageporten?",
+      "yes": "Bekræft",
+      "no": "Annullér"
+    },
+    "words": {
+      "title": "Dine rettigheder, registreret som assistentens",
+      "text": "En assistent handler med rettighederne for den person, der forbandt den, via et token, der er lavet under Indstillinger. Alt, hvad den gør, registreres som assistentens, på vegne af den person, og dens adgang kan til enhver tid trækkes tilbage."
+    },
+    "ask": {
+      "title": "Låse og alarmer venter på dig",
+      "text": "Kommandoer til låse, alarmer, garageporte og låger venter på personens bekræftelse. En assistent, der ikke kan spørge, afvises."
+    },
+    "drafts": {
+      "title": "Udkast venter på godkendelse",
+      "text": "En assistent laver et udkast til en regel, en rutine eller en scene. Et udkast gør intet, før en person godkender det."
+    },
+    "step": {
+      "title": "Et AI-trin i en regel",
+      "text": "Ét trin i en regel stiller en AI-model et spørgsmål, med din egen nøgle."
+    },
+    "protocol": "MCP-serveren er lokal: den er en del af {product} på din egen maskine og svarer AI-assistenter på dit hjemmenetværk, hver med et token, der er lavet under Indstillinger. Den er ikke åben mod internettet. MCP er den åbne protokol, som AI-assistenter som {claude} bruger; her kører den over {transport} på {endpoint}.",
+    "tools_one": "{count} værktøj:",
+    "tools_other": "{count} værktøjer:",
+    "typed": "Hver enhed er typet ud fra sine egenskaber og sin slags, så en model læser dit hjem ud fra typerne, ikke kun ud fra navnene.",
+    "contracts": "Andre programmer bruger det samme hjem via API'et, beskrevet som en [OpenAPI-kontrakt](api). [MCP-kontrakten](mcp) har detaljerne."
+  },
+  "runs": {
+    "eyebrow": "Arkitektur for 2027",
+    "title": "Passer sig selv",
+    "lead": "Hver del af HomeSM genstarter af sig selv, og hver ændring tjekkes, før den flettes ind.",
+    "simple": {
+      "eyebrow": "Bekymringsfrit",
+      "title": "Det passer på sig selv",
+      "lead": "Det genstarter det, der stopper, gemmer dit hjem i én sikkerhedskopi og fanger fejl, før de giver problemer.",
+      "restart": {
+        "title": "Hvis noget stopper, starter det igen",
+        "text": "Hver del passer på sig selv. Hvis en stopper, starter den igen af sig selv, og resten af dit hjem kører videre."
+      },
+      "checked": {
+        "title": "Fejl fanget tidligt",
+        "text": "En regel, der ikke kan virke, afvises, før den kører, med hvert problem nævnt."
+      },
+      "backup": {
+        "title": "Én fil gemmer det hele",
+        "text": "Dine rum, regler, personer og historik i én sikkerhedskopi, klar til at blive gendannet."
+      },
+      "updates": {
+        "title": "Du bestemmer over opdateringerne",
+        "text": "HomeSM fortæller dig, når der er en ny version. Tryk på ”Opdatér”, så tager det først en sikkerhedskopi af dit hjem og installerer derefter den nye version."
+      }
+    },
+    "restart": {
+      "title": "Et nedbrud genstarter én del",
+      "text": "Hver enhedsfamilie er sit eget program. Hvis et fejler, genstarter den del, aldrig hjemmet."
+    },
+    "offline": {
+      "title": "Virker uden internet",
+      "text": "Alt kører i dit hjem. Intet slukker det: intet licenstjek, ingen konto."
+    },
+    "backup": {
+      "title": "Én fil sikkerhedskopierer dit hjem",
+      "text": "Radionetværk medregnet. Gendan den på en maskine af samme slags med en Zigbee-radio af samme type, så forbliver dine enheder parret. Remote Link, telefoner og VPN skal bagefter forbindes igen."
+    },
+    "updates": {
+      "title": "Intet opdateres uden dig",
+      "text": "HomeSM siger, hvad der er nyt, hvor meget der skal hentes, og cirka hvor lang tid det tager. Tryk på ”Opdatér”, så tjekker det downloaden, tager en sikkerhedskopi af hjemmet og genstarter med den nye version."
+    },
+    "pq": {
+      "title": "Postkvante-sikkerhedstiltag",
+      "text": "HomeSM's egne forbindelser bruger en klassisk og en postkvante-nøgleudveksling sammen. Indstillinger viser for hver enhed, der er logget ind, om dens forbindelser udefra var postkvante-beskyttede, og én kontakt kan kræve det."
+    },
+    "aidev": {
+      "title": "Åbent for udvikling med AI",
+      "text": "Kontrakter, dokumenter og tjek er skrevet til både mennesker og AI-kodeværktøjer, så begge kan bygge videre på HomeSM."
+    },
+    "figures": {
+      "tests": "Automatiske tests",
+      "contracts": "Maskintjekkede kontrakter",
+      "apiPaths": "API-stier",
+      "crates": "Rust-crates"
+    },
+    "band": "Skrevet i Rust. Hver ændring består testene og kontrakterne, før den flettes ind.",
+    "open": "Kernen, webappen og modulsættet udgives som open source under {licence} med den første offentlige udgivelse.",
+    "openPublic": "Kernen, webappen og modulsættet er open source under {licence}.",
+    "doc": "Læs, [hvordan HomeSM er bygget](architecture).",
+    "note": "Talt i kildekoden til {product} den {date}: {tests} testfunktioner i dets Rust-crates, rækkerne i dets tabel over kontrakter, som dets fulde tjek beviser, stierne i dets OpenAPI-kontrakt og crates i dets workspace."
+  },
+  "networks": {
+    "eyebrow": "Netværk",
+    "title": "Taler alle de sprog, dine enheder taler",
+    "count": "Mange integrationer indbygget",
+    "several": "Flere netværk side om side",
+    "simple": {
+      "count": "Mange enhedsfamilier og tjenester indbygget",
+      "title": "Virker med de enheder, du har",
+      "lead": "Lys, sensorer og kontakter fra mange producenter arbejder sammen i én app.",
+      "kinds": {
+        "lights": "Lys og stik",
+        "heating": "Varme og radiatorventiler",
+        "blinds": "Persienner og skodder",
+        "locks": "Dørlåse",
+        "sensors": "Dør-, bevægelses- og lækagesensorer",
+        "buttons": "Knapper og kontakter",
+        "remotes": "Dine fjernbetjeninger",
+        "media": "Tv og højttalere"
+      }
+    }
+  },
+  "remote": {
+    "eyebrow": "Hvorfra som helst",
+    "title": "Nå dit hjem hvorfra som helst. Lad routeren være.",
+    "simple": {
+      "title": "Nå dit hjem, når du er væk",
+      "lead": "Sikkert og uden at ændre noget på din router.",
+      "own": {
+        "title": "Via en privat forbindelse",
+        "text": "Forbind din telefon med dit hjem via et privat netværk, som du sætter op én gang fra appens indstillinger."
+      },
+      "link": {
+        "title": "Remote Link",
+        "text": "Du skal ikke selv sætte noget op: ét klik, og du kan åbne dit hjem, uanset hvor i verden du er, via en forbindelse med postkvante-sikkerhed. Vi arbejder stadig på den, og den kan allerede testes."
+      }
+    }
+  }
+}

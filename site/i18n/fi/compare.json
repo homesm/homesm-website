@@ -1,0 +1,509 @@
+{
+  "meta": {
+    "title": "Älykotijärjestelmät vertailussa",
+    "description": "Mitä HomeSM sisältää valmiina verrattuna tyypilliseen suljettuun ja tyypilliseen avoimen lähdekoodin älykotijärjestelmään: käyttöönotto, näytöt, perhe-elämä, säännöt, energia, oikeudet, laitteet ja päivitykset, rivi riviltä."
+  },
+  "hero": {
+    "eyebrow": "Vertailu",
+    "title": "Katso, miten {product} pärjää vertailussa.",
+    "lead": "Mitä {product} sisältää valmiina ensimmäisestä illasta sähkölaskuun, kun rinnalla on tyypillinen suljettu ja tyypillinen avoimen lähdekoodin järjestelmä.",
+    "note": "Kumpikin muista sarakkeista edustaa lajinsa tyypillistä järjestelmää. [Näin vertailimme](how)"
+  },
+  "short": {
+    "label": "Lyhyesti: mitä kukin järjestelmä sisältää valmiina",
+    "rules": "Kokeile sääntöä turvallisesti ja löydä kiistelevät säännöt",
+    "all_one": "{count} vertailukohta",
+    "all_other": "Kaikki {count} vertailukohtaa"
+  },
+  "cols": {
+    "what": "Ominaisuus",
+    "closed": "Suljetut järjestelmät",
+    "open": "Muut avoimet järjestelmät",
+    "closedShort": "Suljetut",
+    "openShort": "Muut avoimet"
+  },
+  "marks": {
+    "yes": "Valmiina mukana",
+    "part": "Osittain tai rajoituksin",
+    "no": "Ei valmiina mukana"
+  },
+  "nav": {
+    "label": "Ominaisuusryhmät"
+  },
+  "fold_one": "{count} vertailukohta",
+  "fold_other": "{count} vertailukohtaa",
+  "groups": {
+    "start": {
+      "name": "Käyttöönotto",
+      "title": "Millä koneilla se toimii ja mitä se vaatii sinulta."
+    },
+    "screens": {
+      "name": "Näytöt",
+      "title": "Puhelin, tabletti, seinä."
+    },
+    "family": {
+      "name": "Perhe-elämä",
+      "title": "Muutakin kuin kytkimiä."
+    },
+    "rules": {
+      "name": "Säännöt",
+      "title": "Rakenna, tarkista, ymmärrä."
+    },
+    "energy": {
+      "name": "Energia",
+      "title": "Ei vain kulutus, vaan myös sen hinta."
+    },
+    "people": {
+      "name": "Ihmiset",
+      "title": "Kuka saa tehdä mitä, missä ja milloin."
+    },
+    "homes": {
+      "name": "Monta kotia",
+      "title": "Mökki, vanhemmat, kerrostalo."
+    },
+    "devices": {
+      "name": "Laitteet",
+      "title": "Tehty vuosiksi, ei yhdeksi kaudeksi."
+    },
+    "safe": {
+      "name": "Tehty kestämään",
+      "title": "Kun jokin menee pieleen."
+    },
+    "remote": {
+      "name": "Mistä tahansa",
+      "title": "Kodin ulkopuolelta ja tekoälyn kanssa, sinun ehdoillasi."
+    },
+    "build": {
+      "name": "Kehittäjille",
+      "title": "Rakenna sen päälle."
+    }
+  },
+  "rows": {
+    "runs": {
+      "what": "Toimii tietokoneella, joka sinulla jo on",
+      "ours": "Yksi pieni ohjelma Linuxille, Windowsille tai Dockerille",
+      "closed": "Maksullinen lisenssi; Windowsilla virtuaalikoneessa",
+      "open": "Windowsilla vain virtuaalikoneessa"
+    },
+    "phone": {
+      "what": "Vanha Android-puhelin tai -tabletti keskuksena",
+      "ours": "Yksi sovellus, Android 8:sta alkaen; radiot kotiverkon kautta"
+    },
+    "memory": {
+      "what": "Pieni korttitietokone, jossa on {board} muistia, riittää",
+      "ours": "HomeSM vie siitä alle {memory}",
+      "closed": "Vapaana oltava {needs}",
+      "open": "Vaatii vähintään {asks}"
+    },
+    "processors": {
+      "what": "Prosessorit, joille se on tehty"
+    },
+    "notext": {
+      "what": "Laitteet, huoneet ja säännöt määritetään sovelluksessa",
+      "ours": "Ei muokattavia tekstitiedostoja",
+      "open": "Jotkin laitteet ja ominaisuudet vaativat tekstitiedoston"
+    },
+    "account": {
+      "what": "Toimii ilman verkkotiliä",
+      "ours": "Nimi ja salasana, jotka pysyvät kotona",
+      "closed": "Tili tarvitaan käyttöönottoon",
+      "open": "Tilillä, joka pysyy kotona"
+    },
+    "offline": {
+      "what": "Toimii, vaikka internet katkeaisi",
+      "ours": "Kodin laitteet, säännöt ja sovellus",
+      "closed": "Kotona kyllä; pilviversio pysähtyy"
+    },
+    "free": {
+      "what": "Kaikki kodin toiminnot ovat ilmaisia",
+      "ours": "Ei maksumuureja, ei edes varmuuskopioissa",
+      "closed": "Sen pilvessä ilmainen {devices} laitteelle; muuten maksullinen"
+    },
+    "open": {
+      "what": "Avoin lähdekoodi",
+      "ours": "Myös radioiden ohjelmat"
+    },
+    "homescreen": {
+      "what": "Kotinäkymä, joka rakentuu itsestään huoneistasi",
+      "ours": "Valmis ensimmäisenä päivänä, muokattavissa mieleiseksesi",
+      "closed": "Huoneet listautuvat itsestään; kotinäkymän täytät itse"
+    },
+    "plan": {
+      "what": "Elävä pohjapiirros",
+      "ours": "Piirretään sovelluksessa: huonekalut, hehkuvat lamput ja ikkunoista paistava aurinko",
+      "closed": "Vain yhteisön sovelluksilla",
+      "open": "Tuot kuvan ja asetat jokaisen kuvakkeen käsin"
+    },
+    "radar": {
+      "what": "Ihmisten liikkeet pohjapiirroksessa",
+      "ours": "Suorana tutka-anturista, ei koskaan tallenneta"
+    },
+    "wall": {
+      "what": "Vanha tabletti seinäpaneelina",
+      "ours": "Missä tahansa selaimessa: PIN-koodi, kello, perheen kuvat ja himmennys yöllä",
+      "closed": "Koko näytön tila tableteille tai oma ohjauslaite",
+      "open": "Täysi kioskitila vain iPadissa ja iPhonessa"
+    },
+    "menu": {
+      "what": "Oma valikko jokaiselle henkilölle, ryhmälle ja näyttötyypille",
+      "closed": "Jokaisella puhelimella on oma kotinäkymänsä",
+      "open": "Jokainen järjestää oman sivupalkkinsa"
+    },
+    "chat": {
+      "what": "Perheen chat, jossa koti on mukana",
+      "ours": "Koti kertoo, kysyy ja vastaa ilman ulkopuolista palvelua",
+      "closed": "Vain ilmoituksia, joihin voi vastata"
+    },
+    "calendar": {
+      "what": "Perheen kalenteri",
+      "ours": "Merkitsee päällekkäiset tapahtumat ja näyttää tapahtumapaikan sään",
+      "closed": "Vain yhteisön sovelluksilla",
+      "open": "Tapahtumien lisäys, muokkaus ja toisto; ei varoita päällekkäisistä"
+    },
+    "caldav": {
+      "what": "Kodin kalenterit puhelimesi omassa kalenterissa",
+      "ours": "Androidissa ilmaisella sovelluksella; iPhonessa vielä testattavana"
+    },
+    "lists": {
+      "what": "Ostokset ja kotityöt",
+      "ours": "Kauppareissutila; kotitöihin vuorot, tähdet ja palkinnot",
+      "closed": "Vain yhteisön sovelluksilla",
+      "open": "Tavalliset tehtävälistat"
+    },
+    "kids": {
+      "what": "Lapset-näkymä",
+      "ours": "Isot kuvat, päivän tehtävät tähtineen ja päivä ääneen luettuna"
+    },
+    "holidays": {
+      "what": "Pyhäpäivät ja koululomat",
+      "ours": "Valmiina, mukana {countries} maan koululomat",
+      "closed": "Vain yhteisön sovelluksilla",
+      "open": "Pyhäpäivät; koululomat vain muutamasta maasta"
+    },
+    "wake": {
+      "what": "Herätys, joka seuraa kalenteria",
+      "ours": "Soi aikaisemmin, kun tapahtuma on aikaisin; vapaapäivänä hiljaa",
+      "closed": "Herätykset viikonpäivän mukaan; eivät huomioi kalenteria"
+    },
+    "flow": {
+      "what": "Piirrä sääntö kulkukaaviona, myös puhelimella",
+      "ours": "Näyttää myös, miten sääntö toimi testissä tai viime yönä",
+      "closed": "Verkkosovelluksessa, ei puhelinsovelluksessa",
+      "open": "Kaavio näyttää vain, mitä sääntö on tehnyt"
+    },
+    "views": {
+      "what": "Sama sääntö useassa näkymässä",
+      "ours": "Yksinkertainen, laaja, kulkukaavio ja teksti; yhteen tehty muutos näkyy kaikissa",
+      "closed": "Kaksi erillistä editoria",
+      "open": "Visuaalinen editori ja teksti"
+    },
+    "checked": {
+      "what": "Säännöt tarkistetaan ennen tallennusta",
+      "ours": "Puuttuvat laitteet, väärät arvot ja yksiköt, kukin merkittynä paikalleen",
+      "closed": "Merkitsee rikkinäiset kortit ja yhteydet",
+      "open": "Kentät tarkistetaan; puuttuva laite näkyy vasta, kun sääntö suoritetaan"
+    },
+    "dry": {
+      "what": "Kokeile sääntöä kytkemättä mitään",
+      "ours": "Näyttää jokaisen vaiheen, ei lähetä mitään",
+      "closed": "Testiajo kytkee oikeita laitteita",
+      "open": "Ehdot näkyvät reaaliajassa; testiajo kytkee oikeita laitteita"
+    },
+    "replay": {
+      "what": "Kokeile sääntöä kuluneeseen viikkoon",
+      "ours": "Näyttää kodin tallentamista tiedoista, milloin se olisi käynnistynyt"
+    },
+    "versions": {
+      "what": "Säännön aiemmat versiot",
+      "ours": "Muutokset lauseina kerrottuna ja paluu aiempaan",
+      "closed": "Vain yhteisön sovelluksella"
+    },
+    "waits": {
+      "what": "Odottava sääntö kestää uudelleen­käynnistyksen",
+      "ours": "Jatkuu siitä, mihin jäi",
+      "closed": "Odotus katoaa",
+      "open": "Odotus katoaa"
+    },
+    "fight": {
+      "what": "Löytää kaksi sääntöä, jotka kiistelevät samasta laitteesta",
+      "ours": "Kertoo molemmat säännöt, laitteen ja kuinka usein"
+    },
+    "skip": {
+      "what": "”Ei tänä iltana”: ohita yksi suunniteltu kerta, kuten auton lataus",
+      "ours": "Yksi painallus illan energiasuunnitelmassa, ja sen voi perua",
+      "closed": "Kytke sääntö pois ja muista kytkeä se takaisin",
+      "open": "Kytke sääntö pois ja muista kytkeä se takaisin"
+    },
+    "hunches": {
+      "what": "Ehdottaa sääntöjä tottumustesi perusteella",
+      "ours": "Päätellään kotona yöllä, ilman tekoälyä"
+    },
+    "mode": {
+      "what": "Kodin tila: kotona, poissa, yö tai loma",
+      "ours": "Vaihtuu asukkaiden mukaan; kalenteri voi aloittaa loman",
+      "closed": "Kotona, poissa tai nukkumassa, kullekin erikseen",
+      "open": "Kotona tai poissa, kullekin erikseen; tilat vain hälytysjärjestelmän kanssa"
+    },
+    "emptying": {
+      "what": "Ilman puhelinta kotona olevaa ei luulla lähteneeksi",
+      "ours": "Koti voi odottaa, kunnes sen anturit ovat hiljaa",
+      "closed": "Vain yhteisön sovelluksilla",
+      "open": "Rakennat sen itse"
+    },
+    "quiet": {
+      "what": "Hiljaiset tunnit koko kodille",
+      "ours": "Säännöt himmentävät valot, hiljentävät äänet ja viestivät äänettömästi"
+    },
+    "adaptive": {
+      "what": "Päivänvalon mukaan toimivat valot",
+      "ours": "Valitse valot, sääntöä ei tarvita",
+      "closed": "Vain yhteisön sovelluksilla",
+      "open": "Vanha ominaisuus, määritetään tekstitiedostossa"
+    },
+    "roomlight": {
+      "what": "Liikkeen mukaan toimivat valot ilman säännön tekemistä",
+      "ours": "Yksi näkymä kullekin huoneelle",
+      "closed": "Aikataulu, jossa on liike-ehto",
+      "open": "Mallipohja yksinkertaiselle säännölle"
+    },
+    "needsnet": {
+      "what": "Kertoo, mitkä säännöt tarvitsevat internetiä",
+      "open": "Merkitsee vain integraatiot"
+    },
+    "why": {
+      "what": "Vastaa kysymykseen ”Miksi näin kävi?”",
+      "ours": "Sen takana oleva sääntö, henkilö tai painike",
+      "closed": "Kertoo säännön, ei sen vaiheita"
+    },
+    "devcost": {
+      "what": "Jokaisen laitteen ja huoneen kulut",
+      "ours": "Rahana, kunkin tunnin hinnalla",
+      "closed": "Laitteille, ei huoneille",
+      "open": "Kodille rahana, laitteille kilowattitunteina"
+    },
+    "alwayson": {
+      "what": "Mitä koti kuluttaa ympäri vuorokauden",
+      "ours": "Pohjakulutus ja mitä se maksaa vuodessa",
+      "closed": "Yksittäisten laitteiden valmiustila"
+    },
+    "bill": {
+      "what": "Tarkistaa sähköyhtiön laskun",
+      "ours": "Syötä lasku ja katso, missä se poikkeaa"
+    },
+    "budget": {
+      "what": "Kuukausibudjetti",
+      "ours": "Kertoo hyvissä ajoin, mihin kuukausi on menossa",
+      "closed": "Vain yhteisön sovelluksilla",
+      "open": "Vain ennuste muutamalta sähköyhtiöltä"
+    },
+    "tariffs": {
+      "what": "Todellinen tariffisi",
+      "ours": "Kiinteä hinta, aikasähkö, varttihinta, perusmaksu, tehomaksu, ylijäämäsähkön myynti",
+      "closed": "Kiinteä hinta tai tuntihinta ja ylijäämäsähkön myynti",
+      "open": "Hinta tai hinta-anturi sekä kiinteät kulut"
+    },
+    "besttime": {
+      "what": "Illan paras aika pyykin- ja astianpesukoneelle sekä kuivausrummulle",
+      "ours": "Aurinkosähkösi ennusteen tai tuntihintojen mukaan",
+      "closed": "Ehtoja halvoille tunneille; säännön rakennat itse",
+      "open": "Vain halvimman tunnin anturit muutamalta sähköyhtiöltä"
+    },
+    "estimates": {
+      "what": "Mittarittomien laitteiden kulutus",
+      "ours": "Mittaamalla: kytkee ne pois ja päälle ja lukee kodin mittaria",
+      "closed": "Tunnetut mallit tai itse syöttämäsi watit"
+    },
+    "letter": {
+      "what": "Rivi joka viikko, kirje joka kuukausi",
+      "ours": "Mikä muuttui ja mitkä kaksi laitetta ovat sen takana",
+      "closed": "Vain kaavioita; mitään ei lähetetä"
+    },
+    "alerts": {
+      "what": "Valmiit energiavaroitukset",
+      "ours": "Ota haluamasi käyttöön: päälle jäänyt laite, valuva vesi, heikko aurinkotuotto",
+      "closed": "Ylikuormittunut vaihe, hiljentynyt mittari",
+      "open": "Ovista ja savusta, ei energiasta"
+    },
+    "import": {
+      "what": "Aiempi energiankulutus sähköyhtiösi tiedostosta",
+      "ours": "Lukee yhtiön asiakassivujen tiedoston, enintään {years} vuotta taaksepäin",
+      "open": "Muutaman sähköyhtiön verkkotileiltä, ei tiedostosta"
+    },
+    "correct": {
+      "what": "Korjaa väärä mittarilukema",
+      "ours": "Nollaa tai jaa tunneille, ja sen voi perua",
+      "closed": "Poista koko päivä",
+      "open": "Syötä oikea arvo"
+    },
+    "games": {
+      "what": "Energiansäästö perheen pelinä",
+      "ours": "Sähköjahti lapsille, säästötunti kaikille"
+    },
+    "rights": {
+      "what": "Oikeudet huoneittain ja laitteittain",
+      "ours": "Katselu, käyttö, määritys tai kaikki",
+      "closed": "Neljä roolia koko kodille",
+      "open": "Ylläpitäjä tai ei"
+    },
+    "protected": {
+      "what": "Lukot, hälytykset ja autotallin ovet vaativat oman oikeuden",
+      "ours": "Lapset käyttävät lamppuja, eivät oven lukkoa",
+      "open": "Enintään koodi, jos lukossa on sellainen"
+    },
+    "hours": {
+      "what": "Oikeudet tietyiksi päiviksi ja tunneiksi",
+      "ours": "Siivooja: vain tiistaiaamuisin",
+      "closed": "Vain vieraille, koko kotiin",
+      "open": "Vain ovikoodit Matter-lukoissa"
+    },
+    "groups": {
+      "what": "Henkilöryhmät ja alaryhmät, joille oikeudet periytyvät",
+      "ours": "Viikonloppuvieraat saavat tehdä saman kuin kaikki vieraat ja enemmänkin",
+      "closed": "Neljä kiinteää roolia"
+    },
+    "places": {
+      "what": "Ihmisten liikkeistä ei jää kartalle jälkeä",
+      "ours": "Vain viimeisin paikka muistissa, sitä ei koskaan tallenneta",
+      "closed": "Ei karttaa; puhelin kertoo vain, ollaanko kotona vai poissa",
+      "open": "Pysyy kotona, mutta säilyy historiassa {days} päivää"
+    },
+    "unlock": {
+      "what": "Lukon avaaminen, kun joku tulee kotiin",
+      "ours": "Kysyy tulijalta; mikään ei aukea ilman hänen lupaansa",
+      "closed": "Kysymyksen rakennat itse",
+      "open": "Mallipohja kysymykselle; loput rakennat itse"
+    },
+    "homes": {
+      "what": "Siirry sovelluksessa kodista toiseen",
+      "ours": "Ohjaa toimistoa, kesämökkiä tai vanhempiesi asuntoa; enintään {homes} lähekkäistä kotia voi jakaa yhden keskuksen",
+      "closed": "Kyllä, mutta jokainen koti tarvitsee oman keskuksen tai lisenssin",
+      "open": "Kyllä, puhelinsovelluksessa; jokainen koti tarvitsee oman asennuksen"
+    },
+    "flats": {
+      "what": "Kerrostalo",
+      "ours": "Sisään- ja poismuutot sekä koko talon yhteiset laitteet"
+    },
+    "linked": {
+      "what": "Kodit, jotka jakavat valittuja laitteita",
+      "ours": "Reaaliajassa, toiselle kodille antamillasi oikeuksilla",
+      "closed": "Omien keskuksiensa välillä, vähemmillä toiminnoilla",
+      "open": "MQTT:n kautta, määritetään tekstitiedostossa"
+    },
+    "replace": {
+      "what": "Vaihda rikkoutunut laite uuteen",
+      "ours": "Uusi perii nimen, huoneen, säännöt, näkymät ja historian",
+      "closed": "Vain saman mallin Zigbee-laitteet",
+      "open": "Automaattisesti yhdelle laiteperheelle, muille käsin"
+    },
+    "networks": {
+      "what": "Jopa {networks} Zigbee-verkkoa yhtä aikaa",
+      "ours": "Kullakin oma radio, esimerkiksi yksi joka kerroksessa",
+      "closed": "Yksi",
+      "open": "Yksi valmiina; useampi vaatii lisäpalvelimia"
+    },
+    "takeover": {
+      "what": "Tuo Zigbee-verkko toisesta järjestelmästä ilman uutta paritusta",
+      "ours": "Suoraan radiotikulta tai vanhan järjestelmän varmuuskopiosta",
+      "closed": "Vain saman merkin vanhemmasta keskuksesta",
+      "open": "Vain itse tekemästään varmuuskopiosta"
+    },
+    "netmap": {
+      "what": "Katso, miten laitteet yhdistyvät radioverkossa",
+      "ours": "Zigbee ja Thread, pohjapiirroksessa",
+      "closed": "Taulukko kehittäjätyökaluissa",
+      "open": "Zigbee ja Z-Wave, kaaviona"
+    },
+    "describe": {
+      "what": "Lisää tuntematon laite ohjelmoimatta",
+      "ours": "HTTP, MQTT tai Modbus editorissa, joka kokeilee sitä laitteella",
+      "closed": "Vain yleiset Zigbee- ja Z-Wave-laitteet",
+      "open": "MQTT sovelluksessa; HTTP ja Modbus tekstitiedostossa"
+    },
+    "silent": {
+      "what": "Apua, kun laite lakkaa vastaamasta",
+      "ours": "Opastus vaihe vaiheelta tai tarkistuslista",
+      "closed": "Varoittaa; korjauksen aloitat itse",
+      "open": "Näyttää syyn ja mistä lähtien"
+    },
+    "undo": {
+      "what": "Muutosten peruminen",
+      "ours": "Useimmat kodin muutokset, enintään vuoden ajalta",
+      "closed": "Vain, kun editori on auki",
+      "open": "Vain, kun editori on auki"
+    },
+    "crash": {
+      "what": "Yhden integraation kaatuminen ei pysäytä muita",
+      "ours": "Kukin toimii erikseen ja käynnistetään uudelleen",
+      "closed": "Kukin sovellus toimii erikseen",
+      "open": "Useimmat virheet eivät leviä, mutta kaikki jakavat saman prosessin"
+    },
+    "backup": {
+      "what": "Ilmainen varmuuskopio radioverkkoineen",
+      "ours": "Yksi painallus, yksi tiedosto",
+      "closed": "Käsin USB:n kautta; jokaöiset maksavat erikseen",
+      "open": "Myös Zigbee; Z-Wave-tikku tallennetaan erikseen"
+    },
+    "updates": {
+      "what": "Päivitykset vain silloin, kun sinä sanot",
+      "ours": "Mikään ei päivity itsestään",
+      "closed": "Automaattiset, kunnes kytket ne pois",
+      "open": "Kyllä, paitsi yksi järjestelmän osa, joka päivittyy itsestään"
+    },
+    "vpn": {
+      "what": "Tavoita koti muualta ilman tilausta",
+      "ours": "Tailscale, oma WireGuard-palvelin tai dynaaminen DNS, määritetään sovelluksessa",
+      "closed": "Valmistajansa pilven kautta",
+      "open": "Dynaaminen DNS on valmiina, VPN vaatii lisäohjelman"
+    },
+    "aidraft": {
+      "what": "Tekoälyn kirjoittamat säännöt odottavat hyväksyntääsi",
+      "ours": "Luonnos ei tee mitään, ennen kuin hyväksyt sen",
+      "closed": "Ne tulevat voimaan heti",
+      "open": "Ne tulevat voimaan heti"
+    },
+    "airights": {
+      "what": "Tekoälyavustaja, jolla on vain sinun oikeutesi",
+      "ours": "Lisäksi lukot, hälytykset ja autotallin ovet vaativat vahvistuksesi",
+      "closed": "Kirjautuu sisään sinuna",
+      "open": "Tarkistaa tilisi, mutta tuntee vain kaksi tasoa"
+    },
+    "anylang": {
+      "what": "Kirjoita integraatio millä kielellä tahansa",
+      "ours": "Oma ohjelmansa dokumentoidun protokollan takana",
+      "closed": "JavaScript, TypeScript tai Python",
+      "open": "Python; muut kielet MQTT:n tai API:n kautta"
+    },
+    "openapi": {
+      "what": "API OpenAPI-tiedostona",
+      "ours": "Tarkistettu käynnissä olevaa ohjelmaa vasten",
+      "closed": "Dokumentoitu, omassa muodossaan"
+    },
+    "cards": {
+      "what": "Muiden tekemät kortit",
+      "ours": "Kukin kehyksessä, josta ei pääse käsiksi muuhun",
+      "closed": "Widgetit sen sovelluskaupasta",
+      "open": "Pääsevät käsiksi koko sivuun"
+    }
+  },
+  "how": {
+    "eyebrow": "Näin vertailimme",
+    "title": "Mikä lasketaan mukaan ja mikä ei.",
+    "one": {
+      "title": "Tyypillinen järjestelmä kumpaakin lajia",
+      "text": "Kumpikin muista sarakkeista kuvaa lajinsa tyypillistä järjestelmää sellaisena kuin se oli {date}. Muut saattavat osata enemmän tai vähemmän."
+    },
+    "addons": {
+      "title": "Vain se, mikä on valmiina mukana",
+      "text": "Yhteisön lisäosat voivat täyttää joitakin aukkoja kaikissa järjestelmissä. Niitä ei lasketa mukaan."
+    },
+    "doubt": {
+      "title": "Epäselvissä tapauksissa muiden eduksi",
+      "text": "Jos merkin voisi tulkita kahdella tavalla, muut ovat saaneet paremman."
+    },
+    "off": {
+      "title": "Osa odottaa sinua",
+      "text": "Osa siitä, mitä {product} sisältää valmiina, kuten chat ja Energia, on pois päältä, kunnes otat sen käyttöön."
+    },
+    "wrong": "Onko jokin tieto väärä tai vanhentunut? [Kerro siitä GitHubissa](github)."
+  }
+}

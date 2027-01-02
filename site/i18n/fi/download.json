@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "title": "Lataa",
+    "description": "Missä HomeSM toimii, mitä lataat, mitä laitteistoa se tarvitsee ja miten tarkistat latauksen."
+  },
+  "hero": {
+    "eyebrow": "Lataa",
+    "title": "Toimii sillä, mitä sinulla jo on",
+    "lead": "Yksi arkisto sisältää koko HomeSM:n: ohjelman, sen radio-ohjelmat ja verkkosovelluksen, eikä muita ohjelmistoja tarvitse asentaa. Asenna se keskukseen tai tietokoneelle, joka sinulla jo on, ja avaa kotisi selaimessa. Tiliä ei tarvita. Macilla radio-ohjelmat ovat vielä tulossa.",
+    "version": "Versio {version}",
+    "released": "Julkaistu {date}",
+    "notes": "Julkaisutiedot",
+    "notYet": "Ensimmäistä julkista julkaisua valmistellaan. [Asennusohje](install) näyttää, miten se asennetaan."
+  },
+  "platforms": {
+    "eyebrow": "Alustat",
+    "title": "Valitse alustasi",
+    "lead": "Valitse alusta nähdäksesi, mitä lataat, vaiheet ja mikä siinä on erilaista.",
+    "elsewhere": "Puhelimella? Avaa kotisi puhelimen selaimessa. HomeSM itse toimii jokaisella alustalla, jolla on tässä merkintä {ready}, myös vanhalla Android-puhelimella.",
+    "label": "Alustat",
+    "yours": "Sinun järjestelmäsi",
+    "get": "Mitä lataat",
+    "file": "Tiedosto",
+    "size": "Koko",
+    "download": "Lataa",
+    "github": "Lataa {github}ista",
+    "sizes": "{date} koottujen tiedostojen koot; julkaistut tiedostot voivat olla erikokoisia.",
+    "steps": "Vaiheet",
+    "different": "Mikä tässä on erilaista",
+    "guide": "Kaikki komennot asennusohjeessa",
+    "docs": "Lisää HomeSM:n käyttöohjeissa",
+    "image": "Minimaalinen image x86-64:lle ja 64-bittiselle ARMille, GitHubin julkisessa rekisterissä jokaisen julkaisun myötä.",
+    "imageLink": "Katso komento",
+    "nothing": "Ei mitään ladattavaa. Seinäpaneeli on verkkosovellus, joka on auki tabletin selaimessa.",
+    "later": "Lisää alustoja"
+  },
+  "docker": {
+    "eyebrow": "Kontit",
+    "title": "Käytä sitä Dockerissa",
+    "lead": "Minimaalinen image: HomeSM ja sen verkkosovellus, ei mitään muuta, ei edes komentotulkkia. Se toimii tavallisena käyttäjänä ja säilyttää kotisi volyymissa.",
+    "registry": "Jokainen julkaisu, ensimmäisestä alkaen, vie imagen GitHubin julkiseen rekisteriin. Sen lataamiseen ei tarvita tiliä.",
+    "label": "Docker-komento",
+    "image": "{image} on uusin vakaa image. Kotisi säilytetään volyymissa {volume}, joka säilyy kontin jälkeenkin.",
+    "network": "Julkaistun portin takana HomeSM ei kuule laitteita, jotka ilmoittavat itsestään. Linux-koneella {host} portin {port} sijaan ratkaisee asian.",
+    "more": "HomeSM:n käyttö Dockerissa"
+  },
+  "hardware": {
+    "eyebrow": "Laitteisto",
+    "title": "Koneet, joilla se toimii",
+    "lead": "Pieni keskus, tietokone tai vanha puhelin, joka sinulla jo on, riittää.",
+    "caption": "Koneet, joilla HomeSM toimii",
+    "machine": "Kone",
+    "chip": "Piiri",
+    "memory": "Muisti",
+    "none": "Ei tiedossa",
+    "radios": "Mitä radio tarvitsee",
+    "radiosLead": "HomeSM tavoittaa laitteet radion kautta: keskukseen sisäänrakennetun, USB-tikun tai verkossasi olevan koordinaattorin. Androidissa se on aina verkossasi oleva. Wi-Fi- ja Ethernet-laitteet eivät tarvitse mitään lisää.",
+    "linux": "Thread ja Matter-laitteiden käyttöönotto Bluetoothin kautta vaativat Linuxin."
+  },
+  "box": {
+    "eyebrow": "Paketin sisältö",
+    "title": "Mitä paketissa on",
+    "lead": "Yksi arkisto sisältää kaiken. Ei tiliä eikä pilveä.",
+    "core": {
+      "title": "Ydin",
+      "text": "Yksi ohjelma pitää sisällään kotisi: laitteet, huoneet, säännöt, ihmiset ja heidän oikeutensa, historian ja varmuuskopiot."
+    },
+    "app": {
+      "title": "Verkkosovellus",
+      "text": "Sovellus jokaiselle näytölle, ytimen tarjoamana. Avaa se puhelimesi, tablettisi tai tietokoneesi selaimessa."
+    },
+    "radios": {
+      "title": "Radio-ohjelmat",
+      "text": "Zigbee, Z-Wave, Matter ja Thread sekä Tailscale ja WireGuard, joilla tavoitat kotisi muualta. Jokainen toimii omana ohjelmanaan, ja pysähtynyt ohjelma käynnistetään uudelleen. Mac-versiossa niitä ei vielä ole."
+    },
+    "account": {
+      "title": "Ei tiliä",
+      "text": "Otat kotisi käyttöön omalla koneellasi. Ensimmäinen luomasi henkilö on sen ylläpitäjä."
+    },
+    "cloud": {
+      "title": "Ei pilveä",
+      "text": "Kotisi toimii omalla koneellasi ja jatkaa toimintaansa, vaikka internet olisi irti."
+    },
+    "updates": {
+      "title": "Päivitykset",
+      "text": "HomeSM kertoo uudesta versiosta: mitä uutta siinä on, paljonko ladataan ja kauanko se suunnilleen kestää. Mitään ei asenneta, ennen kuin painat ”Päivitä”. Silloin HomeSM tekee kodistasi varmuuskopion, asentaa version ja käynnistyy uudelleen. Androidissa ladataan uusi sovellus, ja Android kysyy sinulta ennen sen asentamista."
+    }
+  },
+  "verify": {
+    "eyebrow": "Tarkistussummat",
+    "title": "Tarkista latauksesi",
+    "lead": "Jokainen julkaisu luettelee jokaisen tiedostonsa tarkistussumman tiedostossa {sums} tiedostojen vieressä. Suorita latauksesi kansiossa:",
+    "label": "Tarkista tarkistussummat",
+    "ok": "Se kirjoittaa {ok} jokaisen täsmäävän tiedoston viereen.",
+    "windows": "Windowsissa PowerShell näyttää tiedoston tarkistussumman. Vertaa sitä tiedoston riviin tiedostossa {sums}.",
+    "windowsLabel": "Tiedoston tarkistussumma Windowsissa",
+    "origin": "GitHub kirjaa myös, missä kukin tiedosto on koottu. GitHubin omalla komentorivityökalulla voit tarkistaa, että tiedosto on tehty HomeSM:n lähdekoodista sen omassa julkaisutyönkulussa:",
+    "originLabel": "Tarkista, missä tiedosto on koottu",
+    "updates": "Kun HomeSM asentaa päivityksen itse, et tarvitse mitään tästä: se hakee tiedoston vain omasta repositoriostaan GitHubissa, tarkistaa sen SHA-512-tarkistussumman eikä asenna mitään, mikä ei täsmää."
+  },
+  "needs": {
+    "eyebrow": "Vaatimukset",
+    "title": "Tarvittava muisti ja tila",
+    "lead": "Koko koti vie alle {memory} muistia, eikä ohjelmaa, jota et käytä, ladata. Tyypillinen avoin kodin automaatiojärjestelmä vaatii koneen, jossa on vähintään {gb}{note}.",
+    "memory": "Koko kodin muisti, kun kaikki radio-ohjelmat ovat käynnissä",
+    "disk": "Levytila kaikkine radio-ohjelmineen",
+    "download": "Lataus, järjestelmän mukaan"
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "title": "Downloaden",
+    "description": "Waar HomeSM op draait, wat je downloadt, welke hardware het nodig heeft en hoe je een download controleert."
+  },
+  "hero": {
+    "eyebrow": "Downloaden",
+    "title": "Draait op wat je al hebt",
+    "lead": "Eén archief bevat heel HomeSM: het programma, de radioprogramma's en de web-app, zonder andere software om te installeren. Zet het op een hub of op een computer die je al hebt, en open je huis in de browser. Je hebt geen account nodig. Op een Mac komen de radioprogramma's nog.",
+    "version": "Versie {version}",
+    "released": "Uitgebracht op {date}",
+    "notes": "Release-opmerkingen",
+    "notYet": "De eerste publieke release wordt voorbereid. De [installatiegids](install) laat zien hoe die geïnstalleerd zal worden."
+  },
+  "platforms": {
+    "eyebrow": "Platforms",
+    "title": "Kies je platform",
+    "lead": "Kies er een om te zien wat je downloadt, de stappen, en wat daar anders is.",
+    "elsewhere": "Op een telefoon? Open je huis in de browser van je telefoon. HomeSM zelf draait op elk platform dat hier {ready} heeft, ook op een oude Android-telefoon.",
+    "label": "Platforms",
+    "yours": "Jouw systeem",
+    "get": "Wat je downloadt",
+    "file": "Bestand",
+    "size": "Grootte",
+    "download": "Downloaden",
+    "github": "Downloaden van {github}",
+    "sizes": "Groottes van de bestanden gebouwd op {date}; de gepubliceerde bestanden kunnen afwijken.",
+    "steps": "Stappen",
+    "different": "Wat hier anders is",
+    "guide": "Elke opdracht in de installatiegids",
+    "docs": "Meer in Running HomeSM",
+    "image": "Een minimale image voor x86-64 en ARM 64-bit, bij elke release in de openbare registry van GitHub.",
+    "imageLink": "Bekijk de opdracht",
+    "nothing": "Niets te downloaden. Het wandpaneel is de web-app, open in de browser van de tablet.",
+    "later": "Meer platforms"
+  },
+  "docker": {
+    "eyebrow": "Containers",
+    "title": "Draai het in Docker",
+    "lead": "Een minimale image: HomeSM en de web-app, en verder niets, zelfs geen shell. Hij draait als gewone gebruiker en bewaart je huis in een volume.",
+    "registry": "Elke release publiceert de image in de openbare registry van GitHub, te beginnen met de eerste. Je hebt geen account nodig om hem te downloaden.",
+    "label": "De Docker-opdracht",
+    "image": "{image} is de nieuwste stabiele image. Je huis wordt bewaard in het volume {volume}, dat langer meegaat dan de container.",
+    "network": "Achter een gepubliceerde poort hoort HomeSM geen apparaten die zichzelf aankondigen. Op een Linux-machine lost {host} in plaats van {port} dat op.",
+    "more": "HomeSM in Docker draaien"
+  },
+  "hardware": {
+    "eyebrow": "Hardware",
+    "title": "De machines waarop het draait",
+    "lead": "Een kleine hub, een computer of een oude telefoon die je al hebt is genoeg.",
+    "caption": "De machines waarop HomeSM draait",
+    "machine": "Machine",
+    "chip": "Chip",
+    "memory": "Geheugen",
+    "none": "Niet opgegeven",
+    "radios": "Wat een radio nodig heeft",
+    "radiosLead": "HomeSM bereikt apparaten via een radio: een die in de hub zit, een USB-stick, of een coördinator op je netwerk. Op Android is het altijd die op je netwerk. Apparaten op wifi en ethernet hebben niets extra's nodig.",
+    "linux": "Thread, en Matter-apparaten instellen via Bluetooth, hebben Linux nodig."
+  },
+  "box": {
+    "eyebrow": "In de doos",
+    "title": "Wat er in de doos zit",
+    "lead": "Eén archief bevat alles. Geen account, en geen cloud.",
+    "core": {
+      "title": "De kern",
+      "text": "Eén programma bevat je huis: apparaten, kamers, regels, mensen en hun rechten, geschiedenis en back-ups."
+    },
+    "app": {
+      "title": "De web-app",
+      "text": "De app voor elk scherm, geleverd door de kern. Open hem in de browser van je telefoon, tablet of computer."
+    },
+    "radios": {
+      "title": "De radioprogramma's",
+      "text": "Zigbee, Z-Wave, Matter en Thread, en Tailscale en WireGuard om je huis van buitenaf te bereiken. Elk draait als eigen programma, en een programma dat stopt wordt opnieuw gestart. De Mac-build heeft ze nog niet."
+    },
+    "account": {
+      "title": "Geen account",
+      "text": "Je stelt je huis in op je eigen machine. De eerste persoon die je aanmaakt is de beheerder."
+    },
+    "cloud": {
+      "title": "Geen cloud",
+      "text": "Je huis draait op je machine en blijft werken zonder internet."
+    },
+    "updates": {
+      "title": "Updates",
+      "text": "HomeSM laat je weten dat er een nieuwe versie is: wat er nieuw is, hoeveel er wordt gedownload en hoelang het ongeveer duurt. Er wordt niets geïnstalleerd tot je op ‘Bijwerken’ drukt. Dan maakt HomeSM een back-up van je huis, installeert de versie en start opnieuw. Op Android wordt de nieuwe app gedownload en vraagt Android het je voordat die wordt geïnstalleerd."
+    }
+  },
+  "verify": {
+    "eyebrow": "Controlesommen",
+    "title": "Controleer je download",
+    "lead": "Elke release vermeldt de controlesom van elk bestand in {sums}, naast de bestanden. Voer in de map van je download uit:",
+    "label": "Controleer de controlesommen",
+    "ok": "Het schrijft {ok} naast elk bestand dat klopt.",
+    "windows": "Op Windows toont PowerShell de controlesom van een bestand. Vergelijk die met de regel van het bestand in {sums}.",
+    "windowsLabel": "De controlesom van een bestand op Windows",
+    "origin": "GitHub legt ook vast waar elk bestand is gebouwd. Met de eigen opdrachtregeltool van GitHub kun je controleren dat een bestand is gemaakt uit de broncode van HomeSM, door de releaseworkflow ervan:",
+    "originLabel": "Controleer waar een bestand is gebouwd",
+    "updates": "Als HomeSM zelf een update installeert, heb je dit allemaal niet nodig: het haalt het bestand alleen uit zijn eigen repository op GitHub, controleert de SHA-512-controlesom en installeert niets wat niet klopt."
+  },
+  "needs": {
+    "eyebrow": "Vereisten",
+    "title": "Geheugen en ruimte die het nodig heeft",
+    "lead": "Een heel huis gebruikt minder dan {memory} geheugen, en een programma dat je niet gebruikt wordt niet geladen. Een doorsnee open domoticasysteem vraagt om een machine met {gb} of meer{note}.",
+    "memory": "Het geheugen van een heel huis, met elk radioprogramma aan",
+    "disk": "De ruimte op schijf, met elk radioprogramma",
+    "download": "De download, afhankelijk van het systeem"
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "meta": {
+    "title": "Integrációk és a Piactér",
+    "description": "Hogyan kapcsolja össze a HomeSM az eszközeidet a beépített integrációival, mi az a Piactér, hogyan telepíthetsz róla, és hogyan oszthatod meg, amit készítettél."
+  },
+  "hero": {
+    "eyebrow": "Piactér",
+    "title": "Sok minden beépítve, és nyitva mindenki előtt.",
+    "lead": "Az integrációkkal csatlakoztatod az eszközeidet és a szolgáltatásaidat. A HomeSM részei, így semmit sem kell keresned vagy telepítened. A Piactér mindenki előtt nyitva áll: oszd meg, amit készítettél, és használd, amit mások készítettek."
+  },
+  "parts": {
+    "eyebrow": "Két rész",
+    "title": "Beépítve vagy a Piactérről.",
+    "questions": {
+      "what": "Mi ez",
+      "who": "Ki készíti",
+      "run": "Hogyan működik",
+      "get": "Hogyan jutsz hozzá",
+      "update": "Hogyan frissül"
+    },
+    "builtin": {
+      "title": "Beépített integrációk",
+      "what": "A HomeSM azon része, amely egyfajta eszközzel vagy szolgáltatással beszél. Ez lehet egy vezeték nélküli szabvány, például a Bluetooth, egyetlen gyártó lámpái vagy egy online naptár.",
+      "who": "A HomeSM projekt. Minden kiadásban benne vannak.",
+      "run": "Mindegyik külön kis program, és csak akkor fut, ha be van kapcsolva. Ha az egyik meghibásodik, a szabályaid és az alkalmazás tovább működnek.",
+      "get": "Már ott vannak. Válaszd ki a hozzáadandó eszközt, és a HomeSM bekapcsolja, ami kell hozzá.",
+      "update": "A HomeSM-mel együtt."
+    },
+    "market": {
+      "title": "A Piactér",
+      "what": "Hasznos dolgok, amelyeket másoknak készítettek: egy alkalmazás, egy eszköz leírása vagy egy kész szabály.",
+      "who": "Bárki. Minden elemnél látszik, ki készítette, és hogy a HomeSM-től vagy a közösségtől származik-e.",
+      "run": "A leírást vagy a receptet a HomeSM beolvassa, és maga végzi el a munkát. A Piactér alkalmazásai olyan programok, amelyek a HomeSM mellett futnak.",
+      "get": "Nyisd meg az alkalmazásban a {path} oldalt, válassz egy elemet, és nyomd meg a {install} gombot.",
+      "update": "Az alkalmazás felajánlja az új verziót, és te döntesz."
+    }
+  },
+  "builtin": {
+    "eyebrow": "Beépítve",
+    "title": "Egy szabvány, sok gyártó.",
+    "lead": "Közös szabvány például a Matter, a Zigbee, a {zwave} és az MQTT. Az ezeket használó eszközöknek nem kell saját integráció, bárki is gyártotta őket. A saját nyelvüket beszélő eszközöknek és szolgáltatásoknak itt külön integrációjuk van.",
+    "groups": {
+      "standards": "Szabványok",
+      "home": "Az otthonodban",
+      "media": "Zene és tévé",
+      "energy": "Energia",
+      "network": "A hálózatod",
+      "services": "Szolgáltatások"
+    },
+    "kinds": {
+      "lights": "Lámpák és LED-szalagok",
+      "plugs": "Konnektorok és kapcsolók",
+      "sensors": "Érzékelők",
+      "cameras": "Kamerák",
+      "infrared": "Infravörös távirányítók",
+      "speakers": "Hangszórók",
+      "tvs": "Tévék",
+      "music": "Zenegyűjtemények",
+      "solar": "Napelemes inverterek",
+      "batteries": "Otthoni akkumulátorok",
+      "meters": "Okosmérők",
+      "chargers": "Elektromosautó-töltők",
+      "routers": "Routerek",
+      "servers": "Otthoni szerverek",
+      "printers": "Nyomtatók",
+      "vpn": "VPN",
+      "presence": "Telefonok a Wi-Fi-n",
+      "calendars": "Naptárak",
+      "weather": "Időjárás",
+      "prices": "Áramárak",
+      "messages": "Üzenetek",
+      "radio": "Rádióadók"
+    },
+    "more": "A [dokumentáció](docs) megnevezi a gyártókat és a modelleket, és leírja, melyiket hogyan csatlakoztathatod.",
+    "later": "Néhány további is elkészült, és később nyílik meg: van, amelyik a gyártónál való regisztrációra vár, és van, amelyik a gyártó feltételeinek átnézésére."
+  },
+  "market": {
+    "eyebrow": "A Piactérről",
+    "title": "Taníts valami újat az otthonodnak.",
+    "lead": "A leírások és a receptek olyan információk, amelyeket a HomeSM beolvas. A Piactér alkalmazásai mások programjai: csak akkor telepítsd őket, ha megbízol abban, aki készítette őket.",
+    "descriptions": {
+      "title": "Eszközleírások",
+      "text": "Olyan eszközt adnak hozzá, amelyet a HomeSM még nem ismer. A leírás megmondja, hogyan olvasható és vezérelhető az eszköz az otthoni hálózatodon.",
+      "example": "Például: egy fogyasztásmérő a biztosítékszekrényben."
+    },
+    "recipes": {
+      "title": "Receptek",
+      "text": "A recept egy szabály üres helyekkel. Írd be a saját lámpáidat, érzékelőidet és időpontjaidat, és máris működik az otthonodban.",
+      "example": "Például: felkapcsolódik a lámpa, ha valaki mozog."
+    },
+    "code": {
+      "title": "Alkalmazások",
+      "text": "Mások által írt programok, amelyek eszközöket adnak az otthonodhoz. Egy ilyen alkalmazás mindent megtehet a gépeden, amit a HomeSM, és ezt a HomeSM a telepítés előtt meg is mondja. Az alkalmazások 64 bites Linuxon futnak, például egy SMHUB-on vagy egy Raspberry Pi-n."
+    }
+  },
+  "how": {
+    "eyebrow": "Így működik",
+    "title": "Egy otthonból minden otthonba.",
+    "lead": "A Piactér egy nyilvános lista a GitHubon. Nincs benne fizetés, és a telepítéshez fiók sem kell.",
+    "make": {
+      "title": "Készítés",
+      "text": "Írj le egy eszközt, vagy állíts össze egy szabályt az alkalmazásban, és próbáld ki otthon."
+    },
+    "share": {
+      "title": "Megosztás",
+      "text": "Nyomd meg a {share} gombot. Az alkalmazás ellenőrzi, amit készítettél, és megnyit a GitHubon egy már kitöltött űrlapot. Pipáld ki a négyzetet, és küldd el."
+    },
+    "review": {
+      "title": "Ellenőrzés",
+      "text": "Egy automatikus ellenőrzés dönt. Ha valami nem jó, az űrlapod alá írja, mit kell kijavítani."
+    },
+    "publish": {
+      "title": "Közzététel",
+      "text": "Megjelenik a Piactéren, rajta a neveddel."
+    },
+    "install": {
+      "title": "Telepítés",
+      "text": "Egy otthon rendszergazdája kiválasztja az alkalmazásban. Az otthon még egyszer ellenőrzi a fájlt, és hozzáadja."
+    },
+    "repo": "A Piactér tárolója",
+    "hood": "Az otthonod a katalógus által megadott címről tölti le az elem fájlját, legfeljebb annyit olvas be belőle, amekkora méretet a katalógus megad, és semmit sem használ fel belőle, ha az SHA-256-ja és a hossza nem egyezik a katalógusban szereplővel. Az archívumot a memóriában olvassa, és soha nem csomagolja ki. Egy leírást a leírt eszközök modulja ellenőriz, és visszautasítja azt a protokollt, amelyet nem ő futtat, például a Zigbee-t vagy a Mattert. Egy recept ugyanazon az ellenőrzésen megy át, mint minden szabály. Az otthon nyilvántartja az általa telepített fájlokat, így egy frissítés vagy eltávolítás csak azokat érinti, és amit magad változtattál meg, az a tiéd marad.",
+    "formats": "Hogyan írj meg egy elemet: [a Piactér formátuma](marketplace) és [eszközleírások](descriptions)."
+  },
+  "own": {
+    "eyebrow": "Készíts sajátot",
+    "title": "Add hozzá, ami hiányzik.",
+    "lead": "Mindenki talál magának megfelelő módot, egy rövid fájl kitöltésétől a programírásig.",
+    "describe": {
+      "title": "Írj le egy eszközt",
+      "text": "Programozás nélkül. A hálózatodon lévő, HTTP-t, MQTT-t vagy Modbust beszélő eszközhöz. A leírást megoszthatod a Piactéren."
+    },
+    "program": {
+      "title": "Csatlakoztasd a programodat",
+      "text": "Bármilyen programozási nyelven. MQTT-n keresztül jelenti be az eszközeit, és azok ugyanúgy megjelennek az alkalmazásban, mint a többi."
+    },
+    "module": {
+      "title": "Írj integrációt",
+      "text": "Egy új eszközcsaládhoz, a modulkészletünkkel. Futtasd a saját otthonodban, vagy oszd meg a Piactéren alkalmazásként."
+    },
+    "api": {
+      "title": "Használd az API-t",
+      "text": "A saját szkripted vagy programod olvassa és vezérli az otthont, de csak azokkal a jogosultságokkal, amelyeket megadsz neki."
+    },
+    "guide": "Minden lehetőség, lépésről lépésre"
+  }
+}

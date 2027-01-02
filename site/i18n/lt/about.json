@@ -1,0 +1,245 @@
+{
+  "meta": {
+    "title": "Apie",
+    "description": "HomeSM, nepriklausomo atvirojo kodo išmaniųjų namų projekto, istorija: kaip jis prasidėjo, kas juo rūpinsis, kas jam svarbu ir kaip HomeSM Remote Link bei ši svetainė elgiasi su tavo duomenimis."
+  },
+  "hero": {
+    "eyebrow": "Apie",
+    "title": "Viskas prasidėjo nuo vieno mažo valdiklio",
+    "lead": "{product} reiškia {name}. Tai nepriklausoma atvirojo kodo išmaniųjų namų sistema, namuose naudojama nemokamai."
+  },
+  "story": {
+    "eyebrow": "Mūsų istorija",
+    "title": "Kaip atsirado {product}",
+    "hub": {
+      "title": "Vienas valdiklis, vienas kuklus planas",
+      "first": "Pradžia buvo mažas išmaniųjų namų valdiklis SMHUB ir paprastas noras: programinė įranga, kuri jame viena pati galėtų valdyti namus. Planas buvo kuklus: įjungti šviesą, nuskaityti jutiklius ir tilpti į labai mažos plokštės atmintį.",
+      "second": "Būtent tas paskutinis punktas nulėmė visa, kas buvo toliau. Kai atminties mažai, apie kiekvieną naują dalyką pagalvoji du kartus ir iš pirmo karto padarai jį kaip reikia."
+    },
+    "appetite": {
+      "title": "Vienas dalykas vedė prie kito",
+      "first": "Paskui šviesa veikė, ir mums prireikė taisyklių, kurios pasako, kodėl suveikė. Taisyklės veikė, ir mums prireikė namų plano, kuriame jas matytume. Po plano atsirado pirkinių sąrašai, tada kalendorius, nes ir namai turi žinoti, kada prasideda mokslo metai, pokalbiai šeimai, vaikams skirtas rodinys ir puslapis, kuris rodo, kur keliauja energija.",
+      "second": "Viso to niekas neplanavo. Kiekvienas veikiantis dalykas parodydavo, ko dar trūksta."
+    },
+    "whole": {
+      "title": "Valdiklis tapo per mažas",
+      "first": "Vieną dieną tai jau nebebuvo programinė įranga vienam valdikliui. Ji veikė ir kompiuteryje, susikalbėjo su daugelio gamintojų įrenginiais ir tapo visa išmaniųjų namų sistema. Todėl gavo savo vardą: {product}."
+    }
+  },
+  "join": {
+    "eyebrow": "Prisidėk",
+    "title": "Durys atviros",
+    "lead": "Padėti {product} gali kiekvienas, iš bet kur ir tuo, ką moka. Programuoti mokėti nebūtina.",
+    "build": {
+      "title": "Kurk",
+      "body": "Rašyk kodą, aprašyk įrenginį, kurio {product} dar nepažįsta, arba suprojektuok plokštę ar korpusą."
+    },
+    "shape": {
+      "title": "Tobulink",
+      "body": "Nupiešk ekraną, supaprastink sakinį arba padėk programėlei aiškiai kalbėti tavo kalba."
+    },
+    "try": {
+      "title": "Išbandyk",
+      "body": "Naudok savo namuose ir papasakok, kas nepavyko ir ko norėtų tavo šeima."
+    },
+    "share": {
+      "title": "Dalykis",
+      "body": "Parašyk vadovą, padėk kaimynams prijungti pirmąją lempą arba pasidalyk tuo, ką žinai apie energiją, saugą ar bendrą projekto kūrimą."
+    },
+    "state": "Nori padėti, o gal turi idėją? Projektas gyvena GitHub platformoje, ten ir parašyk."
+  },
+  "values": {
+    "eyebrow": "Vertybės",
+    "title": "Kas mums svarbu",
+    "lead": "{product} remiasi viena idėja: dideli namai, o išteklių – vos truputis. Ją įgyvendina šeši dalykai.",
+    "lean": {
+      "title": "Užtenka beveik nieko",
+      "body": "Visiems namams užtenka mažiau nei {memory} atminties. Pakanka mažo valdiklio arba kompiuterio, kurį jau turi."
+    },
+    "own": {
+      "title": "Veikia su tuo, ką jau turi",
+      "body": "Tinka nešiojamasis ar stalinis kompiuteris, Raspberry Pi, {smhub} arba NAS su {docker}. Vienas atsarginės kopijos failas perkelia namų kambarius, taisykles ir istoriją iš vieno į kitą."
+    },
+    "friendly": {
+      "title": "Patogu visiems namuose",
+      "body": "Iš pradžių viskas paprasta, o visos parinktys atsiveria vienu jungikliu. Pradžios ekranas susidėlioja pats, o taisyklės sudaromos iš kortelių, parašytų paprastais žodžiais."
+    },
+    "more": {
+      "title": "Gali tai, ką kitur tenka apeiti",
+      "body": "Keli {zigbee}, {zwave} ir {thread} tinklai vienu metu, daug namų vienoje programėlėje, taisyklės, išbandomos su vakarykšte diena, ir kiekvieno veiksmo paaiškinimas."
+    },
+    "ai": {
+      "title": "Nuo pat pradžių sukurta ir DI",
+      "body": "Kiekvienas įrenginys ir kiekviena reikšmė turi tipą, todėl DI modelis gali suprasti namus. Asistentas turi tiek teisių, kiek ir tu, ne daugiau, o spynoms, signalizacijai ir garažo vartams pirma reikia tavo patvirtinimo. Ir pats projektas atviras kūrimui su DI."
+    },
+    "itself": {
+      "title": "Pasirūpina pati savimi",
+      "body": "Kiekviena dalis yra atskira programa ir pati pasileidžia iš naujo. Sistema veikia ir be interneto, ir niekas jos neišjungs: nėra nei licencijos tikrinimo, nei paskyros. Kiekvieną taisyklę ji patikrina prieš paleisdama, o prieš kiekvieną naujinį sukuria atsarginę kopiją."
+    }
+  },
+  "source": {
+    "eyebrow": "Kodas",
+    "title": "Atvirasis kodas",
+    "lead": "{product} branduolys, žiniatinklio programėlė ir modulių kūrimo rinkinys bus atvirojo kodo, pagal {licence} licenciją.",
+    "leadPublic": "{product} branduolys, žiniatinklio programėlė ir modulių kūrimo rinkinys yra atvirojo kodo, pagal {licence} licenciją.",
+    "code": {
+      "title": "Branduolys, žiniatinklio programėlė ir modulių kūrimo rinkinys",
+      "soon": "Jų saugyklos atsivers kartu su pirmąja vieša versija. Tada galėsi perskaityti kiekvieną eilutę ir viską susikurti iš kodo.",
+      "public": "Jų saugyklos viešos: perskaityk kiekvieną eilutę ir viską susikurk iš kodo."
+    },
+    "market": {
+      "title": "Prekyvietė",
+      "body": "{product} programėlių, įrenginių aprašų ir receptų sąrašas viešoje saugykloje. Dalytis savo įrašais per formą bus galima, kai atsivers prekyvietė.",
+      "link": "Prekyvietė GitHub platformoje"
+    }
+  },
+  "association": {
+    "title": "Asociacija",
+    "first": "Steigiame ne pelno siekiančią asociaciją, kuri valdys {product} ir panašius projektus: {association} ({site}).",
+    "second": "Kiekviena Remote Link prenumerata padeda projektui augti: ji visa, šimtu procentų, skiriama jo plėtrai."
+  },
+  "remote": {
+    "eyebrow": "Nuotolinė prieiga",
+    "title": "Kas yra {link}",
+    "lead": "{product} tavo namus valdo ir be jo, nemokamai ir be paskyros. Remote Link yra priedas tam laikui, kai tavęs nėra namie.",
+    "first": "Tai ryšys su tavo namais vienu paspaudimu iš bet kurios pasaulio vietos. Paspaudi „Prijungti šiuos namus“, patvirtini savo el. paštą, ir namai gauna savo adresą. Maršrutizatoriuje nieko nustatyti nereikia.",
+    "second": "Ryšį užmezga patys tavo namai, o tarpinis serveris jį perduoda toliau ir negali jo perskaityti. Greta klasikinio apsikeitimo raktais veikia ir postkvantinis. Remote Link dar kuriame, bet išbandyti jį jau galima.",
+    "more": "Kaip veikia Remote Link",
+    "date": "{date} versija.",
+    "privacy": {
+      "title": "Privatumas",
+      "lead": "Vienu sakiniu: tavo namai lieka namuose, o mes saugome tik tai, ko reikia jiems prijungti.",
+      "home": {
+        "title": "Kas lieka tavo namuose",
+        "text": "Tavo įrenginiai, istorija, taisyklės, namų žmonės ir jų slaptažodžiai lieka tavo įrangoje. Niekas iš to mūsų nepasiekia."
+      },
+      "keep": {
+        "title": "Ką saugome mes",
+        "text": "Tavo el. pašto adresą, o kiekvienų prijungtų namų – pavadinimą, kompiuterio modelį, {product} versiją, adresą, prenumeratą ir per mėnesį perduotų duomenų kiekį. Kai moki, dar ir atsiskaitymo adreso šalį."
+      },
+      "relay": {
+        "title": "Ką mato tarpinis serveris",
+        "text": "Kurių namų ieškoma, kiek duomenų praeina ir, kol ryšys veikia, iš kokio interneto adreso jis ateina. Turinys užšifruotas visą kelią iki tavo namų. Tarpinis serveris negali jo nei perskaityti, nei pakeisti. Jis išsaugo tik du skaičius: duomenų kiekį ir prisijungimų skaičių."
+      },
+      "helpers": {
+        "title": "Kas mums padeda",
+        "text": "{aws} teikia paskyrų paslaugą Vokietijoje ir siunčia prisijungimo kodus; užklausa gali praeiti per vieną iš jos vietų kitoje šalyje. {hetzner} prižiūri tarpinius serverius Vokietijoje. {stripe} priima mokėjimus, todėl tavo kortelės duomenys mūsų niekada nepasiekia."
+      },
+      "cookies": {
+        "title": "Slapukai",
+        "text": "Paskyros puslapiai naudoja tik tuos slapukus, kurių reikia prisijungti ir sumokėti. Niekas nesekamas, duomenys neparduodami, reklamos nėra. Saugodamiesi nuo piktnaudžiavimo, apie valandą skaičiuojame bandymus prisijungti, bet tavo interneto adreso nesaugome."
+      },
+      "public": {
+        "title": "Ką gali matyti bet kas",
+        "text": "Tavo namų adresas yra atsitiktinis pavadinimas su sertifikatu, kurį išduoda {letsencrypt}. Kaip ir visi žiniatinklio sertifikatai, jis įrašytas viešame sąraše. Sąrašas rodo adresą ir nieko apie tai, kas ten gyvena."
+      },
+      "long": {
+        "title": "Kiek laiko saugome",
+        "text": "Kol neištrini paskyros: tada tavo el. pašto adresas ir namai pašalinami iškart. Techniniai žurnalai ištrinami po 30 dienų, atsarginės kopijos – po 35. Įrašas apie tai, kas buvo daryta, be tavo el. pašto adreso, lieka dvejus metus, o atsitiktinis pašalintų namų pavadinimas – vienus metus. {stripe} sąskaitas saugo tiek, kiek reikalauja įstatymai. Jei prisijungimo kodo nepavyko tau pristatyti arba jis buvo pažymėtas kaip šlamštas, {aws} palieka tavo el. pašto adresą sąraše adresų, kuriais neberašo."
+      },
+      "rights": {
+        "title": "Tavo teisės",
+        "text": "Gali paklausti, kas apie tave saugoma, paprašyti tai pataisyti ar ištrinti, pasiimti duomenis arba nesutikti, kad jie būtų naudojami. Taip pat gali pasiskųsti savo gyvenamosios šalies duomenų apsaugos institucijai."
+      },
+      "who": {
+        "title": "Kas atsakingas",
+        "text": "Kol projektas {product} neturi savo teisinės formos, Remote Link siūlome per savo partnerį. Už šiuos duomenis atsako šis partneris: {company}. Pašto adresas: {address}."
+      }
+    },
+    "terms": {
+      "title": "Naudojimo sąlygos",
+      "lead": "Šios sąlygos taikomos tik Remote Link. Pačiai {product} galioja jos atvirojo kodo licencija.",
+      "what": {
+        "title": "Ką gauni",
+        "text": "Tavo namai gauna savo adresą, ir gali juos pasiekti iš bet kur, kol jie veikia ir yra prisijungę prie interneto. Remote Link kol kas skirtas išbandyti, todėl dar gali keistis, sustoti ar neveikti."
+      },
+      "account": {
+        "title": "Tavo paskyra",
+        "text": "Prisijungi savo el. pašto adresu ir juo atsiųstu kodu. Saugok tą pašto dėžutę: kas gali ją skaityti, gali ir prisijungti. Prijunk tik savo namus arba tuos, kurių savininkas sutinka, iš viso iki 20."
+      },
+      "price": {
+        "title": "Kiek kainuoja",
+        "text": "Moki už kiekvienus namus, kas mėnesį arba kasmet. [Kaina](price) nurodyta Remote Link puslapyje, o visa suma su mokesčiais rodoma dar prieš mokėjimą. Prenumerata atsinaujina pati, kol jos neatšauki."
+      },
+      "cancel": {
+        "title": "Atšaukimas",
+        "text": "Atšaukti gali bet kada paskyros puslapiuose. Tada Remote Link veikia iki apmokėto laikotarpio pabaigos, ir daugiau nieko nenuskaičiuojama. Jei pašalini namus ar ištrini paskyrą, paslauga baigiasi iškart, o pinigai už likusį laikotarpį negrąžinami, išskyrus toliau aprašytas 14 dienų. Patys tavo namai veikia kaip veikę."
+      },
+      "withdraw": {
+        "title": "Jei persigalvoji",
+        "text": "Vartotojai Europos Sąjungoje gali atsisakyti sutarties per 14 dienų nuo užsisakymo, nenurodydami priežasties, ir atgauti pinigus. Jei tavo prašymu pradėjome iškart, moki tik už dienas iki atsisakymo. Užtenka laiško toliau nurodytu adresu."
+      },
+      "failed": {
+        "title": "Jei mokėjimas nepavyksta",
+        "text": "Mokėjimas bandomas dar kartą, o tavo namai pasiekiami dar 14 dienų. Po to prieiga iš kitur sustoja, kol mokėjimas pavyksta."
+      },
+      "fair": {
+        "title": "Sąžiningas naudojimas",
+        "text": "Kiekvieniems namams per mėnesį skirta 50\u00a0GB duomenų. Viršijus šį kiekį, ryšys iki mėnesio pabaigos lėtesnis, bet niekada nenutraukiamas. Neatakuok ir neperkrauk paslaugos ir nenaudok jos niekam, kas prieštarauja įstatymams."
+      },
+      "promise": {
+        "title": "Ko negalime pažadėti",
+        "text": "Remote Link ryšys gali nutrūkti. Nesikliauk vien juo, kai kalbama apie pavojaus signalus, medicinos poreikius ar bet ką, dėl ko kas nors galėtų nukentėti. Visiškai atsakome už žalą, kurią padarome tyčia ar dėl didelio neatsargumo, ir visur, kur to reikalauja įstatymai. Kitais atvejais, kiek leidžia įstatymai, neatsakome už paprastą neatsargumą, netiesioginę žalą ar negautą pelną."
+      },
+      "changes": {
+        "title": "Jei šios sąlygos keičiasi",
+        "text": "Galiojančios sąlygos visada yra čia. Jei keisis tavo prenumeratos sąlygos ar kaina, pranešime iš anksto, kad spėtum ją atšaukti. Jau apmokėtas laikotarpis lieka toks, koks buvo."
+      },
+      "law": {
+        "title": "Tavo apsauga",
+        "text": "Vartotojus saugantys tavo gyvenamosios šalies įstatymai galioja visada."
+      },
+      "who": {
+        "title": "Kas teikia paslaugą",
+        "text": "Kol projektas {product} neturi savo teisinės formos, Remote Link siūlome per savo partnerį. Šį susitarimą sudarai su juo: {company}, {address}."
+      }
+    }
+  },
+  "website": {
+    "eyebrow": "Ši svetainė",
+    "title": "Ji nieko apie tave nerenka",
+    "lead": "Jokios paskyros, jokių slapukų, jokių formų, jokio lankytojų skaičiavimo ir nieko, kas būtų įkeliama iš kitų svetainių, nebent paprašai.",
+    "visit": {
+      "title": "Kas vyksta, kai čia užsuki",
+      "choices": {
+        "title": "Tavo pasirinkimai lieka tau",
+        "text": "Tai, ką čia pasirenki, pavyzdžiui, šviesią ar tamsią išvaizdą arba kalbą, įsimena tavo naršyklė. Mums tai niekada nesiunčiama."
+      },
+      "language": {
+        "title": "Tavo naršyklės kalba",
+        "text": "Puslapiai atsidaro ta kalba, kurios prašo tavo naršyklė, o jei jos neturime – angliškai. Tai nusprendžiama tavo naršyklėje: mes to nei renkame, nei saugome."
+      },
+      "host": {
+        "title": "Kaip puslapiai pasiekia tave",
+        "text": "Puslapius siunčia {aws}, ir tam, kad atsakytų, reikia tavo interneto adreso, kaip ir kiekvienai svetainei. Apsilankymų žurnalo nevedame."
+      },
+      "demo": {
+        "title": "Demonstracija",
+        "text": "Kol nepaspaudi šios savaitės slaptažodžio mygtuko, nieko neklausiama. Tada tavo naršyklė slaptažodžio paklausia demonstracijos serverio, o jam, kad atsakytų, reikia tavo interneto adreso, kaip ir kiekvienai svetainei. Puslapis slaptažodžio niekur nesaugo."
+      },
+      "city": {
+        "title": "Tavo miestas demonstracijoje",
+        "text": "Demonstracijos veiksmas vyksta Londone, kol jos pirmajame puslapyje pasirenki savo miestą. Demonstracijos serveris suranda jį savo sąraše ir jo nesaugo. Pasirinktą miestą įsimena tavo naršyklė."
+      },
+      "app": {
+        "title": "Pati {product}",
+        "text": "Be Remote Link {product} mums nieko nesiunčia. Naujiniai ir prekyvietės sąrašas yra failai, kuriuos ji atsisiunčia iš {github}, o ten matomas užklausos interneto adresas. Paskyros nereikia, ir užklausoje nėra nieko, kas nurodytų tave ar tavo namus."
+      }
+    },
+    "terms": {
+      "title": "Šios svetainės naudojimo sąlygos",
+      "use": {
+        "title": "Naudokis laisvai",
+        "text": "Skaityk, dėk nuorodas, cituok ir dalykis."
+      },
+      "care": {
+        "title": "Parašyta rūpestingai",
+        "text": "Stengiamės, kad puslapiai būtų teisingi, bet klaidų gali pasitaikyti, o {product} nuo puslapio parašymo galėjo pasikeisti."
+      },
+      "others": {
+        "title": "Pavadinimai ir nuorodos",
+        "text": "Gaminių pavadinimai priklauso jų savininkams. Nuorodos veda į kitų svetaines, kurios turi savo taisykles."
+      }
+    }
+  }
+}

@@ -1,0 +1,391 @@
+{
+  "platforms": {
+    "smhub": {
+      "name": "SMHUB",
+      "note": "Hub-ul de referință. HomeSM este o aplicație pe el.",
+      "steps": [
+        "Pornește-ți SMHUB-ul.",
+        "Pe pagina lui, deschide Aplicații și instalează HomeSM.",
+        "Deschide {address} și configurează-ți casa."
+      ],
+      "different": "HomeSM răspunde pe portul {port}, lângă paginile proprii ale hub-ului, și pornește odată cu hub-ul. Dacă pe hub rulează zeesm sau Zigbee2MQTT, oprește-l mai întâi din Aplicații: HomeSM folosește același radio Zigbee."
+    },
+    "linux-x86-64": {
+      "name": "Linux, x86-64",
+      "note": "O singură arhivă, fără dependențe.",
+      "steps": [
+        "Dezarhivează arhiva în /opt.",
+        "Adaugă utilizatorul de sistem homesm.",
+        "Copiază cele două unități systemd și pornește-le.",
+        "Deschide {address}."
+      ],
+      "different": "Programele radio sunt în arhivă. Fără systemd, orice manager de servicii poate porni HomeSM. Doar ca să îl încerci, dezarhivează arhiva și fă dublu clic pe homesm."
+    },
+    "windows-x64": {
+      "name": "Windows, x64",
+      "note": "Dezarhivează și rulează: un singur program, fără instalator.",
+      "steps": [
+        "Dezarhivează fișierul zip.",
+        "Fă dublu clic pe homesm.exe.",
+        "Browserul tău deschide {address}."
+      ],
+      "different": "La început, HomeSM răspunde doar pe acest PC. Pornește-l cu {command}, iar telefoanele și tabletele de acasă îl pot deschide și ele. Nu are o fereastră proprie: pictograma lui apare lângă ceas, cu un meniu din care deschizi sau închizi HomeSM. La prima pornire întreabă dacă să pornească odată cu Windows, astfel încât casa ta să fie din nou disponibilă după repornirea PC-ului. Rulează doar cât timp sesiunea ta Windows este deschisă. Nu există instalator și nici serviciu. Casa ta este păstrată în folderul de date de lângă program, iar modulele rulează fără limite de memorie. Thread și configurarea dispozitivelor Matter prin Bluetooth au nevoie de Linux."
+    },
+    "docker-x86-64": {
+      "name": "Docker",
+      "note": "O imagine minimă pentru x86-64 și ARM pe 64 de biți, publicată pe GitHub cu fiecare versiune.",
+      "steps": [
+        "Descarcă imaginea din registrul GitHub.",
+        "Rulează-o cu un volum pentru datele casei tale.",
+        "Deschide {address}."
+      ],
+      "different": "Imaginea conține HomeSM și nimic altceva, nici măcar un shell, și rulează ca utilizator obișnuit. Și aici actualizezi HomeSM din aplicație: versiunea nouă este păstrată în volum, împreună cu casa ta. În spatele unui port publicat, HomeSM nu aude dispozitivele care se anunță singure; pe Linux, rețeaua host rezolvă asta."
+    },
+    "linux-arm64": {
+      "name": "Linux, ARM pe 64 de biți",
+      "note": "O singură arhivă pentru ARM pe 64 de biți, cum ar fi un Raspberry Pi 3, 4 sau 5, cu programele radio."
+    },
+    "linux-armv7": {
+      "name": "Linux, ARM pe 32 de biți",
+      "note": "O singură arhivă pentru ARM pe 32 de biți, cum ar fi un Raspberry Pi mai vechi, cu programele radio."
+    },
+    "riscv-generic": {
+      "name": "Linux, RISC-V",
+      "note": "O singură arhivă pentru plăcile RISC-V pe 64 de biți, cum ar fi un Milk-V Duo S, cu tot cu programele radio."
+    },
+    "macos": {
+      "name": "macOS",
+      "note": "O versiune pentru Mac-uri cu Apple silicon și cu procesoare Intel. Programele radio urmează să vină.",
+      "steps": [
+        "Dezarhivează arhiva.",
+        "Permite programul o dată în Terminal, așa cum scrie în README-ul lui, și pornește homesm.",
+        "Browserul tău deschide {address}."
+      ],
+      "different": "Versiunea pentru Mac nu are încă Zigbee, Z-Wave, Matter, Thread, Tailscale sau WireGuard; dispozitivele din rețeaua ta funcționează. Prima dată, macOS îți cere să permiți programul. Casa ta este păstrată în folderul de date de lângă program, iar un singur fișier de backup o mută pe orice alt aparat."
+    },
+    "android-hub": {
+      "name": "Telefon sau tabletă Android",
+      "note": "Aplicația HomeSM Server face dintr-un telefon sau o tabletă Android hub-ul casei tale, chiar și dintr-un model vechi, începând cu Android 8. Radiourile lui sunt în rețea, cum ar fi un SLZB; la stickurile USB și la Bluetooth nu ajunge."
+    },
+    "wall-panel": {
+      "name": "O tabletă Android ca panou de perete",
+      "note": "În browserul tabletei, cu ?panel. Nimic de instalat.",
+      "steps": [
+        "Autentifică-te pe tabletă.",
+        "Deschide „Setări › Acest browser › Panou de perete” și atinge „Fă din el un panou de perete”.",
+        "Sau deschide adresa casei tale cu ?panel la final."
+      ],
+      "different": "Panoul arată o pagină a ecranului principal, cu butoane mai mari și fără meniuri. Ține ecranul aprins și îl estompează noaptea. Ca să ieși, ține apăsat lacătul din colț timp de două secunde."
+    }
+  },
+  "boards": {
+    "smhub-nano": {
+      "note": "Un radio integrat. Același cip și același sistem ca SMHUB Essentials."
+    },
+    "smhub-essentials": {
+      "note": "Radiouri Zigbee și Thread integrate și un slot pentru Z-Wave."
+    },
+    "milk-v-duo-s": {
+      "note": "Același cip ca SMHUB."
+    },
+    "luckfox-pico-ultra": {
+      "note": "O placă minusculă cu un procesor ARM pe 32 de biți."
+    },
+    "laptop": {
+      "name": "Laptop",
+      "note": "Linux sau Windows, pe 64 de biți. Unul care rămâne pornit acasă."
+    },
+    "pc": {
+      "name": "PC",
+      "note": "Linux sau Windows, pe 64 de biți. Un PC desktop care rămâne pornit acasă."
+    },
+    "mini-pc": {
+      "name": "Mini PC",
+      "note": "Linux sau Windows, pe 64 de biți. Mic și silențios, făcut să rămână pornit."
+    },
+    "single-board": {
+      "name": "Calculator cu o singură placă"
+    },
+    "android-tablet": {
+      "name": "Telefon sau tabletă Android",
+      "note": "HomeSM însuși pe un telefon sau o tabletă Android, chiar și pe un model vechi."
+    },
+    "macbook": {
+      "note": "macOS pe Apple silicon."
+    }
+  },
+  "footprint": {
+    "core": {
+      "label": "Nucleu"
+    },
+    "zigbee": {
+      "label": "Zigbee"
+    },
+    "matter": {
+      "label": "Matter"
+    },
+    "zwave": {
+      "label": "Z-Wave"
+    },
+    "thread": {
+      "label": "Thread"
+    },
+    "tailscale": {
+      "label": "Tailscale"
+    },
+    "phones": {
+      "label": "Telefoane"
+    },
+    "all": {
+      "label": "Toate cele de mai sus"
+    },
+    "values": {
+      "memory": "~{mb} MB"
+    }
+  },
+  "remote-access": {
+    "tailscale": {
+      "title": "Tailscale",
+      "what": "Activează-l în setări, apoi aprobă hub-ul în tailnetul tău.",
+      "how": "HomeSM are propriul client Tailscale, așa că pe hub nu rulează nicio aplicație Tailscale. Pe un SMHUB ocupă circa {own} de memorie, în timp ce aplicația Tailscale ocupă circa {app}{note}. Este făcut pentru serverul de control al Tailscale și pentru Headscale și a fost testat cu Headscale. Cu dispozitive cu Tailscale 1.106 sau mai nou folosește handshake-ul post-cuantic propriu al Tailscale."
+    },
+    "remote-link": {
+      "title": "Remote Link",
+      "what": "Alternativa la instrumentele pe care le configurezi singur: o conexiune cu un singur clic, la care lucrăm. Cu ea ajungi la casa ta de oriunde din lume, cu securitate post-cuantică. Este deja disponibilă pentru teste.",
+      "how": "Apasă „Conectează această casă”, confirmă-ți adresa de e-mail, iar casa ta primește propria adresă. Hub-ul deschide tuneluri de ieșire către un releu, care transmite traficul, dar nu îl poate citi. Nimic de setat pe router. Legăturile folosesc schimb de chei post-cuantic alături de cel clasic."
+    },
+    "wireguard": {
+      "title": "WireGuard",
+      "what": "Conectează HomeSM la un server WireGuard propriu și deschide-ți casa de pe orice dispozitiv conectat la el.",
+      "how": "HomeSM se conectează singur la serverul tău și ține tunelul deschis, așa că nu se deschide nimic pe router. Tunelul rulează în interiorul HomeSM, alături de orice VPN pe care mașina îl are deja, iar implicit se creează pentru el o cheie pre-partajată."
+    },
+    "ddns": {
+      "title": "DNS dinamic",
+      "what": "Ajungi la casa ta printr-un nume propriu, cu un port deschis pe router.",
+      "how": "Casa ta păstrează același nume, chiar dacă adresa dată de furnizorul de internet se schimbă: DuckDNS, Cloudflare, deSEC, No-IP, Dynu sau alt serviciu. Pe această cale, HomeSM nu își criptează pagina, așa că pune în fața ei un reverse proxy cu certificat sau folosește una dintre celelalte căi."
+    },
+    "own-vpn": {
+      "title": "VPN-ul tău",
+      "what": "Ai deja un VPN? HomeSM funcționează în spatele lui.",
+      "how": "HomeSM răspunde în rețeaua casei tale, așa că orice VPN care ajunge la rețeaua ta ajunge și la HomeSM."
+    }
+  },
+  "networks": {
+    "zigbee": {
+      "name": "Zigbee",
+      "gets": "Lumini, prize, senzori, butoane, jaluzele, termostate și capete termostatice, încuietori, ventilatoare și sirene, de la mulți producători.",
+      "needs": "Un radio Zigbee cu un cip de la Texas Instruments sau Silicon Labs: cel dintr-un SMHUB, un stick USB sau un coordonator de rețea, cum ar fi un SLZB.",
+      "several": "Până la {networks} rețele Zigbee una lângă alta, câte una pe radio, cu până la {devices} de dispozitive în total."
+    },
+    "zwave": {
+      "name": "Z-Wave",
+      "gets": "Prize, întrerupătoare, variatoare, jaluzele, termostate, încuietori, senzori și telecomenzi, adăugate cu codul lor QR.",
+      "needs": "Un controler Z-Wave pe USB sau unul pe care un SLZB îl oferă prin rețea.",
+      "several": "O rețea Z-Wave pe controler, mai multe una lângă alta."
+    },
+    "matter": {
+      "name": "Matter",
+      "gets": "Dispozitive cu sigla Matter prin Wi-Fi, Ethernet și Thread și dispozitive partajate din alte aplicații Matter cu codul lor de configurare. Tot cu un cod le partajezi și tu pe ale tale cu ele.",
+      "needs": "Nimic pentru dispozitivele Wi-Fi și Ethernet. Un adaptor Bluetooth pe Linux pentru configurarea dispozitivelor noi și un radio Thread pentru dispozitivele pe Thread.",
+      "several": "Mai multe rețele Matter, fiecare cu cheile ei."
+    },
+    "thread": {
+      "name": "Thread",
+      "gets": "HomeSM este routerul tău de graniță Thread, așa că dispozitivele Matter pe Thread intră în casa ta.",
+      "needs": "Un radio Thread: cel dintr-un SMHUB, un SLZB care oferă unul sau un stick USB. Thread are nevoie de Linux.",
+      "several": "Până la {networks} rețele Thread, câte una pe radio."
+    },
+    "bluetooth": {
+      "name": "Bluetooth",
+      "gets": "Senzori și etichete care transmit, cum sunt cele de la Xiaomi, Govee, Ruuvi și SwitchBot: termometre, senzori de ușă, de mișcare și de inundație, butoane și etichete care arată cine este aproape.",
+      "needs": "Un adaptor Bluetooth pe Linux sau proxy-uri Bluetooth în rețea. SMHUB are propriul adaptor."
+    },
+    "wifi": {
+      "name": "Dispozitive Wi-Fi",
+      "gets": "Shelly, WLED, ESPHome, Tasmota, TP-Link Kasa și Tapo, televizoare, boxe și camere din rețeaua ta Wi-Fi.",
+      "needs": "Nimic. Trebuie doar să fie în aceeași rețea."
+    },
+    "ethernet": {
+      "name": "Dispozitive Ethernet",
+      "gets": "Hue Bridge, routere, console UniFi, NAS și UPS, imprimante și alte dispozitive conectate prin cablu.",
+      "needs": "Nimic. Trebuie doar să fie în aceeași rețea."
+    },
+    "mqtt": {
+      "name": "MQTT",
+      "gets": "Brokerul MQTT propriu al HomeSM și dispozitivele pe care alte programe le anunță prin MQTT, cum ar fi punțile Zigbee2MQTT.",
+      "needs": "Nimic în plus. Folosește brokerul propriu al HomeSM sau unul pe care îl ai deja."
+    },
+    "infrared": {
+      "name": "Infraroșu",
+      "gets": "Învață butoanele telecomenzilor tale și trimite-le din aplicație și din reguli. Cu un Broadlink, și telecomenzi radio pe 433 și 315 MHz.",
+      "needs": "Infraroșul unui SMHUB Essentials sau Premium ori o telecomandă universală Broadlink în rețea."
+    }
+  },
+  "integrations": {
+    "zigbee": {
+      "summary": "Lumini, prize, senzori, butoane, jaluzele, termostate, încuietori, ventilatoare și sirene Zigbee de la mulți producători."
+    },
+    "zwave": {
+      "summary": "Prize, întrerupătoare, variatoare, jaluzele, termostate, încuietori, senzori și telecomenzi Z-Wave, cu SmartStart."
+    },
+    "matter": {
+      "summary": "Dispozitive Matter prin Wi-Fi, Ethernet și Thread."
+    },
+    "thread": {
+      "summary": "Un router de graniță Thread pe fiecare radio, pentru dispozitivele Matter pe Thread."
+    },
+    "bluetooth": {
+      "summary": "Senzori, beacon-uri și etichete Bluetooth care transmit, cum sunt cele de la Xiaomi, Govee, Ruuvi și SwitchBot, auziți de hub sau de proxy-uri Bluetooth."
+    },
+    "mqttsm": {
+      "summary": "Brokerul MQTT propriu al HomeSM, unde se întâlnesc dispozitive, punți și alte sisteme."
+    },
+    "mqtt": {
+      "summary": "Dispozitive pe care Zigbee2MQTT, Z-Wave JS UI, OpenMQTTGateway, ebusd și alte programe le anunță prin MQTT."
+    },
+    "described": {
+      "summary": "Dispozitive simple HTTP, MQTT și Modbus TCP, descrise într-un fișier, fără cod."
+    },
+    "hub": {
+      "summary": "Inelul luminos, buzzerul și butoanele proprii ale unui SMHUB, infraroșul la Essentials și Premium și mesaje text acolo unde este montat un modem."
+    },
+    "smlight": {
+      "summary": "Coordonatoare SLZB și SMHUB-uri: starea lor, radiourile și firmware-ul lor."
+    },
+    "wled": {
+      "summary": "Lumini și benzi LED care rulează WLED."
+    },
+    "shelly": {
+      "summary": "Dispozitive Shelly din toate generațiile, prin interfețele lor locale."
+    },
+    "esphome": {
+      "summary": "Dispozitive cu firmware ESPHome, simplu sau criptat."
+    },
+    "tasmota": {
+      "summary": "Prize, întrerupătoare, lumini, contoare de energie și senzori cu firmware Tasmota."
+    },
+    "hue": {
+      "summary": "Lumini, senzori și întrerupătoare Philips Hue, prin până la 8 Hue Bridge."
+    },
+    "tplink": {
+      "summary": "Prize, întrerupătoare, becuri și benzi TP-Link Kasa și Tapo, în propria ta rețea."
+    },
+    "broadlink": {
+      "summary": "Telecomenzi universale Broadlink: învață și trimite butoane infraroșu și radio."
+    },
+    "camera": {
+      "summary": "Camere Reolink și ONVIF și orice cameră după adresa ei: mișcare, persoane și apăsări pe sonerie pentru regulile tale și imagini statice în notificări. Fără imagine în direct și fără înregistrare."
+    },
+    "fritz": {
+      "summary": "FRITZ!Box ca router și dispozitivele sale FRITZ!SmartHome."
+    },
+    "unifi": {
+      "summary": "UniFi Network și Protect: puncte de acces, porturi PoE, prezență, camere și senzori."
+    },
+    "servers": {
+      "summary": "Un NAS Synology, un UPS prin Network UPS Tools și AdGuard Home."
+    },
+    "nettools": {
+      "summary": "Dacă un aparat răspunde, Wake on LAN și un test de viteză a internetului."
+    },
+    "printer": {
+      "summary": "Imprimante de rețea: ce fac, cerneala și tonerul și paginile tipărite."
+    },
+    "phones": {
+      "summary": "Cine este acasă, după telefoanele din rețeaua ta Wi-Fi, pe Linux și pe un SMHUB."
+    },
+    "upnp": {
+      "summary": "Playere Sonos, UPnP și DLNA, receivere Denon și Marantz, muzica de pe un NAS, din Plex sau Jellyfin și routere cu UPnP."
+    },
+    "cast": {
+      "summary": "Chromecast, boxe și ecrane Google și Nest și grupuri de boxe."
+    },
+    "tv": {
+      "summary": "LG webOS, Samsung Tizen și dispozitive Android TV și Google TV."
+    },
+    "spotify": {
+      "summary": "Ce redă un cont Spotify pe dispozitivele sale Spotify Connect."
+    },
+    "p1": {
+      "summary": "Contoare inteligente citite prin portul lor P1, cu un cablu USB, o punte de rețea sau un contor HomeWizard P1, împreună cu contoarele de gaz și apă din spatele lor."
+    },
+    "solar": {
+      "summary": "Invertoare solare, invertoare hibride și baterii de casă din rețeaua ta: SMA, SolarEdge, KOSTAL și altele prin SunSpec, Fronius, Tesla Powerwall 2 și Powerwall+, Huawei și Sungrow."
+    },
+    "charging": {
+      "summary": "Stații de încărcare care vorbesc OCPP 1.6J și managerul de încărcare evcc."
+    },
+    "cars": {
+      "summary": "Mașini Tesla, Volvo, Škoda, BMW și MINI, prin serviciile producătorilor."
+    },
+    "influxdb": {
+      "summary": "Copiază citirile și statisticile casei tale într-o bază InfluxDB proprie, versiunea 1, 2 sau 3."
+    },
+    "online": {
+      "summary": "Vreme, radar de ploaie, prognoză solară, intensitatea carbonului, prețurile energiei electrice, posturi de radio, o valoare de la o adresă web, o voce și modelele AI Claude și Gemini."
+    },
+    "calsync": {
+      "summary": "Calendare sincronizate în ambele sensuri cu orice server CalDAV, cum ar fi Nextcloud sau iCloud, și calendare citite din linkul lor partajat."
+    },
+    "messages": {
+      "summary": "Mesaje către Telegram, Slack, Teams, Element, e-mail, ntfy, Pushover sau o adresă web, cum ar fi cea de la Discord sau Gotify."
+    },
+    "alexa": {
+      "summary": "Boxe și ecrane Echo: anunțuri, modul Nu deranja, ce redau."
+    },
+    "tuya": {
+      "summary": "Dispozitivele din aplicațiile Smart Life și Tuya Smart."
+    },
+    "smartthings": {
+      "summary": "Dispozitivele unei case SmartThings."
+    },
+    "homeconnect": {
+      "summary": "Electrocasnicele din aplicația Home Connect, de la Bosch, Siemens, Neff și alții."
+    },
+    "thinq": {
+      "summary": "Electrocasnice LG conectate de aplicația LG ThinQ."
+    },
+    "ring": {
+      "summary": "Sonerii și camere Ring și Ring Alarm."
+    },
+    "roborock": {
+      "summary": "Aspiratoare robot Roborock, camerele lor și spălarea podelei."
+    },
+    "commands": {
+      "summary": "Programe de pe aparat ca acțiuni, senzori și întrerupătoare."
+    },
+    "homes": {
+      "summary": "Dispozitive alese din celelalte case ale tale, live în aceasta."
+    },
+    "tailscale": {
+      "summary": "Pune hub-ul în tailnetul tău, cu Tailscale sau Headscale."
+    },
+    "wireguard": {
+      "summary": "Conectează HomeSM la un server WireGuard propriu, ca dispozitivele din el să-ți deschidă casa de oriunde."
+    },
+    "ddns": {
+      "summary": "Ține un nume propriu îndreptat spre casa ta: DuckDNS, Cloudflare, deSEC, No-IP, Dynu și altele."
+    }
+  },
+  "catalogue": {
+    "kinds": {
+      "module": "Aplicație",
+      "device_descriptions": "Descriere de dispozitiv",
+      "recipe": "Rețetă"
+    },
+    "levels": {
+      "official": "Oficial · făcut și întreținut de HomeSM",
+      "community": "Comunitate · de {author}"
+    }
+  },
+  "footnotes": {
+    "memory": "Măsurat pe {date} pe un {machine} ({board}), într-o casă de test cu {devices} de dispozitive: memoria rezidentă a nucleului, a programului pentru telefoane și a programelor Zigbee, Z-Wave, Matter și Thread, {all}, în {product} {version}. Doar cu Zigbee este de {zigbee}. Programul Tailscale, pentru accesul din afară, adaugă {outside}.",
+    "fresh": "O casă nouă, fără dispozitive, ocupă {fresh}. Un program se încarcă abia după ce îl pornești.",
+    "sizes": "Mărimea descărcării depinde de sistem; este trecută mai sus, la fiecare fișier. Spațiul pe disc este o estimare din mărimile fișierelor programului, nu o măsurătoare.",
+    "context": "Minimul publicat al unui sistem deschis tipic de automatizare a casei pentru un Raspberry Pi sau o mașină virtuală: {gb}. Citit pe {date}.",
+    "tailscale": "Măsurat pe {date} pe un {machine}: memoria rezidentă a programului Tailscale din HomeSM și cea a aplicației Tailscale."
+  },
+  "appLanguages": {
+    "line": "Aplicația însăși vorbește peste {count} de limbi."
+  }
+}

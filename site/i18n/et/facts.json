@@ -1,0 +1,391 @@
+{
+  "platforms": {
+    "smhub": {
+      "name": "SMHUB",
+      "note": "Meie põhiline keskseade. HomeSM on selles rakendus.",
+      "steps": [
+        "Käivita oma SMHUB.",
+        "Ava selle lehel „Rakendused“ ja paigalda HomeSM.",
+        "Ava {address} ja sea kodu üles."
+      ],
+      "different": "HomeSM vastab keskseadme enda lehtede kõrval, port on {port}, ja käivitub koos keskseadmega. Kui keskseadmes töötab zeesm või Zigbee2MQTT, lülita see enne lehel „Rakendused“ välja: HomeSM kasutab sama Zigbee-raadiot."
+    },
+    "linux-x86-64": {
+      "name": "Linux, x86-64",
+      "note": "Üks arhiiv, midagi muud pole vaja.",
+      "steps": [
+        "Paki arhiiv lahti kausta /opt.",
+        "Lisa süsteemikasutaja homesm.",
+        "Kopeeri kaks systemd üksust ja käivita need.",
+        "Ava {address}."
+      ],
+      "different": "Raadioprogrammid on arhiivis kaasas. Kui systemd-d pole, saab HomeSM-i käivitada mis tahes teenusehaldur. Lihtsalt proovimiseks paki arhiiv lahti ja topeltklõpsa failil homesm."
+    },
+    "windows-x64": {
+      "name": "Windows, x64",
+      "note": "Paki lahti ja käivita: üks programm, paigaldajat pole vaja.",
+      "steps": [
+        "Paki zip-fail lahti.",
+        "Topeltklõpsa failil homesm.exe.",
+        "Brauseris avaneb {address}."
+      ],
+      "different": "Alguses vastab HomeSM ainult selles arvutis. Käivita see käsuga {command} ning siis saavad selle avada ka kodused telefonid ja tahvelarvutid. Oma akent sellel ei ole: selle ikoon ilmub kella kõrvale koos menüüga, millest saab HomeSM-i avada või sulgeda. Esimesel käivitamisel küsib see, kas käivituda koos Windowsiga, et sinu kodu oleks pärast arvuti taaskäivitumist jälle olemas. See töötab ainult siis, kui oled Windowsi sisse logitud. Paigaldajat ega teenust pole. Kodu hoitakse programmi kõrval andmekaustas ja moodulid töötavad ilma mälupiiranguta. Thread ja Matter-seadmete seadistamine Bluetoothi kaudu vajavad Linuxit."
+    },
+    "docker-x86-64": {
+      "name": "Docker",
+      "note": "Väike tõmmis x86-64 ja 64-bitise ARM-i jaoks, avaldatakse GitHubis iga väljalaskega.",
+      "steps": [
+        "Laadi tõmmis GitHubi registrist alla.",
+        "Käivita see koos andmeköitega, kus hoitakse kodu andmeid.",
+        "Ava {address}."
+      ],
+      "different": "Tõmmises on HomeSM ja mitte midagi muud, isegi mitte käsukesta, ning see töötab tavalise kasutajana. Ka siin uuendad HomeSM-i rakendusest: uut versiooni hoitakse andmeköites koos sinu koduga. Avaldatud pordi taga ei kuule HomeSM seadmeid, mis endast ise teada annavad; Linuxis lahendab selle hosti võrgu kasutamine."
+    },
+    "linux-arm64": {
+      "name": "Linux, 64-bitine ARM",
+      "note": "Üks arhiiv 64-bitise ARM-i jaoks, näiteks Raspberry Pi 3, 4 või 5, koos raadioprogrammidega."
+    },
+    "linux-armv7": {
+      "name": "Linux, 32-bitine ARM",
+      "note": "Üks arhiiv 32-bitise ARM-i jaoks, näiteks vanem Raspberry Pi, koos raadioprogrammidega."
+    },
+    "riscv-generic": {
+      "name": "Linux, RISC-V",
+      "note": "Üks arhiiv 64-bitiste RISC-V plaatide jaoks, näiteks Milk-V Duo S, koos raadioprogrammidega."
+    },
+    "macos": {
+      "name": "macOS",
+      "note": "Versioon Apple’i kiibiga ja Inteli protsessoriga Macidele. Raadioprogrammid on alles tulemas.",
+      "steps": [
+        "Paki arhiiv lahti.",
+        "Luba programm üks kord Terminalis, nagu README-failis kirjas, ja käivita homesm.",
+        "Brauseris avaneb {address}."
+      ],
+      "different": "Maci versioonis pole veel Zigbeed, Z-Wave’i, Matterit, Threadi, Tailscale’i ega WireGuardi; sinu võrgus olevad seadmed töötavad. Esimesel korral palub macOS programmi lubada. Kodu hoitakse programmi kõrval andmekaustas ja üks varukoopiafail viib selle mis tahes teise masinasse."
+    },
+    "android-hub": {
+      "name": "Androidi telefon või tahvelarvuti",
+      "note": "Rakendus HomeSM Server teeb Androidi telefonist või tahvelarvutist kodu keskseadme, ka vanast, alates Android 8-st. Selle raadiod on võrgus, näiteks SLZB; USB-raadioadapterid ja Bluetooth ei ole kasutatavad."
+    },
+    "wall-panel": {
+      "name": "Androidi tahvelarvuti seinapaneelina",
+      "note": "Tahvelarvuti brauseris, aadressi lõpus ?panel. Midagi pole vaja paigaldada.",
+      "steps": [
+        "Logi tahvelarvutis sisse.",
+        "Ava Seaded › See brauser › Seinapaneel ja puuduta „Tee sellest seinapaneel“.",
+        "Või ava oma kodu aadress, mille lõpus on ?panel."
+      ],
+      "different": "Paneel näitab avakuva üht lehte suuremate nuppudega ja ilma menüüdeta. See hoiab ekraani sees ja teeb selle öösel hämaramaks. Väljumiseks hoia nurgas olevat lukku kaks sekundit all."
+    }
+  },
+  "boards": {
+    "smhub-nano": {
+      "note": "Üks sisseehitatud raadio. Sama kiip ja süsteem mis SMHUB Essentialsil."
+    },
+    "smhub-essentials": {
+      "note": "Sisseehitatud Zigbee- ja Thread-raadio ning pesa Z-Wave’i jaoks."
+    },
+    "milk-v-duo-s": {
+      "note": "Sama kiip mis SMHUB-il."
+    },
+    "luckfox-pico-ultra": {
+      "note": "Tilluke plaat 32-bitise ARM-protsessoriga."
+    },
+    "laptop": {
+      "name": "Sülearvuti",
+      "note": "Linux või Windows, 64-bitine. Selline, mis jääb kodus sisse."
+    },
+    "pc": {
+      "name": "Lauaarvuti",
+      "note": "Linux või Windows, 64-bitine. Lauaarvuti, mis jääb kodus sisse."
+    },
+    "mini-pc": {
+      "name": "Miniarvuti",
+      "note": "Linux või Windows, 64-bitine. Väike ja vaikne, tehtud pidevalt töötama."
+    },
+    "single-board": {
+      "name": "Ühe plaadi arvuti"
+    },
+    "android-tablet": {
+      "name": "Androidi telefon või tahvelarvuti",
+      "note": "HomeSM ise Androidi telefonis või tahvelarvutis, ka vanas."
+    },
+    "macbook": {
+      "note": "macOS Apple’i kiibil."
+    }
+  },
+  "footprint": {
+    "core": {
+      "label": "Tuum"
+    },
+    "zigbee": {
+      "label": "Zigbee"
+    },
+    "matter": {
+      "label": "Matter"
+    },
+    "zwave": {
+      "label": "Z-Wave"
+    },
+    "thread": {
+      "label": "Thread"
+    },
+    "tailscale": {
+      "label": "Tailscale"
+    },
+    "phones": {
+      "label": "Telefonid"
+    },
+    "all": {
+      "label": "Kõik eelnev kokku"
+    },
+    "values": {
+      "memory": "~{mb} MB"
+    }
+  },
+  "remote-access": {
+    "tailscale": {
+      "title": "Tailscale",
+      "what": "Lülita see seadetes sisse ja kiida siis keskseade oma tailnetis heaks.",
+      "how": "HomeSM-il on oma Tailscale’i klient, nii et keskseadmes ei tööta ühtki Tailscale’i rakendust. SMHUB-is võtab see umbes {own} mälu, Tailscale’i enda rakendus aga umbes {app}{note}. See on tehtud Tailscale’i juhtserveri ja Headscale’i jaoks ning seda on katsetatud Headscale’iga. Seadmetega, milles on Tailscale 1.106 või uuem, kasutab see Tailscale’i enda postkvantkätlust."
+    },
+    "remote-link": {
+      "title": "Remote Link",
+      "what": "Teine võimalus nende tööriistade kõrval, mille ise üles sead: ühe klõpsuga ühendus, mille kallal me töötame. Sellega jõuad koju kõikjalt maailmast, postkvantturbega. Seda saab juba katsetada.",
+      "how": "Vajuta „Ühenda see kodu“, kinnita oma e-posti aadress ja kodu saab oma aadressi. Keskseade avab väljuvad tunnelid vahendusserverisse, mis annab andmed edasi ega saa neid lugeda. Ruuteris pole vaja midagi seada. Ühendused kasutavad klassikalise võtmevahetuse kõrval ka postkvantvõtmevahetust."
+    },
+    "wireguard": {
+      "title": "WireGuard",
+      "what": "Ühenda HomeSM oma WireGuardi serveriga ja ava kodu igast seadmest, mis on sellega ühendatud.",
+      "how": "HomeSM võtab ise sinu serveriga ühendust ja hoiab tunneli lahti, nii et ruuteris ei avata midagi. Tunnel töötab HomeSM-i sees, masinas juba oleva VPN-i kõrval, ja vaikimisi tehakse sellele eeljagatud võti."
+    },
+    "ddns": {
+      "title": "Dünaamiline DNS",
+      "what": "Jõua koju oma nime kaudu, ruuteris on selleks avatud port.",
+      "how": "Kodu nimi jääb samaks, kuigi internetipakkuja antud aadress muutub: DuckDNS, Cloudflare, deSEC, No-IP, Dynu või mõni muu teenus. Sel teel HomeSM oma lehte ei krüpti, seega pane selle ette sertifikaadiga pöördproksi või kasuta mõnda teist viisi."
+    },
+    "own-vpn": {
+      "title": "Sinu enda VPN",
+      "what": "Sul juba on VPN? HomeSM töötab selle taga.",
+      "how": "HomeSM vastab sinu koduvõrgus, nii et iga VPN, mis ulatub sinu võrku, ulatub ka HomeSM-ini."
+    }
+  },
+  "networks": {
+    "zigbee": {
+      "name": "Zigbee",
+      "gets": "Lambid, pistikud, andurid, nupud, rulood, termostaadid ja radiaatoriventiilid, lukud, ventilaatorid ja sireenid paljudelt tootjatelt.",
+      "needs": "Zigbee-raadio Texas Instrumentsi või Silicon Labsi kiibiga: SMHUB-is olev, USB-raadioadapter või võrgukoordinaator, näiteks SLZB.",
+      "several": "Kuni {networks} Zigbee-võrku kõrvuti, igal raadiol üks, kokku kuni {devices} seadet."
+    },
+    "zwave": {
+      "name": "Z-Wave",
+      "gets": "Pistikud, lülitid, hämardid, rulood, termostaadid, lukud, andurid ja puldid, lisatakse QR-koodiga.",
+      "needs": "Z-Wave’i kontroller USB-pesas või selline, mida SLZB võrgu kaudu jagab.",
+      "several": "Üks Z-Wave-võrk iga kontrolleri kohta, mitu kõrvuti."
+    },
+    "matter": {
+      "name": "Matter",
+      "gets": "Matteri logoga seadmed WiFi, Etherneti ja Threadi kaudu ning seadmed, mida teised Matteri rakendused jagavad seadistuskoodiga. Koodiga saad ka enda omi nendega jagada.",
+      "needs": "WiFi- ja Ethernet-seadmete jaoks mitte midagi. Uute seadmete seadistamiseks Bluetooth-adapter Linuxis ja Threadi seadmete jaoks Thread-raadio.",
+      "several": "Mitu Matter-võrku, igaühel oma võtmed."
+    },
+    "thread": {
+      "name": "Thread",
+      "gets": "HomeSM on sinu Thread-võrgu piiriruuter, nii et Threadi kasutavad Matter-seadmed saavad koduga liituda.",
+      "needs": "Thread-raadio: SMHUB-is olev, SLZB, mis seda jagab, või USB-raadioadapter. Thread vajab Linuxit.",
+      "several": "Kuni {networks} Thread-võrku, igal raadiol üks."
+    },
+    "bluetooth": {
+      "name": "Bluetooth",
+      "gets": "Andurid ja märgised, mis ise andmeid välja saadavad, näiteks Xiaomi, Govee, Ruuvi ja SwitchBoti omad: termomeetrid, ukse-, liikumis- ja lekkeandurid, nupud ning märgised, mis ütlevad, kes on lähedal.",
+      "needs": "Bluetooth-adapter Linuxis või Bluetooth-vahendajad võrgus. SMHUB-il on see endal olemas."
+    },
+    "wifi": {
+      "name": "WiFi-seadmed",
+      "gets": "Shelly, WLED, ESPHome, Tasmota, TP-Link Kasa ja Tapo, telerid, kõlarid ja kaamerad sinu WiFi-võrgus.",
+      "needs": "Mitte midagi. Need peavad lihtsalt olema samas võrgus."
+    },
+    "ethernet": {
+      "name": "Ethernet-seadmed",
+      "gets": "Hue Bridge’id, ruuterid, UniFi konsoolid, NAS ja UPS, printerid ja muud kaabliga seadmed.",
+      "needs": "Mitte midagi. Need peavad lihtsalt olema samas võrgus."
+    },
+    "mqtt": {
+      "name": "MQTT",
+      "gets": "HomeSM-i enda MQTT-vahendaja ja seadmed, millest teised programmid MQTT kaudu teada annavad, näiteks Zigbee2MQTT sillad.",
+      "needs": "Midagi lisaks pole vaja. Kasuta HomeSM-i enda vahendajat või seda, mis sul juba on."
+    },
+    "infrared": {
+      "name": "Infrapuna",
+      "gets": "Õpeta selgeks oma pultide nupud ja saada neid rakendusest ja reeglitest. Broadlinkiga ka 433 ja 315 MHz raadiopuldid.",
+      "needs": "SMHUB Essentialsi või Premiumi infrapuna või võrgus olev Broadlinki universaalpult."
+    }
+  },
+  "integrations": {
+    "zigbee": {
+      "summary": "Zigbee-lambid, -pistikud, -andurid, -nupud, -rulood, -termostaadid, -lukud, -ventilaatorid ja -sireenid paljudelt tootjatelt."
+    },
+    "zwave": {
+      "summary": "Z-Wave-pistikud, -lülitid, -hämardid, -rulood, -termostaadid, -lukud, -andurid ja -puldid, SmartStartiga."
+    },
+    "matter": {
+      "summary": "Matter-seadmed WiFi, Etherneti ja Threadi kaudu."
+    },
+    "thread": {
+      "summary": "Thread-võrgu piiriruuter igal raadiol, Threadi kasutavate Matter-seadmete jaoks."
+    },
+    "bluetooth": {
+      "summary": "Bluetooth-andurid, -majakad ja -märgised, mis ise andmeid välja saadavad, näiteks Xiaomi, Govee, Ruuvi ja SwitchBoti omad; neid kuuleb keskseade või Bluetooth-vahendaja."
+    },
+    "mqttsm": {
+      "summary": "HomeSM-i enda MQTT-vahendaja, kus saavad kokku seadmed, sillad ja teised süsteemid."
+    },
+    "mqtt": {
+      "summary": "Seadmed, millest Zigbee2MQTT, Z-Wave JS UI, OpenMQTTGateway, ebusd ja teised programmid MQTT kaudu teada annavad."
+    },
+    "described": {
+      "summary": "Lihtsad HTTP-, MQTT- ja Modbus TCP seadmed, failis kirjeldatud, ilma koodita."
+    },
+    "hub": {
+      "summary": "SMHUB-i enda valgusrõngas, sumisti ja nupud, Essentialsil ja Premiumil infrapuna ning tekstisõnumid, kui modem on sees."
+    },
+    "smlight": {
+      "summary": "SLZB koordinaatorid ja SMHUB-id: nende olek, raadiod ja püsivara."
+    },
+    "wled": {
+      "summary": "Lambid ja LED-ribad, milles töötab WLED."
+    },
+    "shelly": {
+      "summary": "Iga põlvkonna Shelly seadmed nende kohaliku liidese kaudu."
+    },
+    "esphome": {
+      "summary": "ESPHome’i püsivaraga seadmed, krüptimata või krüptitud ühendusega."
+    },
+    "tasmota": {
+      "summary": "Tasmota püsivaraga pistikud, lülitid, lambid, energiaarvestid ja andurid."
+    },
+    "hue": {
+      "summary": "Philips Hue lambid, andurid ja lülitid; Hue Bridge’e võib olla kuni 8."
+    },
+    "tplink": {
+      "summary": "TP-Link Kasa ja Tapo pistikud, lülitid, pirnid ja ribad, sinu enda võrgus."
+    },
+    "broadlink": {
+      "summary": "Broadlinki universaalpuldid: infrapuna- ja raadionuppude õppimine ja saatmine."
+    },
+    "camera": {
+      "summary": "Reolinki ja ONVIF-i kaamerad ning iga kaamera oma aadressi järgi: liikumine, inimesed ja uksekella vajutused reeglite jaoks ning pildid märguannetes. Otsepilti ega salvestamist pole."
+    },
+    "fritz": {
+      "summary": "FRITZ!Box ruuterina ja selle FRITZ!SmartHome’i seadmed."
+    },
+    "unifi": {
+      "summary": "UniFi Network ja Protect: pääsupunktid, PoE-pordid, kohalolek, kaamerad ja andurid."
+    },
+    "servers": {
+      "summary": "Synology NAS, UPS programmi Network UPS Tools kaudu ja AdGuard Home."
+    },
+    "nettools": {
+      "summary": "Kas masin vastab, Wake on LAN ja interneti kiiruse test."
+    },
+    "printer": {
+      "summary": "Võrguprinterid: mida need teevad, tint ja tooner ning prinditud lehed."
+    },
+    "phones": {
+      "summary": "Kes on kodus, sinu WiFi-võrgus olevate telefonide järgi, Linuxis ja SMHUB-is."
+    },
+    "upnp": {
+      "summary": "Sonose, UPnP ja DLNA pleierid, Denoni ja Marantzi ressiiverid, muusika NAS-is, Plexis või Jellyfinis ning UPnP-ga ruuterid."
+    },
+    "cast": {
+      "summary": "Chromecastid, Google’i ja Nesti kõlarid ja ekraanid ning kõlarirühmad."
+    },
+    "tv": {
+      "summary": "LG webOS-i, Samsung Tizeni ning Android TV ja Google TV seadmed."
+    },
+    "spotify": {
+      "summary": "Mida Spotify konto oma Spotify Connecti seadmetes mängib."
+    },
+    "p1": {
+      "summary": "Nutiarvestid, mida loetakse P1-pordi kaudu USB-kaabli, võrgusilla või HomeWizardi P1-arvestiga, koos nende taga olevate gaasi- ja veearvestitega."
+    },
+    "solar": {
+      "summary": "Päikeseinverterid, hübriidinverterid ja koduakud sinu võrgus: SMA, SolarEdge, KOSTAL ja teised SunSpeci kaudu, Fronius, Tesla Powerwall 2 ja Powerwall+, Huawei ja Sungrow."
+    },
+    "charging": {
+      "summary": "Seinalaadijad, mis räägivad OCPP 1.6J keelt, ja laadimishaldur evcc."
+    },
+    "cars": {
+      "summary": "Tesla, Volvo, Škoda, BMW ja MINI autod tootjate teenuste kaudu."
+    },
+    "influxdb": {
+      "summary": "Kopeerib kodu näidud ja statistika sinu enda InfluxDB-sse, versioon 1, 2 või 3."
+    },
+    "online": {
+      "summary": "Ilm, vihmaradar, päikeseenergia prognoos, elektri süsinikumahukus, elektrihinnad, raadiojaamad, väärtus veebiaadressilt, hääl ning AI-mudelid Claude ja Gemini."
+    },
+    "calsync": {
+      "summary": "Kalendrid, mida hoitakse mõlemas suunas ühtsena mis tahes CalDAV-serveriga, näiteks Nextcloudi või iCloudiga, ja kalendrid, mida loetakse jagamislingi kaudu."
+    },
+    "messages": {
+      "summary": "Sõnumid Telegrami, Slacki, Teamsi, Elementi, e-postile, ntfy-sse, Pushoverisse või veebiaadressile, näiteks Discordi või Gotify omale."
+    },
+    "alexa": {
+      "summary": "Echo kõlarid ja ekraanid: teadaanded, „mitte segada“ ja see, mida need mängivad."
+    },
+    "tuya": {
+      "summary": "Rakenduste Smart Life ja Tuya Smart seadmed."
+    },
+    "smartthings": {
+      "summary": "SmartThingsi kodu seadmed."
+    },
+    "homeconnect": {
+      "summary": "Rakenduse Home Connect kodumasinad: Bosch, Siemens, Neff ja teised."
+    },
+    "thinq": {
+      "summary": "LG kodumasinad, mida ühendab rakendus LG ThinQ."
+    },
+    "ring": {
+      "summary": "Ringi uksekellad, kaamerad ja Ring Alarm."
+    },
+    "roborock": {
+      "summary": "Roborocki robottolmuimejad, nende ruumid ja põrandapesu."
+    },
+    "commands": {
+      "summary": "Masinas olevad programmid käskude, andurite ja lülititena."
+    },
+    "homes": {
+      "summary": "Sinu teiste kodude valitud seadmed reaalajas selles kodus."
+    },
+    "tailscale": {
+      "summary": "Ühendab keskseadme sinu tailnetiga, kas Tailscale’i või Headscale’i abil."
+    },
+    "wireguard": {
+      "summary": "Ühendab HomeSM-i sinu enda WireGuardi serveriga, nii et sellega ühendatud seadmed avavad kodu kõikjalt."
+    },
+    "ddns": {
+      "summary": "Hoiab sinu enda nime kodule suunatuna: DuckDNS, Cloudflare, deSEC, No-IP, Dynu ja teised."
+    }
+  },
+  "catalogue": {
+    "kinds": {
+      "module": "Rakendus",
+      "device_descriptions": "Seadme kirjeldus",
+      "recipe": "Retsept"
+    },
+    "levels": {
+      "official": "Ametlik · teeb ja hooldab HomeSM",
+      "community": "Kogukond · autor: {author}"
+    }
+  },
+  "footnotes": {
+    "memory": "Mõõdetud: {date}, {machine} ({board}), testkodu, seadmeid {devices}. Tuuma, telefonide programmi ning Zigbee, Z-Wave’i, Matteri ja Threadi programmide residentne mälu on kokku {all}, versioon {product} {version}. Ainult Zigbeega on see {zigbee}. Tailscale’i programm, millega pääseb koju väljastpoolt, lisab {outside}.",
+    "fresh": "Uus kodu ilma seadmeteta võtab {fresh}. Programm laaditakse mällu alles siis, kui selle sisse lülitad.",
+    "sizes": "Allalaaditava faili suurus oleneb süsteemist; see on kirjas eespool iga faili juures. Kettaruum on hinnang programmi failide suuruse järgi, mitte mõõtmistulemus.",
+    "context": "Tüüpilise avatud koduautomaatika süsteemi avaldatud miinimum Raspberry Pi või virtuaalmasina jaoks: {gb}. Vaadatud: {date}.",
+    "tailscale": "Mõõdetud: {date}, {machine}. HomeSM-i Tailscale’i programmi ja Tailscale’i enda rakenduse residentne mälu."
+  },
+  "appLanguages": {
+    "line": "Rakendus ise räägib rohkem kui {count} keelt."
+  }
+}

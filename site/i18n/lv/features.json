@@ -1,0 +1,416 @@
+{
+  "meta": {
+    "title": "Iespējas",
+    "description": "Ko HomeSM dara mājās: ļauj tās redzēt un vadīt, automatizēt, jautāt par tām MI asistentam, dalīties ģimenes dienā, redzēt, kur paliek enerģija, un piekļūt mājām no jebkurienes."
+  },
+  "hero": {
+    "eyebrow": "Iespējas",
+    "title": "Tas, kas mājām vajadzīgs, bez liekā.",
+    "lead": "Redzi un vadi katru telpu, automatizē to ar noteikumiem, ko var izlasīt, un jautā par to savam MI asistentam. Lieto kalendāru, sarakstus un čatu kopā ar visiem, kas tur dzīvo, un skaties, kur paliek tava enerģija.",
+    "alt": "Telpa HomeSM lietotnē: tās noskaņas, gaismas, kas seko saulei, un ierīces kā kartītes."
+  },
+  "nav": {
+    "label": "Iespēju grupas"
+  },
+  "see": {
+    "name": "Redzēt un vadīt",
+    "title": "Visas tavas mājas vienā mierīgā ekrānā.",
+    "lead": "Telpas un ierīces parādās, tiklīdz tās pievienotas, un ir izkārtotas vienādi vienkārši klēpjdatorā, tālrunī un planšetē pie sienas. Līdz katrai papildu iespējai ir tikai viens slēdzis.",
+    "alt": "HomeSM sākuma ekrāns tālrunī uz ezera fotoattēla: kas ir mājās, kamera pie ārdurvīm, lampa, slēdzene un mūzika.",
+    "items": {
+      "home": {
+        "name": "Sākuma ekrāns, kas izveidojas pats",
+        "text": "Telpas un ierīces pašas atrod savu vietu. Piespraud to, ko lieto visbiežāk, un paslēp to, kam nekad nepieskaries.",
+        "tech": "Ekrāns veidojas no tā, kas mājās ir; katram cilvēkam glabājas tikai savas izmaiņas, atsevišķi katram ekrāna veidam: tālrunim, platam ekrānam un sienas panelim. Papildu iespēju slēdzis parāda visus iestatījumus un nemaina to, ko cilvēks drīkst darīt."
+      },
+      "look": {
+        "name": "Savs izskats",
+        "text": "Izvēlies motīvu un ieliec fotoattēlu aiz sākuma ekrāna. Novieto lampas un žalūzijas uz tās telpas fotoattēla, kurā tās ir.",
+        "tech": "Katrs izvēlas gatavu motīvu, akcenta krāsu, gaišu vai tumšu režīmu un attēlu aiz sākuma ekrāna vai lapas. Attēla kartītē ierīces, rādījumi un pogas ir tur, kur tās noliec. Pārlūks katru attēlu samazina, un tava māja to glabā."
+      },
+      "attention": {
+        "name": "Vispirms tas, kam vajag tevi",
+        "text": "Ūdens, dūmi, vāja baterija vai apklusis sensors parādās sākuma ekrāna augšā.",
+        "tech": "Josla virs sākuma ekrāna, redzama tikai tad, kad kaut kas nav kārtībā: trauksmes, ūdens, dūmu un tvana gāzes brīdinājumi, kā arī ziņas par klusējošām ierīcēm, vājām baterijām un noteikumiem, kas neizdevās."
+      },
+      "rooms": {
+        "name": "Telpas un ierīces",
+        "text": "Katrā telpā kopā ir tās gaismas, žalūzijas un klimats. Katra ierīce parāda, ko tā prot, un visiem ražotājiem tas izskatās vienādi.",
+        "tech": "Katru ierīci apraksta tipizētas spējas, kuru nozīme atbilst Matter. Vērtībai līdzi ir tās mērvienība, laiks un kvalitāte."
+      },
+      "plan": {
+        "name": "Stāva plāns",
+        "text": "Uzzīmē savus stāvus vienreiz. Gaismas plānā spīd, un durvis, logi un žalūzijas kustas līdzi īstajiem.",
+        "tech": "Stāvus zīmē pārlūkā, un tie glabājas tavās mājās. Tīklu skats plānā rāda, kā Zigbee, Z-Wave, Thread, Bluetooth un Wi-Fi ierīces sasniedz cita citu. Ar radara sensoru plāns rāda, kurā telpas vietā kāds ir, un tikai šajā brīdī."
+      },
+      "weather": {
+        "name": "Laikapstākļi un lietus, kas tuvojas",
+        "text": "Prognoze ir sākuma ekrānā, un karte rāda lietu ap tavām mājām tur, kur to piedāvā kāds meteoroloģiskais dienests.",
+        "tech": "Prognoze nāk no MET Norway. Lietus radars ir valsts meteoroloģiskā dienesta paša radars, arī Vācijā, Slovēnijā, ASV un Kanādā; noteikums var ņemt vērā, vai līst un cik tālu ir tuvākais lietus."
+      },
+      "panel": {
+        "name": "Planšete pie sienas",
+        "text": "Jebkura planšete savā pārlūkā kļūst par sienas paneli: lielākas pogas, nekādu izvēlņu un lapa, kas naktī satumst. Virtuvē tā var rādīt ģimenes kalendāru. Kamēr neviens tai nepieskaras, tā var rādīt tavas mājas fotoattēlus.",
+        "tech": "Atver savu māju adresi ar {code} beigās vai šī pārlūka iestatījumos izvēlies „Padarīt par sienas paneli”. Panelis sākas ar sākuma ekrānu, kādu lapu, plānu, ģimenes kalendāru, Bērnu skatu vai enerģijas lapu. Pašā planšetē iestati, lai ekrāns paliktu ieslēgts. Lai izietu, divas sekundes turi piespiestu slēdzeni stūrī."
+      },
+      "phone": {
+        "name": "Radīts tālrunim",
+        "text": "Katrs ekrāns vispirms ir domāts tālrunim un darbojas pārlūkā, kas tev jau ir. Android lietotne atver tavas mājas bez paroles, kad kods ir vienreiz noskenēts.",
+        "tech": "Tīmekļa lietotne vispirms izkārtota maziem ekrāniem, gaiša vai tumša kā tava ierīce, ar lielām pieskāriena vietām, lietojama arī ar tastatūru un ekrāna lasītāju, un stāv mierā, ja tava ierīce lūdz mazāk kustību."
+      }
+    }
+  },
+  "automate": {
+    "name": "Automatizēt",
+    "title": "Noteikumi, ko var izlasīt un kam var uzticēties, pirms tie sāk darboties.",
+    "lead": "Pasaki, kam jānotiek, ar kartītēm vienkāršā valodā. HomeSM pārbauda katru noteikumu, kad to saglabā, ļauj to izmēģināt ar vakardienu un pastāsta, kāpēc katrā reizē notika tieši tas.",
+    "tabs": {
+      "label": "Viens noteikums, divi skati",
+      "cards": "Kartītes",
+      "flow": "Plūsma"
+    },
+    "alt": {
+      "cards": "Noteikums redaktora vienkāršajā skatā: kad gaiteņa kustības sensors kādu pamana, iestatīt gaiteņa lampu uz 70%.",
+      "flow": "Tas pats noteikums kā plūsma: palaidējs un solis savienoti ar līniju, un blakus ir saraksts ar soļiem, ko var pievienot."
+    },
+    "items": {
+      "cards": {
+        "name": "Noteikumi no kartītēm vienkāršā valodā",
+        "text": "Kad kaut kas notiek, tikai ja izpildās nosacījums, tad izdara vajadzīgo. Nav jāraksta kods un nav jāmācās skriptu valoda.",
+        "tech": "Noteikums ir tipizēts dokuments ar palaidējiem, nosacījumiem, soļiem un režīmu, un to apraksta JSON Schema. Redaktors rāda vienu un to pašu noteikumu četros veidos: vienkāršā, paplašinātā, kā tekstu un kā plūsmu. Noteikumu var palaist arī cita pakalpojuma tīmekļa pieprasījums."
+      },
+      "checked": {
+        "name": "Pārbaudīts, kad to saglabā",
+        "text": "Noteikums, kas nevar darboties, tiek noraidīts, pirms tas vispār sākas, un visas problēmas redzi uzreiz.",
+        "tech": "Saglabājot noteikumu, tiek pārbaudīti izteiksmju tipi un mērvienības; atbilde nosauc visas problēmas, ne tikai pirmo."
+      },
+      "replay": {
+        "name": "Izmēģināts ar vakardienu",
+        "text": "Izmēģini noteikumu ar izdomātām vērtībām vai atkārto to ar pagājušajām dienām, pirms tam uzticies.",
+        "tech": "Izmēģinājums izmanto izdomātas vērtības un iznākumus un neko nesūta; atkārtojums izpilda noteikumu ar ierakstīto vēsturi."
+      },
+      "why": {
+        "name": "Katra reize izskaidrota",
+        "text": "Par katru reizi redzams, kas noteikumu palaida un kā atbildēja katra ierīce. Jebkurai ierīcei vari pajautāt, kāpēc tā mainījās.",
+        "tech": "Katrai izpildei saglabājas tās gaita, un katrai izmaiņai mājās ir zināms cēlonis, tāpēc mājas var atbildēt uz jautājumu „Kāpēc?”."
+      },
+      "hunches": {
+        "name": "Noteikumi, ko tas iesaka",
+        "text": "HomeSM pamana, ko tu dari katru vakaru, un piedāvā no tā izveidot noteikumu.",
+        "tech": "Tiek aprēķināts mājās reizi naktī, saskaitot, kas noticis pēdējās divās nedēļās: bez MI, un nekas neatstāj centrāli. Ieteikums neko nedara, kamēr tu no tā neizveido noteikumu."
+      },
+      "health": {
+        "name": "Noteikumi, kas jāapskata",
+        "text": "HomeSM tev pasaka, kad noteikums pārstāj darboties vai kad divi noteikumi cīnās par vienu lampu.",
+        "tech": "Sarakstā ir katrs noteikums, kuram ir kāda problēma, un pati problēma: ierīces vairs nav, izpilde neizdodas, noteikums palaiž pats sevi vai divi noteikumi vienai ierīcei liek darīt pretējo."
+      },
+      "scenes": {
+        "name": "Ainas, režīmi un gaisma, kas seko saulei",
+        "text": "Viens pieskāriens filmu vakaram. Režīmi „Mājās”, „Prom”, „Nakts” un „Atvaļinājums”. Gaisma, kas seko saulei, un klusās stundas naktī.",
+        "tech": "Ainas un telpu noskaņas; viens mājas režīms, ko var nolasīt katrs noteikums un kas izriet no tā, kas ir mājās; adaptīvais apgaismojums un gaismas pēc kustības un spilgtuma; klusās stundas, kas pieklusina un aptumšo to, ko noteikumi dara naktī. Palīgi taimeriem, skaitītājiem, nedēļas grafikiem, formulām, statistikai un darbdienām, ņemot vērā svētku dienas."
+      },
+      "speak": {
+        "name": "Mūzika, radio un balss",
+        "text": "Atskaņo radiostaciju vai mūziku no sava NAS un ļauj skaļrunim pateikt, ka veļa ir izmazgāta.",
+        "tech": "Radiostacijas un multivides bibliotēkas ar UPnP (NAS, Plex, Jellyfin) Sonos, Chromecast un citos atskaņotājos. Noteikuma solis pasaka teikumu tavos skaļruņos ElevenLabs balsī ar tavu atslēgu."
+      }
+    }
+  },
+  "ai": {
+    "name": "Ar MI",
+    "title": "Jau no paša sākuma veidots darbam ar MI.",
+    "lead": "Jautā par savām mājām saviem vārdiem, izmantojot MI asistentus, piemēram: {claude}. Tie rīkojas ar tavām tiesībām un ne vairāk, caur lokālu MCP serveri, kas ir daļa no HomeSM, tavās mājās. Pašlaik tas tiek testēts.",
+    "items": {
+      "rights": {
+        "name": "Tavi vārdi, tavas tiesības",
+        "text": "Asistents redz un dara tikai to, ko drīksti redzēt un darīt tu. Viesa asistents redz mājas tā, kā tās redz viesis.",
+        "tech": "MCP serveris ir lokāls: tas ir daļa no HomeSM un atbild tavā mājas tīklā (protokols: {transport}, adrese: {code}) ar iestatījumos izveidotu piekļuves atslēgu. No interneta tas nav pieejams. Viss, ko asistents dara, tiek ierakstīts kā asistenta darbība šī cilvēka vārdā, un šis cilvēks piekļuvi var jebkurā brīdī atņemt. Rīki ir aprakstīti [MCP specifikācijā](mcp)."
+      },
+      "confirm": {
+        "name": "Slēdzenēm, signalizācijai un garāžai vajag tavu apstiprinājumu",
+        "text": "Asistents nevar atslēgt durvis, izslēgt apsardzi vai kustināt garāžas vārtus, kamēr tu to neapstiprini.",
+        "tech": "Komandām aizsargāto veidu ierīcēm (slēdzenēm, signalizācijai, garāžas un pagalma vārtiem) vajag cilvēka apstiprinājumu. Asistents, kas nevar pajautāt, saņem atteikumu, un tāpat tiek noraidīta komanda, ko šis cilvēks nedrīkst sūtīt."
+      },
+      "drafts": {
+        "name": "Noteikumu melnraksti, ko apstiprini tu",
+        "text": "Asistents var sagatavot noteikuma, rutīnas vai ainas melnrakstu. Tas neko nedara, kamēr cilvēks to neapstiprina.",
+        "tech": "Melnrakstu pārbauda tāpat kā jebkuru noteikumu, un tas gaida redaktorā. Ieslēgt to var tikai cilvēks."
+      },
+      "step": {
+        "name": "MI kā noteikuma solis",
+        "text": "Noteikums vienā no saviem soļiem var uzdot jautājumu MI modelim, Claude vai Gemini, ar tavu atslēgu.",
+        "tech": "Solis nosūta modelim jautājumu un tevis izvēlētās vērtības, izmantojot tavu atslēgu."
+      },
+      "typed": {
+        "name": "Mājas, ko modelis saprot",
+        "text": "Katrai ierīcei, telpai un vērtībai ir tips, tāpēc modelis saprot tavas mājas pēc tipiem, ne tikai pēc nosaukumiem.",
+        "tech": "Ierīces apraksta to spējas un veidi, un noteikumu formāts ir rīks, ko asistents var nolasīt. Programmas to pašu saņem ar OpenAPI specifikāciju."
+      },
+      "develop": {
+        "name": "Atvērts izstrādei ar MI",
+        "text": "Arī pašu HomeSM var izstrādāt ar MI: programmēšanas rīks ar MI atrod skaidras specifikācijas, dokumentus un pārbaudes, ar ko strādāt.",
+        "tech": "Katrai saskarnei ir mašīnlasāma specifikācija ar pārbaudītiem piemēriem, repozitorijs pastāsta programmēšanas asistentam projekta noteikumus, un viena komanda izpilda visas pārbaudes, pirms izmaiņas tiek iekļautas."
+      }
+    }
+  },
+  "family": {
+    "name": "Ģimenes dzīve",
+    "title": "Tavas ģimenes diena vienā lietotnē.",
+    "lead": "Kalendārs visiem, kopīgi saraksti, čats un bērniem veidots skats, turpat blakus gaismām un apkurei. Katrs redz to, kas attiecas uz viņu.",
+    "alt": "Ģimenes nedēļa kalendārā: katram kalendāram sava krāsa, un pie katra notikuma ir tā cilvēks.",
+    "items": {
+      "calendar": {
+        "name": "Ģimenes kalendārs",
+        "text": "Visu notikumi vienuviet, no dienas līdz mēnesim, arī Android tālruņa paša kalendāra lietotnē. Redzi, kad divi viena cilvēka notikumi pārklājas, un kādi laikapstākļi būs notikuma vietā.",
+        "tech": "Diena, nedēļa, mēnesis un gaidāmais, kā arī kopas, piemēram, „Ģimene” vai „Es”. Ieraksti notikumu vienā rindā, piemēram: Peldēšana @Amy piektdien 17:00 katru nedēļu. HomeSM glabātie kalendāri, ko Mac, Thunderbird un Android ar DAVx5 rāda un maina savās lietotnēs; kalendāri, kas abos virzienos sinhronizējas ar jebkuru CalDAV serveri vai tiek lasīti no kopīgotas saites; svētku dienas un skolēnu brīvlaiki; atgādinājumi. Sienas panelī tas ir ģimenes dēlis: līdz septiņām dienām, ar šodienas pienākumiem. Pārklāšanās tiek atzīmēta, un par to brīdina, bet tā nekad netiek liegta. Laikapstākļi nāk no MET Norway apmēram deviņām dienām uz priekšu: mājas atstāj tikai vieta, noapaļota līdz aptuveni kilometram. Noteikums var sākties ar notikumu vai to pievienot."
+      },
+      "kids": {
+        "name": "Bērniem veidots skats",
+        "text": "Lieli attēli un maz vārdu: diena kā ceļš, kas notiek tagad un kas būs pēc tam, pienākumi ar zvaigznēm un cik reižu vēl jāguļ līdz dzimšanas dienai.",
+        "tech": "Bērnam pēc noklusējuma atveras Bērnu skats, un ar to var sākties arī sienas panelis: tagadējais notikums gredzenā, kas pildās, kas uz to jāņem līdzi, nedēļa kā dienu burbuļi, pienākumi no sarakstiem ar zvaigznēm, četras vēlmes un „Nolasi man” pārlūkā vai kādā mājas skaļrunī."
+      },
+      "chat": {
+        "name": "Čats ar ģimeni un ar mājām",
+        "text": "Sarunājies ar visiem mājās un sūti attēlus. Pasaki mājām ar labu nakti, un tās izdara tevis izvēlēto un atbild.",
+        "tech": "Ģimenes, grupu un divu cilvēku sarunas glabājas tavā centrālē; pat administrators nevar atvērt sarunu, kurā nepiedalās. Noteikums dzird mājām teikto un atbild uz to, ar pogām un atbildes gaidīšanu."
+      },
+      "lists": {
+        "name": "Kopīgi saraksti",
+        "text": "Iepirkumu, darāmo lietu un pienākumu saraksti visām mājām. Pasaki, ka dodies iepirkties, un ģimene pievieno vajadzīgo, kamēr esi veikalā.",
+        "tech": "Ieraksti „Piens, 2 l”, un daudzums jau ir iestatīts. Sadaļas tava veikala secībā, foto, veidnes, darīšana pēc kārtas, atkārtošana, atgādinājumi un balvas, kā arī tas, kurš ko pievienoja."
+      },
+      "alarm": {
+        "name": "Modinātājs, kas zina tavu dienu",
+        "text": "Tas modina agrāk, ja pirmais notikums ir agri, un izlaiž brīvdienas. Mājas var mosties kopā ar tevi: gaismas lēnām iedegas, un žalūzijas atveras.",
+        "tech": "Laiks katrai nedēļas dienai; agrāk, ja notikums ir agri, pēc noklusējuma 45 minūtes pirms pirmā un nekad pirms plkst. 5:30; svētku dienas, brīvās dienas un atvaļinājumu tas izlaiž. Modinātājs ir brīdinājums ar pogām „Atlikt” un „Apturēt” cilvēka tālrunī, atvērtajos pārlūkos un sienas panelī, un klusās stundas to nekad neaiztur. Gatavais noteikums „Mosties kopā ar mājām” pamazām iededz gaismas no silti baltas, atver žalūzijas, sasveicinās skaļrunī un laikus uzsilda mājas."
+      }
+    }
+  },
+  "energy": {
+    "name": "Enerģija",
+    "title": "Redzi, kur paliek tava enerģija.",
+    "lead": "Elektrība, gāze un ūdens, arī saule un akumulators, ja tādi tev ir: cik patērēja katra telpa un ierīce, kāds ir pastāvīgais patēriņš un kuras stundas ir labākās veļas mašīnai.",
+    "alt": "Enerģijas lapa: no kurienes dienas enerģija nāca un kur tā palika.",
+    "items": {
+      "flow": {
+        "name": "No kurienes nāca, kur palika",
+        "text": "Dienas attēls: iekšā no elektrotīkla, saules un akumulatora, tālāk uz telpām un ierīcēm.",
+        "tech": "Enerģijas lapā ir pārskats un cilnes „Elektrība”, „Telpas”, „Gāze”, „Ūdens” un „Tagad”, pa dienām, nedēļām, mēnešiem, gadiem vai norēķinu periodiem, salīdzinot ar iepriekšējo periodu un pagājušo gadu. Katras dienas kopsavilkums glabājas mūžīgi, kopā ar mazoglekļa enerģijas daļu elektrotīklā. Ar šo lapu var sākties sienas panelis."
+      },
+      "prices": {
+        "name": "Par tavām cenām",
+        "text": "Cik katra ierīce un telpa patērēja un cik tas maksāja pēc tava tarifa.",
+        "tech": "Tarifi katram mājoklim: elektrībai, tīklā nodotajai elektrībai, gāzei, ūdenim un siltumam; fiksēti, pēc diennakts laika vai ar cenām ik pa ceturtdaļstundai, ar gataviem iestatījumiem valstīm, fiksēto maksu un jaudas maksu. Par katru skaitītāju vienreiz pajautā, ko tas mēra. Ielādē sava piegādātāja failu, pārbaudi elektrības rēķinu un saglabā jebkuru periodu CSV failā."
+      },
+      "solar": {
+        "name": "Saule un akumulators",
+        "text": "Saules paneļi un mājas akumulators tajā pašā attēlā, un pie katras ierīces patēriņa redzama saules daļa.",
+        "tech": "Saules invertori un akumulatori: SMA, SolarEdge, KOSTAL un citi ar SunSpec, Fronius, Tesla Powerwall 2 un Powerwall+, Huawei un Sungrow; balkona saules paneļi ar OpenDTU, viedie skaitītāji caur P1 portu un skaitītāji ar Shelly, ESPHome, MQTT, Z-Wave un Matter. Tas, no kā akumulators uzlādēts, tiek uzskaitīts arī pāri dienām, tāpēc uzkrātā saule paliek saule. Pārpalikuma pārvaldnieks un siltumsūkņa COP."
+      },
+      "alerts": {
+        "name": "Pateikts laikus",
+        "text": "Paziņojums, ja kaut kas palicis ieslēgts, skaitītājs apklusis, ūdens nebeidz tecēt vai dienas patēriņš ir krietni virs parastā.",
+        "tech": "Mājas enerģijas ierīcei ir gatavi brīdinājumi, un katrs ir ieslēgts tikai tad, ja tu to izvēlies: palicis ieslēgts, skaitītājs klusē, krietni virs parastā, cena, tek ūdens, budžets, jaudas robeža un fāzes. Pastāvīgais patēriņš un nemainīga jauda tiek atrasti automātiski."
+      },
+      "family": {
+        "name": "Palīdz visa ģimene",
+        "text": "Šā vakara plāns nosauc labākās stundas veļas mašīnai, trauku mašīnai un žāvētājam, un bērni par zvaigznēm medī to, kas vienmēr tērē elektrību.",
+        "tech": "Rindiņa reizi nedēļā un vēstule reizi mēnesī; mērķi un budžeti ar mudinājumu reizi periodā; elektrības medības ar komandas zvaigznēm; taupības stunda visai saimei; kopīga saules enerģija ēkā, sadalīta pēc norādītām daļām."
+      }
+    }
+  },
+  "remember": {
+    "name": "Atcerēties",
+    "title": "Kas notika un cik tas patērēja.",
+    "lead": "HomeSM glabā tavu māju stāstu: katru rādījumu kā diagrammu un katru izmaiņu ierakstu, ar ceļu atpakaļ.",
+    "alt": "Klimata sensora lapa: temperatūra un mitrums tagad un vienas dienas temperatūra diagrammā.",
+    "items": {
+      "history": {
+        "name": "Vēsture un diagrammas",
+        "text": "Skaties jebkuru rādījumu dienas, nedēļas vai mēneša garumā skaidrā diagrammā.",
+        "tech": "Atsevišķie mērījumi un piecu minūšu statistika glabājas desmit dienas, stundu statistika – bez ierobežojuma. Rādījumus var kopēt arī uz tavu InfluxDB, 1., 2. vai 3. versiju, tādiem rīkiem kā Grafana."
+      },
+      "undo": {
+        "name": "Izmaiņas, ko var atsaukt",
+        "text": "Lielāko daļu iestatījumu izmaiņu var atsaukt, tāpēc vari pakāpties atpakaļ, ja kaut kas nav, kā vajag.",
+        "tech": "Konfigurācijai ir versijas: gads izmaiņu, un katru var atsaukt ar pieskārienu. Noņemta ierīce vai cilvēks šādi neatgriežas. Noteikumiem saglabājas to agrākās versijas."
+      }
+    }
+  },
+  "together": {
+    "name": "Dzīvot kopā",
+    "title": "Veidots visiem, kas tur dzīvo.",
+    "lead": "Katrs redz mājas tā, kā viņam paredzēts. Viesim ir pieejama viena telpa, bērns nevar atvērt ārdurvis, un katram ir sava izvēlne.",
+    "alt": "Cilvēka lapa: ir mājās, kopš uztverta birka skolas somā, kā HomeSM to zina, kas to drīkst redzēt, un grupas.",
+    "items": {
+      "people": {
+        "name": "Cilvēki, grupas un viesi",
+        "text": "Piešķir katram cilvēkam, grupai vai viesim tiesības pa telpām un ierīcēm, stundās, ko izvēlies tu.",
+        "tech": "Tiesības pa telpām un ierīcēm vienīgajā komandu ceļā; grupas grupās; stundas, kad tiesības ir spēkā; tikai mājas tīkls; pierakstīšanās ar otro soli no autentifikācijas lietotnes."
+      },
+      "presence": {
+        "name": "Kas ir mājās un kur",
+        "text": "HomeSM zina, kas ir mājās, pēc tālruņiem un birkām, un katrs pats izlemj, vai tas viņam seko. Katrs no sava tālruņa var kopīgot, kur atrodas, un karte rāda cilvēkus kopā ar tādām vietām kā darbs vai skola.",
+        "tech": "Klātbūtne pēc tālruņiem Wi-Fi tīklā (Linux un SMHUB), Bluetooth birkām un ierīcēm, ko redz maršrutētājs. Ja cilvēks to izslēdz, no jauna to var ieslēgt tikai viņš pats. Ja noteikums atslēdz durvis, kad tu pārnāc, tālrunis tev vispirms pajautā. Zonas ir apļi ap vietām, un glabājas tikai pēdējā vieta, turklāt operatīvajā atmiņā: HomeSM nekad nesaglabā vietu kartē. Tālrunis savu vietu kopīgo tikai drošā māju adresē, piemēram, tajā, ko dod Remote Link."
+      },
+      "menu": {
+        "name": "Sava izvēlne",
+        "text": "Liec priekšgalā to, ko lieto visbiežāk, ar atsevišķu izvēlni tālrunim, planšetei un datoram.",
+        "tech": "Katra cilvēka secība un izvēlētie punkti viņam seko uz katru pārlūku. Administratori nosaka, kas katrā izvēlnē drīkst būt, visiem vai vienam cilvēkam; tiesības paliek sadaļā „Cilvēki”, un lapa, kuras izvēlnē nav, joprojām atveras pēc tās adreses."
+      },
+      "notify": {
+        "name": "Paziņojumi",
+        "text": "Brīdinājumi atvērtajā lietotnē, Android lietotnē, čata lietotnē vai e-pastā, īstajam cilvēkam un ar foto, ja tas palīdz.",
+        "tech": "Pārlūks, kamēr tajā ir atvērts HomeSM, Android lietotne ar atbildes pogām, Telegram ar taviem vārdiem, kas palaiž rutīnas, Slack, Microsoft Teams, Element, e-pasts, ntfy, Pushover, tīmekļa pieprasījums un īsziņas, ja SMHUB centrālē ir modems; katrs cilvēks tos izvēlas atsevišķi."
+      }
+    }
+  },
+  "connect": {
+    "name": "Savienot",
+    "title": "Tavas ierīces, lai kādā valodā tās runātu.",
+    "lead": "Radiotīkli, Wi-Fi, kabeļi un MQTT vienās mājās darbojas līdzās. Otru tāda paša veida tīklu pievieno tāpat kā pirmo, ar savu radiomoduli.",
+    "items": {
+      "several": {
+        "name": "Vairāki viena veida tīkli",
+        "tech": "Katram tīklam ir savs radiomodulis, kanāls, atslēgas un rezerves kopija."
+      },
+      "bring": {
+        "name": "Paņem līdzi savu Zigbee tīklu",
+        "text": "Pārej no Zigbee2MQTT, vai tavā radiomodulī jau ir tīkls? HomeSM pārņem tīklu, un tavas ierīces paliek savienotas.",
+        "tech": "No paša radiomoduļa vai no Zigbee2MQTT faila coordinator_backup.json. Pēc tam pievieno lampas ar Touchlink vai ierīces ar instalēšanas kodu, piesaisti pulti tieši lampai, veido grupas, atrodi labāko kanālu un pārbaudi tīklu."
+      },
+      "replace": {
+        "name": "Nomaini sabojājušos ierīci",
+        "text": "Jauna rozete vai sensors ieņem vecās ierīces vietu, pat ja tā ir cita veida: nosaukums, telpa, noteikumi un vēsture paliek.",
+        "tech": "Pirms nomaiņas saraksts parāda visu, kas izmanto veco ierīci, un to, vai jaunā to prot. Ierīci, kas tikai apklususi, soli pa solim atgriež ar visu, kas tai bija."
+      },
+      "guide": {
+        "name": "Palīdz soli pa solim",
+        "text": "Pasaki, kā ierīce savienojas, un HomeSM to pameklē tavā tīklā vai ieslēdz savienošanas režīmu un izved tevi cauri pārējam.",
+        "tech": "Katrai integrācijai lietotnē ir sava iestatīšana soli pa solim. Pievienotā ierīce saņem nosaukumu un telpu un parādās sākuma ekrānā."
+      },
+      "described": {
+        "name": "Ierīces, aprakstītas bez koda",
+        "text": "Pievieno vienkāršu ierīci, kas prot HTTP, MQTT vai Modbus TCP, aprakstot to failā.",
+        "tech": "Apraksts sasaista ierīces vērtības un komandas ar spējām, un lietotnē tam ir redaktors un pārbaudes rīks."
+      },
+      "integrations": {
+        "name": "Daudz iebūvētu integrāciju",
+        "text": "Ierīču zīmoli, multivide, tīkla rīki un tiešsaistes pakalpojumi, viss vienā lejupielādē.",
+        "tech": "Katra integrācija ir HomeSM modulis, ko uztur un atjaunina kopā ar to."
+      }
+    }
+  },
+  "homes": {
+    "name": "Daudz mājokļu",
+    "title": "Viena lietotne visiem mājokļiem, par kuriem tu rūpējies.",
+    "lead": "Māja ar dzīvokli dārza pusē, brīvdienu māja, tavu vecāku dzīvoklis vai vesela ēka: HomeSM katru mājokli tur atsevišķi un ļauj tiem visiem piekļūt no vienas vietas.",
+    "items": {
+      "several": {
+        "name": "Vairāki mājokļi vienā instalācijā",
+        "text": "Vienu HomeSM un tā radiomoduļus var dalīt līdz {homes} mājokļiem, katrs ar savām telpām, noteikumiem, cilvēkiem un laika joslu.",
+        "tech": "Mājokļi ir nošķirti viena kodola iekšienē. Ierīci var pārcelt no viena mājokļa uz citu, un tīkls kalpo visiem mājokļiem vai tiem, ko izvēlies."
+      },
+      "building": {
+        "name": "Daudz\u00addzīvokļu ēka",
+        "text": "Viena sistēma visai ēkai. Katrs dzīvoklis paliek privāts, bet ieeja un garāža ir kopīgas.",
+        "tech": "Instalācija ar dzīvokļiem un koplietošanas telpām, ar iemītniekiem katrā dzīvoklī, ievākšanās kodiem un izvākšanos, kas dzīvokli nodod tālāk."
+      },
+      "linked": {
+        "name": "Saistīti mājokļi",
+        "text": "Pieskati savu vecāku dzīvokli no savu māju lietotnes. Tu redzi un vadi to, ko viņi kopīgo, un neko vairāk.",
+        "tech": "Savienojumu izveido ar vienreizēju kodu no otra mājokļa, un vienam mājoklim var būt līdz {links} savienojumiem. Izvēlētās otra mājokļa ierīces tad reāllaikā parādās tavējā, noteikumiem, ainām un kartītēm.",
+        "lan": "Tavā tīklā vai ar VPN",
+        "relay": "Ar Remote Link"
+      }
+    }
+  },
+  "remote": {
+    "name": "No jebkurienes",
+    "title": "Piekļūsti savām mājām, kad esi prom.",
+    "lead": "Lieto HomeSM iebūvēto Tailscale, savu WireGuard serveri vai VPN, kas tev jau ir. Vai izmēģini Remote Link – viena klikšķa savienojumu, pie kura strādājam un kurš jau ir pieejams testiem. Nevienam no tiem maršrutētājā nekas nav jāmaina. Dinamiskajam DNS, kas dod mājām savu nosaukumu, vajag atvērtu portu.",
+    "more": "Par Remote Link"
+  },
+  "trust": {
+    "name": "Uzticēties",
+    "title": "Tas turpina darboties pats.",
+    "lead": "Tavas mājas darbojas ar tavu aparatūru, arī ar atvienotu internetu un bez konta. Daļa, kas apstājas, pati sāk darboties no jauna, un viens fails atgriež tavas mājas.",
+    "items": {
+      "offline": {
+        "name": "Darbojas bez interneta",
+        "text": "Gaismas, noteikumi un lietotne turpina darboties, kad internets ir atvienots. Konts nav vajadzīgs.",
+        "tech": "Viss vispirms notiek mājās: HomeSM izmanto internetu tikai tam, ko pats nosauc, piemēram, atjauninājumiem un kartei, un pie katra noteikuma ir teikts, vai tam vajag internetu."
+      },
+      "restart": {
+        "name": "Daļa, kas apstājas, restartējas viena pati",
+        "text": "Katram ierīču veidam ir sava programma. Ja viena apstājas, tā sāk darboties no jauna, bet pārējās mājas turpina kā parasti.",
+        "tech": "Katram modulim ir savs atmiņas ierobežojums (izņemot Windows), un tas restartējas pēc pauzes, kas kļūst arvien garāka; moduli, kas apstājas atkal un atkal, aptur un nosauc moduļu lapā. Ja kodols nevar sākt darbu kā parasti, tas sāk drošajā režīmā."
+      },
+      "backup": {
+        "name": "Rezerves kopijas kopā ar radiotīkliem",
+        "text": "Vienā failā ir visas tavas mājas, arī Zigbee tīkls. Atjauno to tāda paša veida datorā ar tāda paša tipa Zigbee radiomoduli, un ierīces pāriet līdzi, tās nav jāsavieno no jauna.",
+        "tech": "Saskaņota visu datubāzu un katra moduļa datu kopija ar SHA-256 manifestu. Rezerves kopija tiek izveidota pirms katra atjauninājuma. Vienu no vairākiem mājokļiem var atjaunot vai pārcelt atsevišķi. Pēc atjaunošanas no jauna jāsavieno Remote Link un pārī savienotie tālruņi; citā datorā arī VPN un piesaistītie kalendāru konti."
+      },
+      "path": {
+        "name": "Viens ceļš katrai komandai",
+        "text": "Pieskāriens, noteikums, asistents vai cita programma: katra komanda iziet vienu un to pašu pārbaudi, kas ko drīkst darīt.",
+        "tech": "Tiesības, aizsargātie veidi un klusās stundas atrodas vienīgajā komandu ceļā, un pie katras komandas saglabājas, kas to sūtīja."
+      },
+      "updates": {
+        "name": "Atjauninājumi, kad tu to saki",
+        "text": "HomeSM pasaka, kad ir jauna versija: kas jauns, cik daudz jālejupielādē un cik ilgi tas aptuveni prasīs. Nekas netiek uzstādīts, kamēr tu nenospied „Atjaunināt”.",
+        "tech": "HomeSM ieskatās savā versiju sarakstā vietnē GitHub 24 stundas pēc iepriekšējās reizes un pasaka administratoriem, ja ir jauna versija. Kad nospiež „Atjaunināt”, tas ņem failu tikai no paša HomeSM repozitorija, pārbauda tā SHA-512, izveido māju rezerves kopiju, uzstāda jauno versiju un restartējas. Tāpat tas ir Linux, Docker, SMHUB, Windows un macOS vidē; Android ierīcē tiek lejupielādēta lietotne, un pirms tās uzstādīšanas Android pajautā."
+      },
+      "pq": {
+        "name": "Postkvantu drošības pasākumi",
+        "text": "Kur HomeSM pārvalda abus savienojuma galus, to kopā aizsargā klasiskā un postkvantu metode, tāpēc uzbrucējam būtu jāuzlauž abas.",
+        "tech": "Hibrīda atslēgu apmaiņa, X25519 ar ML-KEM-768 (FIPS 203), starp mājām un Remote Link un starp HomeSM lietotni un mājām; caur Remote Link to saņem arī pārlūks, kas to piedāvā. Iestatījumi par katru pierakstīto ierīci rāda, vai tās savienojumiem no ārpuses bija postkvantu aizsardzība, un ar vienu slēdzi to var padarīt obligātu. Tavs pārlūks māju sertifikātu joprojām pārbauda klasiskajā veidā, ierīcēm paliek to pašu aizsardzība, un neviens ārpus HomeSM šo risinājumu vēl nav izvērtējis."
+      }
+    }
+  },
+  "build": {
+    "name": "Veidot uz tā",
+    "title": "Atvērts programmām, ko raksti tu.",
+    "lead": "Visu, ko dara lietotne, var darīt arī programma. Ar moduļu komplektu tevis rakstīts modulis var pievienot ierīces, ko HomeSM vēl nepazīst.",
+    "items": {
+      "api": {
+        "name": "API",
+        "text": "REST un notikumi reāllaikā ar WebSocket, lai tavas programmas varētu nolasīt un vadīt mājas.",
+        "tech": "[OpenAPI specifikācija](api) ir patiesības avots: no tās tiek veidoti tīmekļa lietotnes tipi, un pret to tiek pārbaudīta katra kodola atbilde. Ar tīmekļa āķi (webhook) jebkurš pakalpojums var palaist noteikumu."
+      },
+      "kit": {
+        "name": "Moduļu komplekts",
+        "text": "Uzraksti moduli jaunai ierīču saimei valodā Rust, sākot no veidnes ar strādājošu piemēru un tā testiem.",
+        "tech": "Modulis sarunājas ar kodolu pēc versionētas [JSON-RPC specifikācijas](modules) lokālā ligzdā un darbojas kā atsevišķa programma."
+      },
+      "market": {
+        "name": "Katalogs",
+        "text": "Lietotnes, ierīču apraksti un noteikumu receptes, no HomeSM un no kopienas, uzstādāmas HomeSM iestatījumos.",
+        "tech": "Ierīču apraksti un receptes ir dati, nekad kods. Lietotne no kataloga ir programma no paša autora GitHub repozitorija. Tā darbojas kā atsevišķs process, un datorā vai centrālē tai ir tādas pašas tiesības kā HomeSM. Kopīgot varēs, tiklīdz katalogs tiks atvērts: tu aizpildi veidlapu, un izlemj automātiska pārbaude."
+      }
+    },
+    "licence": {
+      "closed": "Kodols, tīmekļa lietotne un moduļu komplekts tiks publicēti kā atvērtais kods ar pirmo publisko versiju. Licence: {licence}.",
+      "open": "Kodols, tīmekļa lietotne un moduļu komplekts ir atvērtais kods. Licence: {licence}."
+    }
+  },
+  "status": {
+    "eyebrow": "Stāvoklis",
+    "title": "Cik tālu viss ir",
+    "lead": "HomeSM pašreizējā versija ir {version}. Ne visas daļas ir tikušas vienlīdz tālu, tāpēc te ir teikts, ko no katras gaidīt.",
+    "part": {
+      "label": "HomeSM daļas un cik tālu katra ir",
+      "name": "Daļa",
+      "stage": "Posms",
+      "means": "Ko gaidīt",
+      "via": "{network}, lietotne {app}",
+      "core": "Kodols: lietotne, telpas, noteikumi, cilvēki, vēsture un rezerves kopijas"
+    },
+    "means": {
+      "production": "Gatavs lietošanai ikdienā.",
+      "candidate": "Pabeigts, un notiek pēdējās pārbaudes, pirms to uzskata par gatavu ikdienai. Ar ierīču modeļiem, ko neviens vēl nav izmēģinājis, var būt vēl darbs.",
+      "dev": "Darbojas, un to var izmēģināt. Tas vēl var mainīties un kļūdīties."
+    },
+    "unreleased": "Pirmā publiskā versija tiek gatavota."
+  }
+}

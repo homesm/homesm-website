@@ -1,0 +1,283 @@
+{
+  "platforms": {
+    "smhub": {
+      "name": "SMHUB",
+      "note": "Galvenā centrāle, kurai HomeSM veidots. HomeSM tajā ir lietotne.",
+      "steps": [
+        "Ieslēdz savu SMHUB.",
+        "Tā lapā atver „Lietotnes” un uzstādi HomeSM.",
+        "Atver {address} un iestati savas mājas."
+      ],
+      "different": "HomeSM atbild portā {port}, līdzās pašas centrāles lapām, un sāk darboties kopā ar centrāli. Ja centrālē darbojas zeesm vai Zigbee2MQTT, vispirms izslēdz to sadaļā „Lietotnes”: HomeSM izmanto to pašu Zigbee radiomoduli."
+    },
+    "linux-x86-64": {
+      "name": "Linux, x86-64",
+      "note": "Viens arhīvs, nekas cits nav vajadzīgs.",
+      "steps": [
+        "Izpako arhīvu mapē /opt.",
+        "Pievieno sistēmas lietotāju homesm.",
+        "Iekopē abas systemd vienības un palaid tās.",
+        "Atver {address}."
+      ],
+      "different": "Radiosakaru programmas ir arhīvā. Ja systemd nav, HomeSM var palaist jebkurš pakalpojumu pārvaldnieks. Lai tikai izmēģinātu, izpako arhīvu un veic dubultklikšķi uz homesm."
+    },
+    "windows-x64": {
+      "name": "Windows, x64",
+      "note": "Izpako un palaid: viena programma, uzstādīšanas programma nav vajadzīga.",
+      "steps": [
+        "Izpako zip failu.",
+        "Veic dubultklikšķi uz homesm.exe.",
+        "Tavs pārlūks atver {address}."
+      ],
+      "different": "Sākumā HomeSM atbild tikai šajā datorā. Palaid to ar komandu {command}, un to varēs atvērt arī tālruņi un planšetes mājās. Sava loga tam nav: tā ikona parādās blakus pulkstenim, ar izvēlni, no kuras HomeSM var atvērt vai aizvērt. Pirmajā palaišanas reizē tas jautā, vai startēt kopā ar Windows, lai pēc datora restartēšanas tavas mājas atkal būtu pieejamas. Tas darbojas tikai tad, kamēr ir atvērta tava Windows sesija. Nav ne uzstādīšanas programmas, ne pakalpojuma. Tavas mājas glabājas datu mapē blakus programmai, un moduļi darbojas bez atmiņas ierobežojumiem. Thread un Matter ierīču iestatīšanai ar Bluetooth vajag Linux."
+    },
+    "docker-x86-64": {
+      "name": "Docker",
+      "note": "Minimāls attēls x86-64 un 64 bitu ARM procesoriem, publicēts vietnē GitHub ar katru versiju.",
+      "steps": [
+        "Lejupielādē attēlu no GitHub reģistra.",
+        "Palaid to ar sējumu savu māju datiem.",
+        "Atver {address}."
+      ],
+      "different": "Attēlā ir HomeSM un nekas cits, pat ne komandrindas čaula, un tas darbojas ar parasta lietotāja tiesībām. Arī šeit HomeSM atjaunini no lietotnes: jaunā versija glabājas sējumā kopā ar tavām mājām. Aiz publicēta porta HomeSM nedzird ierīces, kas pašas par sevi paziņo; Linux sistēmā to atrisina resursdatora tīkla režīms (host networking)."
+    },
+    "linux-arm64": {
+      "name": "Linux, 64 bitu ARM",
+      "note": "Viens arhīvs 64 bitu ARM datoriem, piemēram, Raspberry Pi 3, 4 vai 5, kopā ar radiosakaru programmām."
+    },
+    "linux-armv7": {
+      "name": "Linux, 32 bitu ARM",
+      "note": "Viens arhīvs 32 bitu ARM datoriem, piemēram, vecākam Raspberry Pi, kopā ar radiosakaru programmām."
+    },
+    "riscv-generic": {
+      "name": "Linux, RISC-V",
+      "note": "Viens arhīvs 64 bitu RISC-V platēm, piemēram, Milk-V Duo S, kopā ar radiosakaru programmām."
+    },
+    "macos": {
+      "name": "macOS",
+      "note": "Versija Mac datoriem ar Apple silicon un ar Intel procesoriem. Radiosakaru programmas vēl tikai būs.",
+      "steps": [
+        "Izpako arhīvu.",
+        "Vienreiz atļauj programmu lietotnē Terminal, kā teikts tās README failā, un palaid homesm.",
+        "Tavs pārlūks atver {address}."
+      ],
+      "different": "Mac versijā vēl nav Zigbee, Z-Wave, Matter, Thread, Tailscale un WireGuard; ierīces tavā tīklā darbojas. Pirmajā reizē macOS lūdz programmu atļaut. Tavas mājas glabājas datu mapē blakus programmai, un ar vienu rezerves kopijas failu tās var pārcelt uz jebkuru citu datoru."
+    },
+    "android-hub": {
+      "name": "Android tālrunis vai planšete",
+      "note": "Lietotne HomeSM Server padara Android tālruni vai planšeti par tavu māju centrāli, arī vecu, sākot ar Android 8. Tās radiomoduļi ir tīklā, piemēram, SLZB; USB radioadapterus un Bluetooth tā nesasniedz."
+    },
+    "wall-panel": {
+      "name": "Android planšete kā sienas panelis",
+      "note": "Planšetes pārlūkā, ar ?panel. Nekas nav jāuzstāda.",
+      "steps": [
+        "Pieraksties planšetē.",
+        "Atver Iestatījumi › Šis pārlūks › Sienas panelis un pieskaries pogai „Padarīt par sienas paneli”.",
+        "Vai atver savu māju adresi ar ?panel beigās."
+      ],
+      "different": "Panelis rāda vienu sākuma ekrāna lapu ar lielākām pogām un bez izvēlnēm. Tas neļauj ekrānam izslēgties un naktī to aptumšo. Lai izietu, divas sekundes turi piespiestu slēdzeni stūrī."
+    }
+  },
+  "boards": {
+    "smhub-nano": { "note": "Viens iebūvēts radiomodulis. Tā pati mikroshēma un sistēma kā SMHUB Essentials." },
+    "smhub-essentials": { "note": "Iebūvēti Zigbee un Thread radiomoduļi un vieta Z-Wave modulim." },
+    "milk-v-duo-s": {
+      "note": "Tā pati mikroshēma, kas SMHUB."
+    },
+    "luckfox-pico-ultra": {
+      "note": "Pavisam maza plate ar 32 bitu ARM procesoru."
+    },
+    "laptop": {
+      "name": "Klēpjdators",
+      "note": "Linux vai Windows, 64 biti. Tāds, kas mājās paliek ieslēgts."
+    },
+    "pc": {
+      "name": "Dators",
+      "note": "Linux vai Windows, 64 biti. Galddators, kas mājās paliek ieslēgts."
+    },
+    "mini-pc": {
+      "name": "Minidators",
+      "note": "Linux vai Windows, 64 biti. Mazs un kluss, radīts būt vienmēr ieslēgts."
+    },
+    "single-board": {
+      "name": "Vienplates dators"
+    },
+    "android-tablet": {
+      "name": "Android tālrunis vai planšete",
+      "note": "Pats HomeSM Android tālrunī vai planšetē, arī vecā."
+    },
+    "macbook": {
+      "note": "macOS ar Apple silicon."
+    }
+  },
+  "footprint": {
+    "core": { "label": "Kodols" },
+    "zigbee": { "label": "Zigbee" },
+    "matter": { "label": "Matter" },
+    "zwave": { "label": "Z-Wave" },
+    "thread": { "label": "Thread" },
+    "tailscale": { "label": "Tailscale" },
+    "phones": { "label": "Tālruņi" },
+    "all": { "label": "Viss iepriekš minētais" },
+    "values": {
+      "memory": "~{mb} MB"
+    }
+  },
+  "remote-access": {
+    "tailscale": {
+      "title": "Tailscale",
+      "what": "Ieslēdz to iestatījumos, tad apstiprini centrāli savā Tailscale tīklā (tailnet).",
+      "how": "HomeSM ir savs Tailscale klients, tāpēc atsevišķa Tailscale lietotne centrālē nav vajadzīga. SMHUB centrālē tas aizņem apmēram {own} atmiņas, bet paša Tailscale lietotne – apmēram {app}{note}. Tas ir veidots Tailscale vadības serverim un Headscale, un pārbaudīts ar Headscale. Ar ierīcēm, kurās ir Tailscale 1.106 vai jaunāks, tas izmanto paša Tailscale postkvantu savienojuma izveidi (handshake)."
+    },
+    "remote-link": {
+      "title": "Remote Link",
+      "what": "Alternatīva rīkiem, ko iestati pašrocīgi: viena klikšķa savienojums, pie kura strādājam. Ar to vari piekļūt savām mājām no jebkuras vietas pasaulē, ar postkvantu drošību. Tas jau ir pieejams testiem.",
+      "how": "Nospied „Savienot šo mājokli”, apstiprini savu e-pastu, un tavas mājas saņem savu adresi. Centrāle atver izejošus tuneļus uz starpserveri, kas datus pārsūta tālāk un nevar tos izlasīt. Maršrutētājā nekas nav jāiestata. Savienojumi izmanto postkvantu atslēgu apmaiņu līdzās klasiskajai."
+    },
+    "wireguard": {
+      "title": "WireGuard",
+      "what": "Savieno HomeSM ar savu WireGuard serveri un atver savas mājas no katras ierīces, kas tam pievienota.",
+      "how": "HomeSM pats savienojas ar tavu serveri un tur tuneli atvērtu, tāpēc maršrutētājā nekas netiek atvērts. Tunelis darbojas HomeSM iekšienē, līdzās jebkuram VPN, kas datorā jau ir, un pēc noklusējuma tam tiek izveidota iepriekš koplietota atslēga (pre-shared key)."
+    },
+    "ddns": {
+      "title": "Dinamiskais DNS",
+      "what": "Piekļūsti savām mājām ar savu nosaukumu, atverot portu maršrutētājā.",
+      "how": "Tavām mājām paliek viens nosaukums, kaut arī interneta pakalpojumu sniedzēja dotā adrese mainās: DuckDNS, Cloudflare, deSEC, No-IP, Dynu vai cits pakalpojums. Šajā ceļā HomeSM savu lapu nešifrē, tāpēc liec tam priekšā reverso starpniekserveri ar sertifikātu vai izmanto kādu no pārējiem veidiem."
+    },
+    "own-vpn": {
+      "title": "Savs VPN",
+      "what": "Tev jau ir VPN? HomeSM darbojas aiz tā.",
+      "how": "HomeSM atbild tavā mājas tīklā, tāpēc jebkurš VPN, kas sasniedz tavu tīklu, sasniedz arī HomeSM."
+    }
+  },
+  "networks": {
+    "zigbee": {
+      "name": "Zigbee",
+      "gets": "Gaismas, rozetes, sensori, pogas, žalūzijas, termostati un radiatoru vārsti, slēdzenes, ventilatori un sirēnas no daudziem ražotājiem.",
+      "needs": "Zigbee radiomodulis ar Texas Instruments vai Silicon Labs mikroshēmu: SMHUB iebūvētais, USB radioadapteris vai tīkla koordinators, piemēram, SLZB.",
+      "several": "Līdz {networks} Zigbee tīkliem līdzās, katram savs radiomodulis, un kopā līdz {devices} ierīcēm."
+    },
+    "zwave": {
+      "name": "Z-Wave",
+      "gets": "Rozetes, slēdži, gaismas regulatori, žalūzijas, termostati, slēdzenes, sensori un pultis, ko pievieno ar to QR kodu.",
+      "needs": "Z-Wave kontrolleris USB portā vai tāds, ko tīklā nodrošina SLZB.",
+      "several": "Viens Z-Wave tīkls katram kontrollerim, vairāki līdzās."
+    },
+    "matter": {
+      "name": "Matter",
+      "gets": "Ierīces ar Matter logotipu, kas izmanto Wi-Fi, Ethernet un Thread, un ierīces, ko ar iestatīšanas kodu kopīgo citas Matter lietotnes. Ar kodu arī savas ierīces vari kopīgot ar tām.",
+      "needs": "Wi-Fi un Ethernet ierīcēm nekas. Bluetooth adapteris Linux sistēmā, lai iestatītu jaunas ierīces, un Thread radiomodulis ierīcēm Thread tīklā.",
+      "several": "Vairāki Matter tīkli, katrs ar savām atslēgām."
+    },
+    "thread": {
+      "name": "Thread",
+      "gets": "HomeSM ir tavs Thread robežmaršrutētājs, tāpēc Matter ierīces Thread tīklā pievienojas tavām mājām.",
+      "needs": "Thread radiomodulis: SMHUB iebūvētais, SLZB, kas tādu nodrošina, vai USB radioadapteris. Thread darbojas tikai ar Linux.",
+      "several": "Līdz {networks} Thread tīkliem, katram savs radiomodulis."
+    },
+    "bluetooth": {
+      "name": "Bluetooth",
+      "gets": "Sensori un birkas, kas pašas raida datus, piemēram, Xiaomi, Govee, Ruuvi un SwitchBot: termometri, durvju, kustības un ūdens noplūdes sensori, pogas un birkas, kas pasaka, kurš ir tuvumā.",
+      "needs": "Bluetooth adapteris Linux sistēmā vai Bluetooth starpnieki tīklā. SMHUB tas ir iebūvēts."
+    },
+    "wifi": {
+      "name": "Wi-Fi ierīces",
+      "gets": "Shelly, WLED, ESPHome, Tasmota, TP-Link Kasa un Tapo, televizori, skaļruņi un kameras tavā Wi-Fi tīklā.",
+      "needs": "Nekas. Tām tikai jābūt tajā pašā tīklā."
+    },
+    "ethernet": {
+      "name": "Ethernet ierīces",
+      "gets": "Hue tilti, maršrutētāji, UniFi konsoles, NAS un UPS, printeri un citas ierīces ar kabeli.",
+      "needs": "Nekas. Tām tikai jābūt tajā pašā tīklā."
+    },
+    "mqtt": {
+      "name": "MQTT",
+      "gets": "Paša HomeSM MQTT brokeris un ierīces, par kurām citas programmas paziņo ar MQTT, piemēram, Zigbee2MQTT tilti.",
+      "needs": "Nekas papildus. Izmanto HomeSM brokeri vai to, kas tev jau ir."
+    },
+    "infrared": {
+      "name": "Infrasarkanais",
+      "gets": "Iemāci HomeSM savu tālvadības pulšu pogas un sūti to signālus no lietotnes un noteikumiem. Ar Broadlink arī 433 un 315 MHz radio pultis.",
+      "needs": "Infrasarkanais raidītājs SMHUB Essentials vai Premium centrālē vai Broadlink universālā pults tīklā."
+    }
+  },
+  "integrations": {
+    "zigbee": { "summary": "Zigbee gaismas, rozetes, sensori, pogas, žalūzijas, termostati, slēdzenes, ventilatori un sirēnas no daudziem ražotājiem." },
+    "zwave": { "summary": "Z-Wave rozetes, slēdži, gaismas regulatori, žalūzijas, termostati, slēdzenes, sensori un pultis, ar SmartStart." },
+    "matter": { "summary": "Matter ierīces, kas izmanto Wi-Fi, Ethernet un Thread." },
+    "thread": { "summary": "Thread robežmaršrutētājs katrā radiomodulī, Matter ierīcēm Thread tīklā." },
+    "bluetooth": { "summary": "Bluetooth sensori, bākas un birkas, kas pašas raida datus, piemēram, Xiaomi, Govee, Ruuvi un SwitchBot; tās dzird centrāle vai Bluetooth starpnieki." },
+    "mqttsm": { "summary": "Paša HomeSM MQTT brokeris, kur satiekas ierīces, tilti un citas sistēmas." },
+    "mqtt": { "summary": "Ierīces, par kurām ar MQTT paziņo Zigbee2MQTT, Z-Wave JS UI, OpenMQTTGateway, ebusd un citas programmas." },
+    "described": { "summary": "Vienkāršas HTTP, MQTT un Modbus TCP ierīces, aprakstītas failā, bez koda." },
+    "hub": { "summary": "Paša SMHUB gaismas gredzens, zummers un pogas, infrasarkanais Essentials un Premium modelim un īsziņas, ja ir ielikts modems." },
+    "smlight": { "summary": "SLZB koordinatori un SMHUB centrāles: to stāvoklis, radiomoduļi un programmaparatūra." },
+    "wled": { "summary": "Gaismas un LED lentes, kurās darbojas WLED." },
+    "shelly": { "summary": "Visu paaudžu Shelly ierīces, izmantojot to lokālās saskarnes." },
+    "esphome": { "summary": "Ierīces ar ESPHome programmaparatūru, bez šifrēšanas vai ar to." },
+    "tasmota": { "summary": "Rozetes, slēdži, gaismas, enerģijas skaitītāji un sensori ar Tasmota programmaparatūru." },
+    "hue": { "summary": "Philips Hue gaismas, sensori un slēdži, izmantojot līdz 8 Hue tiltiem." },
+    "tplink": { "summary": "TP-Link Kasa un Tapo rozetes, slēdži, spuldzes un gaismas lentes tavā tīklā." },
+    "broadlink": { "summary": "Broadlink universālās pultis: infrasarkano un radio pogu iemācīšana un sūtīšana." },
+    "camera": { "summary": "Reolink un ONVIF kameras un jebkura kamera pēc tās adreses: kustība, cilvēki un durvju zvana nospiešana taviem noteikumiem un nekustīgi attēli paziņojumos. Bez tiešraides un bez ierakstīšanas." },
+    "fritz": { "summary": "FRITZ!Box kā maršrutētājs un tā FRITZ!SmartHome ierīces." },
+    "unifi": { "summary": "UniFi Network un Protect: piekļuves punkti, PoE porti, klātbūtne, kameras un sensori." },
+    "servers": { "summary": "Synology NAS, UPS ar Network UPS Tools un AdGuard Home." },
+    "nettools": { "summary": "Vai dators atbild, Wake on LAN un interneta ātruma pārbaude." },
+    "printer": { "summary": "Tīkla printeri: ko tie dara, tinte un toneris un izdrukātās lapas." },
+    "phones": { "summary": "Kas ir mājās, pēc tālruņiem tavā Wi-Fi tīklā, Linux sistēmā un SMHUB centrālē." },
+    "upnp": { "summary": "Sonos, UPnP un DLNA atskaņotāji, Denon un Marantz resīveri, mūzika no NAS, Plex vai Jellyfin un maršrutētāji ar UPnP." },
+    "cast": { "summary": "Chromecast ierīces, Google un Nest skaļruņi un ekrāni un skaļruņu grupas." },
+    "tv": { "summary": "LG webOS, Samsung Tizen, kā arī Android TV un Google TV ierīces." },
+    "spotify": { "summary": "Ko Spotify konts atskaņo savās Spotify Connect ierīcēs." },
+    "p1": {
+      "summary": "Viedie skaitītāji, ko nolasa caur to P1 portu ar USB kabeli, tīkla tiltu vai HomeWizard P1 skaitītāju, kopā ar tiem pieslēgtajiem gāzes un ūdens skaitītājiem."
+    },
+    "solar": {
+      "summary": "Saules invertori, hibrīdie invertori un mājas akumulatori tavā tīklā: SMA, SolarEdge, KOSTAL un citi ar SunSpec, Fronius, Tesla Powerwall 2 un Powerwall+, Huawei un Sungrow."
+    },
+    "charging": { "summary": "Sienas lādētāji, kas prot OCPP 1.6J, un uzlādes pārvaldnieks evcc." },
+    "cars": { "summary": "Tesla, Volvo, Škoda, BMW un MINI automašīnas, izmantojot ražotāju pakalpojumus." },
+    "influxdb": { "summary": "Kopē tavu māju rādījumus un statistiku uz tavu InfluxDB, 1., 2. vai 3. versiju." },
+    "online": { "summary": "Laikapstākļi, lietus radars, saules enerģijas prognoze, oglekļa intensitāte, elektrības cenas, radiostacijas, vērtība no tīmekļa adreses, balss un MI modeļi Claude un Gemini." },
+    "calsync": {
+      "summary": "Kalendāri, kas abos virzienos sinhronizējas ar jebkuru CalDAV serveri, piemēram, Nextcloud vai iCloud, un kalendāri, ko lasa no kopīgotas saites."
+    },
+    "messages": { "summary": "Ziņas uz Telegram, Slack, Teams, Element, e-pastu, ntfy, Pushover vai tīmekļa adresi, piemēram, Discord vai Gotify." },
+    "alexa": { "summary": "Echo skaļruņi un ekrāni: paziņojumi balsī, režīms „Netraucēt” un tas, ko tie atskaņo." },
+    "tuya": { "summary": "Smart Life un Tuya Smart lietotņu ierīces." },
+    "smartthings": { "summary": "SmartThings mājokļa ierīces." },
+    "homeconnect": { "summary": "Home Connect lietotnes sadzīves tehnika: Bosch, Siemens, Neff un citi." },
+    "thinq": { "summary": "LG sadzīves tehnika, kas savienota ar LG ThinQ lietotni." },
+    "ring": { "summary": "Ring durvju zvani, kameras un signalizācija Ring Alarm." },
+    "roborock": { "summary": "Roborock robotputekļsūcēji, to telpas un mitrā uzkopšana." },
+    "commands": { "summary": "Programmas datorā kā komandas, sensori un slēdži." },
+    "homes": { "summary": "Izvēlētas tavu citu mājokļu ierīces, reāllaikā šajā mājoklī." },
+    "tailscale": { "summary": "Pievieno centrāli tavam Tailscale tīklam (tailnet), ar Tailscale vai Headscale." },
+    "wireguard": {
+      "summary": "Savieno HomeSM ar tavu WireGuard serveri, lai tam pievienotās ierīces varētu atvērt tavas mājas no jebkurienes."
+    },
+    "ddns": {
+      "summary": "Rūpējas, lai tavs nosaukums vienmēr vestu uz tavām mājām: DuckDNS, Cloudflare, deSEC, No-IP, Dynu un citi."
+    }
+  },
+  "catalogue": {
+    "kinds": {
+      "module": "Lietotne",
+      "device_descriptions": "Ierīces apraksts",
+      "recipe": "Recepte"
+    },
+    "levels": {
+      "official": "Oficiāls · veido un uztur HomeSM",
+      "community": "Kopiena · autors: {author}"
+    }
+  },
+  "footnotes": {
+    "memory": "Mērījums: {date}, ierīce {machine} ({board}), testa mājoklis, ierīču skaits: {devices}. Kodola, tālruņu programmas un Zigbee, Z-Wave, Matter un Thread programmu rezidentā atmiņa kopā ir {all} ({product} {version}). Ja no radiosakaru programmām ieslēgta tikai Zigbee, tā ir {zigbee}. Tailscale programma, ar ko mājām piekļūst no ārpuses, pievieno vēl {outside}.",
+    "fresh": "Jauns mājoklis bez ierīcēm aizņem {fresh}. Programma tiek ielādēta tikai tad, kad tu to ieslēdz.",
+    "sizes": "Lejupielādes lielums ir atkarīgs no sistēmas; tas norādīts iepriekš pie katra faila. Vieta diskā ir aplēse pēc programmas failu lieluma, nevis mērījums.",
+    "context": "Publicētais minimums, ko tipiska atvērta mājas automatizācijas sistēma prasa Raspberry Pi vai virtuālajai mašīnai: {gb}. Skatīts: {date}.",
+    "tailscale": "Mērījums: {date}, ierīce {machine}. HomeSM Tailscale programmas un paša Tailscale lietotnes rezidentā atmiņa."
+  },
+  "appLanguages": { "line": "Pati lietotne runā vairāk nekā {count} valodās." }
+}

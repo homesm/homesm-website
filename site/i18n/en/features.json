@@ -1,0 +1,416 @@
+{
+  "meta": {
+    "title": "Features",
+    "description": "What HomeSM does in a home: see and control it, automate it, ask an AI assistant about it, share the family's day, see where the energy goes, and reach it from anywhere."
+  },
+  "hero": {
+    "eyebrow": "Features",
+    "title": "What a home needs, without the clutter.",
+    "lead": "See and control every room, automate it with rules you can read, and ask your AI assistant about it. Share the calendar, the lists and the chat with everyone who lives there, and see where your energy goes.",
+    "alt": "A room in HomeSM: its moods, lights that follow the sun, and its devices as cards."
+  },
+  "nav": {
+    "label": "Groups of features"
+  },
+  "see": {
+    "name": "See and control",
+    "title": "Your whole home on one calm screen.",
+    "lead": "Rooms and devices appear as they join, laid out the same simple way on a laptop, a phone or a tablet on the wall. Every option is one switch away.",
+    "alt": "The home screen of HomeSM on a phone, over a photo of a lake: who is home, the camera at the front door, a lamp, the lock and the music.",
+    "items": {
+      "home": {
+        "name": "A home screen that builds itself",
+        "text": "Rooms and devices find their place on their own. Pin what you use most and hide what you never touch.",
+        "tech": "The screen is worked out from the home; each person keeps only their own changes, for each kind of screen: phone, wide screen and wall panel. A switch for more options shows every setting and changes nothing about what a person may do."
+      },
+      "look": {
+        "name": "A look of your own",
+        "text": "Choose a theme and put a photo behind your home screen. Place lamps and blinds on a photo of the room they are in.",
+        "tech": "Each person chooses a ready-made theme, an accent colour, light or dark, and a picture behind the home screen or a page. A picture card holds devices, values and buttons where you put them. The browser makes each picture smaller, and your home keeps it."
+      },
+      "attention": {
+        "name": "What needs you, first",
+        "text": "Water, smoke, a low battery or a sensor gone quiet shows at the top of the home screen.",
+        "tech": "A strip above the home screen, there only while something is wrong: alerts for an alarm, water, smoke and carbon monoxide; warnings for silent devices, low batteries and rules that failed."
+      },
+      "rooms": {
+        "name": "Rooms and devices",
+        "text": "Each room gathers its lights, blinds and climate. Each device shows what it can do, the same way for every maker.",
+        "tech": "Every device is described by typed capabilities that follow the meanings of Matter. A value carries its unit, its time and its quality."
+      },
+      "plan": {
+        "name": "A floor plan",
+        "text": "Draw your floors once. Lights glow on the plan, and doors, windows and blinds move with the real ones.",
+        "tech": "Floors are drawn in the browser and kept in your home. A view of the networks on the plan shows how Zigbee, Z-Wave, Thread, Bluetooth and Wi-Fi devices reach each other. With a radar sensor, the plan shows where someone is in the room, live only."
+      },
+      "weather": {
+        "name": "The weather, and the rain coming",
+        "text": "The forecast is on the home screen, and a map shows the rain around your home where a weather service offers it.",
+        "tech": "The forecast comes from MET Norway. The rain radar is a national weather service’s own, among them those of Germany, Slovenia, the USA and Canada; a rule can use whether it rains and how far the nearest rain is."
+      },
+      "panel": {
+        "name": "A tablet on the wall",
+        "text": "Any tablet becomes a wall panel in its browser: larger buttons, no menus, and a page that dims at night. In the kitchen it can show the family calendar. While nobody touches it, it can show your home's photos.",
+        "tech": "Open your home's address with {code} at its end, or choose Make this a wall panel in the settings of that browser. It starts on the home screen, a page, the plan, the family calendar, the Kids view or Energy. Set the tablet itself to keep its screen on. To leave, hold the lock in the corner for two seconds."
+      },
+      "phone": {
+        "name": "Made for the phone",
+        "text": "Every screen works on a phone first, in the browser you already have. The app for Android opens your home without a password once you have scanned a code.",
+        "tech": "The web app is laid out for small screens first, light or dark as your device is, with large touch targets, for a keyboard and a screen reader too, and keeps still when your device asks for less motion."
+      }
+    }
+  },
+  "automate": {
+    "name": "Automate",
+    "title": "Rules you can read, and trust before they run.",
+    "lead": "Say what should happen with plain-language cards. HomeSM checks each rule when you save it, lets you try it against yesterday, and tells you why every run did what it did.",
+    "tabs": {
+      "label": "One rule, two views",
+      "cards": "Cards",
+      "flow": "Flow"
+    },
+    "alt": {
+      "cards": "A rule in the editor's simple view: when the hall motion sensor sees someone, set the hall lamp to 70 percent.",
+      "flow": "The same rule as a flow: the trigger and the step joined by a line, with the steps you can add listed beside them."
+    },
+    "items": {
+      "cards": {
+        "name": "Rules from plain-language cards",
+        "text": "When something happens, only if it fits, then do this. No code and no script language to learn.",
+        "tech": "A rule is a typed document of triggers, conditions, steps and a mode, described by a JSON Schema. The editor shows the same rule four ways: simple, advanced, as text and as a flow. A web request from another service can start a rule too."
+      },
+      "checked": {
+        "name": "Checked when you save",
+        "text": "A rule that cannot work is refused before it ever runs, and you see every problem at once.",
+        "tech": "Expressions are checked for their types and units when the rule is saved; the answer names every problem, not only the first."
+      },
+      "replay": {
+        "name": "Tried against yesterday",
+        "text": "Try a rule with pretend values, or replay it against past days, before you trust it.",
+        "tech": "A dry run takes pretended values and outcomes and sends nothing; a replay runs the rule against the recorded history."
+      },
+      "why": {
+        "name": "Every run explained",
+        "text": "Each run shows what started it and how each device answered. Ask any device why it changed.",
+        "tech": "Every run keeps a trace, and every change in the home carries its cause, so the activity of the home can answer why."
+      },
+      "hunches": {
+        "name": "Rules it suggests",
+        "text": "HomeSM notices what you do every evening, and offers to make it a rule.",
+        "tech": "Worked out at home once a night, by counting what happened in the last two weeks: no AI, and nothing leaves the hub. A suggestion does nothing until you make a rule of it."
+      },
+      "health": {
+        "name": "Rules that need a look",
+        "text": "HomeSM tells you when a rule stops working, or when two rules fight over one lamp.",
+        "tech": "A list names each rule with a problem and what it is: a device that is gone, runs that fail, a rule that starts itself, two rules that set one device against each other."
+      },
+      "scenes": {
+        "name": "Scenes, modes and light that follows the sun",
+        "text": "One tap for film night. Home, Away, Night and Holiday modes. Light that follows the sun, and quiet hours at night.",
+        "tech": "Scenes and room moods; one home mode that every rule can read, worked out from who is home; Adaptive Lighting, and lights by motion and brightness; quiet hours that dim and soften what rules do at night. Helpers for timers, counters, weekly schedules, formulas, statistics, and workdays with public holidays."
+      },
+      "speak": {
+        "name": "Music, radio and a voice",
+        "text": "Play a radio station or the music on your NAS, and let a speaker say that the washing is done.",
+        "tech": "Radio stations and media libraries over UPnP (a NAS, Plex, Jellyfin) on Sonos, Chromecast and other players. A step of a rule says a sentence on your speakers, in a voice of ElevenLabs with your own key."
+      }
+    }
+  },
+  "ai": {
+    "name": "With AI",
+    "title": "Built for AI from the start.",
+    "lead": "Ask about your home in your own words, through AI assistants such as {claude}. They act with your rights and nothing more, through a local MCP server inside HomeSM, in your own home. It is in testing now.",
+    "items": {
+      "rights": {
+        "name": "Your words, your rights",
+        "text": "The assistant sees and does only what you may see and do. A guest's assistant gets a guest's home.",
+        "tech": "The MCP server is local: it is a part of HomeSM and answers on your home network, over {transport} at {code}, with a token made in Settings. It is not open to the internet. Everything an assistant does is recorded as the assistant's, for the person, who can withdraw its access at any time. The tools are in the [MCP contract](mcp)."
+      },
+      "confirm": {
+        "name": "Locks, alarms and the garage need your confirmation",
+        "text": "An assistant cannot unlock a door, disarm the alarm or move the garage door until you confirm it.",
+        "tech": "Commands to the protected kinds (locks, alarms, garage doors and gates) need the person's confirmation. An assistant that cannot ask is refused, and so is a command the person may not send."
+      },
+      "drafts": {
+        "name": "Rules drafted for your approval",
+        "text": "An assistant can draft a rule, a routine or a scene. It does nothing until a person approves it.",
+        "tech": "A draft is checked like any rule and waits in the editor. Only a person turns it on."
+      },
+      "step": {
+        "name": "AI as a step in a rule",
+        "text": "A rule can ask an AI model, Claude or Gemini, a question as one of its steps, with your own key.",
+        "tech": "The step sends the question and the values you choose to the model, with your own key."
+      },
+      "typed": {
+        "name": "A home a model understands",
+        "text": "Every device, room and value has a type, so a model reads your home from its types, not from names alone.",
+        "tech": "Devices are described by their capabilities and kinds, and the format of rules is a tool an assistant reads. Programs get the same through the OpenAPI contract."
+      },
+      "develop": {
+        "name": "Open to AI development",
+        "text": "HomeSM itself is open to development with AI: an AI coding tool finds clear contracts, documents and checks to work with.",
+        "tech": "Every interface has a machine-readable contract with checked examples, the repository tells a coding assistant the rules of the project, and one command runs every check before a change is merged."
+      }
+    }
+  },
+  "family": {
+    "name": "Family life",
+    "title": "Your family's day, in one app.",
+    "lead": "A calendar for everyone, shared lists, chat and a view made for children, beside the lights and the heating. Everyone sees what is theirs.",
+    "alt": "The family's week in the calendar: each calendar in its own colour, and each event with its person.",
+    "items": {
+      "calendar": {
+        "name": "A family calendar",
+        "text": "Everyone's events in one place, from the day to the month, on an Android phone's own calendar app too. See when two events of one person clash, and the weather where an event takes place.",
+        "tech": "Day, Week, Month and Upcoming, and sets such as Family or Me. Type an event in one line, such as Swimming @Amy Fri 17:00 weekly. Calendars kept in HomeSM, which a Mac, Thunderbird and Android with DAVx5 show and change in their own apps; calendars kept in step both ways with any CalDAV server, and read from their shared link; public and school holidays; reminders. On a wall panel it is a family board: up to seven days, with today's chores. A clash is marked and warned of, never blocked. The weather comes from MET Norway for about nine days ahead: only the place, rounded to about a kilometre, leaves the home. A rule starts on an event or adds one."
+      },
+      "kids": {
+        "name": "A view made for children",
+        "text": "Big pictures and few words: the day as a road, what is on now and next, jobs with stars, and the sleeps until a birthday.",
+        "tech": "The Kids view starts for a child by default, and a wall panel can start on it: the event on now in a ring that fills, what to take along to it, the week as day bubbles, chores from the lists with stars, four wishes, and Read to me through the browser or a speaker of the home."
+      },
+      "chat": {
+        "name": "Chat with the family, and with the home",
+        "text": "Talk with everyone at home and share pictures. Say good night to the home, and it does what you chose and answers.",
+        "tech": "Conversations of the family, of groups and of two people, kept on your own hub; not even an administrator can open one they are not in. A rule hears what is said to the home and answers it, with buttons and a wait for the reply."
+      },
+      "lists": {
+        "name": "Shared lists",
+        "text": "Shopping, to-do and chores lists for the whole home. Say that you are going shopping, and the family adds what you need while you are there.",
+        "tech": "Type Milk, 2 l and the amount is set. Sections in the order of your shop, photos, templates, turns, repeats, reminders and rewards, and who added what."
+      },
+      "alarm": {
+        "name": "A wake-up alarm that knows your day",
+        "text": "It wakes you earlier when your first event is early, and skips holidays. The home can wake up with you: the lights come up slowly and the blinds open.",
+        "tech": "Times for each weekday; earlier for early events, by default 45 minutes before the first and never before 05:30; it skips public holidays, days off and holidays. The alarm is an alert with Snooze and Stop on the person's phone, open browsers and wall panel, and quiet hours never hold it back. The ready-made rule Wake up with the home fades the lights up from warm white, opens the blinds, greets on a speaker and heats ahead."
+      }
+    }
+  },
+  "energy": {
+    "name": "Energy",
+    "title": "See where your energy goes.",
+    "lead": "Electricity, gas and water, with the sun and the battery where you have them: what each room and device used, what is always on, and the best hours for the washing machine.",
+    "alt": "The Energy page: where a day's energy came from and where it went.",
+    "items": {
+      "flow": {
+        "name": "Where it came from, where it went",
+        "text": "A picture of the day: in from the grid, the sun and the battery, out to the rooms and the devices.",
+        "tech": "The Energy page has an Overview and tabs for Electricity, Rooms, Gas, Water and Now, by day, week, month, year or billing cycle, compared with the period before and with last year. A summary of every day is kept for ever, with the grid’s low-carbon share. A wall panel can start on it."
+      },
+      "prices": {
+        "name": "At your own prices",
+        "text": "What each device and room used, and what it cost at your tariff.",
+        "tech": "Tariffs for each home, for electricity, export, gas, water and heat: fixed, by the time of day, or prices by the quarter hour with presets for countries, standing charges and capacity fees. Meters are asked once what they measure. Bring in your supplier's file, check an electricity bill, and save any period as CSV."
+      },
+      "solar": {
+        "name": "Sun and battery",
+        "text": "Solar panels and a home battery in the same picture, with the share of sun in what each device used.",
+        "tech": "Solar inverters and batteries: SMA, SolarEdge, KOSTAL and others over SunSpec, Fronius, Tesla Powerwall 2 and Powerwall+, Huawei and Sungrow; balcony solar through OpenDTU, smart meters through their P1 port, and meters on Shelly, ESPHome, MQTT, Z-Wave and Matter. The battery's mix is kept across days, so stored sun stays sun. A surplus manager, and a heat pump's COP."
+      },
+      "alerts": {
+        "name": "Told in time",
+        "text": "A notice when something is left on, a meter goes quiet, water keeps running or a day is far above usual.",
+        "tech": "The home's Energy device has ready-made alerts, each on when you choose it: left on, meter silent, far above usual, price, water running, budget, capacity and phases. Always-on power and constant power are found by themselves."
+      },
+      "family": {
+        "name": "The whole family helps",
+        "text": "Tonight's plan names the best hours for the washer, the dishwasher and the dryer, and children hunt for what is always on, for stars.",
+        "tech": "A weekly line and a monthly letter; goals and budgets with a nudge once a cycle; the power hunt with the team's stars; a power-down hour for the household; shared solar in a building, split by a stated key."
+      }
+    }
+  },
+  "remember": {
+    "name": "Remember",
+    "title": "What happened, and what it used.",
+    "lead": "HomeSM keeps the story of your home: every reading as a chart, and a record of every change, with a way back.",
+    "alt": "A climate sensor's page: the temperature and humidity now, and a day of temperature as a chart.",
+    "items": {
+      "history": {
+        "name": "History and charts",
+        "text": "See any reading over a day, a week or a month, drawn as a clear chart.",
+        "tech": "Samples and five-minute statistics are kept for ten days, hourly statistics without limit. Readings can also be copied to an InfluxDB of your own, version 1, 2 or 3, for tools such as Grafana."
+      },
+      "undo": {
+        "name": "Changes you can undo",
+        "text": "Most changes to your set-up can be undone, so you can step back when something is not right.",
+        "tech": "The configuration is versioned: a year of changes, each undone with a tap. A device or a person that was removed does not come back this way. Rules keep their saved versions."
+      }
+    }
+  },
+  "together": {
+    "name": "Live together",
+    "title": "Made for everyone who lives there.",
+    "lead": "Each person sees the home as they should. A guest gets one room, a child cannot open the front door, and each person's menu is their own.",
+    "alt": "A person's page: at home since the tag in a school bag was heard, how HomeSM knows, who may see it, and the groups.",
+    "items": {
+      "people": {
+        "name": "People, groups and guests",
+        "text": "Give each person, group or guest rights by room and by device, for the hours you choose.",
+        "tech": "Rights by room and device on the one command path; groups inside groups; the hours when rights apply; the home network only; sign-in with a second step from an authenticator app."
+      },
+      "presence": {
+        "name": "Who is home, and where",
+        "text": "HomeSM knows who is home from phones and tags, and each person decides whether it follows them. Each can share where they are from their phone, and the map shows them with places such as work or school.",
+        "tech": "Presence from phones on the Wi-Fi (on Linux and on an SMHUB), Bluetooth tags and the devices a router sees. A person who turns it off is the only one who can turn it on again. When a rule unlocks the door as you arrive, your phone asks you first. Zones are circles around places, and only the latest place is kept, in memory: HomeSM never keeps a place on a map. A phone shares its place only on the home's secure address, such as Remote Link's."
+      },
+      "menu": {
+        "name": "A menu of your own",
+        "text": "Put first what you use most, with a menu of its own for the phone, the tablet and the computer.",
+        "tech": "Each person's order and choice of items follows them to every browser. Administrators choose what each menu may hold, for everyone or for one person; rights stay in People, and a page left out of a menu still opens from its address."
+      },
+      "notify": {
+        "name": "Notifications",
+        "text": "Alerts in the open app, the app for Android, a chat app or e-mail, for the right person, with a photo when it helps.",
+        "tech": "The browser while HomeSM is open in it, the app for Android with buttons to answer, Telegram with words of your own that run routines, Slack, Microsoft Teams, Element, e-mail, ntfy, Pushover, a web request, and text messages where an SMHUB has a modem, chosen per person."
+      }
+    }
+  },
+  "connect": {
+    "name": "Connect",
+    "title": "Your devices, whatever they speak.",
+    "lead": "Radio networks, Wi-Fi, cables and MQTT run side by side in one home. A second network of the same kind is added the same way as the first, on a radio of its own.",
+    "items": {
+      "several": {
+        "name": "Several networks of one kind",
+        "tech": "Each network has its own radio, channel, keys and backup."
+      },
+      "bring": {
+        "name": "Bring your Zigbee network along",
+        "text": "Coming from Zigbee2MQTT, or with a radio that has a network already? HomeSM takes the network over, and your devices stay paired.",
+        "tech": "From the radio itself, or from Zigbee2MQTT's coordinator_backup.json. Then join lamps by Touchlink or devices by install code, bind a remote straight to a lamp, make groups, find the best channel and check the network."
+      },
+      "replace": {
+        "name": "Swap a broken device",
+        "text": "A new plug or sensor takes the place of the old one, even of another kind: its name, room, rules and history stay.",
+        "tech": "Before the swap, a list shows everything that uses the old device and whether the new one can do it too. A device that only went quiet is brought back step by step, with everything it had."
+      },
+      "guide": {
+        "name": "Led through it, step by step",
+        "text": "Say how a device connects, and HomeSM looks for it on your network or opens pairing, and leads you through the rest.",
+        "tech": "Each integration has its own guided set-up in the app. A device that joins is named, put in a room and shown on the home screen."
+      },
+      "described": {
+        "name": "Devices described without code",
+        "text": "Add a simple device that speaks HTTP, MQTT or Modbus TCP by describing it in a file.",
+        "tech": "A description maps the device's values and commands to capabilities, and the app has an editor and a tester for it."
+      },
+      "integrations": {
+        "name": "Many integrations built in",
+        "text": "Device brands, media, network tools and online services, all in the one download.",
+        "tech": "Every integration is a module of HomeSM, kept and updated with it."
+      }
+    }
+  },
+  "homes": {
+    "name": "Many homes",
+    "title": "One app for every home you look after.",
+    "lead": "A house and its garden flat, a holiday home, your parents' flat or a whole building: HomeSM keeps each home apart and lets you reach them all from one place.",
+    "items": {
+      "several": {
+        "name": "Several homes in one installation",
+        "text": "Up to {homes} homes share one HomeSM and its radios, each with its own rooms, rules, people and time zone.",
+        "tech": "Homes are kept apart inside one core. A device can move from one home to another, and a network serves every home or the ones you choose."
+      },
+      "building": {
+        "name": "A building of flats",
+        "text": "One system for a whole building. Each flat stays private, and the entrance and the garage are shared.",
+        "tech": "An installation of flats and common areas, with members for each flat, codes to move in, and a move-out that hands the flat on."
+      },
+      "linked": {
+        "name": "Linked homes",
+        "text": "Look after your parents' flat from your own home's app. You see and control what they share, and nothing more.",
+        "tech": "A link is made with a one-time code from the other home, and a home holds up to {links} links. Chosen devices of that home then appear live in yours, for rules, scenes and cards.",
+        "lan": "Over your network or a VPN",
+        "relay": "Through Remote Link"
+      }
+    }
+  },
+  "remote": {
+    "name": "From anywhere",
+    "title": "Reach your home from away.",
+    "lead": "Use Tailscale, built into HomeSM, a WireGuard server of your own or the VPN you already run. Or try Remote Link, the one-click connection we are working on, which is already available for tests. None of these needs a change on your router. Dynamic DNS, for a name of your own, needs an open port.",
+    "more": "About Remote Link"
+  },
+  "trust": {
+    "name": "Trust",
+    "title": "It keeps going on its own.",
+    "lead": "Your home runs on your own hardware, with the internet unplugged and no account. A part that fails starts again on its own, and one file brings your home back.",
+    "items": {
+      "offline": {
+        "name": "Works offline",
+        "text": "Lights, rules and the app keep working with the internet unplugged. No account needed.",
+        "tech": "Local first: HomeSM reaches the internet only for the things it names, such as updates and the map, and every rule says whether it needs the internet."
+      },
+      "restart": {
+        "name": "A part that fails restarts alone",
+        "text": "Each kind of device is its own program. If one stops, it starts again, and the rest of your home carries on.",
+        "tech": "Each module has its own memory limit (not on Windows) and restarts after a pause that grows; one that keeps failing is stopped and named on the modules page. The core starts in safe mode when it cannot start normally."
+      },
+      "backup": {
+        "name": "Backups with the radio networks",
+        "text": "One file holds your home, the Zigbee network included. Restore it on a machine of the same kind, with a Zigbee radio of the same type, and your devices follow without pairing again.",
+        "tech": "A consistent copy of every database and of each module's data, with a SHA-256 manifest. A backup is made before every update. One home of several can be restored or moved by itself. After a restore, Remote Link and paired phones must be connected again; on another machine, a VPN and linked calendar accounts too."
+      },
+      "path": {
+        "name": "One path for every command",
+        "text": "A tap, a rule, an assistant or another program: every command passes the same check of who may do what.",
+        "tech": "Rights, protected kinds and quiet hours sit on the one command path, and each command keeps who or what sent it."
+      },
+      "updates": {
+        "name": "Updates when you say so",
+        "text": "HomeSM tells you when there is a new version: what is new, how much it downloads and about how long it takes. Nothing is installed until you press Update.",
+        "tech": "HomeSM looks at its own list of versions on GitHub 24 hours after its last look and tells the administrators of a new one. After a press on Update it takes the file only from HomeSM's own repository, checks its SHA-512, backs up the home, installs the new version and restarts. It is the same on Linux, in Docker, on the SMHUB, on Windows and on macOS; on Android the app is downloaded, and Android asks before it installs it."
+      },
+      "pq": {
+        "name": "Post-quantum security measures",
+        "text": "Where HomeSM controls both ends of a link, a classical method and a post-quantum one protect it together, so an attacker would have to break both.",
+        "tech": "Hybrid key exchange, X25519 with ML-KEM-768 (FIPS 203), between the home and Remote Link and between the HomeSM app and the home; through Remote Link, a browser that offers it gets it too. Settings shows for every signed-in device whether its connections from outside were post-quantum protected, and one switch can require it. Your browser still checks your home's certificate the classical way, devices keep their own protection, and nobody outside HomeSM has reviewed this design yet."
+      }
+    }
+  },
+  "build": {
+    "name": "Build on it",
+    "title": "Open to the programs you write.",
+    "lead": "Everything the app does, a program can do too. With the module kit, a module of your own can bring the devices HomeSM does not know yet.",
+    "items": {
+      "api": {
+        "name": "The API",
+        "text": "REST and live events over WebSocket, so your own programs can read and control the home.",
+        "tech": "The [OpenAPI contract](api) is the source of truth: the web app's types are made from it, and every answer of the core is tested against it. A webhook lets any service start a rule."
+      },
+      "kit": {
+        "name": "The module kit",
+        "text": "Write a module for a new device family in Rust, from a template with a working example and its tests.",
+        "tech": "A module talks to the core over a versioned [JSON-RPC contract](modules) on a local socket, and runs as its own program."
+      },
+      "market": {
+        "name": "The marketplace",
+        "text": "Apps, device descriptions and rule recipes, from HomeSM and from the community, installed from the app's settings.",
+        "tech": "Device descriptions and recipes are data, never code. An app is a program from its author's own GitHub repository, and runs as a process of its own with HomeSM's rights on the machine. Sharing opens with the marketplace: by a form, and an automatic check decides."
+      }
+    },
+    "licence": {
+      "closed": "The core, the web app and the module kit will be published as open source under the {licence} licence with the first public release.",
+      "open": "The core, the web app and the module kit are open source under the {licence} licence."
+    }
+  },
+  "status": {
+    "eyebrow": "Status",
+    "title": "Where things stand",
+    "lead": "HomeSM is at version {version}. Not every part is equally far, so here is what to expect of each.",
+    "part": {
+      "label": "The parts of HomeSM and how far each one is",
+      "name": "Part",
+      "stage": "Stage",
+      "means": "What to expect",
+      "via": "{network} via the {app} app",
+      "core": "The core: the app, rooms, rules, people, history and backups"
+    },
+    "means": {
+      "production": "Ready for daily use.",
+      "candidate": "Complete, and in its last tests before it counts as production. Device models nobody has tried yet may need work.",
+      "dev": "Works, and is there to be tried. It may still change and fail."
+    },
+    "unreleased": "The first public release is being prepared."
+  }
+}

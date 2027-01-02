@@ -1,0 +1,134 @@
+{
+  "site": {
+    "skip": "Pereiti prie turinio",
+    "title": "{page} · {product}",
+    "meaning": "{product} reiškia {name}."
+  },
+  "nav": {
+    "label": "Pagrindinis",
+    "menu": "Meniu",
+    "home": "Pradžia",
+    "features": "Funkcijos",
+    "download": "Atsisiųsti",
+    "marketplace": "Prekyvietė",
+    "demo": "Demonstracija",
+    "docs": "Dokumentacija",
+    "github": "HomeSM GitHub platformoje",
+    "close": "Uždaryti meniu"
+  },
+  "language": {
+    "menu": "Kalba",
+    "offer": "Šis puslapis yra ir lietuviškai.",
+    "offerLink": "Skaityti lietuviškai",
+    "dismiss": "Ne, ačiū"
+  },
+  "theme": {
+    "dark": "Tamsi tema"
+  },
+  "depth": {
+    "simple": "Paprastai",
+    "technical": "Techniškai",
+    "show": "Rodyti:"
+  },
+  "status": {
+    "available": "Prieinama",
+    "ready": "Parengta",
+    "testing": "Jau galima bandyti",
+    "soon": "Jau greitai",
+    "planned": "Planuojama"
+  },
+  "stage": {
+    "production": "Stabili versija",
+    "candidate": "Kandidatinė versija",
+    "dev": "Kūrimo versija"
+  },
+  "release": {
+    "ready": "HomeSM taps vieša kartu su pirmąja versija. „Parengta“ žymi tai, kas jai jau sukurta."
+  },
+  "cta": {
+    "tour": "Pradėti apžvalgą",
+    "demo": "Išbandyti demonstraciją",
+    "download": "Atsisiųsti",
+    "docs": "Skaityti dokumentaciją",
+    "compare": "Palyginti HomeSM su kitomis"
+  },
+  "close": {
+    "eyebrow": "Pradėk",
+    "title": "Mažiau įrangos. Daugiau namų.",
+    "lead": {
+      "soon": "Programėlės apžvalgą gali pradėti jau dabar. Demonstracija ir atsisiuntimas atsivers su pirmąja vieša versija.",
+      "demo": "Demonstracijoje po namus gali pasižvalgyti jau dabar. Atsisiuntimas atsivers su pirmąja vieša versija.",
+      "release": "Pradėk programėlės apžvalgą arba įdiek HomeSM kompiuteryje, kurį jau turi.",
+      "both": "Pasižvalgyk po namus demonstracijoje arba įdiek HomeSM kompiuteryje, kurį jau turi."
+    },
+    "story": "HomeSM istorija"
+  },
+  "hood": {
+    "label": "Kas viduje"
+  },
+  "copy": {
+    "copy": "Kopijuoti",
+    "copied": "Nukopijuota",
+    "failed": "Nepavyko nukopijuoti"
+  },
+  "figure": {
+    "note": "Pastaba {mark}",
+    "about": "apie {value}",
+    "under": "mažiau nei {value}",
+    "plus": "{value}+"
+  },
+  "footer": {
+    "tagline": "Lengva namų automatika, kurią kuria HomeSM.",
+    "product": "Produktas",
+    "explore": "Susipažink",
+    "project": "Projektas",
+    "features": "Funkcijos",
+    "compare": "Palyginimas",
+    "download": "Atsisiųsti",
+    "install": "Diegimo vadovas",
+    "releases": "Versijų naujienos",
+    "demo": "Demonstracija",
+    "marketplace": "Prekyvietė",
+    "docs": "Dokumentacija",
+    "remoteLink": "Remote Link",
+    "about": "Apie",
+    "github": "GitHub",
+    "provided": "{product} – nepriklausomas atvirojo kodo projektas.",
+    "trademarks": "Produktų pavadinimai yra jų savininkų prekių ženklai. HomeSM su jais nesusijusi ir nėra jų remiama."
+  },
+  "art": {
+    "memory": {
+      "label": "HomeSM programų atmintis greta viena kitos: iš viso apie {total} MB.",
+      "added": "Įkeliama tik tada, kai įjungi",
+      "running": "kai veikia pagrindinės programos",
+      "mb": "{mb} MB"
+    },
+    "compare": {
+      "label": "HomeSM su veikiančiomis pagrindinėmis programomis naudoja apie {ours} MB. Tipiška atvira namų automatikos sistema reikalauja kompiuterio, turinčio bent {gb} GB.",
+      "theirs": "Kompiuteris, kurio reikalauja tipiška atvira namų automatikos sistema",
+      "theirsValue": "bent {gb} GB"
+    },
+    "homes": {
+      "label": "Viena programėlė pasiekia dvejus namus ir daugiabutį. Pirmuosiuose namuose greta veikia du Zigbee tinklai ir Z-Wave tinklas.",
+      "app": "Viena programėlė",
+      "home": "Namai",
+      "second": "Antrieji namai",
+      "building": "Daugia­butis"
+    },
+    "arch": {
+      "label": "Kaip sukurta HomeSM: branduolyje yra modelis, taisyklės ir teisės. Su juo bendrauja žiniatinklio programėlė, API ir „webhook“ užklausos. Kiekviena įrenginių šeima yra atskiras modulis, su branduoliu sujungtas per JSON-RPC vietiniu lizdu, o sutrikęs modulis paleidžiamas iš naujo atskirai.",
+      "ui": "Žiniatinklio programėlė",
+      "uiNote": "kiekviename ekrane",
+      "api": "API",
+      "webhooks": "taisyklę gali paleisti bet kuri paslauga",
+      "core": "Branduolys",
+      "model": "Modelis",
+      "rules": "Taisyklės",
+      "permissions": "Teisės",
+      "contract": "JSON-RPC vietiniu lizdu",
+      "restarting": "paleidžiama iš naujo",
+      "more": "Daugiau modulių",
+      "restart": "Sutrikus iš naujo paleidžiama tik ta dalis, niekada ne visi namai."
+    }
+  }
+}

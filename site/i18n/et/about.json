@@ -1,0 +1,245 @@
+{
+  "meta": {
+    "title": "Projektist",
+    "description": "HomeSM-i lugu. HomeSM on sõltumatu avatud lähtekoodiga nutikodu projekt: kuidas see algas, kes selle eest hoolitsema hakkab, mille eest see seisab ning kuidas HomeSM Remote Link ja see veebileht sinu andmetega ümber käivad."
+  },
+  "hero": {
+    "eyebrow": "Projektist",
+    "title": "See algas ühest väikesest keskseadmest",
+    "lead": "{product} tähendab {name}. See on sõltumatu avatud lähtekoodiga nutikodu süsteem, mida saad kodus tasuta kasutada."
+  },
+  "story": {
+    "eyebrow": "Meie lugu",
+    "title": "Kuidas {product} sündis",
+    "hub": {
+      "title": "Üks keskseade, üks tagasihoidlik plaan",
+      "first": "Alguses oli väike nutikodu keskseade SMHUB ja lihtne soov: tarkvara, mis juhiks selle peal kodu täiesti iseseisvalt. Plaan oli tagasihoidlik: lülitada tulesid, lugeda andureid ja mahtuda väga väikese arvutiplaadi mällu.",
+      "second": "Just see viimane kujundas kõike, mis tuli pärast. Kui mälu on vähe, mõtled iga lisatava asja kaks korda läbi ja teed selle kohe korralikult."
+    },
+    "appetite": {
+      "title": "Üks asi viis teiseni",
+      "first": "Siis tuled töötasid ja me tahtsime reegleid, mis ütlevad, miks need käivitusid. Reeglid töötasid ja me tahtsime korruseplaani, millel neid näha. Plaani järel tulid ostunimekirjad, siis kalender, sest ka kodu peab teadma, millal kool algab, siis pere vestlus, lastele tehtud vaade ja leht, mis näitab, kuhu energia läheb.",
+      "second": "Keegi polnud seda kõike plaaninud. Iga asi, mis tööle hakkas, näitas meile järgmist, millest puudust tundsime."
+    },
+    "whole": {
+      "title": "See kasvas oma keskseadmest välja",
+      "first": "Ühel päeval polnud see enam ühe keskseadme tarkvara. See töötas ka tavalises arvutis, sai aru paljude tootjate seadmetest ja oli kasvanud terveks nutikodu süsteemiks. Nii sai see endale oma nime: {product}."
+    }
+  },
+  "join": {
+    "eyebrow": "Löö kaasa",
+    "title": "Uks on lahti",
+    "lead": "Igaüks saab aidata, et {product} edasi areneks, ükskõik kust ja nende oskustega, mis tal on. Sa ei pea olema programmeerija.",
+    "build": {
+      "title": "Ehita",
+      "body": "Kirjuta koodi, kirjelda seadet, mida {product} veel ei tunne, või kavanda trükkplaat või korpus."
+    },
+    "shape": {
+      "title": "Kujunda",
+      "body": "Joonista mõni kuva, tee mõni lause lihtsamaks või aita, et rakendus oleks sinu keeles selge."
+    },
+    "try": {
+      "title": "Proovi",
+      "body": "Kasuta seda oma kodus ja räägi meile, mis läks valesti ja mida sinu pere veel tahaks."
+    },
+    "share": {
+      "title": "Jaga",
+      "body": "Kirjuta juhend, aita naabril esimene lamp tööle saada või jaga, mida tead energiast, ohutusest või ühise projekti vedamisest."
+    },
+    "state": "Kas tahad aidata või on sul mõni mõte? Projekti kodu on GitHubis ja just seal saad sellest rääkida."
+  },
+  "values": {
+    "eyebrow": "Väärtused",
+    "title": "Mille eest see seisab",
+    "lead": "Üks mõte kannab kõike, mida {product} teeb: suur kodu, tilluke jalajälg. Kuus asja teevad selle päriseks.",
+    "lean": {
+      "title": "Vajab imevähe",
+      "body": "Terve kodu võtab vähem kui {memory} mälu. Piisab väikesest keskseadmest või arvutist, mis sul juba on."
+    },
+    "own": {
+      "title": "Töötab sellel, mis sul juba on",
+      "body": "Sülearvuti, lauaarvuti, Raspberry Pi või {smhub}, samuti NAS, kus on {docker}. Üks varukoopiafail viib kodu ruumid, reeglid ja ajaloo ühest teise."
+    },
+    "friendly": {
+      "title": "Sõbralik kõigile kodus",
+      "body": "Vaikimisi lihtne, kõik valikud ühe lüliti kaugusel. Avakuva paneb end ise kokku ja reeglid sünnivad kaartidest, mis räägivad tavalist keelt."
+    },
+    "more": {
+      "title": "Teeb seda, millest teised mööda hiilivad",
+      "body": "Mitu võrku korraga, olgu {zigbee}, {zwave} või {thread}, palju kodusid ühes rakenduses, reeglid eilse päeva peal läbi proovitud ja iga toiming selgitatud."
+    },
+    "ai": {
+      "title": "Algusest peale tehtud ka AI jaoks",
+      "body": "Igal seadmel ja väärtusel on tüüp, nii et AI-mudel oskab kodu lugeda. Assistendil on sinu õigused ja mitte rohkem ning lukud, valve ja garaaž vajavad enne sinu kinnitust. Ka projekt ise on avatud arendusele AI abiga."
+    },
+    "itself": {
+      "title": "Saab ise hakkama",
+      "body": "Iga osa on omaette programm ja taaskäivitub üksi. See töötab ka siis, kui internet on lahti ühendatud, ja miski ei lülita seda välja: pole litsentsikontrolli ega kontot. See kontrollib iga reeglit enne käivitamist ja teeb enne iga uuendust varukoopia."
+    }
+  },
+  "source": {
+    "eyebrow": "Kood",
+    "title": "Avatud lähtekood",
+    "lead": "{product} avaldab oma tuuma, veebirakenduse ja moodulikomplekti avatud lähtekoodina. Litsents: {licence}.",
+    "leadPublic": "Tuum, veebirakendus ja moodulikomplekt, millest {product} koosneb, on avatud lähtekoodiga. Litsents: {licence}.",
+    "code": {
+      "title": "Tuum, veebirakendus ja moodulikomplekt",
+      "soon": "Nende hoidlad avanevad koos esimese avaliku väljalaskega. Siis saad lugeda iga rida ja kõik ise kokku ehitada.",
+      "public": "Nende hoidlad on avalikud: loe iga rida ja ehita kõik ise kokku."
+    },
+    "market": {
+      "title": "Turuplats",
+      "body": "Nimekiri rakendustest, seadmete kirjeldustest ja retseptidest, mida {product} kasutab, on avalikus hoidlas. Vormi kaudu saab jagada siis, kui turuplats avaneb.",
+      "link": "Turuplats GitHubis"
+    }
+  },
+  "association": {
+    "title": "Ühing",
+    "first": "Oleme asutamas mittetulundusühingut, mis hakkab haldama projekti {product} ja sarnaseid projekte: {association} ({site}).",
+    "second": "Iga teenuse Remote Link tellimus aitab projektil kasvada: kogu summa, sada protsenti, läheb selle arendamiseks."
+  },
+  "remote": {
+    "eyebrow": "Kaugligipääs",
+    "title": "Mis on {link}",
+    "lead": "{product} juhib sinu kodu ka ilma selleta, tasuta ja kontota. Remote Link on lisavõimalus ajaks, mil oled kodust ära.",
+    "first": "See on ühe klõpsuga ühendus sinu koduga kõikjalt maailmast. Vajutad nuppu „Ühenda see kodu“, kinnitad oma e-posti aadressi ja su kodu saab oma aadressi. Ruuteris pole vaja midagi seadistada.",
+    "second": "Sinu kodu avab ühenduse ise ja vahendusserver annab selle edasi, ilma et saaks seda lugeda. Klassikalise võtmevahetuse kõrval töötab postkvantvõtmevahetus. Remote Link on meil veel töös, aga proovida saab seda juba praegu.",
+    "more": "Kuidas Remote Link töötab",
+    "date": "Versiooni kuupäev: {date}.",
+    "privacy": {
+      "title": "Privaatsus",
+      "lead": "Ühe lausega: sinu kodu jääb koju ja meie hoiame alles ainult selle, mida on vaja selle ühendamiseks.",
+      "home": {
+        "title": "Mis jääb sinu koju",
+        "text": "Sinu seadmed, ajalugu, reeglid, kodu inimesed ja nende paroolid jäävad sinu enda arvutisse. Midagi sellest ei jõua meieni."
+      },
+      "keep": {
+        "title": "Mida meie hoiame",
+        "text": "Sinu e-posti aadress ja iga ühendatud kodu kohta selle nimi, arvuti mudel, paigaldatud versioon ({product}), kodu aadress, tellimus ja see, kui palju andmeid ühe kuu jooksul liikus. Kui maksad, siis ka arveaadressi riik."
+      },
+      "relay": {
+        "title": "Mida vahendusserver näeb",
+        "text": "Millist kodu küsitakse, kui palju andmeid läbi käib ja, kuni ühendus kestab, internetiaadressi, kust see tuleb. Sisu on krüpteeritud kogu tee sinu koduni. Vahendusserver ei saa seda lugeda ega muuta. See jätab alles ainult kaks arvu: andmete mahu ja ühenduste arvu."
+      },
+      "helpers": {
+        "title": "Kes meie heaks töötab",
+        "text": "{aws} käitab kontoteenust Saksamaal ja saadab sisselogimiskoodid; päring võib läbida ka mõne tema asukoha teises riigis. {hetzner} käitab vahendusservereid Saksamaal. {stripe} võtab vastu maksed, nii et sinu kaardiandmed ei jõua kunagi meieni."
+      },
+      "cookies": {
+        "title": "Küpsised",
+        "text": "Konto lehed kasutavad ainult küpsiseid, mida on vaja sisselogimiseks ja maksmiseks. Kedagi ei jälgita, andmeid ei müüda ja reklaami pole. Väärkasutuse vastu loeme sisselogimiskatseid umbes tunni jooksul, ilma sinu internetiaadressi salvestamata."
+      },
+      "public": {
+        "title": "Mida näevad kõik",
+        "text": "Sinu kodu aadress on juhuslik nimi sertifikaadiga, mille on andnud {letsencrypt}. Nagu iga veebisertifikaat, on ka see avalikus nimekirjas. Nimekiri näitab aadressi, aga mitte midagi selle kohta, kes seal elab."
+      },
+      "long": {
+        "title": "Kui kaua me seda hoiame",
+        "text": "Kuni kustutad oma konto: siis kaovad kohe sinu e-posti aadress ja sinu kodud. Tehnilised logid kustuvad 30 päeva ja varukoopiad 35 päeva pärast. Ülevaade sellest, mida tehti, jääb ilma sinu e-posti aadressita alles kaheks aastaks ja eemaldatud kodu juhuslik nimi üheks aastaks. {stripe} hoiab arveid nii kaua, kui seadus nõuab. Kui sisselogimiskoodi ei saanud sulle kätte toimetada või märkisid selle rämpspostiks, hoiab {aws} sinu e-posti aadressi nende aadresside nimekirjas, kuhu ta enam ei kirjuta."
+      },
+      "rights": {
+        "title": "Sinu õigused",
+        "text": "Võid küsida, mida sinu kohta hoitakse, lasta seda parandada või kustutada, selle endaga kaasa võtta või selle kasutamisele vastu vaielda. Võid esitada kaebuse ka oma elukohariigi andmekaitseasutusele."
+      },
+      "who": {
+        "title": "Kes vastutab",
+        "text": "Kuni projektil {product} pole oma juriidilist vormi, pakume teenust Remote Link oma partneri kaudu. Nende andmete eest vastutab see partner: {company}. Postiaadress: {address}."
+      }
+    },
+    "terms": {
+      "title": "Kasutustingimused",
+      "lead": "Need tingimused käivad ainult teenuse Remote Link kohta. {product} ise on kaetud oma avatud lähtekoodi litsentsiga.",
+      "what": {
+        "title": "Mida sa saad",
+        "text": "Sinu kodu saab oma aadressi ja pääsed sellele ligi kõikjalt, kuni kodu töötab ja on internetis. Remote Link on praegu proovimiseks, nii et see võib veel muutuda, seiskuda või tõrkuda."
+      },
+      "account": {
+        "title": "Sinu konto",
+        "text": "Logid sisse oma e-posti aadressi ja sinna saadetud koodiga. Hoia seda postkasti hoolega: kes saab seda lugeda, saab ka sisse logida. Ühenda ainult kodusid, mis on sinu omad või mille omanik on nõus, kuni 20."
+      },
+      "price": {
+        "title": "Mis see maksab",
+        "text": "Maksad iga kodu eest, kuu või aasta kaupa. [Hind](price) on teenuse Remote Link lehel ja enne maksmist näed kogusummat koos maksudega. Tellimus pikeneb ise, kuni selle lõpetad."
+      },
+      "cancel": {
+        "title": "Tellimuse lõpetamine",
+        "text": "Tellimuse saad konto lehtedel igal ajal lõpetada. Siis töötab Remote Link kuni makstud perioodi lõpuni ja rohkem raha ei võeta. Kui eemaldad kodu või kustutad konto, lõpeb see kohe ja ülejäänud perioodi eest raha tagasi ei maksta, välja arvatud allpool kirjeldatud 14 päeva jooksul. Sinu kodu ise töötab edasi nagu enne."
+      },
+      "withdraw": {
+        "title": "Kui mõtled ümber",
+        "text": "Euroopa Liidu tarbijad võivad 14 päeva jooksul pärast tellimist lepingust põhjust ütlemata taganeda ja raha tagasi saada. Kui palusid meil kohe alustada, maksad ainult seni kulunud päevade eest. Piisab kirjast allolevale aadressile."
+      },
+      "failed": {
+        "title": "Kui makse ei õnnestu",
+        "text": "Proovime uuesti ja sinu kodu jääb kättesaadavaks 14 päevaks. Pärast seda kaugligipääs peatub, kuni makse läbi läheb."
+      },
+      "fair": {
+        "title": "Mõistlik kasutamine",
+        "text": "Iga kodu andmemaht on 50 GB kuus. Sellest üle on ühendus kuu lõpuni aeglasem, aga seda ei katkestata kunagi. Palun ära ründa teenust, ära koorma seda üle ega kasuta seda millekski, mis on seadusega vastuolus."
+      },
+      "promise": {
+        "title": "Mida me lubada ei saa",
+        "text": "Remote Link võib katkeda. Ära looda ainult sellele, kui tegu on valve, meditsiiniliste vajaduste või millegagi, kus keegi võib viga saada. Vastutame täielikult kahju eest, mille tekitame tahtlikult või raske hooletuse tõttu, ja kõikjal, kus seadus seda nõuab. Muudel juhtudel ei vastuta me seadusega lubatud ulatuses kerge hooletuse, kaudse kahju ega saamata jäänud tulu eest."
+      },
+      "changes": {
+        "title": "Kui need tingimused muutuvad",
+        "text": "Kehtivad tingimused on alati siin. Enne kui tingimuste või hinna muutus sinu tellimuseni jõuab, anname sellest teada nii vara, et jõuad tellimuse lõpetada. Periood, mille eest oled maksnud, jääb samaks."
+      },
+      "law": {
+        "title": "Sinu kaitse",
+        "text": "Sinu elukohariigi tarbijakaitseseadused kehtivad alati."
+      },
+      "who": {
+        "title": "Kes seda pakub",
+        "text": "Kuni projektil {product} pole oma juriidilist vormi, pakume teenust Remote Link oma partneri kaudu. Selle lepingu sõlmid selle partneriga: {company}, {address}."
+      }
+    }
+  },
+  "website": {
+    "eyebrow": "See veebileht",
+    "title": "See ei kogu sinu kohta midagi",
+    "lead": "Pole kontot, küpsiseid, vorme ega külastajate loendamist ning teistelt veebilehtedelt ei laadita midagi, kui sa seda ise ei soovi.",
+    "visit": {
+      "title": "Mis juhtub, kui siia tuled",
+      "choices": {
+        "title": "Sinu valikud jäävad sinu juurde",
+        "text": "Mida siin valid, näiteks heleda või tumeda kujunduse või keele, jätab meelde sinu enda brauser. Meile seda ei saadeta."
+      },
+      "language": {
+        "title": "Sinu brauseri keel",
+        "text": "Lehed avanevad keeles, mida sinu brauser küsib, või inglise keeles, kui meil seda keelt pole. See otsustatakse sinu brauseris: meie seda ei kogu ega salvesta."
+      },
+      "host": {
+        "title": "Lehtede kohaletoimetamine",
+        "text": "Lehed saadab sulle {aws}, kes vajab vastamiseks sinu internetiaadressi, nagu iga veebileht. Külastuste logi me ei pea."
+      },
+      "demo": {
+        "title": "Demo",
+        "text": "Enne kui vajutad selle nädala parooli nuppu, ei küsita midagi. Siis küsib sinu brauser parooli demo serverilt, mis vajab vastamiseks sinu internetiaadressi, nagu iga veebileht. Leht ei salvesta parooli kuhugi."
+      },
+      "city": {
+        "title": "Sinu linn demos",
+        "text": "Demo tegevus toimub Londonis, kuni valid selle esimesel lehel oma linna. Demo server otsib selle oma loendist ega salvesta seda. Valitud linna jätab meelde sinu brauser."
+      },
+      "app": {
+        "title": "{product} ise",
+        "text": "Kui Remote Link pole kasutusel, ei saada {product} meile midagi. Uuendused ja turuplatsi nimekiri on failid, mida hoiab {github}; seal on näha internetiaadress, kust neid küsitakse. Kontot pole vaja ja miski päringus ei nimeta sind ega sinu kodu."
+      }
+    },
+    "terms": {
+      "title": "Selle veebilehe kasutustingimused",
+      "use": {
+        "title": "Kasuta vabalt",
+        "text": "Loe, viita, tsiteeri ja jaga."
+      },
+      "care": {
+        "title": "Hoolega kirjutatud",
+        "text": "Hoolitseme selle eest, et lehtede sisu oleks õige, aga vigu võib ikka olla ja {product} võib olla pärast lehe kirjutamist edasi arenenud."
+      },
+      "others": {
+        "title": "Nimed ja lingid",
+        "text": "Tootenimed kuuluvad nende omanikele. Lingid viivad teiste veebilehtedele, kus kehtivad nende oma reeglid."
+      }
+    }
+  }
+}

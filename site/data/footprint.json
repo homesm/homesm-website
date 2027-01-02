@@ -1,0 +1,149 @@
+{
+  "measuredOn": "SMHUB Essentials",
+  "version": "1.0.0",
+  "asOf": "2026-12-30",
+  "estimate": true,
+  "boardMb": 512,
+  "programs": [
+    {
+      "id": "core",
+      "memoryMb": 16,
+      "measuredMb": 16
+    },
+    {
+      "id": "zigbee",
+      "memoryMb": 15,
+      "measuredMb": 14.9
+    },
+    {
+      "id": "phones",
+      "memoryMb": 4,
+      "measuredMb": 3.6
+    },
+    {
+      "id": "matter",
+      "memoryMb": 6,
+      "measuredMb": 5.9,
+      "added": true
+    },
+    {
+      "id": "zwave",
+      "memoryMb": 5,
+      "measuredMb": 4.6,
+      "added": true
+    },
+    {
+      "id": "thread",
+      "memoryMb": 3,
+      "measuredMb": 3.2,
+      "added": true
+    },
+    {
+      "id": "tailscale",
+      "memoryMb": 3,
+      "measuredMb": 3.1,
+      "added": true,
+      "outside": true
+    }
+  ],
+  "totalMb": 50,
+  "totalMeasuredMb": 48.2,
+  "newHomeMb": 17,
+  "downloadMb": 50,
+  "downloadBytes": 50282677,
+  "installedMb": 100,
+  "startSeconds": 0.9,
+  "startBelowSeconds": 1,
+  "firstStartSeconds": 1,
+  "reportToCommandBelowMs": 1,
+  "cpuPercent": 0.23,
+  "cpuBelowPercent": 1,
+  "contextMinimumMb": 2048,
+  "sources": [
+    {
+      "id": "memory",
+      "fields": [
+        "programs",
+        "totalMb",
+        "totalMeasuredMb",
+        "homeDevices"
+      ],
+      "source": "Resident memory (RSS) of each program, measured on 30 December 2026 on an SMHUB Essentials (SG2000, 512 MB), 5 minutes after the programs were switched on, in a simulated home of 54 Zigbee devices with every radio program and Tailscale on: a release build of HomeSM f9e86fa5 (numbered 0.1.0; the programs of 1.0.0) for RISC-V with the Zigbee program of zeesm dae9ad10, which keeps less in memory. The core 16.0 MB, Zigbee 14.9 MB, Matter 5.9 MB, Z-Wave 4.6 MB, the phones program 3.6 MB, Thread 3.2 MB: 48.2 MB for the core, the phones program and every radio program (totalMeasuredMb), which the pages say as under 50 MB (totalMb). Tailscale (\"outside\") adds 3.1 MB: 51.3 MB. The core, the phones program and Zigbee alone take 34.5 MB. Six runs, each with a new home, three on this board and three on an SMHUB Premium: 48.1 to 49.0 MB. The programs marked \"added\" run only in a home that turns them on. memoryMb is each program in whole megabytes",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "new-home",
+      "fields": [
+        "newHomeMb"
+      ],
+      "source": "Resident memory (RSS) of HomeSM in a new home without devices, set up in the app and left alone, measured on 30 December 2026 on an SMHUB Essentials (SG2000, 512 MB) with a release build of f9e86fa5 for RISC-V: 16.4 MB after 2 to 4 minutes, 17.2 MB after 5 to 8 minutes; the same first figures on an SMHUB Premium. With the Zigbee and phones programs turned on and still no devices 39.7 and 39.9 MB, with every radio program 57.1 and 57.8 MB",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "download",
+      "fields": [
+        "downloadMb",
+        "downloadBytes"
+      ],
+      "source": "Said as about 50 MB, depending on the system, as long as at least one download is under 50 MB. The files of 1.0.0 (release.json): 38 to 39 MB for a Mac, without the radio programs, 59 to 69 MB for Linux, 66 MB for Windows and 96 MB for the Android app; Download gives each file's own size. downloadBytes is the Linux x86-64 archive built from f9e86fa5 on 29 December 2026",
+      "asOf": "2027-01-02"
+    },
+    {
+      "id": "installed",
+      "fields": [
+        "installedMb"
+      ],
+      "source": "Estimate: the file sizes of the program, the five radio programs and the web UI for the SMHUB, 96 MB; not a measurement of flash use",
+      "asOf": "2026-12-29"
+    },
+    {
+      "id": "start",
+      "fields": [
+        "startSeconds",
+        "startBelowSeconds",
+        "firstStartSeconds",
+        "timingAsOf"
+      ],
+      "source": "The core from launch to its first answer, release build of f9e86fa5 for RISC-V on an SMHUB Essentials: 0.84, 0.86 and 0.87 s when it starts again with the home's data there, 1.00 s the first time, with an empty data folder (1.02 s on 29 December 2026)",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "latency",
+      "fields": [
+        "reportToCommandBelowMs"
+      ],
+      "source": "The time from a device's report to the command of the rule it triggers, inside HomeSM, release build of f9e86fa5 for RISC-V on an SMHUB Essentials with a simulated home of 113 devices: 20 runs, every one 0 ms between timestamps in whole milliseconds, so under 1 ms",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "cpu",
+      "fields": [
+        "cpuPercent",
+        "cpuBelowPercent",
+        "cpuMinutes",
+        "cpuDevices"
+      ],
+      "source": "The core's processor use over 8 minutes with a typical simulated home (113 devices, the climate sensors' values every 60 s), release build of f9e86fa5 for RISC-V on an SMHUB Essentials: 0.23 % of its one core",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "context",
+      "fields": [
+        "contextMinimumMb"
+      ],
+      "source": "The published minimum of a typical open home automation system for a Raspberry Pi or a virtual machine: 2 GB of RAM. The pages do not name the system",
+      "asOf": "2026-11-20"
+    },
+    {
+      "id": "prices",
+      "fields": [],
+      "source": "Memory prices rose steeply in 2026: TrendForce, press release of 11 November 2026, more than a year of rising memory prices and PC DRAM contract prices forecast to rise 13 to 18 percent in the fourth quarter of 2026",
+      "url": "https://www.trendforce.com/presscenter/news/20261111-13303.html",
+      "asOf": "2026-11-11"
+    }
+  ],
+  "homeDevices": 54,
+  "cpuMinutes": 8,
+  "cpuDevices": 113,
+  "timingAsOf": "2026-12-30"
+}

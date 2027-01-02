@@ -1,0 +1,783 @@
+{
+  "meta": {
+    "title": "{product} · O casă inteligentă pe care o poate folosi toată familia",
+    "description": "{product} îți adună luminile, senzorii și dispozitivele într-o singură aplicație simplă. Rulează pe un hub mic sau pe un PC pe care îl ai deja, continuă să funcționeze când pică internetul și este gândit pentru AI de la început."
+  },
+  "hero": {
+    "eyebrow": "O casă inteligentă pentru toți",
+    "eyebrowTech": "Automatizare suplă pentru casă",
+    "title": "O casă inteligentă pe care o poate folosi toată familia",
+    "titleTech": "O casă inteligentă întreagă cu mai puțin de {memory}",
+    "lead": "{product} îți adună luminile, senzorii și dispozitivele într-o singură aplicație simplă. Rulează pe un PC pe care îl ai deja sau pe un hub mic și continuă să funcționeze când pică internetul.",
+    "leadTech": "Păstrează-ți PC-ul actual: nu ai nevoie de server. {product} rulează fără ecran și se deschide în orice browser, pe acel PC sau pe un Mac, un Raspberry Pi, un hub mic și chiar pe vechiul telefon Android din sertar. Este scris în Rust și e gata în circa o secundă, fără cloud și fără cont.",
+    "pause": "Pune animația pe pauză",
+    "tags": {
+      "hub": "Hub",
+      "car": "Sosește mașina",
+      "garage": "Ușa garajului · se deschide",
+      "porch": "Lumina de la intrare · aprinsă",
+      "post": "A sosit poșta",
+      "you": "Tu",
+      "door": "Ușa de la intrare · deschisă",
+      "hall": "Lumina din hol · aprinsă",
+      "evening": "Scena de seară",
+      "blinds": "Jaluzelele · se închid",
+      "heating": "Încălzirea · {warm}",
+      "vacuum": "Aspiratorul · se întoarce la bază",
+      "livingRoom": "Sufragerie · {warm}",
+      "kitchen": "Bucătărie",
+      "hallRoom": "Hol",
+      "bedroom": "Dormitor · {cool}",
+      "bathroom": "Baie",
+      "garageRoom": "Garaj"
+    }
+  },
+  "film": {
+    "eyebrow": "Filmul",
+    "title": "O zi acasă cu {product}",
+    "titleTech": "{product} pentru cei care îl construiesc și îl administrează",
+    "lead": "Un film scurt fără sunet: o familie, casa ei și singura aplicație pe care o împart.",
+    "leadTech": "Un film scurt fără sunet: aplicația reală, cifrele ei și cum e construită.",
+    "alt": "O casă luminoasă fără peretele din față, cu familia în camerele ei.",
+    "altTech": "O casă inteligentă întreagă cu mai puțin de {memory}, lângă ecranul principal al aplicației.",
+    "controls": {
+      "play": "Redă filmul",
+      "pause": "Pauză",
+      "replay": "Redă din nou",
+      "time": "Timpul filmului"
+    },
+    "story": "Ce arată filmul",
+    "family": [
+      "Casa se construiește singură și apare familia; pe rând răspund luminile, listele, calendarul, chatul, copiii și energia.",
+      "Un laptop o instalează în trei pași și rulează pe ce ai deja.",
+      "O atingere pe telefon aprinde lampa; o regulă cere trei atingeri.",
+      "Calendarul familiei, lista de cumpărături și chatul, la fel pe fiecare ecran.",
+      "Ecranul Miei: ziua ei, sarcinile și stelele ei, lampa ei cu stele. Încuietorile rămân la adulți.",
+      "Tableta de pe perete arată unde a mers energia zilei: de la soare, rețea și baterie la aragaz, frigider și restul.",
+      "Dispozitive de multe feluri, apoi alte case, toate într-o singură aplicație.",
+      "Un asistent AI verifică luminile și încuie ușa după ce întreabă.",
+      "Vine seara, casa rămâne luminată, nu e nevoie de cloud, iar măsurile de securitate post-cuantice sunt integrate."
+    ],
+    "tech": [
+      "O casă inteligentă întreagă cu mai puțin de {memory}, open source, acasă.",
+      "Calculatoarele, sistemele și procesoarele pe care rulează.",
+      "Memoria sa, program cu program.",
+      "Cât de repede pornește și răspunde, și descărcarea.",
+      "Aplicația pe fiecare ecran: ecran principal, plan, panou de perete.",
+      "Unde merge energia: fluxul, puterea acum, un an lună de lună și contoare întrebate o dată ce sunt.",
+      "Calendar și liste pe care le pot folosi regulile.",
+      "Chat cu familia și cu casa.",
+      "Calendarul propriu al unui copil.",
+      "Drepturi pe grupuri.",
+      "Multe case într-o singură instalare.",
+      "Mai multe rețele de fiecare tip.",
+      "O regulă în patru vederi.",
+      "Încercarea unei reguli înainte să ruleze.",
+      "Ce a făcut fiecare rulare.",
+      "Un nucleu cu module în jur.",
+      "Măsuri de securitate post-cuantice, integrate: schimb hibrid de chei pe legăturile proprii și un singur comutator care îl cere din afară.",
+      "Scris în Rust și numărat.",
+      "Mai puțin hardware. Mai multă casă."
+    ]
+  },
+  "numbers": {
+    "title": "Cât de puțin îi trebuie",
+    "simple": {
+      "title": "Ușor pentru toți cei de acasă",
+      "oneApp": {
+        "title": "O aplicație pentru tot",
+        "text": "Lumini, senzori și dispozitive de multe mărci, împreună într-un singur loc."
+      },
+      "noCode": {
+        "title": "Reguli fără cod",
+        "text": "Stabilește ce face casa ta din carduri în limbaj obișnuit."
+      },
+      "anyScreen": {
+        "title": "Pe orice ecran",
+        "text": "Telefonul, o tabletă pe perete sau un calculator, direct în browser."
+      },
+      "offline": {
+        "title": "Funcționează fără internet",
+        "text": "Casa ta continuă să funcționeze când pică conexiunea."
+      }
+    },
+    "memory": "Memoria unei case întregi, cu toate programele radio pornite",
+    "download": "Descărcarea, în funcție de sistem",
+    "latency": "De la raportul unui senzor la comanda unei reguli",
+    "start": "Timpul de pornire",
+    "note": "Măsurat pe {date} pe un {machine} ({board}), într-o casă de test cu {devices} de dispozitive: memoria rezidentă a nucleului, a programului pentru telefoane și a programelor Zigbee, Z-Wave, Matter și Thread, {all}, în {product} {version}. Doar cu Zigbee este de {zigbee}. Programul Tailscale, pentru accesul din afară, adaugă {outside}. Mărimea descărcării depinde de sistem. Timpul de la un raport la o comandă este mediana din interiorul {product}. Pornirea este cea a nucleului, de la lansare până la primul răspuns, când pornește din nou."
+  },
+  "hardware": {
+    "eyebrow": "Hardware",
+    "title": "Merge aproape cu nimic",
+    "lead": "Plăcile pe care rulează și laptopul, PC-ul, mini PC-ul, telefonul sau tableta pe care poate le ai deja. Cipul și memoria fiecăruia sunt pe [pagina Descărcare](download).",
+    "examples": "{first}, {second} și altele",
+    "pause": "Oprește rândul rotitor de plăci",
+    "simple": {
+      "title": "Ajunge o cutiuță",
+      "lead": "Pune un hub mic pe un raft sau folosește un laptop ori un PC pe care îl ai deja.",
+      "hub": {
+        "title": "Un hub mic",
+        "text": "Un SMHUB are integrate radiourile pentru luminile și senzorii tăi. Pune-l pe un raft și lasă-l pornit."
+      },
+      "pc": {
+        "title": "Un calculator pe care îl ai deja",
+        "text": "Un laptop sau un PC care rămâne pornit acasă îți poate rula și el casa, cu Linux, Windows sau macOS."
+      }
+    },
+    "built": "{product} este scris în Rust. Acestea sunt versiunile lui, fără alt software de instalat:",
+    "start": {
+      "title": "Cel mai rapid mod de a începe",
+      "pause": "Oprește alternarea celor două variante",
+      "pc": {
+        "tab": "PC-ul tău actual",
+        "title": "Rulează-l pe PC-ul tău actual",
+        "get": "Descarcă {product} pentru Windows, Linux sau macOS și dezarhivează-l.",
+        "run": "Fă dublu clic pe el, iar casa ta se deschide în browser.",
+        "radios": "Dispozitivele pe Wi-Fi și Ethernet nu au nevoie de nimic în plus. Pentru dispozitive Zigbee, Z-Wave și Thread, adaugă un stick radio USB.",
+        "note": "Stickurile USB funcționează pe Windows și Linux, încă nu pe Mac. Thread are nevoie de Linux."
+      },
+      "smhub": {
+        "title": "Ia-ți un SMHUB și pornește-l",
+        "radios": "Tot ce trebuie pentru o casă inteligentă completă, într-o singură cutie mică: Zigbee, Thread, infraroșu, Z-Wave și chiar 4G.",
+        "note": "Infraroșul și locul pentru un radio Z-Wave și un modem 4G sunt pe Essentials și Premium. Nano are un singur radio, pentru Zigbee sau Thread.",
+        "models": "Vezi modelele SMHUB"
+      },
+      "on": "Pornește-ți SMHUB-ul.",
+      "install": "Deschide {apps} și instalează {product}.",
+      "word": {
+        "apps": "Aplicații",
+        "install": "Instalați",
+        "start": "Pornește"
+      },
+      "kind": "Casă inteligentă"
+    }
+  },
+  "footprint": {
+    "eyebrow": "Amprentă",
+    "title": "Memoria s-a scumpit. {product} abia dacă folosește.",
+    "lead": "Prețurile memoriei au crescut abrupt în {year}{n1}, iar un sistem deschis tipic de automatizare a casei cere un aparat cu {gb} sau mai mult{n2}. {product} rulează o casă întreagă cu mai puțin de {memory}{n3}, așa că ajunge un aparat mic sau vechi.",
+    "prices": "{source}, comunicat de presă despre prețurile contractuale ale memoriei DRAM pentru PC, {date}.",
+    "timing": "Pornire: nucleul, de la lansare până la primul răspuns, când pornește din nou și își are deja datele; prima pornire durează {first}. Procesor: doar nucleul, timp de {minutes} minute, într-o casă de test cu {devices} dispozitive. Ambele cu o versiune release a {product} {version}, pe {date}.",
+    "caption": "Măsurat pe un {machine}{n4}",
+    "start": "Pornire, de la lansare până la primul răspuns",
+    "startValue": "{seconds} s",
+    "cpu": "Folosirea procesorului de către nucleu într-o casă obișnuită",
+    "cpuValue": "{percent}% dintr-un nucleu",
+    "installed": "Instalat, cu toate programele radio",
+    "installedValue": "~{mb} MB",
+    "download": "Descărcarea, în funcție de sistem",
+    "downloadValue": "~{mb} MB",
+    "simple": {
+      "eyebrow": "Al tău, acasă",
+      "title": "Casa ta rămâne a ta",
+      "lead": "Totul rulează în casa ta, pe propriul hub sau calculator.",
+      "offline": {
+        "title": "Funcționează când pică internetul",
+        "text": "Luminile, încălzirea și regulile tale continuă să funcționeze fără internet."
+      },
+      "private": {
+        "title": "Datele tale rămân acasă",
+        "text": "Ce se întâmplă acasă este păstrat pe propriul tău hub sau calculator."
+      },
+      "account": {
+        "title": "Fără cont",
+        "text": "Nimic nu îl poate opri din afară: nicio verificare de licență și niciun cont."
+      },
+      "quick": {
+        "title": "Răspunde imediat",
+        "text": "Luminile și regulile răspund pe loc, pentru că nimic nu așteaptă un server îndepărtat."
+      }
+    }
+  },
+  "platforms": {
+    "eyebrow": "Platforme",
+    "title": "Merge pe ce ai deja",
+    "lead": "Fiecare versiune este o singură arhivă, fără nimic altceva de instalat. Fiecare platformă de mai jos, cu procesorul și versiunea ei; un singur fișier de backup îți duce camerele, regulile, persoanele și istoricul de pe una pe alta.",
+    "arch": "{arch}, versiunea {build}",
+    "noBuild": "{arch}, încă fără versiune",
+    "simple": {
+      "title": "Folosește-l pe fiecare ecran pe care îl ai",
+      "lead": "Rulează-l o dată acasă, apoi deschide-ți casa pe telefon, pe o tabletă pe perete sau pe orice calculator.",
+      "phone": {
+        "title": "Telefonul tău",
+        "text": "Deschide-ți casa în browserul telefonului. Nimic de instalat."
+      },
+      "wall": {
+        "title": "O tabletă pe perete",
+        "text": "Orice tabletă devine un ecran pe perete pentru toată familia. Nimic de instalat."
+      },
+      "browser": {
+        "title": "Orice calculator din casă",
+        "text": "Deschide-ți casa în browser, pe orice calculator din locuință."
+      },
+      "move": {
+        "title": "Te muți oricând vrei",
+        "text": "Începe pe laptop sau pe PC și treci mai târziu pe un hub mic. Un singur fișier de backup îți duce camerele, regulile, persoanele și istoricul."
+      }
+    },
+    "yours": "Sistemul tău",
+    "more": "Alege-ți platforma",
+    "releases": "Toate versiunile pe GitHub"
+  },
+  "screens": {
+    "eyebrow": "În fiecare zi",
+    "title": "Prietenos pentru toți cei de acasă",
+    "lead": "Simplu din start. Orice opțiune la un comutator distanță.",
+    "label": "Ecrane din HomeSM",
+    "tabs": {
+      "home": {
+        "tab": "Acasă",
+        "title": "Toată casa ta pe un singur ecran.",
+        "text": "Planul casei, camerele video, căldura și unde este fiecare, peste o imagine aleasă de tine.",
+        "alt": "Ecranul principal peste fotografia unui lac: planul parterului, o hartă cu familia, camerele video din grădină și de la ușa de la intrare, un termostat și o lampă."
+      },
+      "garden": {
+        "tab": "Pe o fotografie",
+        "title": "Comandă lucrurile chiar acolo unde sunt.",
+        "text": "Fotografiază o cameră sau grădina și pune pe fotografie lămpile, jaluzelele și valorile ei.",
+        "alt": "Fotografia unei case și a grădinii ei, cu butoane rotunde: lămpile, copertina, boxa, udatul și temperatura de afară."
+      },
+      "look": {
+        "tab": "Aspectul tău",
+        "title": "Fiecare și-l face pe plac.",
+        "text": "Fiecare persoană alege culorile, imaginea din spatele ecranului și cardurile de pe el.",
+        "alt": "Ecranul principal al unui copil, în violet, peste un desen cu un dinozaur făcut cu creioane cerate: treburile casei, ce urmează, dormitorul și lămpile lui."
+      },
+      "rule": {
+        "tab": "O regulă",
+        "title": "Reguli din carduri în limbaj obișnuit.",
+        "text": "Când se întâmplă asta, doar dacă aceea este adevărat, atunci fă asta. Fără cod de scris.",
+        "alt": "O regulă în vizualizarea simplă: când, doar dacă, atunci."
+      },
+      "flow": {
+        "tab": "Ca flux",
+        "title": "Aceeași regulă ca flux.",
+        "text": "Fiecare pas și unde duce, cu pașii pe care îi poți adăuga alături.",
+        "alt": "Aceeași regulă ca flux, cu pașii de adăugat alături."
+      },
+      "history": {
+        "tab": "Istoric",
+        "title": "Fiecare dispozitiv ține minte.",
+        "text": "Valorile lui de acum și cum s-au schimbat în ultima zi.",
+        "alt": "Un senzor de climat cu valorile lui și 24 de ore de temperatură."
+      },
+      "phone": {
+        "tab": "Pe telefon",
+        "title": "Făcut întâi pentru telefon.",
+        "text": "Aceeași casă în buzunarul tău, în orice browser.",
+        "alt": "Sufrageria pe un telefon: atmosferele ei, lumina ei și dispozitivele ei."
+      }
+    },
+    "points": {
+      "builds": {
+        "title": "Ecranul principal se construiește singur",
+        "text": "Casa ta apare cameră cu cameră. Nimic de aranjat dinainte."
+      },
+      "rules": {
+        "title": "Reguli din carduri în limbaj obișnuit, fără cod",
+        "text": "Alege când, doar dacă și atunci. HomeSM verifică regula când o salvezi."
+      },
+      "people": {
+        "title": "Fiecare are propriile drepturi",
+        "text": "Un oaspete primește o cameră. Un copil nu poate deschide ușa."
+      }
+    },
+    "pointsTech": {
+      "builds": {
+        "title": "Aranjat după camere și dispozitive",
+        "text": "Ecranul principal aranjează fiecare cameră după dispozitivele din ea. Fiecare persoană își păstrează propriul aspect pentru telefon, ecran lat și panoul de perete."
+      },
+      "rules": {
+        "title": "Reguli verificate când le salvezi",
+        "text": "O regulă care nu poate funcționa este refuzată înainte să ruleze, cu fiecare problemă numită. Aceeași regulă se deschide în patru vizualizări: simplă, avansată, text și flux."
+      },
+      "people": {
+        "title": "Drepturi pentru fiecare persoană, cameră cu cameră",
+        "text": "Oaspeții, copiii și administratorii primesc fiecare propriile drepturi, iar fiecare schimbare înregistrează regula, persoana sau butonul din spatele ei."
+      }
+    },
+    "plan": {
+      "title": "Casa ta văzută de sus",
+      "lead": "Desenează fiecare etaj o singură dată. De atunci încolo, planul îți arată casa așa cum este chiar acum.",
+      "label": "Momentul zilei pe plan",
+      "day": {
+        "tab": "Zi",
+        "text": "Ziua, soarele intră pe ferestrele orientate spre el.",
+        "alt": "Planul unei case ziua: garajul separat lângă casă, cu o mașină înăuntru, bucătăria, sufrageria și holul, lumina soarelui prin ferestre, ușa terasei deschisă, toate lămpile stinse și cutia poștală de la stradă deschisă."
+      },
+      "night": {
+        "tab": "Noapte",
+        "text": "Noaptea, fiecare lampă aprinsă luminează podeaua din jurul ei în propria culoare.",
+        "alt": "Același etaj noaptea: lămpile aprinse în alb cald, portocaliu, violet și turcoaz, obloanele sufrageriei coborâte, fereastra bucătăriei deschisă, ușa garajului închisă și cutia poștală închisă."
+      },
+      "points": {
+        "tap": {
+          "title": "Atinge o lampă ca să o comuți",
+          "text": "Atinge o lampă pe plan ca să o aprinzi sau să o stingi. Ține apăsat pe orice dispozitiv ca să vezi ce raportează."
+        },
+        "state": {
+          "title": "Uși și ferestre așa cum sunt",
+          "text": "Ușile, ferestrele, jaluzelele și ușa garajului își arată starea reală: deschise sau închise, cât de coborâte, încuiate sau nu. Un senzor din cutia poștală arată când a venit poșta."
+        },
+        "sun": {
+          "title": "Soarele acolo unde este cu adevărat",
+          "text": "Setează unde este nordul, iar soarele intră pe ferestrele potrivite, după locul casei tale și ora din zi. De la amurg, planul se întunecă, astfel încât lămpile aprinse ies în evidență."
+        }
+      },
+      "hood": {
+        "rooms": "Toate camerele unui etaj sunt pe un singur plan: le vezi pe toate deodată și controlezi oricare dintre ele de acolo.",
+        "drawn": "Fiecare ecran și fiecare backup au același plan.",
+        "place": "Ca să plasezi un dispozitiv, trage-l din lista dispozitivelor care nu sunt încă pe plan. Camerele, pereții, ușile, ferestrele, mobila și textele se desenează pe o grilă.",
+        "network": "Cardul unui dispozitiv îi poate arăta rețeaua pe plan: o linie de la locul unde pornește rețeaua până la fiecare dintre dispozitivele ei, în culoarea semnalului. Funcționează pentru {zigbee}, {zwave}, {thread}, {bluetooth} și {wifi}.",
+        "floors": "Desenează câte etaje are casa ta, fiecare cu propriul plan."
+      }
+    },
+    "wall": {
+      "title": "Orice tabletă devine un panou de perete",
+      "lead": "Pune o tabletă pe perete și ea arată o pagină a ecranului principal și nimic altceva. Un musafir poate aprinde luminile, dar nu poate ajunge la setări.",
+      "label": "Unde se afișează ecranul principal",
+      "app": {
+        "tab": "În aplicație",
+        "text": "În aplicație, ecranul principal are meniul alături și orice parte a casei tale este la o atingere distanță.",
+        "alt": "Ecranul principal într-un browser: meniul alături, iar planul, harta, camerele video și o lampă peste fotografia unui lac."
+      },
+      "wall": {
+        "tab": "Pe perete",
+        "text": "Pe perete, ecranul principal umple tableta, cu un aranjament propriu, butoane mai mari și fără meniuri. Lacătul din colț este calea de ieșire.",
+        "alt": "Panoul de perete pe o tabletă: ora, vremea, planul etajului, ce urmează astăzi și două lămpi, fără meniu și un lacăt în colțul de jos."
+      },
+      "idle": {
+        "caption": "Cât timp nu îl atinge nimeni",
+        "alt": "Panoul de perete cât timp nu îl atinge nimeni: fotografia unei cabane lângă un lac, cu ora și data în colț."
+      },
+      "how": "Cum îl folosești",
+      "steps": {
+        "start": "Pe tabletă, autentifică-te și deschide {settings} › {browser} › {panel}. Alege ce arată, {home} sau o pagină proprie, și atinge {make}. Sau deschide adresa casei tale cu {code} la final.",
+        "startSimple": "Pe tabletă, autentifică-te și deschide {settings} › {browser} › {panel}. Alege ce arată, {home} sau o pagină proprie, și atinge {make}.",
+        "use": "Umple ecranul la prima atingere și îl ține aprins. Cardurile și butoanele sunt mai mari și nu există meniuri. După două minute fără atingere, arată ora și data, mari, sau ziua fotografiile casei tale, una după alta. Între apus și răsărit este estompat, iar o atingere îl luminează pentru un minut.",
+        "leave": "Ca să ieși, ține apăsat lacătul din colțul de jos timp de două secunde și autentifică-te. Sau introdu PIN-ul pe care un administrator l-a dat panoului."
+      },
+      "hood": {
+        "address": "Deschide {home} pentru un panou al ecranului principal sau {page} pentru o pagină proprie. Setările arată adresa exactă.",
+        "home": "http://<aparat>:{port}/?panel",
+        "page": "http://<aparat>:{port}/?panel=<pagină>",
+        "known": "Un administrator îl poate face un panou cunoscut de hub, cu un nume, un aspect propriu și un PIN de 4 până la 8 cifre. Poate porni pe ecranul principal, pe o pagină sau pe plan, iar ceasul lui poate fi oprit.",
+        "layouts": "În editorul ecranului principal, fiecare tip de ecran poate avea un aspect propriu: {phone}, {wide} și {panel}.",
+        "app": "Panoul este aceeași aplicație web, în orice browser modern. Nu există o aplicație separată de instalat."
+      }
+    }
+  },
+  "family": {
+    "eyebrow": "Viața de familie",
+    "title": "Ziua familiei tale, într-o singură aplicație",
+    "lead": "Calendarul, lista de cumpărături și chatul familiei stau lângă lumini și încălzire. Fiecare vede ce e al lui.",
+    "leadTech": "Calendarele, listele și chatul sunt păstrate chiar în casă, pe propriul tău hub, iar regulile le pot folosi.",
+    "label": "Ecrane din ziua familiei",
+    "tabs": {
+      "calendar": {
+        "tab": "Calendar",
+        "text": "Săptămâna familiei: fiecare calendar în culoarea lui, fiecare eveniment cu persoana lui.",
+        "alt": "Săptămâna din calendar: școală, dentist, o ședință de echipă, pian, înot și fotbal, fiecare calendar în culoarea lui și fiecare eveniment cu persoana lui."
+      },
+      "kids": {
+        "tab": "Copii",
+        "text": "Ecranul propriu al unui copil: ziua ca un drum, sarcini și stele.",
+        "alt": "Ziua Miei pe ecranul ei: ce e acum și ce urmează, ziua ei ca un drum și sarcinile ei cu stele."
+      },
+      "chat": {
+        "tab": "Chat",
+        "text": "Familia vorbește, iar casa poate răspunde și ea.",
+        "alt": "Conversația familiei în chatul aplicației, cu reacții la mesaje."
+      },
+      "lists": {
+        "tab": "Liste",
+        "text": "O singură listă de cumpărături pentru toți, împărțită pe secțiuni.",
+        "alt": "Lista de cumpărături, împărțită pe secțiuni precum fructe și legume, cu cantitatea fiecărui articol."
+      }
+    },
+    "points": {
+      "calendar": {
+        "title": "Un singur calendar pentru toată familia",
+        "text": "Evenimentele tuturor într-un singur loc. Leagă calendarele pe care le folosești deja și vezi când două evenimente se suprapun, înainte să se întâmple."
+      },
+      "kids": {
+        "title": "Un ecran făcut pentru copii",
+        "text": "Imagini mari și puține cuvinte: ce e acum și ce urmează, sarcini cu stele și câte nopți mai sunt până la o zi de naștere."
+      },
+      "chat": {
+        "title": "Chat cu familia și cu casa",
+        "text": "Vorbește cu toți cei de acasă. Spune-i casei noapte bună, iar ea face ce ai ales și îți răspunde."
+      },
+      "alarm": {
+        "title": "O alarmă de trezire care îți cunoaște ziua",
+        "text": "Te trezește mai devreme când primul tău eveniment e devreme: telefonul îți arată alarma, iar luminile cresc încet."
+      }
+    },
+    "pointsTech": {
+      "calendar": {
+        "title": "Calendare acasă, sincronizate",
+        "text": "Zi, Săptămână, Lună și Următoarele. Orice server CalDAV în ambele sensuri, aplicația de calendar a telefonului tău, calendare dintr-un link partajat, sărbători legale și vacanțe școlare, suprapuneri marcate și vremea la locul unui eveniment."
+      },
+      "kids": {
+        "title": "Ecranul pentru copii",
+        "text": "Pornește pentru un copil, iar un panou de perete poate porni pe el: acum și apoi într-un inel care se umple, treburi din liste cu stele și „Citește-mi” pe un difuzor din casă."
+      },
+      "chat": {
+        "title": "Un chat la care pot răspunde regulile",
+        "text": "Conversații ale familiei, ale grupurilor și între două persoane, păstrate pe hub-ul tău. O regulă aude un mesaj către casă și îi răspunde, cu butoane și cu așteptarea răspunsului."
+      },
+      "alarm": {
+        "title": "O alarmă cu o regulă gata făcută",
+        "text": "O alertă cu butoanele Amână și Oprește, mai devreme pentru evenimente matinale, fără zilele libere, niciodată oprită de orele de liniște. „Trezește-te odată cu casa” aprinde încet luminile, deschide jaluzelele și încălzește din timp."
+      }
+    }
+  },
+  "energy": {
+    "eyebrow": "Energie",
+    "title": "Vezi unde merge energia ta",
+    "lead": "Electricitate, gaz și apă, zi de zi, cu soarele și bateria acolo unde le ai.",
+    "leadTech": "Fiecare contor este întrebat o dată ce măsoară, iar un rezumat al fiecărei zile este păstrat în casă pentru totdeauna: pe dispozitiv, pe cameră și pe sursă, la tariful tău.",
+    "alt": "Pagina Energie: energia unei zile, care intră din rețea, de la soare și din baterie și iese către dispozitive.",
+    "points": {
+      "where": {
+        "title": "Unde a mers",
+        "text": "O imagine a zilei: intrări din rețea, de la soare și din baterie, ieșiri către camere și dispozitive."
+      },
+      "most": {
+        "title": "Ce a folosit cel mai mult",
+        "text": "Dispozitivele și camerele care au folosit cel mai mult, ce e mereu pornit și o notificare când ceva a rămas pornit."
+      },
+      "sun": {
+        "title": "Soarele și bateria",
+        "text": "Cât din energia ta a venit de pe propriul acoperiș și ce a păstrat bateria pentru seară."
+      },
+      "hours": {
+        "title": "Ore mai bune",
+        "text": "Planul pentru diseară numește cele mai bune ore pentru mașina de spălat, mașina de spălat vase și uscător."
+      }
+    },
+    "pointsTech": {
+      "where": {
+        "title": "Fluxul și totalurile",
+        "text": "Prezentare generală, Electricitate, Camere, Gaz, Apă și Acum, pe zi, săptămână, lună, an sau ciclu de facturare, comparate cu anul trecut, cu ponderea cu emisii reduse a rețelei."
+      },
+      "most": {
+        "title": "Alerte și consum permanent",
+        "text": "Alerte gata făcute, fiecare pornită doar când o alegi: rămas pornit, contor tăcut, mult peste obișnuit, apă care curge, buget, capacitate și faze. Consumul permanent e găsit singur."
+      },
+      "sun": {
+        "title": "Panouri solare, baterii și contoare",
+        "text": "SMA, SolarEdge, KOSTAL și altele prin SunSpec, Fronius, Tesla Powerwall 2 și Powerwall+, Huawei și Sungrow, OpenDTU, contoare inteligente P1 și contoare pe Shelly, ESPHome, MQTT, Z-Wave și Matter."
+      },
+      "hours": {
+        "title": "Tarife și planuri",
+        "text": "Fixe, după ora din zi sau pe sfert de oră, cu taxe de capacitate; cele mai bune ore pentru electrocasnice, obiective și bugete și o vânătoare de consum pentru copii."
+      }
+    }
+  },
+  "editors": {
+    "eyebrow": "Editoare",
+    "title": "Fă-l al tău",
+    "lead": "Fiecare editor îți arată tot ce poți adăuga, la o atingere distanță.",
+    "label": "Editoarele HomeSM",
+    "home": {
+      "tab": "Ecran principal",
+      "text": "Ecranul principal în modul de editare, cu {add} deschis.",
+      "alt": "Ecranul principal în modul de editare, cu galeria de carduri deschisă: treburile casei, un radar de ploaie, o hartă a familiei, ce urmează, imaginea unei camere video, un etaj al planului, o imagine cu comenzi, o pagină web și carduri făcute de alții.",
+      "figure": "Tipuri de card de adăugat",
+      "note": "Numărate în codul sursă al {product} pe {date}: tipurile de card din galerie, cardul de chat, care apare cât timp chatul e pornit, și cardul de filtru, pe care îl adaugă {more}.",
+      "points": {
+        "cards": {
+          "title": "Un card pentru orice",
+          "text": "Dispozitive, camere, camere video, o hartă, planul etajului, o fotografie cu comenzi, prognoza, energia, liste și altele."
+        },
+        "pages": {
+          "title": "Pagini și favorite proprii",
+          "text": "Adaugă o pagină pentru fiecare parte a zilei tale și marchează cu stea cardurile pe care le vrei sus."
+        },
+        "own": {
+          "title": "Fiecare își aranjează propriul ecran",
+          "text": "Fiecare persoană își păstrează propriul ecran, cu un aspect pentru telefon, ecran lat și panoul de perete."
+        }
+      }
+    },
+    "rules": {
+      "tab": "Reguli",
+      "text": "O regulă în vizualizarea {flow}, cu fiecare tip de pas de adăugat alături.",
+      "textSimple": "O regulă desenată ca o imagine a pașilor ei, cu fiecare tip de pas pe care îl poți adăuga alături.",
+      "alt": "O regulă în vizualizarea Flux: la apus, dacă este cineva acasă, estompează lămpile din sufragerie, așteaptă 10 minute, apoi închide obloanele și anunță-i pe toți cei de acasă. Pașii de adăugat sunt listați în stânga.",
+      "figure": "Tipuri de declanșator, condiție și pas",
+      "note": "Numărate în codul sursă al {product} pe {date}: ce oferă editorul de reguli de adăugat, inclusiv tipurile avansate.",
+      "points": {
+        "views": {
+          "title": "Patru vizualizări ale unei reguli",
+          "text": "Comută o regulă între patru vizualizări: {simple}, {advanced}, {text} și {flow}."
+        },
+        "viewsSimple": {
+          "title": "Întâi simplu, mai mult când vrei",
+          "text": "Începe cu o vizualizare simplă a regulii. Treci la mai multe detalii sau la o imagine a pașilor ei, când vrei."
+        },
+        "blocks": {
+          "title": "Blocuri gata făcute",
+          "text": "Pornește de la o regulă gata făcută, cum ar fi o lumină care urmează mișcarea, și completează spațiile libere."
+        },
+        "checked": {
+          "title": "Verificată pe măsură ce o construiești",
+          "text": "HomeSM verifică regula în timp ce o construiești și numește fiecare problemă înainte să ruleze."
+        }
+      }
+    },
+    "plan": {
+      "tab": "Plan",
+      "text": "Planul după {edit}: instrumentele de desen și mobila de plasat.",
+      "alt": "Editorul de plan: instrumentele pentru desenat camere, pereți, uși, ferestre, mobilă, texte și zone hașurate, mobila de plasat, cum ar fi un pat, o canapea, o mașină și o cutie poștală, parterul casei și dispozitivele care nu sunt încă pe plan.",
+      "figure": "Piese de mobilier",
+      "note": "Numărate în codul sursă al {product} pe {date}: mobila pe care o oferă editorul de plan.",
+      "points": {
+        "draw": {
+          "title": "Desenează la centimetru",
+          "text": "Desenează camere și pereți pe o grilă în centimetri. Fiecare cameră își arată suprafața în timp ce desenezi."
+        },
+        "drawSimple": {
+          "title": "Desenează-ți casa",
+          "text": "Desenează camerele, pereții, ușile și ferestrele fiecărui etaj. Fiecare cameră își arată mărimea în timp ce desenezi."
+        },
+        "follow": {
+          "title": "Uși și ferestre care urmează realitatea",
+          "text": "Leagă o ușă sau o fereastră de senzorul ei, iar o jaluzea, un oblon sau ușa garajului de motorul lor."
+        },
+        "followSimple": {
+          "title": "Uși și ferestre așa cum sunt",
+          "text": "Asociază o ușă sau o fereastră cu senzorul ei, iar o jaluzea sau ușa garajului cu motorul lor, și planul ți le arată deschise sau închise."
+        },
+        "drag": {
+          "title": "Trage dispozitivele pe el",
+          "text": "Dispozitivele care nu sunt încă pe plan așteaptă într-o listă alături. Trage-l pe fiecare acolo unde se află."
+        }
+      }
+    }
+  },
+  "unique": {
+    "eyebrow": "Dincolo de obișnuit",
+    "title": "Face ce alții doar ocolesc",
+    "networks": {
+      "title": "Mai multe rețele de fiecare tip în același timp",
+      "text": "Până la {networks} rețele Zigbee, câte una pe radio, cu până la {devices} de dispozitive în total; până la {thread} rețele Thread; o rețea Z-Wave pe controler, mai multe una lângă alta; mai multe rețele Matter, fiecare cu cheile ei."
+    },
+    "homes": {
+      "title": "Mai multe case într-o singură aplicație",
+      "text": "Până la {homes} de case într-o singură instalare, fiecare privată, cum ar fi apartamentele unui bloc. O casă se poate lega de case care rulează pe alte aparate, până la {links} de legături."
+    },
+    "diagram": "O singură aplicație ajunge la două case și la un bloc de apartamente. În prima casă, mai multe rețele de dispozitive funcționează una lângă alta.",
+    "pause": "Pune pe pauză animația cu mai multe case",
+    "drawing": {
+      "hub": "Hub",
+      "title": "Case",
+      "home": "Acasă",
+      "cabin": "Cabana de vacanță",
+      "parents": "La părinți",
+      "office": "Birou",
+      "building": "Bloc",
+      "buildingTag_one": "Bloc cu un apartament",
+      "buildingTag_few": "Bloc cu {count} apartamente",
+      "buildingTag_other": "Bloc cu {count} de apartamente",
+      "evening": "Scena de seară",
+      "heating": "Încălzire la {temp}",
+      "lightsOn": "Lumini aprinse",
+      "lightsOff": "Lumini stinse",
+      "flats_one": "Un apartament",
+      "flats_few": "{count} apartamente",
+      "flats_other": "{count} de apartamente"
+    },
+    "simple": {
+      "title": "Crește odată cu casa și familia ta",
+      "homes": {
+        "title": "Toate casele tale într-o singură aplicație",
+        "text": "Casa ta, apartamentul părinților și o cabană de vacanță, fiecare pe propriul hub, una lângă alta într-o singură aplicație."
+      },
+      "devices": {
+        "title": "Loc pentru fiecare dispozitiv",
+        "text": "Adaugă lămpi, senzori și întrerupătoare pe măsură ce casa ta crește. Încape și un bloc de apartamente, cu fiecare apartament privat."
+      },
+      "replay": {
+        "title": "Încearcă o regulă pe ziua de ieri",
+        "text": "Vezi ce ar fi făcut ieri o regulă nouă, înainte să o lași să ruleze."
+      },
+      "explain": {
+        "title": "Întreabă de ce",
+        "text": "Întreabă orice lumină de ce s-a aprins și vezi regula, persoana sau butonul din spatele ei."
+      }
+    },
+    "replay": {
+      "title": "Testează o regulă pe ziua de ieri",
+      "text": "Rulează o regulă nouă pe ce s-a întâmplat cu adevărat și vezi ce ar fi făcut, înainte să ai încredere în ea."
+    },
+    "explain": {
+      "title": "Fiecare acțiune explicată",
+      "text": "Întreabă orice dispozitiv de ce s-a schimbat. HomeSM îți arată regula, persoana sau butonul din spatele schimbării."
+    },
+    "linked": "Leagă o casă care rulează pe alt aparat, cum ar fi apartamentul părinților. Vezi și controlezi ce împarte ea, iar dispozitivele ei pot lua parte la regulile tale.",
+    "lan": "Prin rețeaua casei tale sau prin propriul tău VPN",
+    "relay": "Prin HomeSM Remote Link"
+  },
+  "ai": {
+    "eyebrow": "AI întâi",
+    "title": "Gândit pentru AI de la început",
+    "lead": "{product} are integrat un server MCP local: un asistent AI din rețeaua casei lucrează cu casa ta prin {count} instrumente, cu drepturile tale și nimic mai mult. Acum este în testare.",
+    "simple": {
+      "title": "Întreabă-ți casa cu propriile cuvinte",
+      "lead": "Vorbește cu un asistent AI despre casa ta, cum ai vorbi cu o persoană. Face doar ce ai voie tu și te întreabă înainte să descuie o ușă sau să deschidă garajul. Acum este în testare.",
+      "words": {
+        "title": "Doar ce ai voie tu",
+        "text": "Asistentul vede și face doar ce ai voie tu, iar tu îi poți lua accesul oricând."
+      },
+      "ask": {
+        "title": "Întreabă înainte să deschidă",
+        "text": "Te întreabă mai întâi, înainte să descuie o ușă, să oprească alarma sau să deschidă garajul."
+      },
+      "drafts": {
+        "title": "Ideile așteaptă acordul tău",
+        "text": "Îți poate sugera o regulă nouă. Nu se întâmplă nimic până nu o aprobi."
+      },
+      "step": {
+        "title": "Reguli care pot întreba un AI",
+        "text": "O regulă poate pune o întrebare unui AI ca unul dintre pașii ei, cu propriul tău cont de AI."
+      }
+    },
+    "chat": {
+      "label": "Un exemplu de conversație cu un asistent AI despre casă",
+      "head": "Un exemplu cu asistentul tău AI",
+      "you": "Tu",
+      "assistant": "Asistent",
+      "tools": "Instrumente folosite",
+      "q1": "Mai e ceva aprins jos?",
+      "a1": "Jos mai sunt pornite două lucruri: lumina din bucătărie și televizorul. Să le opresc?",
+      "q2": "Deschide garajul.",
+      "a2": "Pentru deschiderea garajului e nevoie de confirmarea ta. HomeSM te întreabă acum.",
+      "confirm": "Deschizi ușa garajului?",
+      "yes": "Confirmă",
+      "no": "Anulează"
+    },
+    "words": {
+      "title": "Drepturile tale, înregistrate ca ale asistentului",
+      "text": "Un asistent acționează cu drepturile persoanei care l-a conectat, printr-un token creat în setări. Tot ce face este înregistrat ca fiind al asistentului, în numele acelei persoane, iar accesul lui poate fi retras oricând."
+    },
+    "ask": {
+      "title": "Încuietorile și alarmele te așteaptă pe tine",
+      "text": "Comenzile către încuietori, alarme, uși de garaj și porți așteaptă confirmarea persoanei. Un asistent care nu o poate cere este refuzat."
+    },
+    "drafts": {
+      "title": "Schițele așteaptă aprobarea",
+      "text": "Un asistent schițează o regulă, o rutină sau o scenă. O schiță nu face nimic până nu o aprobă o persoană."
+    },
+    "step": {
+      "title": "Un pas AI într-o regulă",
+      "text": "Un pas al unei reguli pune o întrebare unui model AI, cu propria ta cheie."
+    },
+    "protocol": "Serverul MCP este local: face parte din {product}, pe propriul tău aparat, și răspunde asistenților AI din rețeaua casei, fiecare cu un token creat în setări. Nu este deschis către internet. MCP este protocolul deschis pe care îl folosesc asistenții AI precum {claude}; aici funcționează prin {transport} la {endpoint}.",
+    "tools_one": "Un instrument:",
+    "tools_few": "{count} instrumente:",
+    "tools_other": "{count} de instrumente:",
+    "typed": "Fiecare dispozitiv are un tip dat de capabilitățile și de felul lui, așa că un model îți citește casa după tipuri, nu doar după nume.",
+    "contracts": "Alte programe folosesc aceeași casă prin API, descris ca un [contract OpenAPI](api). [Contractul MCP](mcp) are detaliile."
+  },
+  "runs": {
+    "eyebrow": "Arhitectura anului 2027",
+    "title": "Se descurcă singur",
+    "lead": "Fiecare parte a HomeSM repornește singură, iar fiecare schimbare este verificată înainte să fie integrată.",
+    "simple": {
+      "eyebrow": "Fără griji",
+      "title": "Are grijă de el însuși",
+      "lead": "Repornește ce se oprește, îți păstrează casa într-un singur fișier de backup și prinde greșelile înainte să facă probleme.",
+      "restart": {
+        "title": "Dacă ceva se oprește, pornește din nou",
+        "text": "Fiecare parte are grijă de ea însăși. Dacă una se oprește, pornește din nou singură, iar restul casei tale merge mai departe."
+      },
+      "checked": {
+        "title": "Greșeli prinse din timp",
+        "text": "O regulă care nu poate funcționa este refuzată înainte să ruleze, cu fiecare problemă numită."
+      },
+      "backup": {
+        "title": "Un singur fișier păstrează tot",
+        "text": "Camerele, regulile, persoanele și istoricul tău într-un singur fișier de backup, gata de restaurat."
+      },
+      "updates": {
+        "title": "Tu decizi când se actualizează",
+        "text": "HomeSM îți spune când există o versiune nouă. Când apeși „Actualizează”, face mai întâi un backup al casei tale, apoi instalează versiunea nouă."
+      }
+    },
+    "restart": {
+      "title": "O eroare repornește o singură parte",
+      "text": "Fiecare familie de dispozitive este un program separat. Dacă unul cade, acea parte repornește, niciodată casa."
+    },
+    "offline": {
+      "title": "Funcționează cu internetul deconectat",
+      "text": "Totul rulează în casa ta. Nimic nu îl poate opri: nicio verificare de licență, niciun cont."
+    },
+    "backup": {
+      "title": "Un singur fișier face backup casei tale",
+      "text": "Inclusiv rețelele radio. Restaurează-l pe un aparat de același fel, cu un radio Zigbee de același tip, iar dispozitivele tale rămân asociate. Remote Link, telefoanele și VPN-ul trebuie apoi legate din nou."
+    },
+    "updates": {
+      "title": "Nimic nu se actualizează fără tine",
+      "text": "HomeSM spune ce este nou, cât se descarcă și cam cât durează. Când apeși „Actualizează”, verifică descărcarea, face un backup al casei și repornește cu versiunea nouă."
+    },
+    "pq": {
+      "title": "Măsuri de securitate post-cuantice",
+      "text": "Legăturile proprii ale HomeSM folosesc împreună un schimb de chei clasic și unul post-cuantic. Setările arată, pentru fiecare dispozitiv conectat, dacă legăturile lui din exterior au avut protecție post-cuantică, iar un singur comutator o poate cere."
+    },
+    "aidev": {
+      "title": "Deschis dezvoltării cu AI",
+      "text": "Contractele, documentele și verificările sunt scrise atât pentru oameni, cât și pentru instrumentele de programare cu AI, așa că și unii, și celelalte pot construi pe HomeSM."
+    },
+    "figures": {
+      "tests": "Teste automate",
+      "contracts": "Contracte verificate automat",
+      "apiPaths": "Căi API",
+      "crates": "Crate-uri Rust"
+    },
+    "band": "Scris în Rust. Fiecare schimbare trece testele și contractele înainte să fie integrată.",
+    "open": "Nucleul, aplicația web și kitul de module vor fi publicate ca open source sub {licence} odată cu prima versiune publică.",
+    "openPublic": "Nucleul, aplicația web și kitul de module sunt open source sub {licence}.",
+    "doc": "Citește [cum este construit HomeSM](architecture).",
+    "note": "Numărate în codul sursă al {product} pe {date}: {tests} de funcții de test în crate-urile sale Rust, rândurile tabelului său de contracte, pe care verificarea completă le dovedește, căile contractului său OpenAPI și crate-urile din workspace-ul său."
+  },
+  "networks": {
+    "eyebrow": "Rețele",
+    "title": "Vorbește toate limbile dispozitivelor tale",
+    "count": "Multe integrări incluse",
+    "several": "Mai multe rețele una lângă alta",
+    "simple": {
+      "count": "Multe familii de dispozitive și servicii incluse",
+      "title": "Funcționează cu dispozitivele pe care le ai",
+      "lead": "Lumini, senzori și întrerupătoare de la mulți producători funcționează împreună într-o singură aplicație.",
+      "kinds": {
+        "lights": "Lumini și prize",
+        "heating": "Încălzire și capete termostatice",
+        "blinds": "Jaluzele și obloane",
+        "locks": "Încuietori de ușă",
+        "sensors": "Senzori de ușă, mișcare și inundație",
+        "buttons": "Butoane și întrerupătoare",
+        "remotes": "Telecomenzile tale",
+        "media": "Televizoare și boxe"
+      }
+    }
+  },
+  "remote": {
+    "eyebrow": "De oriunde",
+    "title": "Ajungi acasă de oriunde. Fără să atingi routerul.",
+    "simple": {
+      "title": "Ajungi la casa ta când nu ești acolo",
+      "lead": "În siguranță și fără să schimbi nimic pe router.",
+      "own": {
+        "title": "Printr-o conexiune privată",
+        "text": "Conectează-ți telefonul la casă printr-o rețea privată pe care o configurezi o singură dată, din setările aplicației."
+      },
+      "link": {
+        "title": "Remote Link",
+        "text": "Nu ai nimic de configurat: un clic și îți poți deschide casa de oriunde din lume, printr-o conexiune cu securitate post-cuantică. Încă lucrăm la ea și este deja disponibilă pentru teste."
+      }
+    }
+  }
+}

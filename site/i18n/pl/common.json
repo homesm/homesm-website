@@ -1,0 +1,134 @@
+{
+  "site": {
+    "skip": "Przejdź do treści",
+    "title": "{page} · {product}",
+    "meaning": "{product} to skrót od {name}."
+  },
+  "nav": {
+    "label": "Główne",
+    "menu": "Menu",
+    "home": "Strona główna",
+    "features": "Funkcje",
+    "download": "Pobierz",
+    "marketplace": "Marketplace",
+    "demo": "Demo na żywo",
+    "docs": "Dokumentacja",
+    "github": "HomeSM na GitHubie",
+    "close": "Zamknij menu"
+  },
+  "language": {
+    "menu": "Język",
+    "offer": "Ta strona jest też dostępna po polsku.",
+    "offerLink": "Czytaj po polsku",
+    "dismiss": "Nie, dziękuję"
+  },
+  "theme": {
+    "dark": "Ciemny motyw"
+  },
+  "depth": {
+    "simple": "Prosto",
+    "technical": "Technicznie",
+    "show": "Pokaż:"
+  },
+  "status": {
+    "available": "Dostępne",
+    "ready": "Gotowe",
+    "testing": "Teraz do testów",
+    "soon": "Wkrótce",
+    "planned": "W planach"
+  },
+  "stage": {
+    "production": "Produkcja",
+    "candidate": "Kandydat do wydania",
+    "dev": "Wersja deweloperska"
+  },
+  "release": {
+    "ready": "HomeSM zostanie udostępniony publicznie wraz z pierwszym wydaniem. „Gotowe” oznacza to, co jest już na nie przygotowane."
+  },
+  "cta": {
+    "tour": "Obejrzyj prezentację",
+    "demo": "Wypróbuj demo na żywo",
+    "download": "Pobierz",
+    "docs": "Przeczytaj dokumentację",
+    "compare": "Jak HomeSM wypada na tle innych"
+  },
+  "close": {
+    "eyebrow": "Zacznij",
+    "title": "Mniej sprzętu. Więcej domu.",
+    "lead": {
+      "soon": "Obejrzyj już teraz prezentację aplikacji. Demo na żywo i pobieranie ruszą wraz z pierwszym publicznym wydaniem.",
+      "demo": "Przeklikaj już teraz dom w demo na żywo. Pobieranie ruszy wraz z pierwszym publicznym wydaniem.",
+      "release": "Obejrzyj prezentację aplikacji albo zainstaluj HomeSM na komputerze, który już masz.",
+      "both": "Przeklikaj dom w demo na żywo albo zainstaluj HomeSM na komputerze, który już masz."
+    },
+    "story": "Historia HomeSM"
+  },
+  "hood": {
+    "label": "Pod maską"
+  },
+  "copy": {
+    "copy": "Kopiuj",
+    "copied": "Skopiowano",
+    "failed": "Nie skopiowano"
+  },
+  "figure": {
+    "note": "Przypis {mark}",
+    "about": "ok. {value}",
+    "under": "poniżej {value}",
+    "plus": "{value}+"
+  },
+  "footer": {
+    "tagline": "Lekka automatyka domowa od HomeSM.",
+    "product": "Produkt",
+    "explore": "Poznaj",
+    "project": "Projekt",
+    "features": "Funkcje",
+    "compare": "Porównanie",
+    "download": "Pobierz",
+    "install": "Instrukcja instalacji",
+    "releases": "Informacje o wydaniach",
+    "demo": "Demo na żywo",
+    "marketplace": "Marketplace",
+    "docs": "Dokumentacja",
+    "remoteLink": "Remote Link",
+    "about": "O nas",
+    "github": "GitHub",
+    "provided": "{product} to niezależny projekt open source.",
+    "trademarks": "Nazwy produktów są znakami towarowymi ich właścicieli. HomeSM nie jest z nimi powiązany ani przez nich wspierany."
+  },
+  "art": {
+    "memory": {
+      "label": "Pamięć programów HomeSM obok siebie: razem ok. {total} MB.",
+      "added": "Ładowane tylko, gdy je włączysz",
+      "running": "z uruchomionymi głównymi programami",
+      "mb": "{mb} MB"
+    },
+    "compare": {
+      "label": "HomeSM z uruchomionymi głównymi programami zajmuje ok. {ours} MB. Typowy otwarty system automatyki domowej wymaga komputera z co najmniej {gb} GB.",
+      "theirs": "Komputer, którego wymaga typowy otwarty system automatyki domowej",
+      "theirsValue": "co najmniej {gb} GB"
+    },
+    "homes": {
+      "label": "Jedna aplikacja obsługuje dwa domy i budynek z mieszkaniami. W pierwszym domu obok siebie działają dwie sieci Zigbee i sieć Z-Wave.",
+      "app": "Jedna aplikacja",
+      "home": "Dom",
+      "second": "Drugi dom",
+      "building": "Budynek z mieszkaniami"
+    },
+    "arch": {
+      "label": "Jak zbudowany jest HomeSM: rdzeń przechowuje model, reguły i uprawnienia. Rozmawiają z nim aplikacja webowa, API i webhooki. Każda rodzina urządzeń to osobny moduł, połączony z rdzeniem przez JSON-RPC na lokalnym gnieździe, a moduł, który ulegnie awarii, sam się uruchamia ponownie.",
+      "ui": "Aplikacja webowa",
+      "uiNote": "na każdym ekranie",
+      "api": "API",
+      "webhooks": "dowolna usługa może uruchomić regułę",
+      "core": "Rdzeń",
+      "model": "Model",
+      "rules": "Reguły",
+      "permissions": "Uprawnienia",
+      "contract": "JSON-RPC na lokalnym gnieździe",
+      "restarting": "ponowne uruchamianie",
+      "more": "Więcej modułów",
+      "restart": "Awaria uruchamia ponownie tylko tę część, nigdy cały dom."
+    }
+  }
+}

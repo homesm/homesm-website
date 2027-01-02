@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "title": "Letöltés",
+    "description": "Hol fut a HomeSM, mit töltesz le, milyen hardver kell hozzá, és hogyan ellenőrizheted a letöltést."
+  },
+  "hero": {
+    "eyebrow": "Letöltés",
+    "title": "Azon fut, ami már megvan",
+    "lead": "Egyetlen archívum tartalmazza az egész HomeSM-et: a programot, a rádióprogramjait és a webes alkalmazást, más szoftvert nem kell telepíteni. Tedd fel egy hubra vagy egy számítógépre, ami már megvan, és nyisd meg az otthonodat a böngészőben. Fiókra nincs szükség. Macen a rádióprogramok még hátravannak.",
+    "version": "Verzió: {version}",
+    "released": "Megjelent: {date}",
+    "notes": "Kiadási megjegyzések",
+    "notYet": "Az első nyilvános kiadás előkészítés alatt áll. A [telepítési útmutató](install) bemutatja, hogyan lehet majd telepíteni."
+  },
+  "platforms": {
+    "eyebrow": "Platformok",
+    "title": "Válaszd ki a platformodat",
+    "lead": "Válassz egyet, és megmutatjuk, mit töltesz le, mik a lépések, és miben más ott a helyzet.",
+    "elsewhere": "Telefonon vagy? Nyisd meg az otthonodat a telefon böngészőjében. Maga a HomeSM minden itt {ready} jelölésű platformon fut, egy régi androidos telefonon is.",
+    "label": "Platformok",
+    "yours": "A te rendszered",
+    "get": "Amit letöltesz",
+    "file": "Fájl",
+    "size": "Méret",
+    "download": "Letöltés",
+    "github": "Letöltés innen: {github}",
+    "sizes": "A fájlok mérete a {date} napján készült build szerint; a közzétett fájloké eltérhet.",
+    "steps": "Lépések",
+    "different": "Ami itt más",
+    "guide": "Minden parancs a telepítési útmutatóban",
+    "docs": "Bővebben: Running HomeSM",
+    "image": "Minimális image x86-64-re és 64 bites ARM-re, minden kiadással a GitHub nyilvános registryjében.",
+    "imageLink": "A parancs megtekintése",
+    "nothing": "Nincs mit letölteni. A fali panel maga a webes alkalmazás, a tablet böngészőjében megnyitva.",
+    "later": "További platformok"
+  },
+  "docker": {
+    "eyebrow": "Konténerek",
+    "title": "Futtasd Dockerben",
+    "lead": "Minimális image: a HomeSM és a webes alkalmazása, semmi más, még shell sem. Közönséges felhasználóként fut, és az otthonodat egy kötetben tárolja.",
+    "registry": "Az elsőtől kezdve minden kiadás közzéteszi az image-et a GitHub nyilvános registryjében. A letöltéséhez nem kell fiók.",
+    "label": "A Docker-parancs",
+    "image": "{image} a legújabb stabil image. Az otthonod ebben a kötetben marad, amely túléli a konténert: {volume}.",
+    "network": "Közzétett port mögött a HomeSM nem hallja a magukat bejelentő eszközöket. Linuxos gépen ez megoldható, ha {port} helyett {host} kapcsolót használsz.",
+    "more": "A HomeSM futtatása Dockerben"
+  },
+  "hardware": {
+    "eyebrow": "Hardver",
+    "title": "A gépek, amelyeken fut",
+    "lead": "Elég egy kis hub, egy számítógép vagy egy régi telefon, ami már megvan.",
+    "caption": "A gépek, amelyeken a HomeSM fut",
+    "machine": "Gép",
+    "chip": "Chip",
+    "memory": "Memória",
+    "none": "Nincs megadva",
+    "radios": "Mi kell egy rádióhoz",
+    "radiosLead": "A HomeSM rádión keresztül éri el az eszközöket: a hubba épített rádióval, USB-stickkel vagy a hálózatodon lévő koordinátorral. Androidon ez mindig a hálózatodon lévő. A Wi-Fi-s és Ethernetes eszközökhöz nem kell semmi más.",
+    "linux": "A Threadhez, valamint a Matter-eszközök Bluetoothon keresztüli beállításához Linux kell."
+  },
+  "box": {
+    "eyebrow": "A dobozban",
+    "title": "Mi van a dobozban",
+    "lead": "Egyetlen archívum tartalmaz mindent. Nincs fiók, és nincs felhő.",
+    "core": {
+      "title": "A mag",
+      "text": "Egyetlen program tartja az otthonodat: eszközök, szobák, szabályok, a lakók és a jogosultságaik, előzmények és mentések."
+    },
+    "app": {
+      "title": "A webes alkalmazás",
+      "text": "Az alkalmazás minden képernyőre, amelyet a mag szolgál ki. Nyisd meg a telefonod, a tableted vagy a számítógéped böngészőjében."
+    },
+    "radios": {
+      "title": "A rádióprogramok",
+      "text": "Zigbee, Z-Wave, Matter és Thread, valamint Tailscale és WireGuard, hogy távolról is elérd az otthonodat. Mindegyik külön programként fut, és amelyik leáll, az újraindul. A Mac-buildben ezek még nincsenek benne."
+    },
+    "account": {
+      "title": "Nincs fiók",
+      "text": "Az otthonodat a saját gépeden állítod be. Az első személy, akit létrehozol, lesz a rendszergazdája."
+    },
+    "cloud": {
+      "title": "Nincs felhő",
+      "text": "Az otthonod a saját gépeden fut, és internet nélkül is tovább működik."
+    },
+    "updates": {
+      "title": "Frissítések",
+      "text": "A HomeSM szól, ha új verzió érhető el: milyen újdonságok vannak benne, mekkora a letöltés, és körülbelül mennyi ideig tart. Semmi sem települ, amíg meg nem nyomod a „Frissítés” gombot. Ekkor a HomeSM mentést készít az otthonodról, telepíti a verziót, és újraindul. Androidon az új alkalmazás töltődik le, és az Android telepítés előtt megkérdez téged."
+    }
+  },
+  "verify": {
+    "eyebrow": "Ellenőrzőösszegek",
+    "title": "Ellenőrizd a letöltést",
+    "lead": "Minden kiadás a fájlok mellett, ebben a fájlban sorolja fel az egyes fájlok ellenőrzőösszegét: {sums}. A letöltés mappájában futtasd ezt:",
+    "label": "Az ellenőrzőösszegek ellenőrzése",
+    "ok": "Minden egyező fájl mellé ezt írja: {ok}.",
+    "windows": "Windowson a PowerShell megmutatja egy fájl ellenőrzőösszegét. Hasonlítsd össze a fájl sorával ebben: {sums}.",
+    "windowsLabel": "Egy fájl ellenőrzőösszege Windowson",
+    "origin": "A GitHub azt is rögzíti, hol készült az egyes fájlok buildje. A GitHub saját parancssori eszközével ellenőrizheted, hogy egy fájl a HomeSM forráskódjából, a kiadási munkafolyamatával készült:",
+    "originLabel": "Ellenőrizd, hol készült egy fájl",
+    "updates": "Ha a HomeSM maga telepít egy frissítést, minderre nincs szükséged: a fájlt csak a saját GitHub-tárolójából veszi, ellenőrzi az SHA-512 ellenőrzőösszegét, és semmit sem telepít, ami nem egyezik."
+  },
+  "needs": {
+    "eyebrow": "Követelmények",
+    "title": "Mennyi memória és tárhely kell hozzá",
+    "lead": "Egy egész otthon kevesebb mint {memory} memóriát foglal, és amit nem használsz, az a program be sem töltődik. Egy tipikus nyílt otthonautomatizálási rendszer legalább {gb} memóriájú gépet kér{note}.",
+    "memory": "Egy egész otthon memóriaigénye, ha minden rádióprogram fut",
+    "disk": "A lemezen elfoglalt hely, minden rádióprogrammal",
+    "download": "A letöltés, rendszertől függően"
+  }
+}

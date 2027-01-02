@@ -1,0 +1,283 @@
+{
+  "platforms": {
+    "smhub": {
+      "name": "SMHUB",
+      "note": "Referentni hub. HomeSM je aplikacija na njemu.",
+      "steps": [
+        "Uključite svoj SMHUB.",
+        "Na njegovoj stranici otvorite Aplikacije i instalirajte HomeSM.",
+        "Otvorite {address} i postavite svoj dom."
+      ],
+      "different": "HomeSM odgovara na portu {port}, pokraj vlastitih stranica huba, i pokreće se zajedno s hubom. Ako na hubu radi zeesm ili Zigbee2MQTT, najprije ga isključite u Aplikacijama: HomeSM koristi isti Zigbee radio."
+    },
+    "linux-x86-64": {
+      "name": "Linux, x86-64",
+      "note": "Jedna arhiva, bez ovisnosti.",
+      "steps": [
+        "Raspakirajte arhivu u /opt.",
+        "Dodajte sistemskog korisnika homesm.",
+        "Kopirajte dvije systemd jedinice i pokrenite ih.",
+        "Otvorite {address}."
+      ],
+      "different": "Radijski programi nalaze se u arhivi. Bez systemd-a HomeSM može pokrenuti bilo koji upravitelj usluga. Samo za isprobavanje raspakirajte arhivu i dvaput kliknite homesm."
+    },
+    "windows-x64": {
+      "name": "Windows, x64",
+      "note": "Raspakirajte i pokrenite: jedan program, bez instalacijskog programa.",
+      "steps": [
+        "Raspakirajte zip.",
+        "Dvaput kliknite homesm.exe.",
+        "Preglednik otvara {address}."
+      ],
+      "different": "U početku HomeSM odgovara samo na ovom računalu. Pokrenite ga naredbom {command} i moći će ga otvoriti i telefoni i tableti kod kuće. Nema vlastiti prozor: njegova se ikona pojavljuje pokraj sata, s izbornikom za otvaranje ili zatvaranje HomeSM-a. Pri prvom pokretanju pita treba li se pokretati zajedno s Windowsima, kako bi vaš dom opet bio tu nakon ponovnog pokretanja računala. Radi samo dok ste prijavljeni u Windows. Nema instalacijskog programa ni usluge. Vaš se dom čuva u mapi s podacima pokraj programa, a moduli rade bez ograničenja memorije. Za Thread i postavljanje Matter uređaja preko Bluetootha potreban je Linux."
+    },
+    "docker-x86-64": {
+      "name": "Docker",
+      "note": "Minimalna slika za x86-64 i 64-bitni ARM, objavljena na GitHubu sa svakim izdanjem.",
+      "steps": [
+        "Preuzmite sliku iz GitHubova registra.",
+        "Pokrenite je s volumenom za podatke svojeg doma.",
+        "Otvorite {address}."
+      ],
+      "different": "Slika sadrži HomeSM i ništa drugo, čak ni ljusku, i radi kao običan korisnik. I ovdje HomeSM ažurirate iz aplikacije: nova verzija čuva se u volumenu, zajedno s vašim domom. Iza objavljenog porta HomeSM ne čuje uređaje koji se sami najavljuju; na Linuxu to rješava mrežni način host."
+    },
+    "linux-arm64": {
+      "name": "Linux, ARM 64-bitni",
+      "note": "Jedna arhiva za 64-bitni ARM, poput Raspberry Pi 3, 4 ili 5, s radijskim programima."
+    },
+    "linux-armv7": {
+      "name": "Linux, ARM 32-bitni",
+      "note": "Jedna arhiva za 32-bitni ARM, poput starijeg Raspberry Pi, s radijskim programima."
+    },
+    "riscv-generic": {
+      "name": "Linux, RISC-V",
+      "note": "Jedna arhiva za 64-bitne RISC-V pločice, kao što je Milk-V Duo S, s radijskim programima."
+    },
+    "macos": {
+      "name": "macOS",
+      "note": "Verzija za Mac računala s Apple siliconom i s Intelovim procesorima. Radijski programi tek dolaze.",
+      "steps": [
+        "Raspakirajte arhivu.",
+        "Jednom dopustite program u Terminalu, kako piše u njegovu README-u, i pokrenite homesm.",
+        "Preglednik otvara {address}."
+      ],
+      "different": "Verzija za Mac još nema Zigbee, Z-Wave, Matter, Thread, Tailscale ni WireGuard; uređaji na vašoj mreži rade. macOS vas prvi put traži da dopustite program. Vaš se dom čuva u mapi s podacima pokraj programa, a jedna datoteka sigurnosne kopije premješta ga na bilo koje drugo računalo."
+    },
+    "android-hub": {
+      "name": "Android telefon ili tablet",
+      "note": "Aplikacija HomeSM Server pretvara Android telefon ili tablet u hub vašeg doma, pa i stari, od Androida 8 nadalje. Njegovi su radiji na mreži, kao što je SLZB; do USB stickova i Bluetootha ne dopire."
+    },
+    "wall-panel": {
+      "name": "Android tablet kao zidni zaslon",
+      "note": "U pregledniku tableta, s ?panel. Ništa za instalaciju.",
+      "steps": [
+        "Prijavite se na tabletu.",
+        "Otvorite „Postavke › Ovaj preglednik › Zidni zaslon“ i dodirnite „Pretvori u zidni zaslon“.",
+        "Ili otvorite adresu svojeg doma s ?panel na kraju."
+      ],
+      "different": "Panel prikazuje jednu stranicu početnog zaslona s većim gumbima i bez izbornika. Drži zaslon uključenim i noću ga zatamnjuje. Da biste izašli, držite lokot u kutu dvije sekunde."
+    }
+  },
+  "boards": {
+    "smhub-nano": { "note": "Jedan ugrađeni radio. Isti čip i sustav kao SMHUB Essentials." },
+    "smhub-essentials": { "note": "Ugrađeni Zigbee i Thread radio te utor za Z-Wave." },
+    "milk-v-duo-s": {
+      "note": "Isti čip kao SMHUB."
+    },
+    "luckfox-pico-ultra": {
+      "note": "Sićušna pločica s 32-bitnim ARM procesorom."
+    },
+    "laptop": {
+      "name": "Prijenosno računalo",
+      "note": "Linux ili Windows, 64-bitni. Ono koje kod kuće ostaje uključeno."
+    },
+    "pc": {
+      "name": "PC",
+      "note": "Linux ili Windows, 64-bitni. Stolno računalo koje kod kuće ostaje uključeno."
+    },
+    "mini-pc": {
+      "name": "Mini PC",
+      "note": "Linux ili Windows, 64-bitni. Malen i tih, napravljen da ostane uključen."
+    },
+    "single-board": {
+      "name": "Računalo na jednoj pločici"
+    },
+    "android-tablet": {
+      "name": "Android telefon ili tablet",
+      "note": "Sam HomeSM na Android telefonu ili tabletu, pa i na starom."
+    },
+    "macbook": {
+      "note": "macOS na Apple siliconu."
+    }
+  },
+  "footprint": {
+    "core": { "label": "Jezgra" },
+    "zigbee": { "label": "Zigbee" },
+    "matter": { "label": "Matter" },
+    "zwave": { "label": "Z-Wave" },
+    "thread": { "label": "Thread" },
+    "tailscale": { "label": "Tailscale" },
+    "phones": { "label": "Telefoni" },
+    "all": { "label": "Sve navedeno" },
+    "values": {
+      "memory": "~{mb} MB"
+    }
+  },
+  "remote-access": {
+    "tailscale": {
+      "title": "Tailscale",
+      "what": "Uključite ga u postavkama, a zatim odobrite hub u svojem tailnetu.",
+      "how": "HomeSM ima vlastiti Tailscale klijent, pa na hubu ne radi aplikacija Tailscale. Na SMHUB-u zauzima oko {own} memorije, dok vlastita aplikacija Tailscale zauzima oko {app}{note}. Izrađen je za Tailscaleov kontrolni poslužitelj i za Headscale, a isproban je s Headscaleom. S uređajima na kojima je Tailscale 1.106 ili noviji koristi Tailscaleovo vlastito postkvantno rukovanje."
+    },
+    "remote-link": {
+      "title": "Remote Link",
+      "what": "Alternativa alatima koje postavljate sami: veza jednim klikom na kojoj radimo. S njom svojem domu pristupate s bilo kojeg mjesta na svijetu, uz postkvantnu sigurnost. Već je dostupna za testiranje.",
+      "how": "Pritisnite „Poveži ovaj dom“, potvrdite svoju e-poštu i vaš dom dobiva vlastitu adresu. Hub otvara odlazne tunele prema releju, koji prosljeđuje promet i ne može ga čitati. Na usmjerivaču ne treba ništa postavljati. Veze uz klasičnu koriste i postkvantnu razmjenu ključeva."
+    },
+    "wireguard": {
+      "title": "WireGuard",
+      "what": "Povežite HomeSM s vlastitim WireGuard poslužiteljem i otvarajte svoj dom sa svakog uređaja koji je na njega spojen.",
+      "how": "HomeSM se sam spaja na vaš poslužitelj i drži tunel otvorenim, pa se na usmjerivaču ništa ne otvara. Tunel radi unutar HomeSM-a, pokraj bilo kojeg VPN-a koji računalo već ima, a za njega se prema zadanim postavkama izrađuje unaprijed dijeljeni ključ."
+    },
+    "ddns": {
+      "title": "Dinamički DNS",
+      "what": "Pristupite svojem domu putem vlastitog naziva, uz port otvoren na usmjerivaču.",
+      "how": "Vaš dom zadržava jedan naziv dok se adresa koju mu daje pružatelj internetskih usluga mijenja: DuckDNS, Cloudflare, deSEC, No-IP, Dynu ili neka druga usluga. Na ovom putu HomeSM ne šifrira svoju stranicu, pa ispred nje stavite obrnuti proxy s certifikatom ili koristite neki od ostalih načina."
+    },
+    "own-vpn": {
+      "title": "Vaš vlastiti VPN",
+      "what": "Već koristite VPN? HomeSM radi iza njega.",
+      "how": "HomeSM odgovara na vašoj kućnoj mreži, pa svaki VPN koji dopire do vaše mreže dopire i do sustava HomeSM."
+    }
+  },
+  "networks": {
+    "zigbee": {
+      "name": "Zigbee",
+      "gets": "Svjetla, utičnice, senzori, tipke, rolete, termostati i radijatorski ventili, brave, ventilatori i sirene mnogih proizvođača.",
+      "needs": "Zigbee radio s čipom tvrtke Texas Instruments ili Silicon Labs: onaj u SMHUB-u, USB stick ili mrežni koordinator kao što je SLZB.",
+      "several": "Do {networks} Zigbee mreža jedna uz drugu, po jedna na svakom radiju, s ukupno do {devices} uređaja."
+    },
+    "zwave": {
+      "name": "Z-Wave",
+      "gets": "Utičnice, prekidači, regulatori svjetla, rolete, termostati, brave, senzori i daljinski upravljači, dodani pomoću svojeg QR koda.",
+      "needs": "Z-Wave kontroler na USB-u ili onaj koji SLZB poslužuje preko mreže.",
+      "several": "Jedna Z-Wave mreža po kontroleru, više njih jedna uz drugu."
+    },
+    "matter": {
+      "name": "Matter",
+      "gets": "Uređaji s logotipom Matter preko Wi-Fi mreže, Etherneta i Threada te uređaji podijeljeni iz drugih Matter aplikacija pomoću svojeg koda za postavljanje. Kodom s njima dijelite i svoje.",
+      "needs": "Ništa za Wi-Fi i Ethernet uređaje. Bluetooth adapter na Linuxu za postavljanje novih uređaja i Thread radio za uređaje na Threadu.",
+      "several": "Više Matter mreža, svaka s vlastitim ključevima."
+    },
+    "thread": {
+      "name": "Thread",
+      "gets": "HomeSM je vaš Thread granični usmjerivač, pa se Matter uređaji na Threadu pridružuju vašem domu.",
+      "needs": "Thread radio: onaj u SMHUB-u, SLZB koji ga poslužuje ili USB stick. Za Thread je potreban Linux.",
+      "several": "Do {networks} Thread mreža, po jedna na svakom radiju."
+    },
+    "bluetooth": {
+      "name": "Bluetooth",
+      "gets": "Senzori i oznake koji odašilju, kao što su oni marki Xiaomi, Govee, Ruuvi i SwitchBot: termometri, senzori vrata, pokreta i curenja, tipke te oznake koje pokazuju tko je u blizini.",
+      "needs": "Bluetooth adapter na Linuxu ili Bluetooth proxyji na mreži. SMHUB ima vlastiti."
+    },
+    "wifi": {
+      "name": "Wi-Fi uređaji",
+      "gets": "Shelly, WLED, ESPHome, Tasmota, TP-Link Kasa i Tapo, televizori, zvučnici i kamere na vašoj Wi-Fi mreži.",
+      "needs": "Ništa. Samo trebaju biti na istoj mreži."
+    },
+    "ethernet": {
+      "name": "Ethernet uređaji",
+      "gets": "Hue Bridgeovi, usmjerivači, UniFi konzole, NAS i UPS uređaji, pisači i drugi uređaji na kabelu.",
+      "needs": "Ništa. Samo trebaju biti na istoj mreži."
+    },
+    "mqtt": {
+      "name": "MQTT",
+      "gets": "Vlastiti MQTT broker sustava HomeSM i uređaji koje drugi programi najavljuju preko MQTT-a, kao što su Zigbee2MQTT mostovi.",
+      "needs": "Ništa dodatno. Koristite vlastiti broker sustava HomeSM ili onaj koji već imate."
+    },
+    "infrared": {
+      "name": "Infracrveno",
+      "gets": "Naučite tipke svojih daljinskih upravljača i šaljite ih iz aplikacije i iz pravila. S uređajem Broadlink i radijske daljinske upravljače na 433 i 315 MHz.",
+      "needs": "Infracrveni odašiljač SMHUB-a Essentials ili Premium ili univerzalni daljinski upravljač Broadlink na mreži."
+    }
+  },
+  "integrations": {
+    "zigbee": { "summary": "Zigbee svjetla, utičnice, senzori, tipke, rolete, termostati, brave, ventilatori i sirene mnogih proizvođača." },
+    "zwave": { "summary": "Z-Wave utičnice, prekidači, regulatori svjetla, rolete, termostati, brave, senzori i daljinski upravljači, uz SmartStart." },
+    "matter": { "summary": "Matter uređaji preko Wi-Fi mreže, Etherneta i Threada." },
+    "thread": { "summary": "Thread granični usmjerivač na svakom radiju, za Matter uređaje na Threadu." },
+    "bluetooth": { "summary": "Bluetooth senzori, svjetionici i oznake koji odašilju, kao što su oni marki Xiaomi, Govee, Ruuvi i SwitchBot, a čuje ih hub ili Bluetooth proxyji." },
+    "mqttsm": { "summary": "Vlastiti MQTT broker sustava HomeSM, gdje se susreću uređaji, mostovi i drugi sustavi." },
+    "mqtt": { "summary": "Uređaji koje Zigbee2MQTT, Z-Wave JS UI, OpenMQTTGateway, ebusd i drugi programi najavljuju preko MQTT-a." },
+    "described": { "summary": "Jednostavni HTTP, MQTT i Modbus TCP uređaji, opisani u datoteci, bez koda." },
+    "hub": { "summary": "Vlastiti svjetlosni prsten, zujalica i tipke SMHUB-a, infracrveni odašiljač na modelima Essentials i Premium te SMS poruke ondje gdje je ugrađen modem." },
+    "smlight": { "summary": "SLZB koordinatori i SMHUB-ovi: njihovo stanje, njihovi radiji i njihov firmware." },
+    "wled": { "summary": "Svjetla i LED trake koje pokreće WLED." },
+    "shelly": { "summary": "Shelly uređaji svih generacija, preko njihovih lokalnih sučelja." },
+    "esphome": { "summary": "Uređaji s firmwareom ESPHome, običnim ili šifriranim." },
+    "tasmota": { "summary": "Utičnice, prekidači, svjetla, brojila energije i senzori s firmwareom Tasmota." },
+    "hue": { "summary": "Philips Hue svjetla, senzori i prekidači preko najviše 8 Hue Bridgeova." },
+    "tplink": { "summary": "TP-Link Kasa i Tapo utičnice, prekidači, žarulje i trake, na vašoj vlastitoj mreži." },
+    "broadlink": { "summary": "Univerzalni daljinski upravljači Broadlink: naučite i šaljite infracrvene i radijske tipke." },
+    "camera": { "summary": "Reolink i ONVIF kamere te bilo koja kamera putem svoje adrese: pokret, ljudi i zvonjenje na vratima za vaša pravila te nepomične slike u obavijestima. Nema slike uživo ni snimanja." },
+    "fritz": { "summary": "FRITZ!Box kao usmjerivač i njegovi FRITZ!SmartHome uređaji." },
+    "unifi": { "summary": "UniFi Network i Protect: pristupne točke, PoE portovi, prisutnost, kamere i senzori." },
+    "servers": { "summary": "Synology NAS, UPS putem alata Network UPS Tools i AdGuard Home." },
+    "nettools": { "summary": "Odgovara li računalo, Wake on LAN i mjerenje brzine interneta." },
+    "printer": { "summary": "Mrežni pisači: što rade, tinta i toner te ispisane stranice." },
+    "phones": { "summary": "Tko je kod kuće, prema telefonima na vašoj Wi-Fi mreži, na Linuxu i na SMHUB-u." },
+    "upnp": { "summary": "Sonos, UPnP i DLNA reproduktori, Denon i Marantz prijamnici, glazba na NAS-u, u Plexu ili Jellyfinu te usmjerivači s UPnP-om." },
+    "cast": { "summary": "Chromecasti, Google i Nest zvučnici i zasloni te grupe zvučnika." },
+    "tv": { "summary": "LG webOS, Samsung Tizen te Android TV i Google TV uređaji." },
+    "spotify": { "summary": "Što Spotify račun reproducira na svojim Spotify Connect uređajima." },
+    "p1": {
+      "summary": "Pametna brojila koja se očitavaju preko svojeg P1 priključka, USB kabelom, mrežnim mostom ili HomeWizard P1 mjeračem, zajedno s brojilima plina i vode iza njih."
+    },
+    "solar": {
+      "summary": "Solarni izmjenjivači, hibridni izmjenjivači i kućne baterije u vašoj mreži: SMA, SolarEdge, KOSTAL i drugi preko SunSpeca, Fronius, Tesla Powerwall 2 i Powerwall+, Huawei i Sungrow."
+    },
+    "charging": { "summary": "Punjači koji govore OCPP 1.6J i upravitelj punjenja evcc." },
+    "cars": { "summary": "Automobili marki Tesla, Volvo, Škoda, BMW i MINI, putem usluga proizvođača." },
+    "influxdb": { "summary": "Kopira očitanja i statistiku vašeg doma u vašu vlastitu InfluxDB bazu, verzije 1, 2 ili 3." },
+    "online": { "summary": "Vremenska prognoza, radar oborina, prognoza sunčeve energije, ugljični intenzitet, cijene električne energije, radijske postaje, vrijednost s web-adrese, glas te AI modeli Claude i Gemini." },
+    "calsync": {
+      "summary": "Kalendari usklađeni u oba smjera s bilo kojim CalDAV poslužiteljem, poput Nextclouda ili iClouda, i kalendari čitani s njihove dijeljene poveznice."
+    },
+    "messages": { "summary": "Poruke na Telegram, Slack, Teams, Element, e-poštu, ntfy, Pushover ili web-adresu, kao što je ona usluge Discord ili Gotify." },
+    "alexa": { "summary": "Echo zvučnici i zasloni: obavijesti, način ne ometaj, što reproduciraju." },
+    "tuya": { "summary": "Uređaji iz aplikacija Smart Life i Tuya Smart." },
+    "smartthings": { "summary": "Uređaji doma u SmartThingsu." },
+    "homeconnect": { "summary": "Kućanski aparati iz aplikacije Home Connect, marki Bosch, Siemens, Neff i drugih." },
+    "thinq": { "summary": "LG kućanski aparati koje povezuje aplikacija LG ThinQ." },
+    "ring": { "summary": "Ring zvona na vratima, kamere i Ring Alarm." },
+    "roborock": { "summary": "Roborock robotski usisavači, njihove sobe i njihovo brisanje poda." },
+    "commands": { "summary": "Programi na računalu kao naredbe, senzori i prekidači." },
+    "homes": { "summary": "Odabrani uređaji vaših drugih domova, uživo u ovom domu." },
+    "tailscale": { "summary": "Stavlja hub u vaš tailnet, s Tailscaleom ili Headscaleom." },
+    "wireguard": {
+      "summary": "Povezuje HomeSM s vašim vlastitim WireGuard poslužiteljem, kako bi uređaji na njemu otvarali vaš dom s bilo kojeg mjesta."
+    },
+    "ddns": {
+      "summary": "Održava vlastiti naziv koji pokazuje na vaš dom: DuckDNS, Cloudflare, deSEC, No-IP, Dynu i drugi."
+    }
+  },
+  "catalogue": {
+    "kinds": {
+      "module": "Aplikacija",
+      "device_descriptions": "Opis uređaja",
+      "recipe": "Recept"
+    },
+    "levels": {
+      "official": "Službeno · izrađuje i održava HomeSM",
+      "community": "Zajednica · autor: {author}"
+    }
+  },
+  "footnotes": {
+    "memory": "Izmjereno {date} na računalu {machine} ({board}) u testnom domu s {devices} uređaja: rezidentna memorija jezgre, programa za telefone te programa za Zigbee, Z-Wave, Matter i Thread, {all}, u verziji {product} {version}. Kad je uključen samo Zigbee, iznosi {zigbee}. Program za Tailscale, koji služi za pristup izvana, dodaje {outside}.",
+    "fresh": "Novi dom bez uređaja zauzima {fresh}. Program se učitava tek kad ga uključite.",
+    "sizes": "Veličina preuzimanja ovisi o sustavu; navedena je gore uz svaku datoteku. Prostor na disku procjena je iz veličina datoteka programa, a ne mjerenje.",
+    "context": "Objavljeni minimum tipičnog otvorenog sustava za automatizaciju doma za Raspberry Pi ili virtualno računalo: {gb}. Pročitano {date}.",
+    "tailscale": "Izmjereno {date} na računalu {machine}: rezidentna memorija HomeSM-ova programa za Tailscale i vlastite aplikacije Tailscale."
+  },
+  "appLanguages": { "line": "Sama aplikacija govori više od {count} jezika." }
+}

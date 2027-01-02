@@ -1,0 +1,146 @@
+{
+  "meta": {
+    "title": "Entegrasyonlar ve pazar yeri",
+    "description": "HomeSM cihazlarınızı yerleşik entegrasyonlarıyla nasıl bağlar, pazar yeri nedir, oradan bir şey nasıl kurulur ve yaptığınız şey nasıl paylaşılır."
+  },
+  "hero": {
+    "eyebrow": "Pazar yeri",
+    "title": "Birçok şey yerleşik, kapı herkese açık.",
+    "lead": "Entegrasyonlar cihazlarınızı ve hizmetlerinizi bağlar. HomeSM'in bir parçası oldukları için aramanız ya da kurmanız gereken bir şey yoktur. Pazar yeri herkese açıktır: Yaptığınızı paylaşın, başkalarının yaptıklarını kullanın."
+  },
+  "parts": {
+    "eyebrow": "İki bölüm",
+    "title": "Yerleşik ya da pazar yerinden.",
+    "questions": {
+      "what": "Nedir",
+      "who": "Kim yapar",
+      "run": "Nasıl çalışır",
+      "get": "Nasıl edinilir",
+      "update": "Nasıl güncellenir"
+    },
+    "builtin": {
+      "title": "Yerleşik entegrasyonlar",
+      "what": "HomeSM'in tek bir cihaz ya da hizmet türüyle konuşan parçası. Bu, Bluetooth gibi bir kablosuz standart, tek bir üreticinin ışıkları ya da çevrimiçi bir takvim olabilir.",
+      "who": "HomeSM projesi. Her sürümle birlikte gelirler.",
+      "run": "Her biri kendi başına küçük bir programdır ve yalnızca açıkken çalışır. Biri arızalanırsa kurallarınız ve uygulama çalışmaya devam eder.",
+      "get": "Zaten oradalar. Eklemek istediğiniz cihazı seçin; HomeSM gerekeni kendisi açar.",
+      "update": "HomeSM ile birlikte."
+    },
+    "market": {
+      "title": "Pazar yeri",
+      "what": "Başkaları için yapılmış yararlı şeyler: Bir uygulama, bir cihazın tanımı ya da hazır bir kural.",
+      "who": "Herkes yapabilir. Her öğede, onu kimin yaptığı ve HomeSM'den mi yoksa topluluktan mı geldiği yazar.",
+      "run": "HomeSM bir tanımı ya da bir tarifi okur ve işi kendisi yapar. Pazar yerindeki bir uygulama ise HomeSM'in yanında çalışan bir programdır.",
+      "get": "Uygulamada {path} bölümünü açın, bir öğe seçin ve {install} düğmesine basın.",
+      "update": "Uygulama yeni sürümü önerir, kararı siz verirsiniz."
+    }
+  },
+  "builtin": {
+    "eyebrow": "Yerleşik",
+    "title": "Tek standart, birçok üretici.",
+    "lead": "Matter, Zigbee, {zwave} ya da MQTT gibi ortak bir standardı konuşan cihazlar, üreticisi kim olursa olsun kendilerine ait bir entegrasyon gerektirmez. Kendi dilini konuşan cihazların ve hizmetlerin ise burada kendi entegrasyonu vardır.",
+    "groups": {
+      "standards": "Standartlar",
+      "home": "Evin içinde",
+      "media": "Müzik ve TV",
+      "energy": "Enerji",
+      "network": "Ağınız",
+      "services": "Hizmetler"
+    },
+    "kinds": {
+      "lights": "Işıklar ve LED şeritler",
+      "plugs": "Prizler ve anahtarlar",
+      "sensors": "Sensörler",
+      "cameras": "Kameralar",
+      "infrared": "Kızılötesi kumandalar",
+      "speakers": "Hoparlörler",
+      "tvs": "Televizyonlar",
+      "music": "Müzik arşivleri",
+      "solar": "Güneş invertörleri",
+      "batteries": "Ev bataryaları",
+      "meters": "Akıllı sayaçlar",
+      "chargers": "Elektrikli araç şarj istasyonları",
+      "routers": "Yönlendiriciler",
+      "servers": "Ev sunucuları",
+      "printers": "Yazıcılar",
+      "vpn": "VPN",
+      "presence": "Wi-Fi ağındaki telefonlar",
+      "calendars": "Takvimler",
+      "weather": "Hava durumu",
+      "prices": "Elektrik fiyatları",
+      "messages": "Mesajlar",
+      "radio": "Radyo istasyonları"
+    },
+    "more": "[Belgelerde](docs) üreticiler, modeller ve her birinin nasıl bağlanacağı yazar.",
+    "later": "Birkaçı daha yapıldı ve daha sonra açılacak: Bazıları üreticiye kayıt yapılmasını, bazıları üreticinin koşullarının denetlenmesini bekliyor."
+  },
+  "market": {
+    "eyebrow": "Pazar yerinden",
+    "title": "Evinize yeni bir şey öğretin.",
+    "lead": "Tanımlar ve tarifler, HomeSM'in okuduğu bilgilerdir. Pazar yerindeki bir uygulama ise başka birinin programıdır: Yalnızca yapan kişiye güveniyorsanız kurun.",
+    "descriptions": {
+      "title": "Cihaz tanımları",
+      "text": "HomeSM'in henüz tanımadığı bir cihazı ekler. Tanım, cihazın ev ağınız üzerinden nasıl okunacağını ve kontrol edileceğini söyler.",
+      "example": "Örneğin: Sigorta kutusundaki bir enerji ölçer."
+    },
+    "recipes": {
+      "title": "Tarifler",
+      "text": "Tarif, boşlukları olan bir kuraldır. Boşlukları kendi ışıklarınız, sensörleriniz ve saatlerinizle doldurun; evinizde çalışır.",
+      "example": "Örneğin: Biri hareket edince ışık yanar."
+    },
+    "code": {
+      "title": "Uygulamalar",
+      "text": "Başkalarının yazdığı ve evinize cihaz ekleyen programlar. Bir uygulama, makinenizde HomeSM'in yapabildiği her şeyi yapabilir ve HomeSM bunu siz kurmadan önce söyler. Uygulamalar 64 bit Linux'ta çalışır; örneğin bir SMHUB'da ya da Raspberry Pi'de."
+    }
+  },
+  "how": {
+    "eyebrow": "Nasıl çalışır",
+    "title": "Bir evden bütün evlere.",
+    "lead": "Pazar yeri, GitHub'da herkese açık bir listedir. Ödeme yoktur ve oradan bir şey kurmak için hesap gerekmez.",
+    "make": {
+      "title": "Yapım",
+      "text": "Uygulamada bir cihaz tanımlayın ya da bir kural oluşturun ve evinizde deneyin."
+    },
+    "share": {
+      "title": "Paylaşım",
+      "text": "{share} düğmesine basın. Uygulama yaptığınızı denetler ve GitHub'da önceden doldurulmuş bir form açar. Kutuyu işaretleyip formu gönderin."
+    },
+    "review": {
+      "title": "Denetim",
+      "text": "Kararı otomatik bir denetim verir. Bir yanlışlık varsa neyi düzeltmeniz gerektiğini formunuzun altına yazar."
+    },
+    "publish": {
+      "title": "Yayın",
+      "text": "Pazar yerinde sizin adınızla görünür."
+    },
+    "install": {
+      "title": "Kurulum",
+      "text": "Bir evin yöneticisi onu uygulamada seçer. Ev, dosyayı bir kez daha denetler ve ekler."
+    },
+    "repo": "Pazar yeri deposu",
+    "hood": "Eviniz öğenin dosyasını kataloğun verdiği adresten indirir, belirttiği boyuttan fazlasını okumaz ve SHA-256 değeri ile uzunluğu kataloğunkiyle aynı olmadıkça hiçbir şeyini kullanmaz. Arşivi bellekte okur ve asla açmaz. Bir tanımı, tanımlı cihazlar modülü denetler; bu modül, Zigbee ya da Matter gibi çalıştırmadığı bir protokolü reddeder. Bir tarif, her kuralın geçtiği denetimden geçer. Ev kurduğu her dosyayı kaydeder; böylece bir güncelleme ya da kaldırma yalnızca onlara dokunur ve sizin kendi değiştirdikleriniz sizde kalır.",
+    "formats": "Bir öğe nasıl yazılır: [pazar yeri biçimi](marketplace) ve [cihaz tanımları](descriptions)."
+  },
+  "own": {
+    "eyebrow": "Kendinizinkini yapın",
+    "title": "Eksik olanı ekleyin.",
+    "lead": "Kısa bir dosyayı doldurmaktan program yazmaya kadar herkese göre bir yol var.",
+    "describe": {
+      "title": "Bir cihaz tanımlayın",
+      "text": "Programlama gerekmez. Ağınızda HTTP, MQTT ya da Modbus konuşan bir cihaz için. Tanımı pazar yerinde paylaşabilirsiniz."
+    },
+    "program": {
+      "title": "Programınızı bağlayın",
+      "text": "Programlama dili fark etmez. Programınız cihazlarını MQTT üzerinden duyurur ve bunlar uygulamada diğerleri gibi görünür."
+    },
+    "module": {
+      "title": "Bir entegrasyon yazın",
+      "text": "Yeni bir cihaz ailesi için, modül kitimizle. Kendi evinizde çalıştırın ya da pazar yerinde uygulama olarak paylaşın."
+    },
+    "api": {
+      "title": "API'yi kullanın",
+      "text": "Kendi betiğiniz ya da aracınız, yalnızca verdiğiniz haklarla evi okur ve kontrol eder."
+    },
+    "guide": "Tüm yollar, adım adım"
+  }
+}

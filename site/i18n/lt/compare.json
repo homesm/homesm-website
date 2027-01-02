@@ -1,0 +1,513 @@
+{
+  "meta": {
+    "title": "Išmaniųjų namų sistemų palyginimas",
+    "description": "Kas įtaisyta HomeSM sistemoje, o greta – tipiška uždarojo kodo ir tipiška atvirojo kodo išmaniųjų namų sistema: sąranka, ekranai, šeimos gyvenimas, taisyklės, energija, teisės, įrenginiai ir naujiniai, eilutė po eilutės."
+  },
+  "hero": {
+    "eyebrow": "Palyginimas",
+    "title": "Palygink {product} su kitomis sistemomis.",
+    "lead": "Kas įtaisyta {product} sistemoje, nuo pirmojo vakaro iki elektros sąskaitos, o greta – tipiška uždarojo kodo ir tipiška atvirojo kodo sistema.",
+    "note": "Kiti du stulpeliai rodo po vieną tipišką savo rūšies sistemą. [Kaip lyginome](how)"
+  },
+  "short": {
+    "label": "Trumpai: kas įtaisyta kiekvienoje sistemoje",
+    "rules": "Saugiai išbandyti taisykles ir rasti tarpusavyje kovojančias",
+    "all_one": "Visi {count} palyginimas",
+    "all_few": "Visi {count} palyginimai",
+    "all_many": "Visi {count} palyginimo",
+    "all_other": "Visi {count} palyginimų"
+  },
+  "cols": {
+    "what": "Funkcija",
+    "closed": "Uždarojo kodo sistemos",
+    "open": "Kitos atvirojo kodo sistemos",
+    "closedShort": "Uždaros",
+    "openShort": "Kitos atvirojo kodo"
+  },
+  "marks": {
+    "yes": "Įtaisyta",
+    "part": "Iš dalies arba ribotai",
+    "no": "Neįtaisyta"
+  },
+  "nav": {
+    "label": "Funkcijų grupės"
+  },
+  "fold_one": "{count} palyginimas",
+  "fold_few": "{count} palyginimai",
+  "fold_many": "{count} palyginimo",
+  "fold_other": "{count} palyginimų",
+  "groups": {
+    "start": {
+      "name": "Pirmieji žingsniai",
+      "title": "Kur ji veikia ir ko prašo iš tavęs."
+    },
+    "screens": {
+      "name": "Ekranai",
+      "title": "Telefonas, planšetė, siena."
+    },
+    "family": {
+      "name": "Šeimos gyvenimas",
+      "title": "Daugiau nei jungikliai."
+    },
+    "rules": {
+      "name": "Taisyklės",
+      "title": "Sukurk, patikrink, suprask."
+    },
+    "energy": {
+      "name": "Energija",
+      "title": "Ne tik kiek suvartoji, bet ir kiek tai kainuoja."
+    },
+    "people": {
+      "name": "Žmonės",
+      "title": "Kas ką gali daryti, kur ir kada."
+    },
+    "homes": {
+      "name": "Daug namų",
+      "title": "Vasarnamis, tėvų namai, daugiabutis."
+    },
+    "devices": {
+      "name": "Įrenginiai",
+      "title": "Sukurta ilgiems metams, ne vienam sezonui."
+    },
+    "safe": {
+      "name": "Sukurta ilgam",
+      "title": "Kai kas nors ne taip."
+    },
+    "remote": {
+      "name": "Iš bet kur",
+      "title": "Iš toli ir su DI, tavo sąlygomis."
+    },
+    "build": {
+      "name": "Kūrėjams",
+      "title": "Kurk jos pagrindu."
+    }
+  },
+  "rows": {
+    "runs": {
+      "what": "Veikia kompiuteryje, kurį jau turi",
+      "ours": "Viena maža programa, skirta Linux, Windows ar Docker",
+      "closed": "Mokama licencija; Windows sistemoje – virtualiojoje mašinoje",
+      "open": "Windows sistemoje – tik virtualiojoje mašinoje"
+    },
+    "phone": {
+      "what": "Valdiklis iš seno Android telefono ar planšetės",
+      "ours": "Viena programėlė, nuo Android 8; radijo adapteriai per tinklą"
+    },
+    "memory": {
+      "what": "Užtenka mikrokompiuterio su {board} atminties",
+      "ours": "HomeSM užima mažiau nei {memory}",
+      "closed": "Reikia {needs} laisvos atminties",
+      "open": "Prašo bent {asks}"
+    },
+    "processors": {
+      "what": "Palaikomi procesoriai"
+    },
+    "notext": {
+      "what": "Įrenginių, kambarių ir taisyklių sąranka programėlėje",
+      "ours": "Nereikia redaguoti tekstinių failų",
+      "open": "Kai kuriems įrenginiams ir funkcijoms reikia tekstinio failo"
+    },
+    "account": {
+      "what": "Veikia be paskyros internete",
+      "ours": "Vardas ir slaptažodis, saugomi namie",
+      "closed": "Reikalinga pradinei sąrankai",
+      "open": "Su paskyra, saugoma namie"
+    },
+    "offline": {
+      "what": "Veikia ir be interneto",
+      "ours": "Namų įrenginiai, taisyklės ir programėlė",
+      "closed": "Namie taip; jos debesijos versija sustoja"
+    },
+    "free": {
+      "what": "Viskas, kas veikia namie, nemokama",
+      "ours": "Nieko nereikia primokėti, nė už atsargines kopijas",
+      "closed": "Debesijoje nemokama iki {devices} įrenginių, kitaip mokama"
+    },
+    "open": {
+      "what": "Atvirasis kodas",
+      "ours": "Radijo ryšio programos taip pat"
+    },
+    "homescreen": {
+      "what": "Pradžios ekranas, kuris pats susidėlioja iš tavo kambarių",
+      "ours": "Paruoštas jau pirmą dieną; keisk, kaip nori",
+      "closed": "Kambarių sąrašas susidaro pats; pradžios ekraną pildai tu"
+    },
+    "plan": {
+      "what": "Gyvas namų planas",
+      "ours": "Braižomas programėlėje: baldai, šviečiančios lempos, saulė pro langus",
+      "closed": "Tik su bendruomenės programėlėmis",
+      "open": "Įkelk paveikslėlį ir ranka sudėliok visas piktogramas"
+    },
+    "radar": {
+      "what": "Žmonių judėjimas namų plane",
+      "ours": "Tiesiogiai iš radaro jutiklio, niekada neįrašoma"
+    },
+    "wall": {
+      "what": "Sieninis ekranas iš senos planšetės",
+      "ours": "Bet kurioje naršyklėje: PIN kodas, laikrodis, šeimos nuotraukos, naktį pritemsta",
+      "closed": "Viso ekrano režimas planšetėms arba savas valdymo pultas",
+      "open": "Visavertis kiosko režimas tik su iPad ir iPhone"
+    },
+    "menu": {
+      "what": "Atskiras meniu kiekvienam žmogui, grupei ir ekrano rūšiai",
+      "closed": "Kiekvienas telefonas turi savo pradžios ekraną",
+      "open": "Kiekvienas susidėlioja savo šoninę juostą"
+    },
+    "chat": {
+      "what": "Šeimos pokalbiai, kuriuose dalyvauja ir namai",
+      "ours": "Namai praneša, paklausia ir atsako, be jokių išorinių paslaugų",
+      "closed": "Tik pranešimai, į kuriuos gali atsakyti"
+    },
+    "calendar": {
+      "what": "Šeimos kalendorius",
+      "ours": "Pažymi susikertančius įvykius ir rodo orus įvykio vietoje",
+      "closed": "Tik su bendruomenės programėlėmis",
+      "open": "Įvykius galima pridėti, keisti ir kartoti; kai jie susikerta, neįspėja"
+    },
+    "caldav": {
+      "what": "Namų kalendoriai tavo telefono kalendoriaus programėlėje",
+      "ours": "Su Android – per nemokamą programėlę; su iPhone dar bandoma"
+    },
+    "lists": {
+      "what": "Pirkiniai ir namų ruoša",
+      "ours": "Apsipirkimo režimas; namų ruoša paeiliui, su žvaigždutėmis ir apdovanojimais",
+      "closed": "Tik su bendruomenės programėlėmis",
+      "open": "Paprasti užduočių sąrašai"
+    },
+    "kids": {
+      "what": "Vaikų rodinys",
+      "ours": "Dideli paveikslėliai, šiandienos darbai su žvaigždutėmis ir balsu skaitoma dienotvarkė"
+    },
+    "holidays": {
+      "what": "Valstybinės šventės ir mokinių atostogos",
+      "ours": "Įtaisytas kalendorius su {countries} šalių mokinių atostogomis",
+      "closed": "Tik su bendruomenės programėlėmis",
+      "open": "Valstybinės šventės; mokinių atostogos tik kelių šalių"
+    },
+    "wake": {
+      "what": "Žadintuvas, kuris atsižvelgia į kalendorių",
+      "ours": "Prieš ankstyvą įvykį žadina anksčiau, laisvą dieną tyli",
+      "closed": "Žadintuvai pagal savaitės dienas; į kalendorių neatsižvelgia"
+    },
+    "flow": {
+      "what": "Nubraižyti taisyklę kaip eigos schemą, taip pat ir telefone",
+      "ours": "Joje matyti ir tai, kaip pavyko bandymas ar kaip taisyklė suveikė šiąnakt",
+      "closed": "Naršyklėje, bet ne telefono programėlėje",
+      "open": "Schema tik rodo, kaip taisyklė suveikė anksčiau"
+    },
+    "views": {
+      "what": "Ta pati taisyklė keliais pavidalais",
+      "ours": "Paprastai, išplėstinai, eigos schema ir tekstu; ką pakeiti vienur, matai visur",
+      "closed": "Du atskiri redaktoriai",
+      "open": "Vaizdinis redaktorius ir tekstas"
+    },
+    "checked": {
+      "what": "Taisyklės patikrinamos prieš išsaugant",
+      "ours": "Trūkstami įrenginiai, klaidingos reikšmės ir vienetai, pažymėti ten, kur klaida",
+      "closed": "Pažymi neveikiančias korteles ir jungtis",
+      "open": "Laukai tikrinami; trūkstamas įrenginys paaiškėja tik taisyklei suveikus"
+    },
+    "dry": {
+      "what": "Išbandyti taisyklę nieko neperjungiant",
+      "ours": "Parodo kiekvieną žingsnį, nieko nesiunčia",
+      "closed": "Bandymas perjungia tikrus įrenginius",
+      "open": "Matyti, ar sąlygos dabar tenkinamos; bandymas perjungia tikrus įrenginius"
+    },
+    "replay": {
+      "what": "Išbandyti taisyklę su praėjusia savaite",
+      "ours": "Parodo, kada ji būtų suveikusi, pagal tai, ką įrašė namai"
+    },
+    "versions": {
+      "what": "Ankstesnės taisyklių versijos",
+      "ours": "Pakeitimai, aprašyti sakiniais, ir kelias atgal",
+      "closed": "Tik su bendruomenės programėle"
+    },
+    "waits": {
+      "what": "Paleidus sistemą iš naujo, taisyklė tebelaukia",
+      "ours": "Tęsia ten, kur sustojo",
+      "closed": "Laukimas nutrūksta",
+      "open": "Laukimas nutrūksta"
+    },
+    "fight": {
+      "what": "Randa dvi taisykles, kurios kovoja dėl vieno įrenginio",
+      "ours": "Nurodo abi taisykles, įrenginį ir kaip dažnai"
+    },
+    "skip": {
+      "what": "„Ne šįvakar“ vienam suplanuotam paleidimui, pvz., automobilio įkrovimui",
+      "ours": "Vienas paspaudimas šio vakaro energijos plane; galima anuliuoti",
+      "closed": "Išjunk taisyklę ir nepamiršk vėl įjungti",
+      "open": "Išjunk taisyklę ir nepamiršk vėl įjungti"
+    },
+    "hunches": {
+      "what": "Siūlo taisykles pagal tavo įpročius",
+      "ours": "Apskaičiuojama namie, naktį, be DI"
+    },
+    "mode": {
+      "what": "Namų režimas: „Namie“, „Ne namie“, „Naktis“ ar „Atostogos“",
+      "ours": "Keičiasi gyventojams išėjus ar grįžus; atostogas gali įjungti kalendorius",
+      "closed": "Kiekvienam žmogui: namie, ne namie ar miega",
+      "open": "Kiekvienam žmogui: namie ar ne namie; režimai tik su signalizacija"
+    },
+    "emptying": {
+      "what": "Namie likęs žmogus be telefono nelaikomas išėjusiu",
+      "ours": "Namai gali palaukti, kol jutikliai nurims",
+      "closed": "Tik su bendruomenės programėlėmis",
+      "open": "Reikia susikurti savarankiškai"
+    },
+    "quiet": {
+      "what": "Tylos valandos visiems namams",
+      "ours": "Taisyklės pritemdo šviesą, pritildo garsą ir tyliai siunčia pranešimus"
+    },
+    "adaptive": {
+      "what": "Lempos, kurios seka dienos šviesą",
+      "ours": "Pasirink lempas, taisyklės nereikia",
+      "closed": "Tik su bendruomenės programėlėmis",
+      "open": "Sena funkcija, nustatoma tekstiniame faile"
+    },
+    "roomlight": {
+      "what": "Šviesa pagal judesį, nekuriant taisyklės",
+      "ours": "Vienas ekranas kiekvienam kambariui",
+      "closed": "Tvarkaraštis su judesio sąlyga",
+      "open": "Paprastos taisyklės šablonas"
+    },
+    "needsnet": {
+      "what": "Pasako, kurioms taisyklėms reikia interneto",
+      "open": "Pažymi tik integracijas"
+    },
+    "why": {
+      "what": "Atsako į klausimą „Kodėl taip nutiko?“",
+      "ours": "Kokia taisyklė, žmogus ar mygtukas tai lėmė",
+      "closed": "Nurodo taisyklę, bet ne jos žingsnius"
+    },
+    "devcost": {
+      "what": "Kiekvieno įrenginio ir kambario energijos kaina",
+      "ours": "Pinigais, pagal kiekvienos valandos kainą",
+      "closed": "Įrenginiams, bet ne kambariams",
+      "open": "Namams – pinigais, įrenginiams – kWh"
+    },
+    "alwayson": {
+      "what": "Kiek energijos namai naudoja nuolat",
+      "ours": "Nuolat naudojama galia ir kiek ji kainuoja per metus",
+      "closed": "Atskirų įrenginių budėjimo sąnaudos"
+    },
+    "bill": {
+      "what": "Patikrina tiekėjo elektros sąskaitą",
+      "ours": "Įvesk ją ir pamatysi, kur nesutampa"
+    },
+    "budget": {
+      "what": "Mėnesio biudžetas",
+      "ours": "Iš anksto pasako, kur link krypsta mėnuo",
+      "closed": "Tik su bendruomenės programėlėmis",
+      "open": "Tik prognozė iš kelių tiekėjų"
+    },
+    "tariffs": {
+      "what": "Tikrasis tavo tarifas",
+      "ours": "Fiksuotas, pagal paros laiką ar 15 minučių kainą; abonentinis mokestis, mokestis už galią, elektros supirkimas",
+      "closed": "Fiksuota ar valandinė kaina ir elektros supirkimas",
+      "open": "Kaina arba kainos jutiklis ir pastovios išlaidos"
+    },
+    "besttime": {
+      "what": "Geriausias šio vakaro laikas skalbyklei, indaplovei ir džiovyklei",
+      "ours": "Pagal tavo saulės elektrinės prognozę ar valandines kainas",
+      "closed": "Pigių valandų sąlygos taisyklėms kurti",
+      "open": "Tik pigiausios valandos jutikliai iš kelių tiekėjų"
+    },
+    "estimates": {
+      "what": "Įrenginių be skaitiklio suvartojimas",
+      "ours": "Išmatuojama: įrenginius išjungia, vėl įjungia ir stebi namų skaitiklį",
+      "closed": "Žinomi modeliai arba tavo įvesti vatai"
+    },
+    "letter": {
+      "what": "Kas savaitę – žinutė, kas mėnesį – laiškas",
+      "ours": "Kas pasikeitė ir kurie du įrenginiai tai lėmė",
+      "closed": "Tik diagramos; niekas nesiunčiama"
+    },
+    "alerts": {
+      "what": "Paruošti įspėjimai apie energiją",
+      "ours": "Įjunk norimus: kas nors palikta įjungta, bėga vanduo, nusilpo saulės elektrinė",
+      "closed": "Perkrauta fazė, nutilęs skaitiklis",
+      "open": "Apie duris ir dūmus, bet ne apie energiją"
+    },
+    "import": {
+      "what": "Ankstesnis energijos suvartojimas iš tiekėjo failo",
+      "ours": "Nuskaito tiekėjo savitarnos failą, iki {years} metų atgal",
+      "open": "Iš kelių tiekėjų paskyrų internete, ne iš failo"
+    },
+    "correct": {
+      "what": "Pataisyti klaidingą skaitiklio rodmenį",
+      "ours": "Nunulink arba paskirstyk; galima anuliuoti",
+      "closed": "Ištrink visos dienos duomenis",
+      "open": "Įvesk teisingą reikšmę"
+    },
+    "games": {
+      "what": "Energijos taupymas kaip šeimos žaidimas",
+      "ours": "Elektros medžioklė vaikams, taupymo valanda visiems"
+    },
+    "rights": {
+      "what": "Teisės pagal kambarį ir įrenginį",
+      "ours": "Matyti, naudoti, nustatyti arba daryti viską",
+      "closed": "Keturi vaidmenys visiems namams",
+      "open": "Administratorius arba ne"
+    },
+    "protected": {
+      "what": "Spynoms, signalizacijai ir garažo vartams reikia atskiros teisės",
+      "ours": "Vaikai valdo lempas, bet ne durų spyną",
+      "open": "Tik kodas, jei spyna jį turi"
+    },
+    "hours": {
+      "what": "Teisės tam tikromis dienomis ir valandomis",
+      "ours": "Valytojams: tik antradienių rytais",
+      "closed": "Tik svečiams, iškart visiems namams",
+      "open": "Tik Matter durų spynų kodai"
+    },
+    "groups": {
+      "what": "Žmonių grupės ir jų teises paveldintys pogrupiai",
+      "ours": "Savaitgalio svečiai gali viską, ką ir visi svečiai, ir dar šį tą",
+      "closed": "Keturi nekeičiami vaidmenys"
+    },
+    "places": {
+      "what": "Žmonių žemėlapis nepalieka pėdsakų",
+      "ours": "Atmintyje tik paskutinė vieta, niekada neįrašoma",
+      "closed": "Žemėlapio nėra; telefonas praneša tik tai, ar esi namie",
+      "open": "Saugoma namie, bet istorijoje lieka {days} dienų"
+    },
+    "unlock": {
+      "what": "Durų atrakinimas, kai kas nors grįžta namo",
+      "ours": "Paklausia grįžtančio žmogaus; be jo sutikimo niekas neatsidaro",
+      "closed": "Klausimą reikia susikurti savarankiškai",
+      "open": "Yra klausimo šablonas; visa kita reikia susikurti"
+    },
+    "homes": {
+      "what": "Programėlėje persijungti iš vienų namų į kitus",
+      "ours": "Valdyk biurą, vasarnamį ar tėvų butą; iki {homes} netoli esančių namų gali dalytis vienu valdikliu",
+      "closed": "Taip, bet kiekvieniems namams reikia atskiro valdiklio ar licencijos",
+      "open": "Taip, telefono programėlėje; kiekvieniems namams reikia atskiros sistemos"
+    },
+    "flats": {
+      "what": "Daugiabutis",
+      "ours": "Įsikraustymas ir išsikraustymas, bendri viso namo įrenginiai"
+    },
+    "linked": {
+      "what": "Namai dalijasi pasirinktais įrenginiais",
+      "ours": "Tiesiogiai, su teisėmis, kurias suteiki kitiems namams",
+      "closed": "Tarp savo valdiklių, su mažiau funkcijų",
+      "open": "Per MQTT, nustatoma tekstiniame faile"
+    },
+    "replace": {
+      "what": "Pakeisti sugedusį įrenginį nauju",
+      "ours": "Naujasis perima pavadinimą, kambarį, taisykles, ekranus ir istoriją",
+      "closed": "Tik to paties modelio Zigbee įrenginiai",
+      "open": "Vienai įrenginių šeimai automatiškai, kitiems – rankiniu būdu"
+    },
+    "networks": {
+      "what": "Iki {networks} Zigbee tinklų vienu metu",
+      "ours": "Kiekvienas su savo radijo adapteriu, pvz., po vieną kiekvienam aukštui",
+      "closed": "Vienas",
+      "open": "Vienas įtaisytas; kitiems reikia papildomų serverių"
+    },
+    "takeover": {
+      "what": "Perkelti Zigbee tinklą iš kitos sistemos be naujo susiejimo",
+      "ours": "Iš paties radijo adapterio arba senosios sistemos atsarginės kopijos",
+      "closed": "Tik iš senesnio to paties gamintojo valdiklio",
+      "open": "Tik iš jos pačios sukurtos atsarginės kopijos"
+    },
+    "netmap": {
+      "what": "Matyti, kaip sujungtas radijo tinklas",
+      "ours": "Zigbee ir Thread, namų plane",
+      "closed": "Lentelė kūrėjų įrankiuose",
+      "open": "Zigbee ir Z-Wave, kaip schema"
+    },
+    "describe": {
+      "what": "Pridėti nežinomą įrenginį be programavimo",
+      "ours": "HTTP, MQTT ar Modbus, redaktoriuje, kuris aprašą išbando su įrenginiu",
+      "closed": "Tik bendriniai Zigbee ir Z-Wave įrenginiai",
+      "open": "MQTT programėlėje; HTTP ir Modbus tekstiniame faile"
+    },
+    "silent": {
+      "what": "Pagalba, kai įrenginys nebeatsako",
+      "ours": "Nurodymai žingsnis po žingsnio arba sąrašas, ką patikrinti",
+      "closed": "Įspėja; taisymą pradedi tu",
+      "open": "Rodo priežastį ir nuo kada neatsako"
+    },
+    "undo": {
+      "what": "Pakeitimų anuliavimas",
+      "ours": "Dauguma namų sąrankos pakeitimų, iki metų senumo",
+      "closed": "Tik kol redaktorius atidarytas",
+      "open": "Tik kol redaktorius atidarytas"
+    },
+    "crash": {
+      "what": "Viena sugedusi integracija nesustabdo kitų",
+      "ours": "Kiekviena veikia atskirai ir pasileidžia iš naujo",
+      "closed": "Kiekviena programėlė veikia atskirai",
+      "open": "Dauguma klaidų neišplinta, bet visos integracijos – viename procese"
+    },
+    "backup": {
+      "what": "Nemokama atsarginė kopija su radijo tinklais",
+      "ours": "Vienas paspaudimas, vienas failas",
+      "closed": "Rankiniu būdu per USB; už kasnaktines reikia primokėti",
+      "open": "Su Zigbee; Z-Wave adapterio kopija daroma atskirai"
+    },
+    "updates": {
+      "what": "Naujiniai tik tada, kai tu pasakai",
+      "ours": "Niekas neatsinaujina savaime",
+      "closed": "Automatiniai, kol to neišjungi",
+      "open": "Taip, išskyrus vieną sistemos dalį, kuri atsinaujina pati"
+    },
+    "vpn": {
+      "what": "Pasiekti namus iš toli be prenumeratos",
+      "ours": "Tailscale, nuosavas WireGuard serveris arba dinaminis DNS, nustatoma programėlėje",
+      "closed": "Per gamintojo debesiją",
+      "open": "Dinaminis DNS įtaisytas, o VPN – papildoma programa"
+    },
+    "aidraft": {
+      "what": "DI parašytos taisyklės laukia tavo patvirtinimo",
+      "ours": "Juodraštis nieko nedaro, kol jo nepatvirtini",
+      "closed": "Pradeda veikti iš karto",
+      "open": "Pradeda veikti iš karto"
+    },
+    "airights": {
+      "what": "DI asistentas tik su tavo teisėmis",
+      "ours": "O spynoms, signalizacijai ir garažo vartams reikia tavo patvirtinimo",
+      "closed": "Prisijungęs tavo vardu",
+      "open": "Patikrina tavo paskyrą, bet skiria tik du lygius"
+    },
+    "anylang": {
+      "what": "Sukurti integraciją bet kuria programavimo kalba",
+      "ours": "Atskira programa, kalbanti dokumentuotu protokolu",
+      "closed": "JavaScript, TypeScript arba Python",
+      "open": "Python; kitos kalbos – per MQTT arba API"
+    },
+    "openapi": {
+      "what": "API aprašas OpenAPI faile",
+      "ours": "Sutikrinamas su veikiančia programa",
+      "closed": "Dokumentuota, bet savo formatu"
+    },
+    "cards": {
+      "what": "Kitų sukurtos kortelės",
+      "ours": "Kiekviena savo rėmelyje, kuris nieko kito nepasiekia",
+      "closed": "Kortelės iš jos programėlių parduotuvės",
+      "open": "Veikia su visa prieiga prie puslapio"
+    }
+  },
+  "how": {
+    "eyebrow": "Kaip lyginome",
+    "title": "Kas skaičiuojama, o kas ne.",
+    "one": {
+      "title": "Tipiška kiekvienos rūšies sistema",
+      "text": "Kiekvienas iš kitų dviejų stulpelių aprašo, kokia {date} buvo tipiška savo rūšies sistema. Kitos gali daugiau arba mažiau."
+    },
+    "addons": {
+      "title": "Tik tai, kas įtaisyta",
+      "text": "Bendruomenės priedai visose sistemose gali užpildyti kai kurias spragas. Jie neskaičiuojami."
+    },
+    "doubt": {
+      "title": "Abejonės – kitų naudai",
+      "text": "Kur ženklas galėjo būti dvejopas, kitai sistemai davėme geresnįjį."
+    },
+    "off": {
+      "title": "Kai kas laukia tavęs",
+      "text": "Dalis to, kas įtaisyta {product} sistemoje, pavyzdžiui, pokalbiai ir „Energija“, yra išjungta, kol to neįjungi."
+    },
+    "wrong": "Radai klaidą ar pasenusią informaciją? [Parašyk mums GitHub platformoje](github)."
+  }
+}

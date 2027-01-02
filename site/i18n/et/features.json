@@ -1,0 +1,416 @@
+{
+  "meta": {
+    "title": "Võimalused",
+    "description": "Mida HomeSM kodus teeb: näitab ja juhib seda, teeb asju ise reeglite järgi, laseb selle kohta küsida AI-assistendilt, hoiab pere päeva ühes kohas, näitab, kuhu energia kulub, ja on kättesaadav kõikjalt."
+  },
+  "hero": {
+    "eyebrow": "Võimalused",
+    "title": "Mida kodu vajab, ilma liigse kolata.",
+    "lead": "Vaata ja juhi iga ruumi, pane kodu tööle reeglitega, mida saab lugeda, ja küsi selle kohta oma AI-assistendilt. Jaga kalendrit, nimekirju ja vestlust kõigiga, kes seal elavad, ja vaata, kuhu energia kulub.",
+    "alt": "Ruum HomeSM-is: selle meeleolud, päikest järgivad tuled ja seadmed kaartidena."
+  },
+  "nav": {
+    "label": "Võimaluste rühmad"
+  },
+  "see": {
+    "name": "Vaata ja juhi",
+    "title": "Kogu kodu ühel rahulikul ekraanil.",
+    "lead": "Ruumid ja seadmed ilmuvad siis, kui need lisanduvad, ja paiknevad ühtmoodi lihtsalt nii sülearvutis, telefonis kui ka seinal olevas tahvelarvutis. Iga valik on ühe lüliti kaugusel.",
+    "alt": "HomeSM-i avakuva telefonis järve foto peal: kes on kodus, kaamera välisukse juures, lamp, lukk ja muusika.",
+    "items": {
+      "home": {
+        "name": "Avakuva, mis paneb end ise kokku",
+        "text": "Ruumid ja seadmed leiavad ise oma koha. Kinnita üles see, mida kõige rohkem kasutad, ja peida see, mida kunagi ei puuduta.",
+        "tech": "Kuva koostatakse kodu enda järgi; iga inimese kohta hoitakse alles ainult tema enda muudatused, eraldi iga ekraaniliigi jaoks: telefon, lai ekraan ja seinapaneel. Lisavalikute lüliti näitab kõiki seadeid ega muuda midagi selles, mida inimene teha tohib."
+      },
+      "look": {
+        "name": "Oma välimus",
+        "text": "Vali teema ja pane avakuva taustaks foto. Pane lambid ja rulood foto peale ruumist, kus need on.",
+        "tech": "Igaüks valib valmis teema, rõhuvärvi, heleda või tumeda ilme ja pildi avakuva või lehe taustaks. Pildikaardil on seadmed, näidud ja nupud seal, kuhu sa need paned. Brauser teeb iga pildi väiksemaks ja sinu kodu hoiab selle alles."
+      },
+      "attention": {
+        "name": "Kõigepealt see, mis vajab sind",
+        "text": "Vesi, suits, tühjenev patarei või vaikseks jäänud andur on kohe avakuva ülaservas näha.",
+        "tech": "Riba avakuva kohal, mis on seal ainult siis, kui midagi on valesti: häired, kui valve annab häiret või kui on vett, suitsu või vingugaasi; hoiatused, kui seade vaikib, patarei tühjeneb või reegel ebaõnnestus."
+      },
+      "rooms": {
+        "name": "Ruumid ja seadmed",
+        "text": "Iga ruum koondab oma tuled, rulood ja sisekliima. Iga seade näitab, mida see oskab, ja teeb seda iga tootja puhul ühtmoodi.",
+        "tech": "Iga seadet kirjeldavad tüübitud võimed, mille tähendused järgivad Matteri omi. Väärtusega on kaasas selle ühik, aeg ja kvaliteet."
+      },
+      "plan": {
+        "name": "Korruseplaan",
+        "text": "Joonista korrused üks kord. Tuled helendavad plaanil ning uksed, aknad ja rulood liiguvad koos päris omadega.",
+        "tech": "Korrused joonistatakse brauseris ja neid hoitakse sinu kodus. Võrkude vaade plaanil näitab, kuidas Zigbee-, Z-Wave-, Thread-, Bluetooth- ja WiFi-seadmed üksteiseni ulatuvad. Radarianduri korral näitab plaan, kus keegi ruumis on, ainult reaalajas."
+      },
+      "weather": {
+        "name": "Ilm ja lähenev vihm",
+        "text": "Ilmaprognoos on avakuval ja maakaart näitab vihma kodu ümbruses seal, kus ilmateenistus seda pakub.",
+        "tech": "Prognoosi annab MET Norway. Vihmaradar on iga riigi enda ilmateenistuselt, teiste hulgas Saksamaa, Sloveenia, USA ja Kanada omalt; reegel saab arvestada, kas sajab ja kui kaugel on lähim vihm."
+      },
+      "panel": {
+        "name": "Tahvelarvuti seinal",
+        "text": "Iga tahvelarvuti saab brauseris seinapaneeliks: suuremad nupud, menüüsid pole ja leht jääb ööseks hämaraks. Köögis võib see näidata pere kalendrit. Kui keegi seda ei puuduta, võib see näidata sinu kodu fotosid.",
+        "tech": "Ava oma kodu aadress, mille lõpus on {code}, või vali selle brauseri seadetes „Tee sellest seinapaneel“. See alustab avakuvast, mõnest lehest, plaanist, pere kalendrist, lastevaatest või energialehest. Sea tahvelarvuti ise nii, et ekraan jääks sisse. Väljumiseks hoia nurgas olevat lukku kaks sekundit all."
+      },
+      "phone": {
+        "name": "Tehtud telefoni jaoks",
+        "text": "Iga leht töötab eelkõige telefonis, brauseris, mis sul juba on. Androidi rakendus avab kodu ilma paroolita, kui oled korra koodi skanninud.",
+        "tech": "Veebirakendus on kujundatud kõigepealt väikesele ekraanile, hele või tume nagu sinu seade, suurte puutealadega, sobib ka klaviatuurile ja ekraanilugejale ning püsib paigal, kui seade palub vähem liikumist."
+      }
+    }
+  },
+  "automate": {
+    "name": "Automaatika",
+    "title": "Reeglid, mida saab lugeda ja usaldada juba enne käivitumist.",
+    "lead": "Ütle lihtsas keeles kaartidega, mis peaks juhtuma. HomeSM kontrollib iga reeglit salvestamisel, laseb seda eilse päeva peal proovida ja ütleb iga käivituse kohta, miks läks nii, nagu läks.",
+    "tabs": {
+      "label": "Üks reegel, kaks vaadet",
+      "cards": "Kaardid",
+      "flow": "Voog"
+    },
+    "alt": {
+      "cards": "Reegel redaktori lihtsas vaates: kui esiku liikumisandur kedagi märkab, sea esiku lambi heleduseks 70 protsenti.",
+      "flow": "Sama reegel voona: päästik ja samm on joonega ühendatud, kõrval on sammud, mida saab lisada."
+    },
+    "items": {
+      "cards": {
+        "name": "Reeglid lihtsas keeles kaartidest",
+        "text": "Kui midagi juhtub, aga ainult siis, kui see sobib, siis tee nii. Ei mingit koodi ega skriptikeelt, mida õppida.",
+        "tech": "Reegel on tüübitud dokument, milles on päästikud, tingimused, sammud ja režiim ning mida kirjeldab JSON Schema. Redaktor näitab sama reeglit neljal viisil: lihtsalt, põhjalikult, tekstina ja voona. Reegli saab käivitada ka teise teenuse veebipäring."
+      },
+      "checked": {
+        "name": "Kontrollitud salvestamisel",
+        "text": "Reegel, mis ei saa töötada, lükatakse tagasi enne, kui see kordagi käivitub, ja näed kõiki vigu korraga.",
+        "tech": "Avaldiste tüüpe ja ühikuid kontrollitakse reegli salvestamisel; vastus nimetab kõik vead, mitte ainult esimese."
+      },
+      "replay": {
+        "name": "Proovitud eilse päeva peal",
+        "text": "Proovi reeglit väljamõeldud väärtustega või mängi see läbi möödunud päevade peal, enne kui seda usaldad.",
+        "tech": "Proovikäivitus võtab oletatud väärtused ja tulemused ega saada midagi; kordus käivitab reegli salvestatud ajaloo peal."
+      },
+      "why": {
+        "name": "Iga käivitus on selgitatud",
+        "text": "Iga käivituse juures on näha, mis selle algatas ja kuidas iga seade vastas. Küsi igalt seadmelt, miks see muutus.",
+        "tech": "Igast käivitusest jääb jälg ja iga muudatusega kodus on kaasas selle põhjus, nii et kodu tegevuste juures on alati näha, miks midagi juhtus."
+      },
+      "hunches": {
+        "name": "Reeglid, mida HomeSM soovitab",
+        "text": "HomeSM märkab, mida sa igal õhtul teed, ja pakub, et teeb sellest reegli.",
+        "tech": "Arvutatakse kodus kord öö jooksul, lugedes kokku, mis viimase kahe nädala jooksul juhtus: ei mingit AI-d ja miski ei lahku keskseadmest. Soovitus ei tee midagi, kuni sa sellest reegli teed."
+      },
+      "health": {
+        "name": "Reeglid, mis tuleks üle vaadata",
+        "text": "HomeSM ütleb, kui reegel enam ei tööta või kui kaks reeglit ühe lambi pärast tülitsevad.",
+        "tech": "Nimekirjas on iga probleemne reegel ja see, mis viga on: seadet pole enam, käivitused ebaõnnestuvad, reegel käivitab iseennast või kaks reeglit seavad üht seadet teineteisele vastu."
+      },
+      "scenes": {
+        "name": "Stseenid, režiimid ja päikest järgiv valgus",
+        "text": "Üks puudutus ja filmiõhtu võib alata. Režiimid Kodus, Eemal, Öö ja Puhkus. Valgus, mis järgib päikest, ja öine vaikne aeg.",
+        "tech": "Stseenid ja ruumide meeleolud; üks kodu režiim, mida iga reegel saab lugeda ja mis tuleneb sellest, kes on kodus; Adaptive Lighting ning tuled liikumise ja heleduse järgi; vaikne aeg, mis muudab reeglite tegevuse öösel hämaramaks ja vaiksemaks. Abilised taimerite, loendurite, nädalakavade, valemite, statistika ning tööpäevade jaoks koos riigipühadega."
+      },
+      "speak": {
+        "name": "Muusika, raadio ja hääl",
+        "text": "Kuula raadiojaama või oma NAS-is olevat muusikat ja lase kõlaril öelda, et pesu on valmis.",
+        "tech": "Raadiojaamad ja UPnP kaudu meediakogud (NAS, Plex, Jellyfin) Sonoses, Chromecastis ja teistes pleierites. Reegli samm ütleb kõlaritest lause ElevenLabsi häälega, sinu enda võtmega."
+      }
+    }
+  },
+  "ai": {
+    "name": "AI-ga",
+    "title": "Algusest peale AI jaoks ehitatud.",
+    "lead": "Küsi oma kodu kohta oma sõnadega, kasutades AI-assistente, nagu {claude}. Neil on samad õigused mis sinul ja mitte rohkem, ning nad töötavad HomeSM-is oleva kohaliku MCP-serveri kaudu, sinu enda kodus. Praegu seda katsetatakse.",
+    "items": {
+      "rights": {
+        "name": "Sinu sõnad, sinu õigused",
+        "text": "Assistent näeb ja teeb ainult seda, mida sina tohid näha ja teha. Külalise assistent saab külalise kodu.",
+        "tech": "MCP-server on kohalik: see on HomeSM-i osa ja vastab sinu koduvõrgus (protokoll {transport}, aadress {code}) pääsutõendiga, mis tehakse seadetes. Internetile see avatud ei ole. Kõik, mida assistent teeb, pannakse kirja assistendi tegevusena selle inimese jaoks, kes saab ligipääsu igal ajal ära võtta. Tööriistad on kirjas [MCP-liidese kirjelduses](mcp)."
+      },
+      "confirm": {
+        "name": "Lukud, valve ja garaaž vajavad sinu kinnitust",
+        "text": "Assistent ei saa avada ukselukku, võtta kodu valvest maha ega liigutada garaažiust enne, kui sa selle kinnitad.",
+        "tech": "Käsud kaitstud liikidele (lukud, valve, garaažiuksed ja väravad) vajavad inimese kinnitust. Assistent, kes küsida ei saa, saab keeldumise, ja sama juhtub käsuga, mida see inimene saata ei tohi."
+      },
+      "drafts": {
+        "name": "Reeglite mustandid, mille sina heaks kiidad",
+        "text": "Assistent võib koostada reegli, rutiini või stseeni mustandi. See ei tee midagi, kuni inimene selle heaks kiidab.",
+        "tech": "Mustandit kontrollitakse nagu iga reeglit ja see ootab redaktoris. Sisse lülitab selle ainult inimene."
+      },
+      "step": {
+        "name": "AI reegli sammuna",
+        "text": "Reegel võib ühe sammuna küsida midagi AI-mudelilt, Claude’ilt või Geminilt, sinu enda võtmega.",
+        "tech": "Samm saadab mudelile küsimuse ja sinu valitud väärtused, sinu enda võtmega."
+      },
+      "typed": {
+        "name": "Kodu, millest mudel aru saab",
+        "text": "Igal seadmel, ruumil ja väärtusel on tüüp, nii et mudel loeb kodu tüüpide järgi, mitte ainult nimede järgi.",
+        "tech": "Seadmeid kirjeldavad nende võimed ja liigid ning reeglite vorming on tööriist, mida assistent loeb. Programmid saavad sama OpenAPI-kirjelduse kaudu."
+      },
+      "develop": {
+        "name": "Avatud arendamiseks koos AI-ga",
+        "text": "Ka HomeSM ise on avatud arendamiseks koos AI-ga: AI-programmeerimistööriist leiab eest selged liideste kirjeldused, dokumendid ja kontrollid.",
+        "tech": "Igal liidesel on masinloetav kirjeldus kontrollitud näidetega, koodihoidla ütleb programmeerimisassistendile projekti reeglid ja üks käsk teeb kõik kontrollid enne, kui muudatus vastu võetakse."
+      }
+    }
+  },
+  "family": {
+    "name": "Pereelu",
+    "title": "Pere päev ühes rakenduses.",
+    "lead": "Kalender kõigile, ühised nimekirjad, vestlus ja lastele tehtud vaade, kõik tulede ja kütte kõrval. Igaüks näeb seda, mis on tema oma.",
+    "alt": "Pere nädal kalendris: iga kalender oma värvi ja iga sündmus koos oma inimesega.",
+    "items": {
+      "calendar": {
+        "name": "Pere kalender",
+        "text": "Kõigi sündmused ühes kohas, päevast kuuni, ka Androidi telefoni enda kalendrirakenduses. Näed, kui ühe inimese kaks sündmust kattuvad, ja ilma seal, kus sündmus toimub.",
+        "tech": "Päev, nädal, kuu ja tulekul ning valikud, nagu Pere või Mina. Kirjuta sündmus ühe reana, näiteks „Ujumine @Amy R 17:00 iga nädal“. HomeSM-is hoitavad kalendrid, mida Mac, Thunderbird ja DAVx5-ga Android näitavad ja muudavad oma rakendustes; kalendrid, mida hoitakse mõlemas suunas ühtsena mis tahes CalDAV-serveriga või loetakse jagamislingi kaudu; riigipühad ja koolivaheajad; meeldetuletused. Seinapaneelil on see pere tahvel: kuni seitse päeva koos tänaste toimetustega. Kattumine märgitakse ära ja selle eest hoiatatakse, aga seda ei keelata kunagi. Ilma annab MET Norway umbes üheksaks päevaks ette: kodust lahkub ainult koht, ümardatud umbes kilomeetri täpsusega. Reegel võib sündmuse peale käivituda või sündmuse lisada."
+      },
+      "kids": {
+        "name": "Lastele tehtud vaade",
+        "text": "Suured pildid ja vähe sõnu: päev nagu tee, mis on praegu ja mis tuleb järgmisena, tähekestega toimetused ja mitu ööd on sünnipäevani.",
+        "tech": "Lastevaade avaneb lapsele vaikimisi ja sellest võib alustada ka seinapaneel: praegune sündmus täituvas rõngas, mida sinna kaasa võtta, nädal päevamullidena, nimekirjade toimetused tähekestega, neli soovi ja „Loe mulle ette“ brauseri või kodu kõlari kaudu."
+      },
+      "chat": {
+        "name": "Vestlus pere ja koduga",
+        "text": "Räägi kõigiga kodus ja jaga pilte. Soovi kodule head ööd ning see teeb, mille oled valinud, ja vastab.",
+        "tech": "Pere, rühmade ja kahe inimese vestlused, mida hoitakse sinu enda keskseadmes; isegi administraator ei saa avada vestlust, milles ta ise ei osale. Reegel kuuleb, mida kodule öeldakse, ja vastab sellele, nuppudega ja vastust oodates."
+      },
+      "lists": {
+        "name": "Ühised nimekirjad",
+        "text": "Ostunimekirjad, ülesanded ja toimetused kogu kodule. Ütle, et lähed poodi, ja pere lisab vajaliku, kuni sa seal oled.",
+        "tech": "Kirjuta „Piim, 2 l“ ja kogus on paigas. Jaotised sinu poe järjekorras, fotod, mallid, kordamööda tegemine, kordumine, meeldetuletused ja preemiad ning see, kes mida lisas."
+      },
+      "alarm": {
+        "name": "Äratus, mis tunneb sinu päeva",
+        "text": "See äratab varem, kui esimene sündmus on vara, ja jätab pühad vahele. Kodu võib ärgata koos sinuga: tuled lähevad tasapisi heledamaks ja rulood avanevad.",
+        "tech": "Kellaajad igaks nädalapäevaks; varajaste sündmuste puhul varem, vaikimisi 45 minutit enne esimest ja mitte kunagi enne kella 5:30; riigipühad, vabad päevad ja puhkus jäävad vahele. Äratus on hoiatus nuppudega „Lükka edasi“ ja „Lõpeta“ inimese telefonis, avatud brauserites ja seinapaneelil ning vaikne aeg ei hoia seda kunagi kinni. Valmis reegel „Ärka koos koduga“ teeb tuled soojast valgest alates tasapisi heledamaks, avab rulood, tervitab kõlarist ja kütab ette."
+      }
+    }
+  },
+  "energy": {
+    "name": "Energia",
+    "title": "Vaata, kuhu energia kulub.",
+    "lead": "Elekter, gaas ja vesi, lisaks päike ja aku, kui need on olemas: mida iga ruum ja seade tarbis, mis on pidevalt sees ja millal on pesumasinale parimad tunnid.",
+    "alt": "Energialeht: kust päeva energia tuli ja kuhu see läks.",
+    "items": {
+      "flow": {
+        "name": "Kust see tuli, kuhu see läks",
+        "text": "Pilt päevast: sisse elektrivõrgust, päikeselt ja akust, välja ruumidesse ja seadmetesse.",
+        "tech": "Energialehel on ülevaade ning vahelehed Elekter, Ruumid, Gaas, Vesi ja Praegu, päeva, nädala, kuu, aasta või arveldusperioodi kaupa, võrreldes eelmise perioodi ja eelmise aastaga. Iga päeva kokkuvõte jääb alles igaveseks, koos elektrivõrgu vähese süsinikuheitega osaga. Seinapaneel võib alustada sellest lehest."
+      },
+      "prices": {
+        "name": "Sinu enda hindadega",
+        "text": "Mida iga seade ja ruum tarbis ja palju see sinu tariifiga maksis.",
+        "tech": "Iga kodu tariifid elektri, võrku müügi, gaasi, vee ja soojuse jaoks: kindel hind, hind kellaaja järgi või veerandtunni hinnad riikide eelseadetega, püsitasud ja võimsustasud. Arvesti kohta küsitakse üks kord, mida see mõõdab. Too sisse tarnija fail, kontrolli elektriarvet ja salvesta mis tahes periood CSV-failina."
+      },
+      "solar": {
+        "name": "Päike ja aku",
+        "text": "Päikesepaneelid ja koduaku samal pildil koos päikese osaga selles, mida iga seade tarbis.",
+        "tech": "Päikeseinverterid ja akud: SMA, SolarEdge, KOSTAL ja teised SunSpeci kaudu, Fronius, Tesla Powerwall 2 ja Powerwall+, Huawei ja Sungrow; rõdupaneelid OpenDTU kaudu, nutiarvestid P1-pordi kaudu ning Shelly, ESPHome’i, MQTT, Z-Wave’i ja Matteri arvestid. Aku energia päritolu peetakse meeles üle päevade, nii et salvestatud päike jääb päikeseks. Ülejäägi haldur ja soojuspumba soojustegur (COP)."
+      },
+      "alerts": {
+        "name": "Õigel ajal teada",
+        "text": "Märguanne, kui midagi on sisse jäänud, arvesti vaikib, vesi muudkui jookseb või päeva tarbimine on tavapärasest palju suurem.",
+        "tech": "Kodu energiaseadmel on valmis hoiatused, millest igaüks hakkab tööle siis, kui sa selle valid: jäi sisse, arvesti vaikib, tavapärasest palju rohkem, hind, vesi jookseb, eelarve, võimsus ja faasid. Pidevtarbimine ja ühtlane tarbimine leitakse ise üles."
+      },
+      "family": {
+        "name": "Kogu pere aitab",
+        "text": "Tänaõhtune kava nimetab parimad tunnid pesumasinale, nõudepesumasinale ja kuivatile ning lapsed otsivad tähekeste eest üles selle, mis on pidevalt sees.",
+        "tech": "Rida kord nädalas ja kiri kord kuus; eesmärgid ja eelarved koos ühe müksuga perioodi jooksul; elektrijaht meeskonna tähekestega; säästutund kogu perele; hoone ühine päikeseenergia, mis jagatakse kindla jaotuse järgi."
+      }
+    }
+  },
+  "remember": {
+    "name": "Ajalugu",
+    "title": "Mis juhtus ja kui palju kulus.",
+    "lead": "HomeSM hoiab alles sinu kodu loo: iga näit graafikuna ja iga muudatus kirjas, koos teega tagasi.",
+    "alt": "Kliimaanduri leht: praegune temperatuur ja õhuniiskus ning ühe päeva temperatuur graafikuna.",
+    "items": {
+      "history": {
+        "name": "Ajalugu ja graafikud",
+        "text": "Vaata iga näitu päeva, nädala või kuu lõikes selge graafikuna.",
+        "tech": "Mõõtmisi ja viie minuti statistikat hoitakse kümme päeva, tunnistatistikat piiranguta. Näidud saab kopeerida ka oma InfluxDB-sse, versioon 1, 2 või 3, selliste tööriistade jaoks nagu Grafana."
+      },
+      "undo": {
+        "name": "Muudatused, mille saab tagasi võtta",
+        "text": "Enamiku seadistuse muudatusi saab tagasi võtta, nii et võid astuda sammu tagasi, kui midagi pole õigesti.",
+        "tech": "Seadistusel on versioonid: aasta jagu muudatusi, igaüks ühe puudutusega tagasi võetav. Eemaldatud seade või inimene sel viisil tagasi ei tule. Reeglitel jäävad alles salvestatud versioonid."
+      }
+    }
+  },
+  "together": {
+    "name": "Koos kodus",
+    "title": "Tehtud kõigile, kes seal elavad.",
+    "lead": "Igaüks näeb kodu nii, nagu peab. Külaline saab ühe ruumi, laps ei saa välisust avada ja igaühel on oma menüü.",
+    "alt": "Inimese leht: kodus sellest ajast, kui koolikotis olevat märgist kuuldi, kust HomeSM seda teab, kes seda näha tohib, ja rühmad.",
+    "items": {
+      "people": {
+        "name": "Inimesed, rühmad ja külalised",
+        "text": "Anna igale inimesele, rühmale või külalisele õigused ruumide ja seadmete kaupa, sinu valitud tundideks.",
+        "tech": "Õigused ruumi ja seadme kaupa ühel ja samal käskude teel; rühmad rühmade sees; tunnid, mil õigused kehtivad; ainult koduvõrk; sisselogimine teise sammuga autentimisrakendusest."
+      },
+      "presence": {
+        "name": "Kes on kodus ja kus",
+        "text": "HomeSM teab telefonide ja märgiste järgi, kes on kodus, ja igaüks otsustab ise, kas teda jälgitakse. Igaüks võib telefonist jagada, kus ta on, ja maakaart näitab teda koos kohtadega, nagu töö või kool.",
+        "tech": "Kohalolek WiFi-võrgus olevate telefonide (Linuxis ja SMHUB-is), Bluetooth-märgiste ja ruuterile nähtavate seadmete järgi. Kes selle enda kohta välja lülitab, saab selle ka ainult ise uuesti sisse lülitada. Kui reegel avab sinu saabudes ukseluku, küsib telefon enne sinult. Tsoonid on ringid kohtade ümber ja alles hoitakse ainult viimast asukohta, muutmälus: HomeSM ei salvesta kunagi asukohta maakaardile. Telefon jagab asukohta ainult kodu turvalisel aadressil, näiteks Remote Linki omal."
+      },
+      "menu": {
+        "name": "Sinu enda menüü",
+        "text": "Pane ettepoole see, mida kõige rohkem kasutad. Telefonil, tahvelarvutil ja arvutil on igaühel oma menüü.",
+        "tech": "Inimese valitud järjekord ja menüüvalikud on temaga kaasas igas brauseris. Administraatorid valivad, mida iga menüü võib sisaldada, kõigi või ühe inimese jaoks; õigused jäävad lehele „Inimesed“ ja menüüst välja jäetud leht avaneb endiselt oma aadressilt."
+      },
+      "notify": {
+        "name": "Märguanded",
+        "text": "Hoiatused avatud rakenduses, Androidi rakenduses, vestlusrakenduses või e-kirjaga, õigele inimesele ja fotoga, kui sellest on abi.",
+        "tech": "Brauser, kui HomeSM on selles avatud, Androidi rakendus vastamisnuppudega, Telegram sinu enda sõnadega, mis käivitavad rutiine, Slack, Microsoft Teams, Element, e-post, ntfy, Pushover, veebipäring ja tekstisõnumid seal, kus SMHUB-il on modem, igale inimesele eraldi valitud."
+      }
+    }
+  },
+  "connect": {
+    "name": "Ühenda",
+    "title": "Sinu seadmed, mis keelt need ka räägivad.",
+    "lead": "Raadiovõrgud, WiFi, kaablid ja MQTT töötavad ühes kodus kõrvuti. Teine sama liiki võrk lisatakse samamoodi nagu esimene, oma raadioga.",
+    "items": {
+      "several": {
+        "name": "Mitu sama liiki võrku",
+        "tech": "Igal võrgul on oma raadio, kanal, võtmed ja varukoopia."
+      },
+      "bring": {
+        "name": "Võta oma Zigbee-võrk kaasa",
+        "text": "Kolid üle Zigbee2MQTT-st või on sul raadio, millel on juba võrk? HomeSM võtab võrgu üle ja seadmed jäävad seotuks.",
+        "tech": "Raadiost endast või Zigbee2MQTT failist coordinator_backup.json. Seejärel lisa lampe Touchlinkiga või seadmeid paigalduskoodiga, seo pult otse lambiga, tee rühmi, leia parim kanal ja kontrolli võrku."
+      },
+      "replace": {
+        "name": "Vaheta katkine seade välja",
+        "text": "Uus pistik või andur astub vana asemele, isegi kui see on teist liiki: nimi, ruum, reeglid ja ajalugu jäävad alles.",
+        "tech": "Enne vahetust näitab nimekiri kõike, mis vana seadet kasutab, ja seda, kas uus oskab sama. Seade, mis lihtsalt vait jäi, tuuakse samm-sammult tagasi koos kõigega, mis sellel oli."
+      },
+      "guide": {
+        "name": "Juhatame sind samm-sammult",
+        "text": "Ütle, kuidas seade ühendust võtab, ja HomeSM otsib seda sinu võrgust või avab sidumise ning juhatab sind ülejäänust läbi.",
+        "tech": "Igal lõimingul on rakenduses oma juhendatud seadistamine. Lisandunud seade saab nime ja ruumi ning ilmub avakuvale."
+      },
+      "described": {
+        "name": "Seadmed, mida kirjeldatakse koodita",
+        "text": "Lisa lihtne seade, mis räägib HTTP, MQTT või Modbus TCP keelt: kirjelda seda failis.",
+        "tech": "Kirjeldus seob seadme väärtused ja käsud võimetega ning rakenduses on selle jaoks redaktor ja testija."
+      },
+      "integrations": {
+        "name": "Palju lõiminguid on sisse ehitatud",
+        "text": "Seadmemargid, meedia, võrgutööriistad ja veebiteenused, kõik ühes allalaaditavas failis.",
+        "tech": "Iga lõiming on HomeSM-i moodul, mida hooldatakse ja uuendatakse koos sellega."
+      }
+    }
+  },
+  "homes": {
+    "name": "Mitu kodu",
+    "title": "Üks rakendus igale kodule, mille eest hoolitsed.",
+    "lead": "Maja ja selle aiakorter, suvekodu, vanemate korter või terve hoone: HomeSM hoiab iga kodu eraldi ja laseb sul jõuda kõigini ühest kohast.",
+    "items": {
+      "several": {
+        "name": "Mitu kodu ühes paigalduses",
+        "text": "Kuni {homes} kodu jagab üht HomeSM-i ja selle raadioid, igaühel oma ruumid, reeglid, inimesed ja ajavöönd.",
+        "tech": "Kodusid hoitakse ühes tuumas eraldi. Seade võib kolida ühest kodust teise ning võrk teenindab kõiki kodusid või neid, mille valid."
+      },
+      "building": {
+        "name": "Kortermaja",
+        "text": "Üks süsteem kogu hoonele. Iga korter jääb privaatseks, sissepääs ja garaaž on ühised.",
+        "tech": "Korterite ja ühiste aladega paigaldus: igal korteril on oma liikmed, sissekolimiseks on koodid ja väljakolimisel antakse korter edasi."
+      },
+      "linked": {
+        "name": "Ühendatud kodud",
+        "text": "Hoia vanemate korteril silma peal oma kodu rakendusest. Näed ja juhid seda, mida nemad jagavad, ja mitte rohkem.",
+        "tech": "Ühendus luuakse teisest kodust saadud ühekordse koodiga; kodul võib ühendusi olla kuni {links}. Selle kodu valitud seadmed ilmuvad siis reaalajas sinu omasse, reeglite, stseenide ja kaartide jaoks.",
+        "lan": "Sinu võrgu või VPN-i kaudu",
+        "relay": "Remote Linki kaudu"
+      }
+    }
+  },
+  "remote": {
+    "name": "Kõikjalt",
+    "title": "Jõua koju ka eemalt.",
+    "lead": "Kasuta Tailscale’i, mis on HomeSM-i sisse ehitatud, oma WireGuardi serverit või VPN-i, mis sul juba on. Või proovi Remote Linki, ühe klõpsuga ühendust, mille kallal me töötame ja mida saab juba katsetada. Ükski neist ei nõua ruuteris muudatusi. Dünaamiline DNS, kui soovid oma nime, vajab avatud porti.",
+    "more": "Remote Linkist lähemalt"
+  },
+  "trust": {
+    "name": "Usaldus",
+    "title": "See töötab ise edasi.",
+    "lead": "Kodu töötab sinu enda riistvaral, ka ilma internetita ja ilma kontota. Osa, mis üles ütleb, käivitub ise uuesti ja üks fail toob kodu tagasi.",
+    "items": {
+      "offline": {
+        "name": "Töötab internetita",
+        "text": "Tuled, reeglid ja rakendus töötavad edasi ka siis, kui internet on lahti ühendatud. Kontot pole vaja.",
+        "tech": "Kõigepealt kohapeal: HomeSM kasutab internetti ainult nende asjade jaoks, mida see ise nimetab, näiteks uuendused ja maakaart, ja iga reegel ütleb, kas see vajab internetti."
+      },
+      "restart": {
+        "name": "Osa, mis üles ütleb, käivitub üksi uuesti",
+        "text": "Iga seadmeliik on omaette programm. Kui üks seiskub, käivitub see uuesti ja ülejäänud kodu töötab edasi.",
+        "tech": "Igal moodulil on oma mälupiirang (mitte Windowsis) ja see käivitub uuesti pärast järjest pikemat pausi; moodul, mis ikka ja jälle üles ütleb, peatatakse ja selle nimi on moodulite lehel. Kui tuum tavapäraselt käivituda ei saa, käivitub see turvarežiimis."
+      },
+      "backup": {
+        "name": "Varukoopiad koos raadiovõrkudega",
+        "text": "Ühes failis on kogu kodu, ka Zigbee-võrk. Taasta see sama liiki masinas, millel on sama tüüpi Zigbee-raadio, ja seadmed tulevad kaasa ilma uuesti sidumata.",
+        "tech": "Terviklik koopia igast andmebaasist ja iga mooduli andmetest koos SHA-256 manifestiga. Varukoopia tehakse enne iga uuendust. Mitmest kodust saab üht eraldi taastada või teise kohta viia. Pärast taastamist tuleb Remote Link ja seotud telefonid uuesti ühendada, teises masinas ka VPN ja ühendatud kalendrikontod."
+      },
+      "path": {
+        "name": "Üks tee igale käsule",
+        "text": "Puudutus, reegel, assistent või mõni teine programm: iga käsk läbib sama kontrolli, kes mida teha tohib.",
+        "tech": "Õigused, kaitstud liigid ja vaikne aeg on kõik samal käskude teel ning iga käsu juurde jääb kirja, kes või mis selle saatis."
+      },
+      "updates": {
+        "name": "Uuendused siis, kui sina ütled",
+        "text": "HomeSM annab teada, kui on uus versioon: mis on uut, kui palju laaditakse alla ja kui kaua see umbes aega võtab. Midagi ei paigaldata enne, kui vajutad nuppu „Uuenda“.",
+        "tech": "HomeSM vaatab GitHubis olevat oma versioonide nimekirja 24 tundi pärast eelmist korda ja annab uuest versioonist administraatoritele teada. Pärast nupu „Uuenda“ vajutamist võtab see faili ainult HomeSM-i enda hoidlast, kontrollib selle SHA-512 räsi, teeb kodust varukoopia, paigaldab uue versiooni ja taaskäivitub. Nii on see Linuxis, Dockeris, SMHUB-is, Windowsis ja macOS-is; Androidis laaditakse rakendus alla ja Android küsib enne selle paigaldamist."
+      },
+      "pq": {
+        "name": "Postkvantturbe meetmed",
+        "text": "Seal, kus HomeSM juhib ühenduse mõlemat otsa, kaitsevad seda korraga klassikaline ja postkvantmeetod, nii et ründaja peaks murdma mõlemad.",
+        "tech": "Hübriidne võtmevahetus, X25519 koos ML-KEM-768-ga (FIPS 203), kodu ja Remote Linki vahel ning HomeSM-i rakenduse ja kodu vahel; Remote Linki kaudu saab selle ka brauser, mis seda pakub. Seadetes on iga sisselogitud seadme kohta näha, kas selle ühendused väljastpoolt olid postkvantkaitsega, ja ühe lülitiga saab seda nõuda. Brauser kontrollib kodu sertifikaati endiselt klassikalisel viisil, seadmetel jääb nende oma kaitse ja keegi väljaspool HomeSM-i pole seda lahendust veel üle vaadanud."
+      }
+    }
+  },
+  "build": {
+    "name": "Ehita edasi",
+    "title": "Avatud sinu kirjutatud programmidele.",
+    "lead": "Kõike, mida teeb rakendus, saab teha ka programm. Moodulikomplektiga võib sinu enda moodul tuua koju seadmed, mida HomeSM veel ei tunne.",
+    "items": {
+      "api": {
+        "name": "API",
+        "text": "REST ja reaalajas sündmused WebSocketi kaudu, et sinu enda programmid saaksid kodu lugeda ja juhtida.",
+        "tech": "[OpenAPI-kirjeldus](api) on kõige alus: sellest tehakse veebirakenduse tüübid ja selle järgi kontrollitakse iga tuuma vastust. Veebihaak laseb igal teenusel reegli käivitada."
+      },
+      "kit": {
+        "name": "Moodulikomplekt",
+        "text": "Kirjuta uuele seadmeperele moodul Rustis, alustades mallist, milles on töötav näide ja selle testid.",
+        "tech": "Moodul räägib tuumaga versioonitud [JSON-RPC-liidese](modules) järgi kohaliku sokli kaudu ja töötab omaette programmina."
+      },
+      "market": {
+        "name": "Turuplats",
+        "text": "Rakendused, seadmete kirjeldused ja reegliretseptid HomeSM-ilt ja kogukonnalt, paigaldatavad rakenduse seadetest.",
+        "tech": "Seadmete kirjeldused ja retseptid on andmed, mitte kunagi kood. Turuplatsi rakendus on programm, mis tuleb selle autori enda GitHubi hoidlast ja töötab omaette protsessina samade õigustega, mis HomeSM-il selles arvutis on. Jagada saab siis, kui turuplats avaneb: täidad vormi ja otsustab automaatne kontroll."
+      }
+    },
+    "licence": {
+      "closed": "Tuum, veebirakendus ja moodulikomplekt avaldatakse avatud lähtekoodiga esimese avaliku väljalaskega. Litsents: {licence}.",
+      "open": "Tuum, veebirakendus ja moodulikomplekt on avatud lähtekoodiga. Litsents: {licence}."
+    }
+  },
+  "status": {
+    "eyebrow": "Seis",
+    "title": "Kui kaugel me oleme",
+    "lead": "HomeSM-i praegune versioon on {version}. Kõik osad ei ole ühtviisi kaugel, seega on siin kirjas, mida igaühelt oodata.",
+    "part": {
+      "label": "HomeSM-i osad ja kui kaugel igaüks neist on",
+      "name": "Osa",
+      "stage": "Järk",
+      "means": "Mida oodata",
+      "via": "{network} rakenduse {app} kaudu",
+      "core": "Tuum: rakendus, ruumid, reeglid, inimesed, ajalugu ja varukoopiad"
+    },
+    "means": {
+      "production": "Valmis igapäevaseks kasutamiseks.",
+      "candidate": "Terviklik ja viimastes katsetustes, enne kui see loetakse kasutusvalmiks. Seadmemudelid, mida keegi pole veel proovinud, võivad vajada lisatööd.",
+      "dev": "Töötab ja on proovimiseks olemas. See võib veel muutuda ja tõrkuda."
+    },
+    "unreleased": "Esimest avalikku väljalaset valmistatakse ette."
+  }
+}

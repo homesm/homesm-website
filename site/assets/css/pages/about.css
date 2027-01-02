@@ -1,0 +1,196 @@
+/* About (/about/): the hubs beside the hero, the story, the texts folded
+   away. The hubs
+   stand free on the page, in a soft glow, as the drawings of the Download
+   page's hero do. */
+
+.about-hubs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-5);
+  max-inline-size: 36rem;
+  margin-inline: auto;
+  padding: var(--space-6) 0 0;
+  background: radial-gradient(28rem 16rem at 50% 40%, var(--glow-faint), transparent 70%);
+}
+
+.about-hubs figure {
+  display: grid;
+  gap: var(--space-4);
+  margin: 0;
+  text-align: center;
+}
+
+.about-hubs figcaption {
+  padding-block-start: var(--space-4);
+  border-block-start: 1px solid var(--line);
+  color: var(--ink-3);
+  font-family: var(--font-mono);
+  font-size: var(--fs-mono-small);
+}
+
+/* The story, in chapters: from 60rem each title stands beside its text, and
+   a line with a dot for each chapter runs along them. */
+.story {
+  display: grid;
+  gap: var(--space-7);
+  margin: 0;
+  padding: 0;
+  padding-inline-start: var(--space-6);
+  border-inline-start: 1px solid var(--accent-line);
+  list-style: none;
+}
+
+.story li {
+  position: relative;
+  display: grid;
+  gap: var(--space-3) var(--space-7);
+}
+
+.story li::before {
+  content: "";
+  position: absolute;
+  inset-block-start: 0.55rem;
+  inset-inline-start: calc(var(--space-6) * -1 - 0.375rem);
+  inline-size: 0.6875rem;
+  block-size: 0.6875rem;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 5px var(--bg), 0 0 12px 4px var(--glow-soft);
+}
+
+.story h3 {
+  margin: 0;
+  font-size: var(--fs-card);
+  line-height: 1.25;
+}
+
+.story p {
+  max-inline-size: var(--measure);
+  margin-block: 0;
+  color: var(--ink-2);
+}
+
+.story p + p {
+  margin-block-start: var(--space-4);
+}
+
+@media (min-width: 60rem) {
+  .story li {
+    grid-template-columns: 4fr 8fr;
+  }
+}
+
+/* The association: a note between two sections, with the title of a card. */
+.about-association .section-head {
+  margin-block-end: var(--space-4);
+}
+
+.about-association .headline {
+  font-size: var(--fs-card);
+  letter-spacing: normal;
+  line-height: 1.25;
+}
+
+.about-association p {
+  max-inline-size: var(--measure);
+  color: var(--ink-2);
+}
+
+.about-state {
+  max-inline-size: var(--measure);
+  margin-block: var(--space-6) var(--space-4);
+  color: var(--ink-2);
+}
+
+/* HomeSM Remote Link: what it is, in the measure of a text. */
+.about-remote p {
+  max-inline-size: var(--measure);
+  color: var(--ink-2);
+}
+
+/* Texts folded away behind their titles: a list of lines, each opening in
+   place. */
+.folds {
+  margin-block-start: var(--space-6);
+  border-block-end: 1px solid var(--line);
+}
+
+.fold {
+  border-block-start: 1px solid var(--line);
+  scroll-margin-block-start: calc(var(--header-height) + var(--space-4));
+}
+
+.fold > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  min-block-size: 4rem;
+  padding-inline: var(--space-2);
+  border-radius: var(--radius-1);
+  list-style: none;
+  cursor: pointer;
+}
+
+.fold > summary::-webkit-details-marker {
+  display: none;
+}
+
+.fold > summary:hover {
+  color: var(--accent-text);
+}
+
+.fold h3 {
+  margin: 0;
+  font-size: var(--fs-card);
+  line-height: 1.3;
+}
+
+.fold-chevron {
+  flex: none;
+  inline-size: 1.25rem;
+  block-size: 1.25rem;
+  transition: rotate var(--duration-2) var(--ease);
+}
+
+.fold[open] .fold-chevron {
+  rotate: 180deg;
+}
+
+.fold-body {
+  padding-block: var(--space-2) var(--space-6);
+  padding-inline: var(--space-2);
+  color: var(--ink-2);
+}
+
+.fold-lead {
+  max-inline-size: var(--measure);
+  margin-block: 0 var(--space-5);
+}
+
+.fold dl {
+  display: grid;
+  gap: var(--space-5) var(--space-7);
+  margin: 0;
+}
+
+.fold dt {
+  color: var(--ink);
+  font-weight: 650;
+}
+
+.fold dd {
+  margin: var(--space-1) 0 0;
+}
+
+.fold-foot {
+  margin-block: var(--space-5) 0;
+  color: var(--ink-3);
+  font-size: var(--fs-small);
+}
+
+@media (min-width: 48rem) {
+  .fold dl {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

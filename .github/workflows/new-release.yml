@@ -1,0 +1,65 @@
+# Sees to it that the site shows every new release of HomeSM by itself. Twice
+# an hour it reads the list of stable releases, the one every home reads, and
+# the Download page as a visitor gets it. When the page does not link to the
+# files of the release on the list, it starts "deploy", which reads that list,
+# builds every page anew and publishes it. Nothing is changed by hand for a
+# release, and no other repository needs a key to this one.
+#
+# A file of its own, because a run that only looks must not stand in the queue
+# of "deploy", where it would push out a merge that waits. It is off until the
+# repository's variable DEPLOY_ON is "true", as "deploy" is.
+name: new release
+
+on:
+  schedule:
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: new-release
+  cancel-in-progress: false
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  look:
+    name: does the site show the newest release
+    if: ${{ vars.DEPLOY_ON == 'true' && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      # To start "deploy", and to keep the schedules on (below).
+      actions: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      ADDRESS: ${{ vars.DEPLOY_ADDRESS }}
+      LIST: https://raw.githubusercontent.com/${{ github.repository_owner }}/homesm/updates/stable.json
+    steps:
+      - name: Compare the list of releases with the Download page
+        run: |
+          get() { curl --fail --silent --show-error --location --max-time 20 --retry 3 --retry-all-errors "$1"; }
+          version=$(get "$LIST" | jq -r .version)
+          if [[ ! "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+            echo "::error::The list of stable releases names no version."
+            exit 1
+          fi
+          page=$(get "${ADDRESS%/}/download/")
+          if [[ "$page" == *"/releases/download/v$version/"* ]]; then
+            echo "The site shows HomeSM $version, the newest release."
+          else
+            gh workflow run deploy.yml --ref main
+            echo "HomeSM $version is out and not yet on the site: \"deploy\" is started." | tee -a "$GITHUB_STEP_SUMMARY"
+          fi
+
+      # GitHub switches a public repository's schedules off after 60 days
+      # without a commit. Switching them on again starts that count anew.
+      - name: Keep the schedules on
+        if: ${{ !cancelled() }}
+        run: |
+          gh workflow enable new-release.yml
+          gh workflow enable deploy.yml

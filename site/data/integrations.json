@@ -1,0 +1,347 @@
+[
+  {
+    "id": "zigbee",
+    "name": "Zigbee",
+    "category": "network",
+    "docs": "/docs/modules/zigbee/",
+    "public": true
+  },
+  {
+    "id": "zwave",
+    "name": "Z-Wave",
+    "category": "network",
+    "docs": "/docs/modules/zwave/",
+    "public": true
+  },
+  {
+    "id": "matter",
+    "name": "Matter",
+    "category": "network",
+    "docs": "/docs/modules/matter/",
+    "public": true
+  },
+  {
+    "id": "thread",
+    "name": "Thread",
+    "category": "network",
+    "docs": "/docs/modules/thread/",
+    "public": true
+  },
+  {
+    "id": "bluetooth",
+    "name": "Bluetooth",
+    "category": "network",
+    "docs": "/docs/modules/bluetooth/",
+    "public": true
+  },
+  {
+    "id": "mqttsm",
+    "name": "MQTT broker",
+    "category": "network",
+    "docs": "/docs/modules/mqttsm/",
+    "public": true
+  },
+  {
+    "id": "mqtt",
+    "name": "MQTT devices",
+    "category": "network",
+    "docs": "/docs/modules/mqtt/",
+    "public": true
+  },
+  {
+    "id": "described",
+    "name": "Described devices",
+    "category": "network",
+    "docs": "/docs/modules/described/",
+    "public": true
+  },
+  {
+    "id": "hub",
+    "name": "SMHUB hardware",
+    "category": "system",
+    "docs": "/docs/modules/hub/",
+    "public": true
+  },
+  {
+    "id": "smlight",
+    "name": "SMLIGHT devices",
+    "category": "it",
+    "docs": "/docs/modules/smlight/",
+    "public": true
+  },
+  {
+    "id": "wled",
+    "name": "WLED",
+    "category": "brand",
+    "docs": "/docs/modules/wled/",
+    "public": true
+  },
+  {
+    "id": "shelly",
+    "name": "Shelly",
+    "category": "brand",
+    "docs": "/docs/modules/shelly/",
+    "public": true
+  },
+  {
+    "id": "esphome",
+    "name": "ESPHome",
+    "category": "brand",
+    "docs": "/docs/modules/esphome/",
+    "public": true
+  },
+  {
+    "id": "tasmota",
+    "name": "Tasmota",
+    "category": "brand",
+    "docs": "/docs/modules/tasmota/",
+    "public": true
+  },
+  {
+    "id": "hue",
+    "name": "Philips Hue",
+    "category": "brand",
+    "docs": "/docs/modules/hue/",
+    "public": true
+  },
+  {
+    "id": "tplink",
+    "name": "TP-Link Kasa and Tapo",
+    "category": "brand",
+    "docs": "/docs/modules/tplink/",
+    "public": true
+  },
+  {
+    "id": "broadlink",
+    "name": "Broadlink",
+    "category": "brand",
+    "docs": "/docs/modules/broadlink/",
+    "public": true
+  },
+  {
+    "id": "camera",
+    "name": "Cameras",
+    "category": "brand",
+    "docs": "/docs/modules/camera/",
+    "public": true
+  },
+  {
+    "id": "fritz",
+    "name": "FRITZ!Box",
+    "category": "it",
+    "docs": "/docs/modules/fritz/",
+    "public": true
+  },
+  {
+    "id": "unifi",
+    "name": "UniFi",
+    "category": "it",
+    "docs": "/docs/modules/unifi/",
+    "public": true
+  },
+  {
+    "id": "servers",
+    "name": "Home servers",
+    "category": "it",
+    "docs": "/docs/modules/servers/",
+    "public": true
+  },
+  {
+    "id": "nettools",
+    "name": "Network tools",
+    "category": "it",
+    "docs": "/docs/modules/nettools/",
+    "public": true
+  },
+  {
+    "id": "printer",
+    "name": "Printers",
+    "category": "it",
+    "docs": "/docs/modules/printer/",
+    "public": true
+  },
+  {
+    "id": "phones",
+    "name": "Phones on the Wi-Fi",
+    "category": "system",
+    "docs": "/docs/modules/phones/",
+    "public": true
+  },
+  {
+    "id": "upnp",
+    "name": "UPnP and Sonos",
+    "category": "media",
+    "docs": "/docs/modules/upnp/",
+    "public": true
+  },
+  {
+    "id": "cast",
+    "name": "Google Cast",
+    "category": "media",
+    "docs": "/docs/modules/cast/",
+    "public": true
+  },
+  {
+    "id": "tv",
+    "name": "TVs",
+    "category": "media",
+    "docs": "/docs/modules/tv/",
+    "public": true
+  },
+  {
+    "id": "spotify",
+    "name": "Spotify",
+    "category": "media",
+    "docs": "/docs/modules/spotify/",
+    "public": false,
+    "reason": "Waits for the project's registration with the maker"
+  },
+  {
+    "id": "p1",
+    "name": "P1 smart meters",
+    "category": "energy",
+    "docs": "/docs/modules/p1/",
+    "public": true
+  },
+  {
+    "id": "solar",
+    "name": "Solar and batteries",
+    "category": "energy",
+    "docs": "/docs/modules/solar/",
+    "public": true
+  },
+  {
+    "id": "charging",
+    "name": "EV chargers",
+    "category": "energy",
+    "docs": "/docs/modules/charging/",
+    "public": true
+  },
+  {
+    "id": "cars",
+    "name": "Cars",
+    "category": "energy",
+    "docs": "/docs/modules/cars/",
+    "public": false,
+    "reason": "On hold; the plan does not list it as built"
+  },
+  {
+    "id": "influxdb",
+    "name": "InfluxDB export",
+    "category": "it",
+    "docs": "/docs/modules/influxdb/",
+    "public": true
+  },
+  {
+    "id": "online",
+    "name": "Online services",
+    "category": "services",
+    "docs": "/docs/modules/online/",
+    "public": true
+  },
+  {
+    "id": "calsync",
+    "name": "Calendars",
+    "category": "services",
+    "docs": "/docs/modules/calsync/",
+    "public": true
+  },
+  {
+    "id": "messages",
+    "name": "Messages",
+    "category": "notify",
+    "docs": "/docs/modules/messages/",
+    "public": true
+  },
+  {
+    "id": "alexa",
+    "name": "Alexa Devices",
+    "category": "notify",
+    "docs": "/docs/modules/alexa/",
+    "public": false,
+    "reason": "Signs in as the maker's own app does; no public interface; legal check first"
+  },
+  {
+    "id": "tuya",
+    "name": "Tuya (Smart Life)",
+    "category": "brand",
+    "docs": "/docs/modules/tuya/",
+    "public": false,
+    "reason": "Waits for the project's registration with the maker; terms of device sharing not found"
+  },
+  {
+    "id": "smartthings",
+    "name": "SmartThings",
+    "category": "brand",
+    "docs": "/docs/modules/smartthings/",
+    "public": false,
+    "reason": "Waits for the project's registration with the maker"
+  },
+  {
+    "id": "homeconnect",
+    "name": "Home Connect",
+    "category": "brand",
+    "docs": "/docs/modules/homeconnect/",
+    "public": false,
+    "reason": "Waits for the project's registration with the maker"
+  },
+  {
+    "id": "thinq",
+    "name": "LG ThinQ",
+    "category": "brand",
+    "docs": "/docs/modules/thinq/",
+    "public": false,
+    "reason": "The maker's terms are for the project to confirm"
+  },
+  {
+    "id": "ring",
+    "name": "Ring",
+    "category": "brand",
+    "docs": "/docs/modules/ring/",
+    "public": false,
+    "reason": "Signs in as the maker's own app does; no public interface; legal check first"
+  },
+  {
+    "id": "roborock",
+    "name": "Roborock",
+    "category": "brand",
+    "docs": "/docs/modules/roborock/",
+    "public": false,
+    "reason": "Signs in as the maker's own app does; no public interface; legal check first"
+  },
+  {
+    "id": "commands",
+    "name": "Commands",
+    "category": "system",
+    "docs": "/docs/modules/commands/",
+    "public": true
+  },
+  {
+    "id": "homes",
+    "name": "Other homes",
+    "category": "system",
+    "docs": "/docs/modules/homes/",
+    "public": true
+  },
+  {
+    "id": "tailscale",
+    "name": "Tailscale",
+    "category": "it",
+    "docs": "/docs/modules/tailscale/",
+    "public": true
+  },
+  {
+    "id": "wireguard",
+    "name": "WireGuard VPN",
+    "category": "it",
+    "docs": "/docs/modules/wireguard/",
+    "public": true
+  },
+  {
+    "id": "ddns",
+    "name": "Dynamic DNS",
+    "category": "it",
+    "docs": "/docs/modules/ddns/",
+    "public": true
+  }
+]

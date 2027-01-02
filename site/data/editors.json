@@ -1,0 +1,29 @@
+[
+  {
+    "id": "home",
+    "count": 26,
+    "counted": "the types of card the gallery of the home screen’s editor offers (Add a card, Every kind of card): 24 always (device, room, group, graph, gauge, forecast, button, media, thermostat, list, text, energy, clock, activity, today, chores, radar, map, agenda, camera, plan, picture, web, marketplace), chat while chat is on, and filter with More options",
+    "source": "ui/src/home/edit/types.ts in the homesm repository at main 61adad5a: TYPES, CHAT_TYPE and MORE_TYPES",
+    "asOf": "2027-01-01",
+    "plus": true
+  },
+  {
+    "id": "rules",
+    "count": 54,
+    "triggers": 15,
+    "conditions": 13,
+    "steps": 26,
+    "blocks": 13,
+    "counted": "the kinds the rule editor offers to add, the advanced ones and those of chat included: 15 triggers (TRIGGER_KINDS), 13 conditions (COND_KINDS) and 26 steps (STEP_KINDS); the ready-made blocks are BLOCKS (10, and 3 of chat while chat is on)",
+    "source": "ui/src/editor/kinds.ts (TRIGGER_KINDS, STEP_KINDS), ui/src/editor/say.tsx (COND_KINDS) and ui/src/editor/blocks.ts (BLOCKS, CHAT_BLOCKS) in the homesm repository at main f9e86fa5",
+    "asOf": "2026-12-28"
+  },
+  {
+    "id": "plan",
+    "count": 23,
+    "tools": 7,
+    "counted": "the pieces of furniture the plan editor offers (PIECES: bed, bedside cabinet, wardrobe, sofa, table, chair, TV, laptop, printer, network hub, mailbox, skylight, bicycle, motorbike, kitchen unit, sink, toilet, bathtub, shower, heater, plant, lamp, car), 23 seen in the editor of the staged house; and its drawing tools (TOOLS without Select: room, wall, door, window, furniture, text, hatched area)",
+    "source": "ui/src/plan/model.ts (PIECES) and ui/src/plan/PlanPage.tsx (TOOLS) in the homesm repository at main f9e86fa5",
+    "asOf": "2026-12-28"
+  }
+]

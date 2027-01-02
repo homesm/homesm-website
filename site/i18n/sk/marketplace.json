@@ -1,0 +1,146 @@
+{
+  "meta": {
+    "title": "Integrácie a trhovisko",
+    "description": "Ako HomeSM pripája vaše zariadenia pomocou zabudovaných integrácií, čo je trhovisko, ako z neho niečo nainštalovať a ako sa podeliť o to, čo ste vytvorili."
+  },
+  "hero": {
+    "eyebrow": "Trhovisko",
+    "title": "Mnohé je už zabudované a každý môže pridať niečo svoje.",
+    "lead": "Integrácie pripájajú vaše zariadenia a služby. Sú súčasťou HomeSM, takže netreba nič hľadať ani inštalovať. Trhovisko je otvorené pre všetkých: podeľte sa o to, čo ste vytvorili, a používajte to, čo vytvorili iní."
+  },
+  "parts": {
+    "eyebrow": "Dve časti",
+    "title": "Zabudované alebo z trhoviska.",
+    "questions": {
+      "what": "Čo to je",
+      "who": "Kto to tvorí",
+      "run": "Ako to beží",
+      "get": "Ako to získate",
+      "update": "Ako sa to aktualizuje"
+    },
+    "builtin": {
+      "title": "Zabudované integrácie",
+      "what": "Časť HomeSM, ktorá komunikuje s jedným druhom zariadení alebo služieb: s bezdrôtovým štandardom, ako je Bluetooth, so svetlami jedného výrobcu alebo s online kalendárom.",
+      "who": "Projekt HomeSM. Sú v každom vydaní.",
+      "run": "Každá je samostatný malý program a beží, len keď je zapnutá. Ak jedna zlyhá, vaše pravidlá aj aplikácia fungujú ďalej.",
+      "get": "Už tam sú. Vyberte zariadenie, ktoré chcete pridať, a HomeSM zapne, čo je potrebné.",
+      "update": "Spolu s HomeSM."
+    },
+    "market": {
+      "title": "Trhovisko",
+      "what": "Užitočné veci vytvorené pre iných: aplikácia, popis zariadenia alebo hotové pravidlo.",
+      "who": "Ktokoľvek. Pri každej položke je uvedené, kto ju vytvoril a či pochádza od HomeSM alebo od komunity.",
+      "run": "Popis alebo recept si HomeSM prečíta a prácu urobí sám. Aplikácia z trhoviska je program, ktorý beží popri HomeSM.",
+      "get": "V aplikácii otvorte {path}, vyberte položku a stlačte {install}.",
+      "update": "Aplikácia ponúkne novú verziu a rozhodnutie je na vás."
+    }
+  },
+  "builtin": {
+    "eyebrow": "Zabudované",
+    "title": "Jeden štandard, veľa výrobcov.",
+    "lead": "Zariadenie, ktoré podporuje spoločný štandard, ako je Matter, Zigbee, {zwave} alebo MQTT, nepotrebuje vlastnú integráciu, nech ho vyrobil ktokoľvek. Zariadenia a služby, ktoré hovoria vlastným jazykom, tu svoju integráciu majú.",
+    "groups": {
+      "standards": "Štandardy",
+      "home": "V domácnosti",
+      "media": "Hudba a televízia",
+      "energy": "Energia",
+      "network": "Vaša sieť",
+      "services": "Služby"
+    },
+    "kinds": {
+      "lights": "Svetlá a LED pásy",
+      "plugs": "Zásuvky a vypínače",
+      "sensors": "Senzory",
+      "cameras": "Kamery",
+      "infrared": "Infračervené ovládače",
+      "speakers": "Reproduktory",
+      "tvs": "Televízory",
+      "music": "Hudobné zbierky",
+      "solar": "Solárne meniče",
+      "batteries": "Domáce batérie",
+      "meters": "Inteligentné elektromery",
+      "chargers": "Nabíjacie stanice pre autá",
+      "routers": "Routery",
+      "servers": "Domáce servery",
+      "printers": "Tlačiarne",
+      "vpn": "VPN",
+      "presence": "Telefóny na Wi-Fi",
+      "calendars": "Kalendáre",
+      "weather": "Počasie",
+      "prices": "Ceny elektriny",
+      "messages": "Posielanie správ",
+      "radio": "Rozhlasové stanice"
+    },
+    "more": "[Dokumentácia](docs) uvádza výrobcov a modely a hovorí, ako každý z nich pripojiť.",
+    "later": "Niekoľko ďalších je hotových a otvorí sa neskôr: niektoré čakajú na registráciu u výrobcu, iné na kontrolu jeho podmienok."
+  },
+  "market": {
+    "eyebrow": "Z trhoviska",
+    "title": "Naučte svoj domov niečo nové.",
+    "lead": "Popisy a recepty sú informácie, ktoré HomeSM číta. Aplikácia z trhoviska je program od niekoho iného: inštalujte ju, len ak dôverujete tomu, kto ju vytvoril.",
+    "descriptions": {
+      "title": "Popisy zariadení",
+      "text": "Pridajú zariadenie, ktoré HomeSM ešte nepozná. Popis hovorí, ako zariadenie čítať a ovládať cez domácu sieť.",
+      "example": "Napríklad: merač energie v rozvádzači."
+    },
+    "recipes": {
+      "title": "Recepty",
+      "text": "Recept je pravidlo s prázdnymi miestami. Doplňte vlastné svetlá, senzory a časy a bude fungovať aj u vás doma.",
+      "example": "Napríklad: svetlo sa rozsvieti, keď sa niekto pohne."
+    },
+    "code": {
+      "title": "Aplikácie",
+      "text": "Programy, ktoré napísali iní a ktoré pridávajú zariadenia do vašej domácnosti. Aplikácia môže na vašej centrále alebo počítači všetko, čo môže HomeSM, a HomeSM vám to povie skôr, než ju nainštalujete. Aplikácie bežia na 64-bitovom Linuxe, napríklad na SMHUB alebo Raspberry Pi."
+    }
+  },
+  "how": {
+    "eyebrow": "Ako to funguje",
+    "title": "Z jednej domácnosti do všetkých ostatných.",
+    "lead": "Trhovisko je verejný zoznam na GitHube. Nie sú v ňom žiadne platby a na inštaláciu nepotrebujete účet.",
+    "make": {
+      "title": "Tvorba",
+      "text": "V aplikácii popíšte zariadenie alebo zostavte pravidlo a vyskúšajte to doma."
+    },
+    "share": {
+      "title": "Zdieľanie",
+      "text": "Stlačte {share}. Aplikácia položku skontroluje a otvorí na GitHube už vyplnený formulár. Zaškrtnite políčko a odošlite ho."
+    },
+    "review": {
+      "title": "Kontrola",
+      "text": "Rozhoduje automatická kontrola. Ak niečo nie je v poriadku, pod vaším formulárom napíše, čo treba opraviť."
+    },
+    "publish": {
+      "title": "Zverejnenie",
+      "text": "Položka sa objaví na trhovisku s vaším menom."
+    },
+    "install": {
+      "title": "Inštalácia",
+      "text": "Správca domácnosti ju vyberie v aplikácii. Domácnosť súbor ešte raz skontroluje a položku pridá."
+    },
+    "repo": "Repozitár trhoviska",
+    "hood": "Vaša domácnosť stiahne súbor položky z adresy, ktorú uvádza katalóg, prečíta z neho najviac toľko, koľko udáva jeho veľkosť, a nepoužije z neho nič, ak sa jeho SHA-256 a dĺžka nezhodujú s katalógom. Archív číta v pamäti a nikdy ho nerozbaľuje. Popis kontroluje modul pre popísané zariadenia, ktorý odmietne protokol, ktorý nespracúva, napríklad Zigbee alebo Matter. Recept prejde kontrolou, ktorou prechádza každé pravidlo. Domácnosť si zaznamená každý súbor, ktorý nainštalovala, takže aktualizácia alebo odstránenie sa dotkne len tých, a čo ste zmenili sami, zostáva vaše.",
+    "formats": "Ako sa položka píše: [formát trhoviska](marketplace) a [popisy zariadení](descriptions)."
+  },
+  "own": {
+    "eyebrow": "Vytvorte niečo vlastné",
+    "title": "Pridajte, čo chýba.",
+    "lead": "Svoju cestu si nájde každý, od vyplnenia krátkeho súboru až po napísanie programu.",
+    "describe": {
+      "title": "Popíšte zariadenie",
+      "text": "Bez programovania. Pre zariadenie vo vašej sieti, ktoré hovorí HTTP, MQTT alebo Modbus. O popis sa môžete podeliť na trhovisku."
+    },
+    "program": {
+      "title": "Pripojte svoj program",
+      "text": "V akomkoľvek programovacom jazyku. Program ohlási svoje zariadenia cez MQTT a tie sa v aplikácii objavia ako všetky ostatné."
+    },
+    "module": {
+      "title": "Napíšte integráciu",
+      "text": "Pre novú rodinu zariadení, s našou sadou pre moduly. Používajte ju vo vlastnej domácnosti alebo ju zdieľajte na trhovisku ako aplikáciu."
+    },
+    "api": {
+      "title": "Používajte API",
+      "text": "Váš skript alebo nástroj číta a ovláda domácnosť len s právami, ktoré mu dáte."
+    },
+    "guide": "Všetky spôsoby krok za krokom"
+  }
+}

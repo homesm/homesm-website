@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "title": "Descărcare",
+    "description": "Unde rulează HomeSM, ce descarci, de ce hardware are nevoie și cum verifici o descărcare."
+  },
+  "hero": {
+    "eyebrow": "Descărcare",
+    "title": "Merge pe ce ai deja",
+    "lead": "O singură arhivă conține tot HomeSM: programul, programele sale radio și aplicația web, fără alt software de instalat. Pune-l pe un hub sau pe un calculator pe care îl ai deja și deschide-ți casa în browser. Nu ai nevoie de niciun cont. Pe un Mac, programele radio urmează să vină.",
+    "version": "Versiunea {version}",
+    "released": "Lansată pe {date}",
+    "notes": "Note de versiune",
+    "notYet": "Prima versiune publică este în pregătire. [Ghidul de instalare](install) arată cum se va instala."
+  },
+  "platforms": {
+    "eyebrow": "Platforme",
+    "title": "Alege-ți platforma",
+    "lead": "Alege una ca să vezi ce descarci, pașii și ce este diferit acolo.",
+    "elsewhere": "Ești pe telefon? Deschide-ți casa în browserul telefonului. HomeSM însuși rulează pe fiecare platformă marcată aici cu {ready}, inclusiv pe un telefon Android vechi.",
+    "label": "Platforme",
+    "yours": "Sistemul tău",
+    "get": "Ce descarci",
+    "file": "Fișier",
+    "size": "Mărime",
+    "download": "Descarcă",
+    "github": "Descarcă de pe {github}",
+    "sizes": "Mărimile fișierelor construite pe {date}; fișierele publicate pot fi diferite.",
+    "steps": "Pași",
+    "different": "Ce este diferit aici",
+    "guide": "Toate comenzile din ghidul de instalare",
+    "docs": "Mai multe în Rularea HomeSM",
+    "image": "O imagine minimă pentru x86-64 și ARM pe 64 de biți, în registrul public GitHub cu fiecare versiune.",
+    "imageLink": "Vezi comanda",
+    "nothing": "Nimic de descărcat. Panoul de perete este aplicația web, deschisă în browserul tabletei.",
+    "later": "Alte platforme"
+  },
+  "docker": {
+    "eyebrow": "Containere",
+    "title": "Rulează-l în Docker",
+    "lead": "O imagine minimă: HomeSM și aplicația sa web, nimic altceva, nici măcar un shell. Rulează ca utilizator obișnuit și îți păstrează casa într-un volum.",
+    "registry": "Fiecare versiune publică imaginea în registrul public GitHub, începând cu prima. Nu ai nevoie de cont ca să o descarci.",
+    "label": "Comanda Docker",
+    "image": "{image} este cea mai nouă imagine stabilă. Casa ta este păstrată în volumul {volume}, care rămâne și după container.",
+    "network": "În spatele unui port publicat, HomeSM nu aude dispozitivele care se anunță singure. Pe un aparat Linux, {host} în locul lui {port} rezolvă asta.",
+    "more": "Rularea HomeSM în Docker"
+  },
+  "hardware": {
+    "eyebrow": "Hardware",
+    "title": "Aparatele pe care rulează",
+    "lead": "Ajunge un hub mic, un calculator sau un telefon vechi pe care îl ai deja.",
+    "caption": "Aparatele pe care rulează HomeSM",
+    "machine": "Aparat",
+    "chip": "Cip",
+    "memory": "Memorie",
+    "none": "Nespecificat",
+    "radios": "De ce are nevoie un radio",
+    "radiosLead": "HomeSM ajunge la dispozitive printr-un radio: unul integrat în hub, un stick USB sau un coordonator din rețeaua ta. Pe Android este mereu cel din rețeaua ta. Dispozitivele pe Wi-Fi și Ethernet nu au nevoie de nimic în plus.",
+    "linux": "Thread și configurarea dispozitivelor Matter prin Bluetooth au nevoie de Linux."
+  },
+  "box": {
+    "eyebrow": "În cutie",
+    "title": "Ce este în cutie",
+    "lead": "O singură arhivă conține totul. Fără cont și fără cloud.",
+    "core": {
+      "title": "Nucleul",
+      "text": "Un singur program îți ține casa: dispozitive, camere, reguli, persoane și drepturile lor, istoric și backupuri."
+    },
+    "app": {
+      "title": "Aplicația web",
+      "text": "Aplicația pentru orice ecran, servită de nucleu. Deschide-o în browserul telefonului, tabletei sau calculatorului."
+    },
+    "radios": {
+      "title": "Programele radio",
+      "text": "Zigbee, Z-Wave, Matter și Thread, plus Tailscale și WireGuard ca să ajungi la casa ta când nu ești acolo. Fiecare rulează ca program separat, iar unul care se oprește este pornit din nou. Versiunea pentru Mac nu le are încă."
+    },
+    "account": {
+      "title": "Fără cont",
+      "text": "Îți configurezi casa pe propriul aparat. Prima persoană pe care o creezi este administratorul ei."
+    },
+    "cloud": {
+      "title": "Fără cloud",
+      "text": "Casa ta rulează pe aparatul tău și continuă să funcționeze cu internetul deconectat."
+    },
+    "updates": {
+      "title": "Actualizări",
+      "text": "HomeSM te anunță când apare o versiune nouă: ce este nou, cât se descarcă și cam cât durează. Nu se instalează nimic până nu apeși „Actualizează”. Atunci HomeSM face un backup al casei tale, instalează versiunea și repornește. Pe Android se descarcă aplicația nouă, iar Android te întreabă înainte să o instaleze."
+    }
+  },
+  "verify": {
+    "eyebrow": "Sume de control",
+    "title": "Verifică descărcarea",
+    "lead": "Fiecare versiune listează suma de control a fiecărui fișier în {sums}, lângă fișiere. În folderul descărcării, rulează:",
+    "label": "Verifică sumele de control",
+    "ok": "Scrie {ok} lângă fiecare fișier care se potrivește.",
+    "windows": "Pe Windows, PowerShell arată suma de control a unui fișier. Compar-o cu rândul fișierului din {sums}.",
+    "windowsLabel": "Suma de control a unui fișier pe Windows",
+    "origin": "GitHub înregistrează și unde a fost construit fiecare fișier. Cu instrumentul în linie de comandă al GitHub poți verifica dacă un fișier a fost făcut din codul sursă al HomeSM, de workflow-ul său de lansare:",
+    "originLabel": "Verifică unde a fost construit un fișier",
+    "updates": "Când HomeSM instalează singur o actualizare, nu ai nevoie de nimic din toate acestea: ia fișierul doar din propriul depozit de pe GitHub, îi verifică suma de control SHA-512 și nu instalează nimic care nu se potrivește."
+  },
+  "needs": {
+    "eyebrow": "Cerințe",
+    "title": "Memoria și spațiul de care are nevoie",
+    "lead": "O casă întreagă ocupă mai puțin de {memory} de memorie, iar un program pe care nu îl folosești nu se încarcă. Un sistem deschis tipic de automatizare a casei cere un aparat cu {gb} sau mai mult{note}.",
+    "memory": "Memoria unei case întregi, cu toate programele radio pornite",
+    "disk": "Spațiul pe disc, cu toate programele radio",
+    "download": "Descărcarea, în funcție de sistem"
+  }
+}

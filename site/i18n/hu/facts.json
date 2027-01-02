@@ -1,0 +1,283 @@
+{
+  "platforms": {
+    "smhub": {
+      "name": "SMHUB",
+      "note": "A referencia-hub. A HomeSM alkalmazásként fut rajta.",
+      "steps": [
+        "Kapcsold be az SMHUB-ot.",
+        "Az oldalán nyisd meg az Alkalmazásokat, és telepítsd a HomeSM-et.",
+        "Nyisd meg ezt a címet: {address}, és állítsd be az otthonodat."
+      ],
+      "different": "A HomeSM a hub saját oldalai mellett válaszol, ezen a porton: {port}, és a hubbal együtt indul. Ha a hubon zeesm vagy Zigbee2MQTT fut, előbb kapcsold ki az Alkalmazásokban: a HomeSM ugyanazt a Zigbee-rádiót használja."
+    },
+    "linux-x86-64": {
+      "name": "Linux, x86-64",
+      "note": "Egyetlen archívum, függőségek nélkül.",
+      "steps": [
+        "Csomagold ki az archívumot az /opt mappába.",
+        "Hozd létre a homesm rendszerfelhasználót.",
+        "Másold be a két systemd unitot, és indítsd el őket.",
+        "Nyisd meg ezt a címet: {address}."
+      ],
+      "different": "A rádióprogramok benne vannak az archívumban. A HomeSM-et systemd nélkül bármely szolgáltatáskezelő elindíthatja. Ha csak kipróbálnád, csomagold ki az archívumot, és kattints duplán a homesm fájlra."
+    },
+    "windows-x64": {
+      "name": "Windows, x64",
+      "note": "Kicsomagolod és futtatod: egyetlen program, telepítő nélkül.",
+      "steps": [
+        "Csomagold ki a zip-fájlt.",
+        "Kattints duplán a homesm.exe fájlra.",
+        "A böngésződ megnyitja ezt a címet: {address}."
+      ],
+      "different": "Eleinte a HomeSM csak ezen a PC-n válaszol. Indítsd így: {command}, és az otthoni telefonok és tabletek is meg tudják nyitni. Nincs saját ablaka: az ikonja az óra mellett jelenik meg, és a menüjéből nyithatod meg vagy zárhatod be a HomeSM-et. Az első indításkor megkérdezi, hogy a Windows indulásakor magától elinduljon-e, így az otthonod a PC újraindulása után ismét elérhető lesz. Csak addig fut, amíg be vagy jelentkezve a Windowsba. Nincs telepítő, és nincs szolgáltatás. Az otthonod a program melletti adatmappában van, és a modulok memóriakorlát nélkül futnak. A Threadhez, valamint a Matter-eszközök Bluetoothon keresztüli beállításához Linux kell."
+    },
+    "docker-x86-64": {
+      "name": "Docker",
+      "note": "Minimális image x86-64-re és 64 bites ARM-re, amely minden kiadással megjelenik a GitHubon.",
+      "steps": [
+        "Töltsd le az image-et a GitHub registryjéből.",
+        "Futtasd egy kötettel az otthonod adatai számára.",
+        "Nyisd meg ezt a címet: {address}."
+      ],
+      "different": "Az image a HomeSM-en kívül semmit sem tartalmaz, még shellt sem, és közönséges felhasználóként fut. A HomeSM-et itt is az alkalmazásból frissíted: az új verzió a kötetbe kerül, az otthonod mellé. Közzétett port mögött a HomeSM nem hallja a magukat bejelentő eszközöket; Linuxon a host hálózati mód ezt megoldja."
+    },
+    "linux-arm64": {
+      "name": "Linux, 64 bites ARM",
+      "note": "Egyetlen archívum 64 bites ARM-re, például egy Raspberry Pi 3-ra, 4-re vagy 5-re, a rádióprogramokkal együtt."
+    },
+    "linux-armv7": {
+      "name": "Linux, 32 bites ARM",
+      "note": "Egyetlen archívum 32 bites ARM-re, például egy régebbi Raspberry Pi-re, a rádióprogramokkal együtt."
+    },
+    "riscv-generic": {
+      "name": "Linux, RISC-V",
+      "note": "Egyetlen archívum 64 bites RISC-V kártyákhoz, például egy Milk-V Duo S-hez, a rádióprogramokkal együtt."
+    },
+    "macos": {
+      "name": "macOS",
+      "note": "Build Apple chipes és Intel processzoros Macekhez. A rádióprogramok még hátravannak.",
+      "steps": [
+        "Csomagold ki az archívumot.",
+        "Engedélyezd egyszer a programot a Terminálban, ahogy a README-je leírja, és indítsd el a homesm programot.",
+        "A böngésződ megnyitja ezt a címet: {address}."
+      ],
+      "different": "A Mac-buildben még nincs Zigbee, Z-Wave, Matter, Thread, Tailscale és WireGuard; a hálózatodon lévő eszközök működnek. A macOS az első alkalommal megkér, hogy engedélyezd a programot. Az otthonod a program melletti adatmappában van, és egyetlen mentési fájllal bármely más gépre átköltöztetheted."
+    },
+    "android-hub": {
+      "name": "Androidos telefon vagy tablet",
+      "note": "A HomeSM Server alkalmazással egy androidos telefon vagy tablet, Android 8-tól akár egy régi is, az otthonod hubja lesz. A rádiói a hálózaton vannak, például egy SLZB; az USB-stickeket és a Bluetootht nem éri el."
+    },
+    "wall-panel": {
+      "name": "Androidos tablet fali panelként",
+      "note": "A tablet böngészőjében, a ?panel végződéssel. Nincs mit telepíteni.",
+      "steps": [
+        "Jelentkezz be a tableten.",
+        "Nyisd meg ezt: „Beállítások › Ez a böngésző › Fali panel”, és koppints erre: „Legyen ez fali panel”.",
+        "Vagy nyisd meg az otthonod címét, a végére írva: ?panel."
+      ],
+      "different": "A panel a kezdőképernyő egy oldalát mutatja, nagyobb gombokkal és menük nélkül. Bekapcsolva tartja a képernyőt, és éjjel elsötétíti. A kilépéshez tartsd nyomva két másodpercig a sarokban lévő lakatot."
+    }
+  },
+  "boards": {
+    "smhub-nano": { "note": "Egy beépített rádió. Ugyanaz a chip és rendszer, mint az SMHUB Essentialsben." },
+    "smhub-essentials": { "note": "Beépített Zigbee- és Thread-rádió, és egy foglalat a Z-Wave-hez." },
+    "milk-v-duo-s": {
+      "note": "Ugyanaz a chip, mint az SMHUB-ban."
+    },
+    "luckfox-pico-ultra": {
+      "note": "Apró kártya 32 bites ARM processzorral."
+    },
+    "laptop": {
+      "name": "Laptop",
+      "note": "Linux vagy Windows, 64 bites. Olyan, amely otthon folyamatosan be van kapcsolva."
+    },
+    "pc": {
+      "name": "PC",
+      "note": "Linux vagy Windows, 64 bites. Asztali PC, amely otthon folyamatosan be van kapcsolva."
+    },
+    "mini-pc": {
+      "name": "Mini PC",
+      "note": "Linux vagy Windows, 64 bites. Kicsi és csendes, folyamatos működésre készült."
+    },
+    "single-board": {
+      "name": "Egylapos számítógép"
+    },
+    "android-tablet": {
+      "name": "Androidos telefon vagy tablet",
+      "note": "Maga a HomeSM egy androidos telefonon vagy tableten, akár egy régin is."
+    },
+    "macbook": {
+      "note": "macOS Apple chippel."
+    }
+  },
+  "footprint": {
+    "core": { "label": "Mag" },
+    "zigbee": { "label": "Zigbee" },
+    "matter": { "label": "Matter" },
+    "zwave": { "label": "Z-Wave" },
+    "thread": { "label": "Thread" },
+    "tailscale": { "label": "Tailscale" },
+    "phones": { "label": "Telefonok" },
+    "all": { "label": "Mindez együtt" },
+    "values": {
+      "memory": "~{mb} MB"
+    }
+  },
+  "remote-access": {
+    "tailscale": {
+      "title": "Tailscale",
+      "what": "Kapcsold be a Beállítások menüben, majd hagyd jóvá a hubot a tailneteden.",
+      "how": "A HomeSM-nek saját Tailscale-kliense van, így a hubon nem fut Tailscale-alkalmazás. Egy SMHUB-on nagyjából {own} memóriát foglal, míg a Tailscale saját alkalmazása nagyjából {app}{note}. A Tailscale vezérlőszerveréhez és a Headscale-hez készült, és Headscale-lel tesztelték. A Tailscale 1.106-os vagy újabb verzióját futtató eszközökkel a Tailscale saját posztkvantum kézfogását használja."
+    },
+    "remote-link": {
+      "title": "Remote Link",
+      "what": "A magad beállította megoldások alternatívája: egykattintásos kapcsolat, amelyen még dolgozunk. Vele a világ bármely pontjáról eléred az otthonodat, posztkvantum biztonsággal. Tesztelésre már elérhető.",
+      "how": "Nyomd meg a „Az otthon összekapcsolása” gombot, erősítsd meg az e-mail-címedet, és az otthonod saját címet kap. A hub kimenő alagutakat nyit egy továbbító szerverhez, amely átengedi a forgalmat, és nem tudja elolvasni. A routeren semmit sem kell beállítani. A kapcsolatok a klasszikus mellett posztkvantum kulcscserét is használnak."
+    },
+    "wireguard": {
+      "title": "WireGuard",
+      "what": "Kapcsold a HomeSM-et egy saját WireGuard-szerverhez, és nyisd meg az otthonodat minden eszközről, amely hozzá csatlakozik.",
+      "how": "A HomeSM maga kapcsolódik a szerveredhez, és nyitva tartja az alagutat, így a routereden semmit sem kell megnyitni. Az alagút a HomeSM-en belül fut, a gépen már meglévő bármely VPN mellett, és alapból előre megosztott kulcs készül hozzá."
+    },
+    "ddns": {
+      "title": "Dinamikus DNS",
+      "what": "Érd el az otthonodat egy saját névvel, a routereden megnyitott porttal.",
+      "how": "Az otthonod megtartja a nevét, miközben az internetszolgáltatód által adott cím változik: DuckDNS, Cloudflare, deSEC, No-IP, Dynu vagy más szolgáltatás. Ezen az úton a HomeSM nem titkosítja az oldalát, ezért tegyél elé egy tanúsítvánnyal ellátott fordított proxyt, vagy válaszd valamelyik másik módot."
+    },
+    "own-vpn": {
+      "title": "Saját VPN",
+      "what": "Már használsz VPN-t? A HomeSM mögötte is működik.",
+      "how": "A HomeSM az otthoni hálózatodon válaszol, így bármely VPN, amely eléri a hálózatodat, a HomeSM-et is eléri."
+    }
+  },
+  "networks": {
+    "zigbee": {
+      "name": "Zigbee",
+      "gets": "Lámpák, konnektorok, érzékelők, gombok, redőnyök, termosztátok és radiátorszelepek, zárak, ventilátorok és szirénák, sok gyártótól.",
+      "needs": "Egy Zigbee-rádió a Texas Instruments vagy a Silicon Labs chipjével: az SMHUB-ba épített, egy USB-stick vagy egy hálózati koordinátor, például egy SLZB.",
+      "several": "Legfeljebb {networks} Zigbee-hálózat egymás mellett, rádiónként egy, összesen legfeljebb {devices} eszközzel."
+    },
+    "zwave": {
+      "name": "Z-Wave",
+      "gets": "Konnektorok, kapcsolók, fényerő-szabályozók, redőnyök, termosztátok, zárak, érzékelők és távirányítók, QR-kóddal hozzáadva.",
+      "needs": "Egy USB-s Z-Wave-vezérlő, vagy egy olyan, amelyet egy SLZB a hálózaton keresztül szolgál ki.",
+      "several": "Vezérlőnként egy Z-Wave-hálózat, több egymás mellett."
+    },
+    "matter": {
+      "name": "Matter",
+      "gets": "Matter logós eszközök Wi-Fin, Etherneten és Threaden keresztül, valamint más Matter-alkalmazásokból a beállítási kódjukkal megosztott eszközök. A tieidet is kóddal osztod meg velük.",
+      "needs": "A Wi-Fi-s és Ethernetes eszközökhöz semmi. Új eszközök beállításához Bluetooth-adapter Linuxon, a Threades eszközökhöz pedig Thread-rádió.",
+      "several": "Több Matter-hálózat, mindegyik saját kulcsokkal."
+    },
+    "thread": {
+      "name": "Thread",
+      "gets": "A HomeSM a Thread-határroutered, így a Threades Matter-eszközök csatlakoznak az otthonodhoz.",
+      "needs": "Egy Thread-rádió: az SMHUB-ba épített, egy ilyet kiszolgáló SLZB vagy egy USB-stick. A Threadhez Linux kell.",
+      "several": "Legfeljebb {networks} Thread-hálózat, rádiónként egy."
+    },
+    "bluetooth": {
+      "name": "Bluetooth",
+      "gets": "Sugárzó érzékelők és címkék, például a Xiaomi, a Govee, a Ruuvi és a SwitchBot termékei: hőmérők, ajtó-, mozgás- és szivárgásérzékelők, gombok, és címkék, amelyekből kiderül, ki van a közelben.",
+      "needs": "Bluetooth-adapter Linuxon, vagy Bluetooth-proxyk a hálózaton. Az SMHUB-nak saját van."
+    },
+    "wifi": {
+      "name": "Wi-Fi-s eszközök",
+      "gets": "Shelly, WLED, ESPHome, Tasmota, TP-Link Kasa és Tapo, tévék, hangszórók és kamerák a Wi-Fi-hálózatodon.",
+      "needs": "Semmi. Csak ugyanazon a hálózaton kell lenniük."
+    },
+    "ethernet": {
+      "name": "Ethernetes eszközök",
+      "gets": "Hue Bridge-ek, routerek, UniFi konzolok, NAS és szünetmentes táp, nyomtatók és más kábeles eszközök.",
+      "needs": "Semmi. Csak ugyanazon a hálózaton kell lenniük."
+    },
+    "mqtt": {
+      "name": "MQTT",
+      "gets": "A HomeSM saját MQTT-brókere, valamint azok az eszközök, amelyeket más programok MQTT-n jelentenek be, például a Zigbee2MQTT-hidak.",
+      "needs": "Semmi más. Használd a HomeSM saját brókerét, vagy egy már futó brókert."
+    },
+    "infrared": {
+      "name": "Infravörös",
+      "gets": "Tanítsd be a távirányítóid gombjait, és küldd őket az alkalmazásból és szabályokból. Broadlinkkel 433 és 315 MHz-es rádiós távirányítókat is.",
+      "needs": "Egy SMHUB Essentials vagy Premium infravörös adója, vagy egy Broadlink univerzális távirányító a hálózaton."
+    }
+  },
+  "integrations": {
+    "zigbee": { "summary": "Zigbee-s lámpák, konnektorok, érzékelők, gombok, redőnyök, termosztátok, zárak, ventilátorok és szirénák sok gyártótól." },
+    "zwave": { "summary": "Z-Wave-es konnektorok, kapcsolók, fényerő-szabályozók, redőnyök, termosztátok, zárak, érzékelők és távirányítók, SmartStarttal." },
+    "matter": { "summary": "Matter-eszközök Wi-Fin, Etherneten és Threaden keresztül." },
+    "thread": { "summary": "Thread-határrouter minden rádión, a Threades Matter-eszközökhöz." },
+    "bluetooth": { "summary": "Sugárzó Bluetooth-érzékelők, -jeladók és -címkék, például a Xiaomi, a Govee, a Ruuvi és a SwitchBot termékei, amelyeket a hub vagy Bluetooth-proxyk hallanak." },
+    "mqttsm": { "summary": "A HomeSM saját MQTT-brókere, ahol eszközök, hidak és más rendszerek találkoznak." },
+    "mqtt": { "summary": "Eszközök, amelyeket a Zigbee2MQTT, a Z-Wave JS UI, az OpenMQTTGateway, az ebusd és más programok MQTT-n jelentenek be." },
+    "described": { "summary": "Egyszerű HTTP-, MQTT- és Modbus TCP-eszközök, fájlban leírva, kód nélkül." },
+    "hub": { "summary": "Az SMHUB saját fénygyűrűje, csipogója és gombjai, infravörös adó az Essentials és a Premium modellben, és SMS, ahol van beépített modem." },
+    "smlight": { "summary": "SLZB koordinátorok és SMHUB-ok: az állapotuk, a rádióik és a firmware-ük." },
+    "wled": { "summary": "WLED-et futtató lámpák és LED-szalagok." },
+    "shelly": { "summary": "Minden generáció Shelly eszközei, a helyi interfészeiken keresztül." },
+    "esphome": { "summary": "ESPHome firmware-es eszközök, titkosítva vagy anélkül." },
+    "tasmota": { "summary": "Tasmota firmware-es konnektorok, kapcsolók, lámpák, fogyasztásmérők és érzékelők." },
+    "hue": { "summary": "Philips Hue lámpák, érzékelők és kapcsolók, legfeljebb 8 Hue Bridge-en keresztül." },
+    "tplink": { "summary": "TP-Link Kasa és Tapo konnektorok, kapcsolók, izzók és szalagok, a saját hálózatodon." },
+    "broadlink": { "summary": "Broadlink univerzális távirányítók: infravörös és rádiós gombok betanítása és küldése." },
+    "camera": { "summary": "Reolink és ONVIF kamerák, és bármely kamera a címe alapján: mozgás, emberek és csengetés a szabályaidhoz, és állóképek az értesítésekben. Nincs élőkép, és nincs felvétel." },
+    "fritz": { "summary": "A FRITZ!Box routerként, és a FRITZ!SmartHome eszközei." },
+    "unifi": { "summary": "UniFi Network és Protect: hozzáférési pontok, PoE-portok, jelenlét, kamerák és érzékelők." },
+    "servers": { "summary": "Synology NAS, szünetmentes táp a Network UPS Toolson keresztül, és az AdGuard Home." },
+    "nettools": { "summary": "Válaszol-e egy gép, Wake on LAN és internetsebesség-mérés." },
+    "printer": { "summary": "Hálózati nyomtatók: mit csinálnak, tinta és toner, kinyomtatott oldalak." },
+    "phones": { "summary": "Ki van otthon, a Wi-Fi-hálózatodon lévő telefonok alapján, Linuxon és SMHUB-on." },
+    "upnp": { "summary": "Sonos, UPnP és DLNA lejátszók, Denon és Marantz erősítők, a NAS-on, Plexen vagy Jellyfinen lévő zene, és UPnP-s routerek." },
+    "cast": { "summary": "Chromecastok, Google és Nest hangszórók és kijelzők, és hangszórócsoportok." },
+    "tv": { "summary": "LG webOS, Samsung Tizen, valamint Android TV és Google TV eszközök." },
+    "spotify": { "summary": "Mit játszik egy Spotify-fiók a Spotify Connect eszközein." },
+    "p1": {
+      "summary": "Okosmérők a P1-portjukon kiolvasva, USB-kábellel, hálózati híddal vagy HomeWizard P1 mérővel, a mögöttük lévő gáz- és vízmérőkkel együtt."
+    },
+    "solar": {
+      "summary": "Napelemes inverterek, hibrid inverterek és otthoni akkumulátorok a hálózatodon: SMA, SolarEdge, KOSTAL és mások SunSpecen keresztül, Fronius, Tesla Powerwall 2 és Powerwall+, Huawei és Sungrow."
+    },
+    "charging": { "summary": "OCPP 1.6J-t beszélő falitöltők, és az evcc töltéskezelő." },
+    "cars": { "summary": "Tesla, Volvo, Škoda, BMW és MINI autók, a gyártók szolgáltatásain keresztül." },
+    "influxdb": { "summary": "Az otthonod méréseit és statisztikáit egy saját, 1-es, 2-es vagy 3-as verziójú InfluxDB-be másolja." },
+    "online": { "summary": "Időjárás, esőradar, napelemes előrejelzés, szén-dioxid-intenzitás, áramárak, rádióadók, egy érték egy webcímről, egy hang, valamint a Claude és a Gemini MI-modell." },
+    "calsync": {
+      "summary": "Bármely CalDAV-szerverrel, például Nextclouddal vagy iClouddal mindkét irányban szinkronban tartott naptárak, és megosztási hivatkozásukról beolvasott naptárak."
+    },
+    "messages": { "summary": "Üzenetek Telegramra, Slackre, Teamsre, Elementre, e-mailben, ntfy-ra, Pushoverre vagy egy webcímre, például a Discordéra vagy a Gotifyéra." },
+    "alexa": { "summary": "Echo hangszórók és kijelzők: bejelentések, ne zavarjanak mód, mit játszanak." },
+    "tuya": { "summary": "A Smart Life és a Tuya Smart alkalmazások eszközei." },
+    "smartthings": { "summary": "Egy SmartThings-otthon eszközei." },
+    "homeconnect": { "summary": "A Home Connect alkalmazás háztartási gépei a Boschtól, a Siemenstől, a Nefftől és másoktól." },
+    "thinq": { "summary": "Az LG ThinQ alkalmazással összekapcsolt LG háztartási gépek." },
+    "ring": { "summary": "Ring kapucsengők, kamerák és a Ring Alarm." },
+    "roborock": { "summary": "Roborock robotporszívók, a szobáik és a felmosásuk." },
+    "commands": { "summary": "A gépen futó programok parancsokként, érzékelőkként és kapcsolókként." },
+    "homes": { "summary": "A többi otthonod kiválasztott eszközei, élőben ebben az otthonban." },
+    "tailscale": { "summary": "Felteszi a hubot a tailnetedre, Tailscale-lel vagy Headscale-lel." },
+    "wireguard": {
+      "summary": "Egy saját WireGuard-szerverhez kapcsolja a HomeSM-et, így a hozzá csatlakozó eszközök bárhonnan elérik az otthonodat."
+    },
+    "ddns": {
+      "summary": "Egy saját nevet tart az otthonodra irányítva: DuckDNS, Cloudflare, deSEC, No-IP, Dynu és mások."
+    }
+  },
+  "catalogue": {
+    "kinds": {
+      "module": "Alkalmazás",
+      "device_descriptions": "Eszközleírás",
+      "recipe": "Recept"
+    },
+    "levels": {
+      "official": "Hivatalos · a HomeSM készíti és tartja karban",
+      "community": "Közösségi · szerző: {author}"
+    }
+  },
+  "footnotes": {
+    "memory": "Mérve {date} napján egy {machine} gépen ({board}), egy {devices} eszközös tesztotthonban: a mag, a telefonprogram, valamint a Zigbee-, Z-Wave-, Matter- és Thread-program rezidens memóriája {all}, {product} {version} verzióval. Csak Zigbee-vel ez {zigbee}. A Tailscale-program, amellyel távolról is eléred az otthonodat, további {outside} memóriát foglal.",
+    "fresh": "Egy új otthon eszközök nélkül {fresh} memóriát foglal. Egy program csak akkor töltődik be, ha bekapcsolod.",
+    "sizes": "A letöltés mérete a rendszertől függ; fent, az egyes fájloknál szerepel. A lemezen elfoglalt hely a program fájljainak méretéből készült becslés, nem mérés.",
+    "context": "Egy tipikus nyílt otthonautomatizálási rendszer közzétett minimuma Raspberry Pi-hez vagy virtuális géphez: {gb}. Megtekintve {date} napján.",
+    "tailscale": "Mérve {date} napján egy {machine} gépen: a HomeSM Tailscale-programjának és a Tailscale saját alkalmazásának rezidens memóriája."
+  },
+  "appLanguages": { "line": "Maga az alkalmazás több mint {count} nyelven beszél." }
+}

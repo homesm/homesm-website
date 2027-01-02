@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "title": "Download",
+    "description": "Hvor HomeSM kører, hvad du downloader, hvilken hardware det kræver, og hvordan du tjekker en download."
+  },
+  "hero": {
+    "eyebrow": "Download",
+    "title": "Kører på det, du allerede ejer",
+    "lead": "Ét arkiv rummer hele HomeSM: programmet, radioprogrammerne og webappen, uden anden software at installere. Læg det på en hub eller en computer, du allerede har, og åbn dit hjem i browseren. Du behøver ingen konto. På en Mac er radioprogrammerne stadig på vej.",
+    "version": "Version {version}",
+    "released": "Udgivet {date}",
+    "notes": "Udgivelsesnoter",
+    "notYet": "Den første offentlige udgivelse er under forberedelse. [Installationsvejledningen](install) viser, hvordan den skal installeres."
+  },
+  "platforms": {
+    "eyebrow": "Platforme",
+    "title": "Vælg din platform",
+    "lead": "Vælg en for at se, hvad du downloader, trinene, og hvad der er anderledes der.",
+    "elsewhere": "På en telefon? Åbn dit hjem i telefonens browser. Selve HomeSM kører på alle platforme, der her er markeret med {ready}, også på en gammel Android-telefon.",
+    "label": "Platforme",
+    "yours": "Dit system",
+    "get": "Det downloader du",
+    "file": "Fil",
+    "size": "Størrelse",
+    "download": "Download",
+    "github": "Download fra {github}",
+    "sizes": "Størrelser på filerne bygget {date}; de udgivne filer kan afvige.",
+    "steps": "Trin",
+    "different": "Det er anderledes her",
+    "guide": "Alle kommandoer i installationsvejledningen",
+    "docs": "Mere i Kør HomeSM",
+    "image": "Et minimalt image til x86-64 og ARM 64-bit, i GitHubs offentlige registry med hver udgivelse.",
+    "imageLink": "Se kommandoen",
+    "nothing": "Intet at downloade. Vægskærmen er webappen, åbnet i tablettens browser.",
+    "later": "Flere platforme"
+  },
+  "docker": {
+    "eyebrow": "Containere",
+    "title": "Kør det i Docker",
+    "lead": "Et minimalt image: HomeSM og webappen og intet andet, ikke engang en shell. Det kører som en almindelig bruger og gemmer dit hjem i et volume.",
+    "registry": "Hver udgivelse lægger imaget i GitHubs offentlige registry, fra og med den første. Du behøver ingen konto for at downloade det.",
+    "label": "Docker-kommandoen",
+    "image": "{image} er det nyeste stabile image. Dit hjem gemmes i volumet {volume}, som lever længere end containeren.",
+    "network": "Bag en udgivet port hører HomeSM ikke enheder, der selv melder sig. På en Linux-maskine løser {host} i stedet for {port} det.",
+    "more": "Kør HomeSM i Docker"
+  },
+  "hardware": {
+    "eyebrow": "Hardware",
+    "title": "De maskiner, det kører på",
+    "lead": "En lille hub, en computer eller en gammel telefon, du allerede har, er nok.",
+    "caption": "De maskiner, HomeSM kører på",
+    "machine": "Maskine",
+    "chip": "Chip",
+    "memory": "Hukommelse",
+    "none": "Ikke oplyst",
+    "radios": "Det kræver en radio",
+    "radiosLead": "HomeSM når enheder via en radio: en indbygget i hubben, en USB-stick eller en koordinator på dit netværk. På Android er det altid den på dit netværk. Enheder på Wi-Fi og Ethernet kræver intet ekstra.",
+    "linux": "Thread og opsætning af Matter-enheder via Bluetooth kræver Linux."
+  },
+  "box": {
+    "eyebrow": "I æsken",
+    "title": "Det er i æsken",
+    "lead": "Ét arkiv rummer det hele. Ingen konto og ingen sky.",
+    "core": {
+      "title": "Kernen",
+      "text": "Ét program rummer dit hjem: enheder, rum, regler, personer og deres rettigheder, historik og sikkerhedskopier."
+    },
+    "app": {
+      "title": "Webappen",
+      "text": "Appen til alle skærme, leveret af kernen. Åbn den i browseren på din telefon, tablet eller computer."
+    },
+    "radios": {
+      "title": "Radioprogrammerne",
+      "text": "Zigbee, Z-Wave, Matter og Thread, og Tailscale og WireGuard til at nå dit hjem, når du er ude. Hvert kører som sit eget program, og et, der stopper, startes igen. Mac-versionen har dem ikke endnu."
+    },
+    "account": {
+      "title": "Ingen konto",
+      "text": "Du sætter dit hjem op på din egen maskine. Den første person, du opretter, er administrator."
+    },
+    "cloud": {
+      "title": "Ingen sky",
+      "text": "Dit hjem kører på din maskine og bliver ved med at virke uden internet."
+    },
+    "updates": {
+      "title": "Opdateringer",
+      "text": "HomeSM fortæller dig om en ny version: hvad der er nyt, hvor meget der skal hentes, og cirka hvor lang tid det tager. Intet bliver installeret, før du trykker på ”Opdatér”. Så tager HomeSM en sikkerhedskopi af dit hjem, installerer versionen og genstarter. På Android bliver den nye app hentet, og Android spørger dig, før den bliver installeret."
+    }
+  },
+  "verify": {
+    "eyebrow": "Kontrolsummer",
+    "title": "Tjek din download",
+    "lead": "Hver udgivelse angiver kontrolsummen for hver af sine filer i {sums}, ved siden af filerne. Kør i mappen med din download:",
+    "label": "Tjek kontrolsummerne",
+    "ok": "Den skriver {ok} ud for hver fil, der passer.",
+    "windows": "På Windows viser PowerShell en fils kontrolsum. Sammenlign den med filens linje i {sums}.",
+    "windowsLabel": "En fils kontrolsum på Windows",
+    "origin": "GitHub registrerer også, hvor hver fil er bygget. Med GitHubs eget kommandolinjeværktøj kan du tjekke, at en fil er lavet ud fra HomeSM's kildekode af dets udgivelses-workflow:",
+    "originLabel": "Tjek, hvor en fil er bygget",
+    "updates": "Når HomeSM selv installerer en opdatering, behøver du intet af dette: det henter kun filen fra sit eget repository på GitHub, tjekker dens SHA-512-kontrolsum og installerer intet, der ikke passer."
+  },
+  "needs": {
+    "eyebrow": "Krav",
+    "title": "Den hukommelse og plads, det kræver",
+    "lead": "Et helt hjem bruger under {memory} hukommelse, og et program, du ikke bruger, bliver ikke indlæst. Et typisk åbent system til hjemmeautomatisering kræver en maskine med {gb} eller mere{note}.",
+    "memory": "Hukommelsen til et helt hjem, med alle radioprogrammer kørende",
+    "disk": "Pladsen på disken, med alle radioprogrammer",
+    "download": "Downloaden, afhængigt af systemet"
+  }
+}

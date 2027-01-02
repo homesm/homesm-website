@@ -1,0 +1,134 @@
+{
+  "site": {
+    "skip": "Naar de inhoud",
+    "title": "{page} · {product}",
+    "meaning": "{product} staat voor {name}."
+  },
+  "nav": {
+    "label": "Hoofdmenu",
+    "menu": "Menu",
+    "home": "Home",
+    "features": "Functies",
+    "download": "Downloaden",
+    "marketplace": "Marketplace",
+    "demo": "Live demo",
+    "docs": "Documentatie",
+    "github": "HomeSM op GitHub",
+    "close": "Menu sluiten"
+  },
+  "language": {
+    "menu": "Taal",
+    "offer": "Deze pagina is ook in het Nederlands.",
+    "offerLink": "Lees in het Nederlands",
+    "dismiss": "Nee, bedankt"
+  },
+  "theme": {
+    "dark": "Donker thema"
+  },
+  "depth": {
+    "simple": "Eenvoudig",
+    "technical": "Technisch",
+    "show": "Toon:"
+  },
+  "status": {
+    "available": "Beschikbaar",
+    "ready": "Klaar",
+    "testing": "Nu te testen",
+    "soon": "Binnenkort",
+    "planned": "Gepland"
+  },
+  "stage": {
+    "production": "Productieklaar",
+    "candidate": "Release candidate",
+    "dev": "Ontwikkelversie"
+  },
+  "release": {
+    "ready": "HomeSM gaat open voor het publiek met de eerste release. Klaar staat bij wat daarvoor gebouwd is."
+  },
+  "cta": {
+    "tour": "Bekijk de rondleiding",
+    "demo": "Probeer de live demo",
+    "download": "Downloaden",
+    "docs": "Lees de documentatie",
+    "compare": "HomeSM vergeleken"
+  },
+  "close": {
+    "eyebrow": "Aan de slag",
+    "title": "Minder hardware. Meer thuis.",
+    "lead": {
+      "soon": "Bekijk nu de rondleiding door de app. De live demo en de download gaan open met de eerste publieke release.",
+      "demo": "Klik nu door een huis in de live demo. De download gaat open met de eerste publieke release.",
+      "release": "Bekijk de rondleiding door de app, of zet HomeSM op een computer die je al hebt.",
+      "both": "Klik door een huis in de live demo, of zet HomeSM op een computer die je al hebt."
+    },
+    "story": "Het verhaal achter HomeSM"
+  },
+  "hood": {
+    "label": "Onder de motorkap"
+  },
+  "copy": {
+    "copy": "Kopiëren",
+    "copied": "Gekopieerd",
+    "failed": "Niet gekopieerd"
+  },
+  "figure": {
+    "note": "Noot {mark}",
+    "about": "ongeveer {value}",
+    "under": "minder dan {value}",
+    "plus": "{value}+"
+  },
+  "footer": {
+    "tagline": "Lichte domotica, gemaakt door HomeSM.",
+    "product": "Product",
+    "explore": "Ontdekken",
+    "project": "Project",
+    "features": "Functies",
+    "compare": "Vergelijking",
+    "download": "Downloaden",
+    "install": "Installatiegids",
+    "releases": "Release-opmerkingen",
+    "demo": "Live demo",
+    "marketplace": "Marketplace",
+    "docs": "Documentatie",
+    "remoteLink": "Remote Link",
+    "about": "Over ons",
+    "github": "GitHub",
+    "provided": "{product} is een onafhankelijk opensourceproject.",
+    "trademarks": "Productnamen zijn handelsmerken van hun eigenaars. HomeSM is niet aan hen verbonden of door hen goedgekeurd."
+  },
+  "art": {
+    "memory": {
+      "label": "Het geheugen van de programma's van HomeSM, naast elkaar: samen ongeveer {total} MB.",
+      "added": "Alleen geladen als je ze aanzet",
+      "running": "met de belangrijkste programma's actief",
+      "mb": "{mb} MB"
+    },
+    "compare": {
+      "label": "HomeSM gebruikt met zijn belangrijkste programma's actief ongeveer {ours} MB. Een doorsnee open domoticasysteem vraagt om een machine met {gb} GB of meer.",
+      "theirs": "De machine waar een doorsnee open domoticasysteem om vraagt",
+      "theirsValue": "{gb} GB of meer"
+    },
+    "homes": {
+      "label": "Eén app bereikt twee huizen en een appartementengebouw. In het eerste huis draaien twee Zigbee-netwerken en een Z-Wave-netwerk naast elkaar.",
+      "app": "Eén app",
+      "home": "Thuis",
+      "second": "Tweede huis",
+      "building": "Appartementengebouw"
+    },
+    "arch": {
+      "label": "Hoe HomeSM is opgebouwd: de kern bevat het model, de regels en de rechten. De web-app, de API en webhooks praten ermee. Elke apparaatfamilie is een eigen module, met de kern verbonden via JSON-RPC over een lokale socket, en een module die crasht wordt vanzelf opnieuw gestart.",
+      "ui": "Web-app",
+      "uiNote": "op elk scherm",
+      "api": "API",
+      "webhooks": "elke dienst kan een regel starten",
+      "core": "Kern",
+      "model": "Model",
+      "rules": "Regels",
+      "permissions": "Rechten",
+      "contract": "JSON-RPC over een lokale socket",
+      "restarting": "herstart",
+      "more": "Meer modules",
+      "restart": "Een crash herstart dat onderdeel, nooit het huis."
+    }
+  }
+}

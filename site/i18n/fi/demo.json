@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "title": "Live-demo",
+    "description": "HomeSM:n live-demo: oikea sovellus ja yhden perheen kodit, joihin jokainen kävijä voi tutustua. Ei tiliä, eikä mikään tekemäsi muutos jää voimaan.",
+    "descriptionSoon": "HomeSM:n live-demo avautuu ensimmäisen julkisen julkaisun myötä. Siihen asti voit katsoa esittelyn sen näkymistä."
+  },
+  "hero": {
+    "eyebrow": "Live-demo",
+    "title": "Katsele ympärillesi perheen kodeissa",
+    "lead": "Oikea sovellus, jossa on yhden perheen {homes} kotia, {rooms} huonetta ja {devices} laitetta sekä kokonaisen vuoden historia. Avaa mikä tahansa sivu, katso kameroiden kuvaa, sytytä ja sammuta valoja, lue perheen chattia. Muutaman minuutin päästä koti palauttaa itse kaiken ennalleen.",
+    "leadSoon": "Kun live-demo avautuu, siinä pyörii oikea sovellus, jossa on yhden perheen {homes} kotia: {rooms} huonetta, {devices} laitetta ja kokonaisen vuoden historia."
+  },
+  "launch": {
+    "soon": "Live-demo avautuu ensimmäisen julkisen julkaisun myötä. Siihen asti [alla oleva esittely](try) näyttää sen näkymä kerrallaan.",
+    "open": "Avaa live-demo",
+    "why": "Se avautuu tämän viikon salasanalla, jonka saat täältä.",
+    "script": "Live-demo tarvitsee JavaScriptin. Ota se käyttöön tässä selaimessa ja lataa sivu sitten uudelleen.",
+    "alt": "Demon kotinäkymä: alakerran pohjapiirros, etuoven ja puutarhan kamerat, sää ja kuka on kotona."
+  },
+  "password": {
+    "wait": "Pieni hetki",
+    "title": "Tämän viikon salasana",
+    "use": "Demo kysyy sitä seuraavalla sivulla. Se vaihtuu joka maanantai.",
+    "go": "Siirry demoon",
+    "silent": "Demo ei vastaa juuri nyt. Se rakennetaan joka yö uudelleen alusta, ja siihen menee noin minuutti.",
+    "busy": "Moni pyytää salasanaa juuri nyt. Odota hetki ja yritä sitten uudelleen.",
+    "again": "Yritä uudelleen"
+  },
+  "try": {
+    "eyebrow": "Esittely",
+    "title": "Kokeiltavaa",
+    "leadSoon": "Pieniä tehtäviä demon avautumista varten, jokaisessa näkymä, josta se alkaa, ja mitä sieltä löydät.",
+    "leadOpen": "Pieniä tehtäviä, jokaisessa näkymä, josta se alkaa, ja mitä sieltä löydät. Demossa myös painike {look} näyttää sinulle paikkoja.",
+    "startsOn": "Alkaa näkymästä {screen}",
+    "room": {
+      "title": "Sytytä tai sammuta lamppu",
+      "body": "Avaa huone {room} ja napauta lamppua, tai valitse tunnelma, esimerkiksi {mood}. Valo vastaa heti. Muutaman minuutin päästä koti palauttaa itse kaiken ennalleen.",
+      "alt": "Olohuone Auringonlasku-tunnelmassa: kaksi lamppua palamassa tunnelman väreissä, lämmitys, musiikki ja verhot."
+    },
+    "plan": {
+      "title": "Katso taloa ylhäältä",
+      "body": "Kaikki kerrokset ja puutarha on piirretty sellaisina kuin ne on rakennettu. Napauta lamppua pohjapiirroksessa, niin se syttyy tai sammuu. Avaa mikä tahansa laite pitämällä sitä painettuna.",
+      "alt": "Alakerran pohjapiirros huoneineen, huonekaluineen ja laitteineen, vieressä autotalli."
+    },
+    "energy": {
+      "title": "Seuraa energiaa",
+      "body": "Katso, miten päivän energia tuli auringosta, akusta ja verkosta ja mihin se meni. {year} näyttää aiemmat kuukaudet, {now} juuri tämän hetken.",
+      "alt": "Päivän energia piirrettynä virtoina: verkosta, auringosta ja akusta taloon ja sieltä autoon, lämpöpumppuun ja muihin laitteisiin."
+    },
+    "kids": {
+      "title": "Näe päivä niin kuin lapsi",
+      "body": "Valitse kolmen pisteen takaa {kids}: mitä on nyt ja mitä tulee seuraavaksi, kuvina niille, jotka eivät vielä osaa lukea. {read} lukee sen ääneen.",
+      "alt": "Kalenterin lasten näkymä puhelimessa: tervehdys, sää ja neuvo ottaa takki mukaan sekä se, mitä on nyt."
+    },
+    "chat": {
+      "title": "Lue perheen chattia",
+      "body": "Keskustelussa {family} he kirjoittavat toisilleen. Keskustelussa {ask} vastaa koti itse sen perusteella, mitä sen laitteet kertovat.",
+      "alt": "Perheen chat puhelimessa: Eva on palannut uimahallista, Mia haluaa nuudeleita ja Leo on laskenut radat."
+    },
+    "mia": {
+      "title": "Katso kotia lapsen silmin",
+      "body": "Paina {look} ja valitse {mia} kohdasta {as}. Hän on yhdeksänvuotias: hän näkee kotityönsä ja tähtensä, huoneensa ja lamppunsa, eikä yksikään lukko tai hälytys tottele häntä.",
+      "alt": "Kotinäkymä sellaisena kuin Mia sen näkee: lasten kotityöt, mitä tulee seuraavaksi, miten lämmintä hänen huoneessaan on ja hänen lamppunsa."
+    },
+    "flow": {
+      "title": "Lue sääntö kuvana",
+      "body": "Avaa {rule} ja valitse {flow}: kun yö on ohi, verhot aukeavat, keittiöön syttyy valo ja olohuone lämpenee.",
+      "alt": "Sääntö Flow-näkymässä. Kun koti herää aamulla, sääntö jatkuu kolmea polkua pitkin: verhot aukeavat, keittiöön syttyy valo ja lämmitys säädetään."
+    },
+    "why": {
+      "title": "Kysy, miksi valo syttyi",
+      "body": "Kello säännön {rule} vieressä näyttää jokaisen kerran, kun sääntö on suoritettu: mikä sen käynnisti, mitä se tarkisti ja miten lamppu vastasi.",
+      "alt": "Säännön suoritukset: eteisen katkaisijaa painettiin, ulkona oli pimeää ja eteisen lamppu syttyi."
+    },
+    "homes": {
+      "title": "Vieraile muissa kodeissa",
+      "body": "Siirry perheen talosta mummon kotiin ({flat}), järvenrantamökille ja Evan studioon. Jokainen on oma kotinsa, ja kaikki ovat samassa sovelluksessa.",
+      "alt": "Kodit yhdellä sivulla, jokaisesta sen verkot, sen laitteet ja tieto siitä, ettei mikään vaadi huomiota."
+    }
+  },
+  "about": {
+    "eyebrow": "Tietoa demosta",
+    "title": "Mikä demo on",
+    "lead": "Sama ohjelma, joka ohjaa kotia, käynnistettynä demotilassa. Sisällä ovat yhden perheen kodit.",
+    "build": {
+      "title": "Todellinen uusin versio",
+      "body": "Demossa pyörii {product}:n uusin versio. Näet sen, mitä ohjelma oikeasti tekee."
+    },
+    "alive": {
+      "title": "Kodit, jotka pyörivät koko ajan",
+      "body": "Laitteet raportoivat ja säännöt toimivat koko ajan, kun katselet. Demo rakennetaan joka yö uudelleen, jotta perheen päivä on aina tämä päivä."
+    },
+    "eyes": {
+      "title": "Toinen ihminen, toinen näkymä",
+      "body": "Tulet sisään Evana, joka huolehtii kaikista kodeista. Voit katsella myös Miana, Vera-mummona tai Tomina, joka siivoaa torstaisin, ja nähdä, mitä kukin heistä saa nähdä ja tehdä."
+    },
+    "switch": {
+      "title": "Mitä saat ohjata",
+      "body": "Valot, verhot, lämmitys, tuulettimet, musiikki, kohtaukset ja robotti-imuri tottelevat sinua. Lukot, hälytys, asetukset ja viestit kertovat olevansa demossa pois käytöstä."
+    },
+    "made": {
+      "title": "Keksitty perhe",
+      "body": "Ihmiset, heidän kotinsa ja heidän päivänsä ovat keksittyjä, ja kuvat heistä on tehty tekoälyllä."
+    },
+    "out": {
+      "title": "Mitä siitä puuttuu",
+      "maps": "Kartat ja sadetutka: demo ei tavoita mitään oman koneensa ulkopuolelta.",
+      "market": "Asennukset markkinapaikalta.",
+      "radios": "Oikeat radiot: laitteet kuuluvat tarinaan.",
+      "homes": "Linkit muiden keskusten koteihin.",
+      "home": "Omia laitteitasi varten tarvitset {product}:n kotiisi: pieneen keskukseen tai tietokoneelle, joka sinulla jo on.",
+      "download": "Käytä sitä kotona"
+    }
+  }
+}

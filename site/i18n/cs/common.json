@@ -1,0 +1,134 @@
+{
+  "site": {
+    "skip": "Přeskočit na obsah",
+    "title": "{page} · {product}",
+    "meaning": "Název {product} znamená {name}."
+  },
+  "nav": {
+    "label": "Hlavní",
+    "menu": "Nabídka",
+    "home": "Úvod",
+    "features": "Funkce",
+    "download": "Stáhnout",
+    "marketplace": "Tržiště",
+    "demo": "Živé demo",
+    "docs": "Dokumentace",
+    "github": "HomeSM na GitHubu",
+    "close": "Zavřít nabídku"
+  },
+  "language": {
+    "menu": "Jazyk",
+    "offer": "Tato stránka je také v češtině.",
+    "offerLink": "Číst v češtině",
+    "dismiss": "Ne, děkuji"
+  },
+  "theme": {
+    "dark": "Tmavý motiv"
+  },
+  "depth": {
+    "simple": "Jednoduše",
+    "technical": "Technicky",
+    "show": "Zobrazit:"
+  },
+  "status": {
+    "available": "K dispozici",
+    "ready": "Připraveno",
+    "testing": "Nyní k testování",
+    "soon": "Již brzy",
+    "planned": "Plánováno"
+  },
+  "stage": {
+    "production": "Produkce",
+    "candidate": "Kandidát na vydání",
+    "dev": "Vývojová verze"
+  },
+  "release": {
+    "ready": "HomeSM se otevře veřejnosti svým prvním vydáním. Štítek Připraveno označuje, co je pro něj hotové."
+  },
+  "cta": {
+    "tour": "Projít prohlídku",
+    "demo": "Vyzkoušet živé demo",
+    "download": "Stáhnout",
+    "docs": "Číst dokumentaci",
+    "compare": "Jak si HomeSM stojí ve srovnání"
+  },
+  "close": {
+    "eyebrow": "Začněte",
+    "title": "Méně hardwaru. Více domova.",
+    "lead": {
+      "soon": "Projděte si prohlídku aplikace hned teď. Živé demo a stažení se otevřou s prvním veřejným vydáním.",
+      "demo": "Proklikejte si domov v živém demu hned teď. Stažení se otevře s prvním veřejným vydáním.",
+      "release": "Projděte si prohlídku aplikace, nebo nainstalujte HomeSM na počítač, který už máte.",
+      "both": "Proklikejte si domov v živém demu, nebo nainstalujte HomeSM na počítač, který už máte."
+    },
+    "story": "Příběh HomeSM"
+  },
+  "hood": {
+    "label": "Pod kapotou"
+  },
+  "copy": {
+    "copy": "Kopírovat",
+    "copied": "Zkopírováno",
+    "failed": "Nezkopírováno"
+  },
+  "figure": {
+    "note": "Poznámka {mark}",
+    "about": "asi {value}",
+    "under": "méně než {value}",
+    "plus": "{value}+"
+  },
+  "footer": {
+    "tagline": "Úsporná automatizace domácnosti od HomeSM.",
+    "product": "Produkt",
+    "explore": "Prozkoumat",
+    "project": "Projekt",
+    "features": "Funkce",
+    "compare": "Srovnání",
+    "download": "Stáhnout",
+    "install": "Návod k instalaci",
+    "releases": "Poznámky k vydání",
+    "demo": "Živé demo",
+    "marketplace": "Tržiště",
+    "docs": "Dokumentace",
+    "remoteLink": "Remote Link",
+    "about": "O projektu",
+    "github": "GitHub",
+    "provided": "{product} je nezávislý projekt s otevřeným zdrojovým kódem.",
+    "trademarks": "Názvy produktů jsou ochranné známky svých vlastníků. HomeSM s nimi není spojen ani jimi není podporován."
+  },
+  "art": {
+    "memory": {
+      "label": "Paměť programů HomeSM vedle sebe: celkem asi {total} MB.",
+      "added": "Načtou se, jen když je zapnete",
+      "running": "se spuštěnými hlavními programy",
+      "mb": "{mb} MB"
+    },
+    "compare": {
+      "label": "HomeSM se spuštěnými hlavními programy využívá asi {ours} MB. Typický otevřený systém pro automatizaci domácnosti žádá počítač s {gb} GB nebo více.",
+      "theirs": "Počítač, který žádá typický otevřený systém pro automatizaci domácnosti",
+      "theirsValue": "{gb} GB nebo více"
+    },
+    "homes": {
+      "label": "Jedna aplikace obsluhuje dva domovy a bytový dům. V prvním domově běží vedle sebe dvě sítě Zigbee a síť Z-Wave.",
+      "app": "Jedna aplikace",
+      "home": "Domov",
+      "second": "Druhý domov",
+      "building": "Bytový dům"
+    },
+    "arch": {
+      "label": "Jak je HomeSM postaven: jádro drží model, pravidla a oprávnění. Webová aplikace, API a webhooky komunikují s ním. Každá rodina zařízení je samostatný modul, připojený k jádru přes JSON-RPC na místním soketu, a modul, který spadne, se sám znovu spustí.",
+      "ui": "Webová aplikace",
+      "uiNote": "na každé obrazovce",
+      "api": "API",
+      "webhooks": "pravidlo může spustit jakákoli služba",
+      "core": "Jádro",
+      "model": "Model",
+      "rules": "Pravidla",
+      "permissions": "Oprávnění",
+      "contract": "JSON-RPC na místním soketu",
+      "restarting": "restartuje se",
+      "more": "Další moduly",
+      "restart": "Pád restartuje jen tu část, nikdy celý domov."
+    }
+  }
+}

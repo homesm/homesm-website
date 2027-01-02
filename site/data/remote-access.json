@@ -1,0 +1,38 @@
+[
+  {
+    "id": "tailscale",
+    "status": "available",
+    "url": "https://tailscale.com",
+    "line": false,
+    "memory": {
+      "ownMb": 3,
+      "appMb": 90,
+      "source": "Resident memory (VmRSS) on 30 December 2026 on SMHUBs: HomeSM's Tailscale program 3.2 MB with every radio program on; Tailscale's own app, tailscaled 1.78.1, 88,864 kB on one hub and 94,320 kB on another, both signed in to a tailnet",
+      "asOf": "2026-12-30"
+    }
+  },
+  {
+    "id": "remote-link",
+    "status": "testing",
+    "url": null,
+    "line": false
+  },
+  {
+    "id": "wireguard",
+    "status": "available",
+    "url": "https://www.wireguard.com",
+    "line": false
+  },
+  {
+    "id": "ddns",
+    "status": "available",
+    "url": null,
+    "line": false
+  },
+  {
+    "id": "own-vpn",
+    "status": "available",
+    "url": null,
+    "line": true
+  }
+]

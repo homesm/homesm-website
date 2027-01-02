@@ -1,0 +1,7 @@
+{
+  "homes": 4,
+  "rooms": 25,
+  "devices": 195,
+  "source": "The demo of HomeSM 0.90.0 (926bebb) with its story of four homes: its devices as its page Homes counts them (GET /api/v1/homes: 133 in Our house, 20 in Cabin by the lake, 20 in Grandma's flat, 22 in Studio), its rooms as each home lists them (GET /api/v1/homes/{home}/api/places: 14, 3, 5 and 3). The year behind it is the energy of the last twelve months (GET /api/v1/energy?period=year).",
+  "asOf": "2026-12-30"
+}

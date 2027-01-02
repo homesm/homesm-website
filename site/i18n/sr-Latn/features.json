@@ -1,0 +1,416 @@
+{
+  "meta": {
+    "title": "Mogućnosti",
+    "description": "Šta HomeSM radi u domu: omogućava da ga vidite i kontrolišete, automatizujete, pitate AI asistenta o njemu, delite dan porodice, vidite gde odlazi energija i pristupite mu sa bilo kog mesta."
+  },
+  "hero": {
+    "eyebrow": "Mogućnosti",
+    "title": "Ono što domu treba, bez nereda.",
+    "lead": "Vidite i kontrolišite svaku prostoriju, automatizujte je pravilima koja možete da pročitate i pitajte svog AI asistenta o njoj. Podelite kalendar, spiskove i čet sa svima koji tu žive i pogledajte gde odlazi vaša energija.",
+    "alt": "Prostorija u sistemu HomeSM: njena raspoloženja, svetla koja prate sunce i njeni uređaji kao kartice."
+  },
+  "nav": {
+    "label": "Grupe mogućnosti"
+  },
+  "see": {
+    "name": "Pregled i kontrola",
+    "title": "Ceo vaš dom na jednom mirnom ekranu.",
+    "lead": "Prostorije i uređaji se pojavljuju čim se pridruže, raspoređeni na isti jednostavan način na laptopu, telefonu ili tabletu na zidu. Svaka opcija je na jedan prekidač.",
+    "alt": "Početni ekran sistema HomeSM na telefonu preko fotografije jezera: ko je kod kuće, kamera na ulaznim vratima, lampa, brava i muzika.",
+    "items": {
+      "home": {
+        "name": "Početni ekran koji se sam slaže",
+        "text": "Prostorije i uređaji sami nalaze svoje mesto. Zakačite ono što najčešće koristite i sakrijte ono što nikada ne dirate.",
+        "tech": "Ekran se izračunava iz doma; svaka osoba čuva samo sopstvene izmene, za svaku vrstu ekrana: telefon, široki ekran i zidni panel. Prekidač za više opcija prikazuje svako podešavanje i ne menja ništa u tome šta osoba sme da radi."
+      },
+      "look": {
+        "name": "Vaš izgled",
+        "text": "Izaberite temu i stavite fotografiju iza početnog ekrana. Stavite lampe i roletne na fotografiju prostorije u kojoj su.",
+        "tech": "Svaka osoba bira gotovu temu, boju isticanja, svetlo ili tamno i sliku iza početnog ekrana ili stranice. Kartica sa slikom nosi uređaje, vrednosti i dugmad tamo gde ih stavite. Pregledač smanjuje svaku sliku, a vaš dom je čuva."
+      },
+      "attention": {
+        "name": "Prvo ono čemu ste potrebni",
+        "text": "Voda, dim, slaba baterija ili senzor koji je utihnuo pojavljuju se na vrhu početnog ekrana.",
+        "tech": "Traka iznad početnog ekrana, tu samo dok nešto nije u redu: uzbune za alarm, vodu, dim i ugljen-monoksid; upozorenja za uređaje koji ćute, slabe baterije i pravila koja nisu uspela."
+      },
+      "rooms": {
+        "name": "Prostorije i uređaji",
+        "text": "Svaka prostorija okuplja svoja svetla, roletne i klimu. Svaki uređaj pokazuje šta ume, na isti način za svakog proizvođača.",
+        "tech": "Svaki uređaj je opisan tipiziranim mogućnostima koje prate značenja iz standarda Matter. Vrednost nosi svoju jedinicu, vreme i kvalitet."
+      },
+      "plan": {
+        "name": "Plan sprata",
+        "text": "Nacrtajte svoje spratove jednom. Svetla sijaju na planu, a vrata, prozori i roletne se pomeraju zajedno sa pravima.",
+        "tech": "Spratovi se crtaju u pregledaču i čuvaju u vašem domu. Prikaz mreža na planu pokazuje kako Zigbee, Z-Wave, Thread, Bluetooth i Wi-Fi uređaji dopiru jedni do drugih. Sa radarskim senzorom plan pokazuje gde je neko u prostoriji, samo uživo."
+      },
+      "weather": {
+        "name": "Vreme i kiša koja dolazi",
+        "text": "Prognoza je na početnom ekranu, a mapa prikazuje kišu oko vašeg doma tamo gde je neka meteorološka služba nudi.",
+        "tech": "Prognoza dolazi od MET Norway. Radar padavina je sopstveni radar nacionalne meteorološke službe, među njima nemačke, slovenačke, američke i kanadske; pravilo može da koristi da li pada kiša i koliko je daleko najbliža kiša."
+      },
+      "panel": {
+        "name": "Tablet na zidu",
+        "text": "Svaki tablet u svom pregledaču postaje zidni panel: veća dugmad, bez menija, i stranica koja se noću zatamnjuje. U kuhinji može da prikazuje porodični kalendar. Dok ga niko ne dodiruje, može da prikazuje fotografije vašeg doma.",
+        "tech": "Otvorite adresu svog doma sa {code} na kraju ili izaberite „Pretvori ovo u zidni panel“ u podešavanjima tog pregledača. Počinje na početnom ekranu, nekoj stranici, planu, porodičnom kalendaru, prikazu za decu ili Energiji. Da ekran ostane uključen, to podesite na samom tabletu. Da biste izašli, držite katanac u uglu dve sekunde."
+      },
+      "phone": {
+        "name": "Napravljen za telefon",
+        "text": "Svaki ekran radi pre svega na telefonu, u pregledaču koji već imate. Aplikacija za Android otvara vaš dom bez lozinke kada jednom skenirate kod.",
+        "tech": "Veb-aplikacija je prvo raspoređena za male ekrane, svetla ili tamna kao i vaš uređaj, sa velikim površinama za dodir, i za tastaturu i čitač ekrana, i miruje kada vaš uređaj traži manje animacija."
+      }
+    }
+  },
+  "automate": {
+    "name": "Automatizacija",
+    "title": "Pravila koja možete da pročitate i kojima verujete pre nego što se pokrenu.",
+    "lead": "Recite šta treba da se desi pomoću kartica na običnom jeziku. HomeSM proverava svako pravilo kada ga sačuvate, dozvoljava vam da ga isprobate na jučerašnjem danu i objašnjava zašto je svako izvršavanje uradilo to što je uradilo.",
+    "tabs": {
+      "label": "Jedno pravilo, dva prikaza",
+      "cards": "Kartice",
+      "flow": "Tok"
+    },
+    "alt": {
+      "cards": "Pravilo u jednostavnom prikazu uređivača: kada senzor pokreta u hodniku nekoga vidi, podesi lampu u hodniku na 70 procenata.",
+      "flow": "Isto pravilo kao tok: okidač i korak spojeni linijom, sa koracima koje možete dodati navedenim pored njih."
+    },
+    "items": {
+      "cards": {
+        "name": "Pravila od kartica na običnom jeziku",
+        "text": "Kada se nešto desi, samo ako odgovara, onda uradi ovo. Bez koda i bez skript-jezika koji treba naučiti.",
+        "tech": "Pravilo je tipizirani dokument okidača, uslova, koraka i režima, opisan JSON šemom. Uređivač prikazuje isto pravilo na četiri načina: jednostavno, napredno, kao tekst i kao tok. Pravilo može da pokrene i veb-zahtev iz drugog servisa."
+      },
+      "checked": {
+        "name": "Provereno pri čuvanju",
+        "text": "Pravilo koje ne može da radi odbija se pre nego što se ikada pokrene, a vi vidite sve probleme odjednom.",
+        "tech": "Izrazima se pri čuvanju pravila proveravaju tipovi i jedinice; odgovor navodi svaki problem, ne samo prvi."
+      },
+      "replay": {
+        "name": "Isprobano na jučerašnjem danu",
+        "text": "Isprobajte pravilo sa zamišljenim vrednostima ili ga ponovo pustite na prethodnim danima, pre nego što mu poverujete.",
+        "tech": "Probno izvršavanje uzima zamišljene vrednosti i ishode i ništa ne šalje; ponovno puštanje izvršava pravilo nad zabeleženom istorijom."
+      },
+      "why": {
+        "name": "Svako izvršavanje objašnjeno",
+        "text": "Svako izvršavanje pokazuje šta ga je pokrenulo i kako je svaki uređaj odgovorio. Pitajte bilo koji uređaj zašto se promenio.",
+        "tech": "Svako izvršavanje čuva trag, a svaka promena u domu nosi svoj uzrok, pa aktivnost doma može da odgovori zašto."
+      },
+      "hunches": {
+        "name": "Pravila koja vam predlaže",
+        "text": "HomeSM primeti šta radite svake večeri i ponudi da od toga napravi pravilo.",
+        "tech": "Izračunava se kod kuće, jednom u toku noći, brojanjem onoga što se desilo u poslednje dve nedelje: bez AI-ja i ništa ne napušta hab. Predlog ne radi ništa dok od njega ne napravite pravilo."
+      },
+      "health": {
+        "name": "Pravila koja treba pogledati",
+        "text": "HomeSM vam javlja kada pravilo prestane da radi ili kada se dva pravila otimaju oko jedne lampe.",
+        "tech": "Spisak navodi svako pravilo sa problemom i o čemu je reč: uređaj kojeg više nema, pokretanja koja ne uspevaju, pravilo koje pokreće samo sebe, dva pravila koja jedan uređaj postavljaju jedno protiv drugog."
+      },
+      "scenes": {
+        "name": "Scene, režimi i svetlo koje prati sunce",
+        "text": "Jedan dodir za filmsko veče. Režimi Kod kuće, Odsutni, Noć i Odmor. Svetlo koje prati sunce i tihi sati noću.",
+        "tech": "Scene i raspoloženja prostorija; jedan režim doma koji svako pravilo može da pročita, izračunat na osnovu toga ko je kod kuće; Adaptive Lighting i svetla prema pokretu i osvetljenosti; tihi sati koji noću prigušuju i ublažavaju ono što pravila rade. Pomoćnici za tajmere, brojače, nedeljne rasporede, formule, statistike i radne dane sa državnim praznicima."
+      },
+      "speak": {
+        "name": "Muzika, radio i glas",
+        "text": "Pustite radio-stanicu ili muziku sa svog NAS-a i neka zvučnik kaže da je veš opran.",
+        "tech": "Radio-stanice i medijske biblioteke preko UPnP-a (NAS, Plex, Jellyfin) na uređajima Sonos, Chromecast i drugim plejerima. Korak pravila izgovara rečenicu na vašim zvučnicima, glasom servisa ElevenLabs, sa vašim sopstvenim ključem."
+      }
+    }
+  },
+  "ai": {
+    "name": "Uz AI",
+    "title": "Napravljen za AI od samog početka.",
+    "lead": "Pitajte o svom domu svojim rečima, preko AI asistenata kao što je {claude}. Oni rade sa vašim pravima i ništa više, preko lokalnog MCP servera unutar sistema HomeSM, u vašem sopstvenom domu. Trenutno se testira.",
+    "items": {
+      "rights": {
+        "name": "Vaše reči, vaša prava",
+        "text": "Asistent vidi i radi samo ono što vi smete da vidite i radite. Asistent gosta dobija dom kakav vidi gost.",
+        "tech": "MCP server je lokalan: deo je sistema HomeSM i odgovara na vašoj kućnoj mreži, preko {transport} na {code}, sa tokenom napravljenim u podešavanjima. Nije otvoren prema internetu. Sve što asistent uradi beleži se kao delo asistenta, u ime osobe, koja mu u svakom trenutku može oduzeti pristup. Alati su u [MCP ugovoru](mcp)."
+      },
+      "confirm": {
+        "name": "Brave, alarmi i garaža traže vašu potvrdu",
+        "text": "Asistent ne može da otključa vrata, isključi alarm ili pomeri garažna vrata dok vi to ne potvrdite.",
+        "tech": "Komande zaštićenim vrstama (brave, alarmi, garažna vrata i kapije) traže potvrdu osobe. Asistent koji ne može da pita biva odbijen, kao i komanda koju osoba ne sme da pošalje."
+      },
+      "drafts": {
+        "name": "Nacrti pravila čekaju vaše odobrenje",
+        "text": "Asistent može da napravi nacrt pravila, rutine ili scene. Ništa se ne dešava dok ga osoba ne odobri.",
+        "tech": "Nacrt se proverava kao svako pravilo i čeka u uređivaču. Samo osoba može da ga uključi."
+      },
+      "step": {
+        "name": "AI kao korak pravila",
+        "text": "Pravilo može da postavi pitanje AI modelu, Claude ili Gemini, kao jedan od svojih koraka, sa vašim sopstvenim ključem.",
+        "tech": "Korak šalje modelu pitanje i vrednosti koje izaberete, sa vašim sopstvenim ključem."
+      },
+      "typed": {
+        "name": "Dom koji model razume",
+        "text": "Svaki uređaj, prostorija i vrednost ima tip, pa model čita vaš dom iz tipova, a ne samo iz naziva.",
+        "tech": "Uređaji su opisani svojim mogućnostima i vrstama, a format pravila je alat koji asistent čita. Programi dobijaju isto preko OpenAPI ugovora."
+      },
+      "develop": {
+        "name": "Otvoren za razvoj uz AI",
+        "text": "I sam HomeSM je otvoren za razvoj uz AI: AI alat za programiranje u njemu nalazi jasne ugovore, dokumente i provere sa kojima može da radi.",
+        "tech": "Svaki interfejs ima mašinski čitljiv ugovor sa proverenim primerima, repozitorijum govori asistentu za programiranje pravila projekta, a jedna komanda pokreće sve provere pre nego što promena bude spojena."
+      }
+    }
+  },
+  "family": {
+    "name": "Porodični život",
+    "title": "Dan vaše porodice, u jednoj aplikaciji.",
+    "lead": "Kalendar za sve, zajednički spiskovi, čet i prikaz za decu, pored svetala i grejanja. Svako vidi ono što je njegovo.",
+    "alt": "Porodična nedelja u kalendaru: svaki kalendar u svojoj boji, a uz svaki događaj osoba na koju se odnosi.",
+    "items": {
+      "calendar": {
+        "name": "Porodični kalendar",
+        "text": "Svačiji događaji na jednom mestu, od dana do meseca, i u kalendarskoj aplikaciji Android telefona. Vidite kada se dva događaja iste osobe preklapaju i kakvo je vreme tamo gde je događaj.",
+        "tech": "Dan, Sedmica, Mesec i Predstoji, i skupovi kao što su Porodica ili Ja. Događaj upišete u jednom redu, na primer Plivanje @Amy pet 17:00 nedeljno. Kalendari u sistemu HomeSM, koje Mac, Thunderbird i Android sa DAVx5 prikazuju i menjaju u svojim aplikacijama; kalendari usklađeni u oba smera sa bilo kojim CalDAV serverom i čitani sa deljenog linka; državni praznici i školski raspusti; podsetnici. Na zidnom panelu to je porodična tabla: do sedam dana, sa današnjim kućnim poslovima. Preklapanje se označava i na njega se upozorava, ali se nikada ne blokira. Vremenska prognoza dolazi od MET Norway za oko devet dana unapred: dom napušta samo mesto, zaokruženo na oko kilometar. Pravilo se pokreće na događaj ili ga dodaje."
+      },
+      "kids": {
+        "name": "Prikaz za decu",
+        "text": "Velike slike i malo reči: dan kao put, šta je sada i šta sledi, zaduženja sa zvezdicama i broj spavanja do rođendana.",
+        "tech": "Prikaz za decu se podrazumevano otvara detetu, a i zidni panel može da se otvara na njemu: trenutni događaj u prstenu koji se puni, šta poneti na njega, nedelja kao mehurići dana, kućni poslovi sa spiskova sa zvezdicama, četiri želje i „Pročitaj mi“ preko pregledača ili zvučnika u domu."
+      },
+      "chat": {
+        "name": "Čet sa porodicom i sa domom",
+        "text": "Razgovarajte sa svima kod kuće i delite slike. Poželite domu laku noć, a on uradi ono što ste izabrali i odgovori.",
+        "tech": "Razgovori porodice, grupa i dve osobe, sačuvani na vašem sopstvenom habu; ni administrator ne može da otvori razgovor u kome nije. Pravilo čuje šta se kaže domu i odgovara na to, sa dugmadima i čekanjem na odgovor."
+      },
+      "lists": {
+        "name": "Zajednički spiskovi",
+        "text": "Spiskovi za kupovinu, zadataka i kućnih poslova za ceo dom. Recite da idete u kupovinu, a porodica dodaje šta treba dok ste tamo.",
+        "tech": "Upišite Mleko, 2 l i količina je podešena. Odeljci redosledom vaše prodavnice, fotografije, šabloni, smenjivanje, ponavljanja, podsetnici i nagrade i ko je šta dodao."
+      },
+      "alarm": {
+        "name": "Budilnik koji zna vaš dan",
+        "text": "Budi vas ranije kada je vaš prvi događaj rano i preskače slobodne dane. Dom može da se budi sa vama: svetla se polako pale, a roletne se otvaraju.",
+        "tech": "Vreme za svaki dan u nedelji; ranije zbog ranih događaja, podrazumevano 45 minuta pre prvog i nikada pre 05:30; preskače državne praznike, slobodne dane i odmore. Budilnik je upozorenje sa dugmadima Odloži i Zaustavi na telefonu te osobe, u otvorenim pregledačima i na zidnom panelu, a tihi sati ga nikada ne zadržavaju. Gotovo pravilo „Buđenje sa domom“ polako pali svetla od tople bele, otvara roletne, pozdravlja preko zvučnika i unapred greje."
+      }
+    }
+  },
+  "energy": {
+    "name": "Energija",
+    "title": "Pogledajte gde odlazi vaša energija.",
+    "lead": "Struja, gas i voda, uz sunce i bateriju tamo gde ih imate: šta je potrošila svaka prostorija i svaki uređaj, šta je stalno uključeno i najbolji sati za veš-mašinu.",
+    "alt": "Stranica Energija: odakle je energija jednog dana došla i gde je otišla.",
+    "items": {
+      "flow": {
+        "name": "Odakle je došla, gde je otišla",
+        "text": "Slika dana: ulaz iz mreže, sunca i baterije, izlaz u prostorije i uređaje.",
+        "tech": "Stranica Energija ima Pregled i kartice Struja, Prostorije, Gas, Voda i Sada, po danu, nedelji, mesecu, godini ili obračunskom periodu, u poređenju sa prethodnim periodom i sa prošlom godinom. Sažetak svakog dana čuva se zauvek, sa niskougljeničnim udelom mreže. Zidni panel može da se otvara na njoj."
+      },
+      "prices": {
+        "name": "Po vašim sopstvenim cenama",
+        "text": "Šta je potrošio svaki uređaj i svaka prostorija i koliko je to koštalo po vašoj tarifi.",
+        "tech": "Tarife za svaki dom, za struju, predaju u mrežu, gas, vodu i toplotu: fiksne, prema dobu dana ili cene po četvrt sata sa predlošcima za pojedine zemlje, fiksne naknade i naknade za snagu. Brojila se jednom pita šta mere. Uvezite datoteku svog snabdevača, proverite račun za struju i sačuvajte bilo koji period kao CSV."
+      },
+      "solar": {
+        "name": "Sunce i baterija",
+        "text": "Solarni paneli i kućna baterija na istoj slici, sa udelom sunca u onome što je potrošio svaki uređaj.",
+        "tech": "Solarni invertori i baterije: SMA, SolarEdge, KOSTAL i drugi preko protokola SunSpec, Fronius, Tesla Powerwall 2 i Powerwall+, Huawei i Sungrow; balkonska solarna elektrana preko OpenDTU, pametna brojila preko P1 porta i brojila na Shelly, ESPHome, MQTT, Z-Wave i Matter. Sastav energije u bateriji čuva se iz dana u dan, pa uskladišteno sunce ostaje sunce. Menadžer viškova i COP toplotne pumpe."
+      },
+      "alerts": {
+        "name": "Obavešteni na vreme",
+        "text": "Obaveštenje kada nešto ostane uključeno, brojilo utihne, voda stalno teče ili je dan daleko iznad uobičajenog.",
+        "tech": "Uređaj Energija u domu ima gotova upozorenja, svako uključeno tek kada ga izaberete: ostalo uključeno, brojilo ćuti, daleko iznad uobičajenog, cena, voda teče, budžet, snaga i faze. Stalna potrošnja i konstantna snaga pronalaze se same."
+      },
+      "family": {
+        "name": "Pomaže cela porodica",
+        "text": "Večerašnji plan navodi najbolje sate za veš-mašinu, mašinu za sudove i sušilicu, a deca za zvezdice traže ono što je stalno uključeno.",
+        "tech": "Nedeljni sažetak u jednom redu i mesečno pismo; ciljevi i budžeti sa jednim podsetnikom po periodu; lov na potrošnju sa zvezdicama tima; sat štednje struje za celo domaćinstvo; zajednička solarna elektrana u zgradi, podeljena po utvrđenom ključu."
+      }
+    }
+  },
+  "remember": {
+    "name": "Pamćenje",
+    "title": "Šta se desilo i koliko je potrošeno.",
+    "lead": "HomeSM čuva priču vašeg doma: svako merenje kao grafikon i zapis svake promene, sa mogućnošću povratka.",
+    "alt": "Stranica senzora klime: trenutna temperatura i vlažnost i jedan dan temperature kao grafikon.",
+    "items": {
+      "history": {
+        "name": "Istorija i grafikoni",
+        "text": "Pogledajte bilo koje merenje tokom dana, sedmice ili meseca, nacrtano kao jasan grafikon.",
+        "tech": "Uzorci i petominutne statistike čuvaju se deset dana, a satne statistike bez ograničenja. Merenja se mogu i kopirati u vaš sopstveni InfluxDB, verzije 1, 2 ili 3, za alate kao što je Grafana."
+      },
+      "undo": {
+        "name": "Promene koje možete da poništite",
+        "text": "Većina promena vaših podešavanja može da se poništi, pa možete da se vratite korak unazad kada nešto nije kako treba.",
+        "tech": "Konfiguracija se verzioniše: godinu dana promena, a svaka se poništava jednim dodirom. Uređaj ili osoba koji su uklonjeni ne vraćaju se ovim putem. Pravila čuvaju svoje sačuvane verzije."
+      }
+    }
+  },
+  "together": {
+    "name": "Zajednički život",
+    "title": "Napravljen za sve koji tu žive.",
+    "lead": "Svaka osoba vidi dom onako kako treba. Gost dobija jednu prostoriju, dete ne može da otvori ulazna vrata, a svako ima svoj meni.",
+    "alt": "Stranica osobe: kod kuće otkad je čuta oznaka u školskoj torbi, kako HomeSM to zna, ko sme to da vidi i grupe.",
+    "items": {
+      "people": {
+        "name": "Ljudi, grupe i gosti",
+        "text": "Dajte svakoj osobi, grupi ili gostu prava po prostoriji i po uređaju, u satima koje izaberete.",
+        "tech": "Prava po prostoriji i uređaju na jedinoj putanji komandi; grupe unutar grupa; sati kada prava važe; samo kućna mreža; prijava sa drugim korakom iz aplikacije za autentifikaciju."
+      },
+      "presence": {
+        "name": "Ko je kod kuće i gde",
+        "text": "HomeSM zna ko je kod kuće na osnovu telefona i oznaka, a svaka osoba odlučuje da li će je pratiti. Svako može sa svog telefona da deli gde se nalazi, a mapa ga prikazuje sa mestima kao što su posao ili škola.",
+        "tech": "Prisutnost na osnovu telefona na Wi-Fi mreži (na Linuxu i na SMHUB-u), Bluetooth oznaka i uređaja koje ruter vidi. Ko je za sebe isključi, jedini može ponovo da je uključi. Kada pravilo pri vašem dolasku otključava vrata, telefon vas prvo pita. Zone su krugovi oko mesta, a čuva se samo poslednje mesto, u memoriji: HomeSM nikada ne čuva mesto na mapi. Telefon deli svoje mesto samo na bezbednoj adresi doma, kao što je adresa usluge Remote Link."
+      },
+      "menu": {
+        "name": "Vaš sopstveni meni",
+        "text": "Stavite na vrh ono što najviše koristite, sa posebnim menijem za telefon, tablet i računar.",
+        "tech": "Redosled i izbor stavki svake osobe prate je u svaki pregledač. Administratori biraju šta svaki meni sme da sadrži, za sve ili za jednu osobu; prava ostaju u odeljku Osobe, a stranica izostavljena iz menija i dalje se otvara sa svoje adrese."
+      },
+      "notify": {
+        "name": "Obaveštenja",
+        "text": "Upozorenja u otvorenoj aplikaciji, u aplikaciji za Android, u aplikaciji za ćaskanje ili e-pošti, za pravu osobu, sa fotografijom kada pomaže.",
+        "tech": "Pregledač dok je HomeSM otvoren u njemu, aplikacija za Android sa dugmadima za odgovor, Telegram sa vašim sopstvenim rečima koje pokreću rutine, Slack, Microsoft Teams, Element, e-pošta, ntfy, Pushover, veb-zahtev i SMS poruke tamo gde SMHUB ima modem, izabrano po osobi."
+      }
+    }
+  },
+  "connect": {
+    "name": "Povezivanje",
+    "title": "Vaši uređaji, kojim god jezikom govorili.",
+    "lead": "Radio-mreže, Wi-Fi, kablovi i MQTT rade jedni pored drugih u jednom domu. Druga mreža iste vrste se dodaje na isti način kao prva, na sopstvenom radio-adapteru.",
+    "items": {
+      "several": {
+        "name": "Više mreža iste vrste",
+        "tech": "Svaka mreža ima sopstveni radio-adapter, kanal, ključeve i rezervnu kopiju."
+      },
+      "bring": {
+        "name": "Povedite svoju Zigbee mrežu sa sobom",
+        "text": "Prelazite sa Zigbee2MQTT-a ili imate radio-adapter koji već ima mrežu? HomeSM preuzima mrežu, a vaši uređaji ostaju upareni.",
+        "tech": "Iz samog radio-adaptera ili iz datoteke coordinator_backup.json programa Zigbee2MQTT. Zatim dodajte lampe preko Touchlinka ili uređaje instalacionim kodom, povežite daljinski direktno sa lampom, napravite grupe, pronađite najbolji kanal i proverite mrežu."
+      },
+      "replace": {
+        "name": "Zamenite pokvaren uređaj",
+        "text": "Nova utičnica ili senzor zauzima mesto starog uređaja, čak i ako je druge vrste: naziv, prostorija, pravila i istorija ostaju.",
+        "tech": "Pre zamene spisak pokazuje gde se sve koristi stari uređaj i da li novi može isto to. Uređaj koji je samo utihnuo vraća se korak po korak, sa svime što je imao."
+      },
+      "guide": {
+        "name": "Vodi vas korak po korak",
+        "text": "Recite kako se uređaj povezuje, a HomeSM ga potraži na vašoj mreži ili otvori uparivanje i vodi vas kroz ostalo.",
+        "tech": "Svaka integracija u aplikaciji ima sopstveno vođeno podešavanje. Uređaj koji se pridruži dobija naziv i prostoriju i pojavljuje se na početnom ekranu."
+      },
+      "described": {
+        "name": "Uređaji opisani bez koda",
+        "text": "Dodajte jednostavan uređaj koji govori HTTP, MQTT ili Modbus TCP tako što ćete ga opisati u datoteci.",
+        "tech": "Opis povezuje vrednosti i komande uređaja sa mogućnostima, a aplikacija ima uređivač i alat za testiranje opisa."
+      },
+      "integrations": {
+        "name": "Mnogo ugrađenih integracija",
+        "text": "Brendovi uređaja, mediji, mrežni alati i onlajn usluge, sve u jednom preuzimanju.",
+        "tech": "Svaka integracija je modul sistema HomeSM, koji se održava i ažurira zajedno sa njim."
+      }
+    }
+  },
+  "homes": {
+    "name": "Mnogo domova",
+    "title": "Jedna aplikacija za svaki dom o kom brinete.",
+    "lead": "Kuća i stan u prizemlju sa baštom, kuća za odmor, stan vaših roditelja ili cela zgrada: HomeSM drži svaki dom odvojeno i omogućava vam da do svih dođete sa jednog mesta.",
+    "items": {
+      "several": {
+        "name": "Više domova u jednoj instalaciji",
+        "text": "Do {homes} domova deli jedan HomeSM i njegove radio-adaptere, svaki sa sopstvenim prostorijama, pravilima, ljudima i vremenskom zonom.",
+        "tech": "Domovi su odvojeni unutar jednog jezgra. Uređaj može da pređe iz jednog doma u drugi, a mreža služi svim domovima ili onima koje izaberete."
+      },
+      "building": {
+        "name": "Stambena zgrada",
+        "text": "Jedan sistem za celu zgradu. Svaki stan ostaje privatan, a ulaz i garaža su zajednički.",
+        "tech": "Instalacija stanova i zajedničkih prostora, sa članovima za svaki stan, kodovima za useljenje i iseljenjem koje predaje stan sledećim stanarima."
+      },
+      "linked": {
+        "name": "Povezani domovi",
+        "text": "Brinite o stanu svojih roditelja iz aplikacije svog doma. Vidite i kontrolišete ono što oni dele, i ništa više.",
+        "tech": "Veza se pravi jednokratnim kodom iz drugog doma, a dom može da ima do {links} veza. Izabrani uređaji tog doma tada se uživo pojavljuju u vašem, za pravila, scene i kartice.",
+        "lan": "Preko vaše mreže ili VPN-a",
+        "relay": "Preko usluge Remote Link"
+      }
+    }
+  },
+  "remote": {
+    "name": "Sa bilo kog mesta",
+    "title": "Pristupite domu kada niste kod kuće.",
+    "lead": "Koristite Tailscale, ugrađen u HomeSM, sopstveni WireGuard server ili VPN koji već imate. Ili isprobajte Remote Link, vezu jednim klikom na kojoj radimo i koja je već dostupna za testiranje. Nijedna od tih opcija ne traži promenu na ruteru. Dinamički DNS, za sopstveno ime, traži otvoren port.",
+    "more": "O usluzi Remote Link"
+  },
+  "trust": {
+    "name": "Pouzdanost",
+    "title": "Sam nastavlja da radi.",
+    "lead": "Vaš dom radi na vašem sopstvenom hardveru, sa isključenim internetom i bez naloga. Deo koji otkaže sam se ponovo pokreće, a jedna datoteka vraća vaš dom.",
+    "items": {
+      "offline": {
+        "name": "Radi bez interneta",
+        "text": "Svetla, pravila i aplikacija nastavljaju da rade i kad je internet isključen. Nalog nije potreban.",
+        "tech": "Lokalno pre svega: HomeSM pristupa internetu samo zbog stvari koje navodi, kao što su ažuriranja i mapa, a svako pravilo kaže da li mu treba internet."
+      },
+      "restart": {
+        "name": "Deo koji otkaže sam se ponovo pokreće",
+        "text": "Svaka vrsta uređaja je zaseban program. Ako jedan stane, ponovo se pokreće, a ostatak vašeg doma nastavlja da radi.",
+        "tech": "Svaki modul ima sopstveno ograničenje memorije (ne na Windowsu) i ponovo se pokreće posle pauze koja raste; onaj koji stalno otkazuje zaustavlja se i navodi na stranici modula. Jezgro se pokreće u bezbednom režimu kada ne može normalno da se pokrene."
+      },
+      "backup": {
+        "name": "Rezervne kopije sa radio-mrežama",
+        "text": "Jedna datoteka sadrži vaš dom, uključujući Zigbee mrežu. Vratite je na mašini iste vrste, sa Zigbee radio-adapterom istog tipa, i vaši uređaji nastavljaju da rade bez ponovnog uparivanja.",
+        "tech": "Konzistentna kopija svake baze podataka i podataka svakog modula, sa SHA-256 manifestom. Rezervna kopija se pravi pre svakog ažuriranja. Jedan od više domova može da se vrati ili premesti zasebno. Posle vraćanja treba ponovo povezati Remote Link i uparene telefone; na drugoj mašini i VPN i povezane naloge kalendara."
+      },
+      "path": {
+        "name": "Jedna putanja za svaku komandu",
+        "text": "Dodir, pravilo, asistent ili drugi program: svaka komanda prolazi istu proveru ko sme šta da radi.",
+        "tech": "Prava, zaštićene vrste i tihi sati nalaze se na jedinoj putanji komandi, a svaka komanda čuva podatak ko ili šta ju je poslalo."
+      },
+      "updates": {
+        "name": "Ažuriranja kada vi kažete",
+        "text": "HomeSM vam kaže kada postoji nova verzija: šta je novo, koliko se preuzima i koliko to otprilike traje. Ništa se ne instalira dok ne pritisnete „Ažuriraj“.",
+        "tech": "HomeSM pogleda sopstveni spisak verzija na GitHubu 24 sata posle poslednjeg pregleda i javlja administratorima kada postoji nova. Posle pritiska na „Ažuriraj“ uzima datoteku samo iz sopstvenog repozitorijuma sistema HomeSM, proverava njen SHA-512, pravi rezervnu kopiju doma, instalira novu verziju i ponovo se pokreće. Isto je na Linuxu, u Dockeru, na SMHUB-u, na Windowsu i na macOS-u; na Androidu se preuzima aplikacija, a Android pita pre nego što je instalira."
+      },
+      "pq": {
+        "name": "Postkvantne bezbednosne mere",
+        "text": "Tamo gde HomeSM upravlja oba kraja veze, štite je zajedno klasična i postkvantna metoda, pa bi napadač morao da probije obe.",
+        "tech": "Hibridna razmena ključeva, X25519 sa ML-KEM-768 (FIPS 203), između doma i Remote Link i između aplikacije HomeSM i doma; preko Remote Link dobija je i pregledač koji je nudi. Podešavanja za svaki prijavljeni uređaj pokazuju da li su njegove veze spolja bile postkvantno zaštićene, a jedan prekidač to može da zahteva. Vaš pregledač i dalje proverava sertifikat doma na klasičan način, uređaji zadržavaju sopstvenu zaštitu, a niko izvan HomeSM-a još nije pregledao ovaj dizajn."
+      }
+    }
+  },
+  "build": {
+    "name": "Gradite na njemu",
+    "title": "Otvoren za programe koje pišete.",
+    "lead": "Sve što radi aplikacija, može da uradi i program. Sa kompletom za module vaš sopstveni modul može da donese uređaje koje HomeSM još ne poznaje.",
+    "items": {
+      "api": {
+        "name": "API",
+        "text": "REST i događaji uživo preko WebSocketa, pa vaši sopstveni programi mogu da čitaju dom i upravljaju njime.",
+        "tech": "[OpenAPI ugovor](api) je izvor istine: tipovi veb-aplikacije prave se iz njega, a svaki odgovor jezgra testira se prema njemu. Webhook omogućava bilo kom servisu da pokrene pravilo."
+      },
+      "kit": {
+        "name": "Komplet za module",
+        "text": "Napišite modul za novu porodicu uređaja u Rustu, od šablona sa primerom koji radi i njegovim testovima.",
+        "tech": "Modul razgovara sa jezgrom preko verzionisanog [JSON-RPC ugovora](modules) na lokalnom soketu i radi kao zaseban program."
+      },
+      "market": {
+        "name": "Prodavnica",
+        "text": "Aplikacije, opisi uređaja i recepti pravila, od tima HomeSM i od zajednice, instalirani iz podešavanja aplikacije.",
+        "tech": "Opisi uređaja i recepti su podaci, nikada kod. Aplikacija iz prodavnice je program iz GitHub repozitorijuma svog autora i radi kao zaseban proces sa pravima koja HomeSM ima na računaru. Deljenje se otvara zajedno sa prodavnicom: putem obrasca, a odlučuje automatska provera."
+      }
+    },
+    "licence": {
+      "closed": "Jezgro, veb-aplikacija i komplet za module biće objavljeni kao otvoreni kod pod licencom {licence} sa prvim javnim izdanjem.",
+      "open": "Jezgro, veb-aplikacija i komplet za module su otvorenog koda pod licencom {licence}."
+    }
+  },
+  "status": {
+    "eyebrow": "Status",
+    "title": "Dokle se stiglo",
+    "lead": "HomeSM je u verziji {version}. Nije svaki deo podjednako daleko, pa ovde piše šta od kog možete da očekujete.",
+    "part": {
+      "label": "Delovi sistema HomeSM i dokle je svaki od njih stigao",
+      "name": "Deo",
+      "stage": "Faza",
+      "means": "Šta očekivati",
+      "via": "{network} preko aplikacije {app}",
+      "core": "Jezgro: aplikacija, prostorije, pravila, ljudi, istorija i rezervne kopije"
+    },
+    "means": {
+      "production": "Spremno za svakodnevnu upotrebu.",
+      "candidate": "Potpuno i u poslednjim testovima pre prelaska u fazu „Produkcija“. Modelima uređaja koje još niko nije isprobao možda će biti potrebna dorada.",
+      "dev": "Radi i tu je da se isproba. Još može da se menja i da otkaže."
+    },
+    "unreleased": "Prvo javno izdanje se priprema."
+  }
+}

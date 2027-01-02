@@ -1,0 +1,204 @@
+{
+  "asOf": "2027-01-02",
+  "source": "HomeSM: its source and its documents at 1.0.0. The other two columns: a typical proprietary system and a typical open-source system, each read in the documents, the release notes and the source code its makers publish, as they were in the first days of January 2027. What only community add-ons bring is not counted, and where a mark could be read two ways the other system has the better one. The pages do not name the two systems; what was read for each cell is kept outside this repository",
+  "highlights": ["runs", "phone", "account", "plan", "chat", "lists", "kids", "rights", "groups", "flow", { "id": "rules", "rows": ["dry", "fight"] }, "waits", "devcost", "networks", "replace", "homes"],
+  "groups": [
+    {
+      "id": "start",
+      "rows": [
+        { "id": "runs", "ours": "yes", "closed": "part", "open": "part" },
+        { "id": "phone", "ours": "yes", "status": "platforms/android-hub", "closed": "no", "open": "no" },
+        {
+          "id": "memory",
+          "ours": "yes",
+          "closed": "no",
+          "open": "no",
+          "figures": {
+            "board": {
+              "value": 256,
+              "unit": "megabyte",
+              "source": "The smallest board of boards.json has 256 MB. Not a measurement on such a board: with every radio program on, a home of 54 devices held about 50 MB (footprint.json, measured on a board with 512 MB), which leaves a board of 256 MB room for its system",
+              "asOf": "2027-01-02"
+            },
+            "needs": {
+              "value": 1024,
+              "unit": "megabyte",
+              "source": "The free memory the maker of the proprietary system asks for, for its server on a computer of one's own: 1 GB",
+              "asOf": "2027-01-02"
+            }
+          }
+        },
+        { "id": "processors", "ours": "yes", "closed": "part", "open": "part" },
+        { "id": "notext", "ours": "yes", "closed": "yes", "open": "part" },
+        { "id": "account", "ours": "yes", "closed": "no", "open": "yes" },
+        { "id": "offline", "ours": "yes", "closed": "part", "open": "yes" },
+        {
+          "id": "free",
+          "ours": "yes",
+          "closed": "part",
+          "open": "yes",
+          "figures": {
+            "devices": {
+              "value": 5,
+              "source": "The devices the free version of the proprietary system takes, in its maker's cloud",
+              "asOf": "2027-01-02"
+            }
+          }
+        },
+        { "id": "open", "ours": "yes", "closed": "no", "open": "yes" }
+      ]
+    },
+    {
+      "id": "screens",
+      "rows": [
+        { "id": "homescreen", "ours": "yes", "closed": "part", "open": "yes" },
+        { "id": "plan", "ours": "yes", "status": "status/plan", "closed": "no", "open": "part" },
+        { "id": "radar", "ours": "yes", "closed": "no", "open": "no" },
+        { "id": "wall", "ours": "yes", "status": "platforms/wall-panel", "closed": "yes", "open": "part" },
+        { "id": "menu", "ours": "yes", "closed": "part", "open": "part" }
+      ]
+    },
+    {
+      "id": "family",
+      "rows": [
+        { "id": "chat", "ours": "yes", "closed": "no", "open": "no" },
+        { "id": "calendar", "ours": "yes", "closed": "no", "open": "part" },
+        { "id": "caldav", "ours": "part", "closed": "no", "open": "no" },
+        { "id": "lists", "ours": "yes", "closed": "no", "open": "part" },
+        { "id": "kids", "ours": "yes", "closed": "no", "open": "no" },
+        {
+          "id": "holidays",
+          "ours": "yes",
+          "closed": "no",
+          "open": "part",
+          "figures": {
+            "countries": {
+              "value": 25,
+              "source": "The countries whose school holidays HomeSM 1.0.0 holds: the files of holidays/school in the homesm repository",
+              "asOf": "2027-01-02"
+            }
+          }
+        },
+        { "id": "wake", "ours": "yes", "closed": "part", "open": "no" }
+      ]
+    },
+    {
+      "id": "rules",
+      "rows": [
+        { "id": "flow", "ours": "yes", "closed": "part", "open": "no" },
+        { "id": "views", "ours": "yes", "closed": "no", "open": "part" },
+        { "id": "checked", "ours": "yes", "closed": "part", "open": "part" },
+        { "id": "dry", "ours": "yes", "closed": "no", "open": "part" },
+        { "id": "fight", "ours": "yes", "closed": "no", "open": "no" },
+        { "id": "waits", "ours": "yes", "closed": "no", "open": "no" },
+        { "id": "replay", "ours": "yes", "closed": "no", "open": "no" },
+        { "id": "versions", "ours": "yes", "closed": "no", "open": "no" },
+        { "id": "skip", "ours": "yes", "closed": "no", "open": "no" },
+        { "id": "hunches", "ours": "yes", "closed": "no", "open": "no" },
+        { "id": "mode", "ours": "yes", "closed": "part", "open": "part" },
+        { "id": "emptying", "ours": "yes", "closed": "no", "open": "no" },
+        { "id": "quiet", "ours": "yes", "closed": "no", "open": "no" },
+        { "id": "adaptive", "ours": "yes", "closed": "no", "open": "part" },
+        { "id": "roomlight", "ours": "yes", "closed": "part", "open": "part" },
+        { "id": "needsnet", "ours": "yes", "closed": "no", "open": "no" },
+        { "id": "why", "ours": "yes", "closed": "part", "open": "yes" }
+      ]
+    },
+    {
+      "id": "energy",
+      "rows": [
+        { "id": "devcost", "ours": "yes", "closed": "part", "open": "no" },
+        { "id": "alwayson", "ours": "yes", "closed": "part", "open": "no" },
+        { "id": "bill", "ours": "yes", "closed": "no", "open": "no" },
+        { "id": "budget", "ours": "yes", "closed": "no", "open": "part" },
+        { "id": "tariffs", "ours": "yes", "closed": "part", "open": "part" },
+        { "id": "besttime", "ours": "yes", "closed": "part", "open": "part" },
+        { "id": "estimates", "ours": "yes", "closed": "yes", "open": "no" },
+        { "id": "letter", "ours": "yes", "closed": "no", "open": "no" },
+        { "id": "alerts", "ours": "yes", "closed": "part", "open": "no" },
+        {
+          "id": "import",
+          "ours": "yes",
+          "closed": "no",
+          "open": "part",
+          "figures": {
+            "years": {
+              "value": 3,
+              "source": "HomeSM's API contract, docs/contracts/api.md, \"Energy\", Bringing in history: hours of at most 3 years",
+              "asOf": "2027-01-02"
+            }
+          }
+        },
+        { "id": "correct", "ours": "yes", "closed": "part", "open": "yes" },
+        { "id": "games", "ours": "yes", "closed": "no", "open": "no" }
+      ]
+    },
+    {
+      "id": "people",
+      "rows": [
+        { "id": "rights", "ours": "yes", "closed": "no", "open": "no" },
+        { "id": "protected", "ours": "yes", "closed": "no", "open": "no" },
+        { "id": "hours", "ours": "yes", "closed": "part", "open": "part" },
+        { "id": "groups", "ours": "yes", "closed": "no", "open": "no" },
+        {
+          "id": "places",
+          "ours": "yes",
+          "closed": "yes",
+          "open": "part",
+          "figures": {
+            "days": {
+              "value": 10,
+              "source": "The days the open-source system keeps its history for, as it comes",
+              "asOf": "2027-01-02"
+            }
+          }
+        },
+        { "id": "unlock", "ours": "yes", "closed": "no", "open": "part" }
+      ]
+    },
+    {
+      "id": "homes",
+      "rows": [
+        { "id": "homes", "ours": "yes", "closed": "part", "open": "part" },
+        { "id": "flats", "ours": "yes", "closed": "no", "open": "no" },
+        { "id": "linked", "ours": "yes", "status": "status/linked-homes", "closed": "part", "open": "part" }
+      ]
+    },
+    {
+      "id": "devices",
+      "rows": [
+        { "id": "replace", "ours": "yes", "closed": "part", "open": "part" },
+        { "id": "networks", "ours": "yes", "closed": "no", "open": "part" },
+        { "id": "takeover", "ours": "yes", "closed": "part", "open": "part" },
+        { "id": "netmap", "ours": "yes", "closed": "part", "open": "yes" },
+        { "id": "describe", "ours": "yes", "closed": "part", "open": "part" },
+        { "id": "silent", "ours": "yes", "closed": "part", "open": "part" }
+      ]
+    },
+    {
+      "id": "safe",
+      "rows": [
+        { "id": "undo", "ours": "yes", "closed": "part", "open": "part" },
+        { "id": "crash", "ours": "yes", "closed": "yes", "open": "part" },
+        { "id": "backup", "ours": "yes", "closed": "part", "open": "yes" },
+        { "id": "updates", "ours": "yes", "status": "status/updates", "closed": "part", "open": "part" }
+      ]
+    },
+    {
+      "id": "remote",
+      "rows": [
+        { "id": "vpn", "ours": "yes", "status": "remote-access/tailscale", "closed": "yes", "open": "part" },
+        { "id": "aidraft", "ours": "yes", "status": "status/ai-drafts", "closed": "no", "open": "no" },
+        { "id": "airights", "ours": "yes", "status": "status/mcp", "closed": "yes", "open": "part" }
+      ]
+    },
+    {
+      "id": "build",
+      "rows": [
+        { "id": "anylang", "ours": "yes", "closed": "part", "open": "part" },
+        { "id": "openapi", "ours": "yes", "closed": "no", "open": "no" },
+        { "id": "cards", "ours": "yes", "closed": "yes", "open": "part" }
+      ]
+    }
+  ]
+}

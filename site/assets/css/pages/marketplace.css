@@ -1,0 +1,269 @@
+/* The hero's drawing: HomeSM with its integrations inside, and beside it
+   what the marketplace adds. */
+.mk-map {
+  display: grid;
+  grid-template-columns: 1.45fr auto 1fr;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.mk-map-home,
+.mk-map-market {
+  display: grid;
+  gap: var(--space-4);
+  padding: var(--space-5);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-4);
+  background: var(--surface);
+  box-shadow: var(--shadow-2);
+}
+
+.mk-map-market {
+  border: 1.5px dashed color-mix(in srgb, var(--accent) 45%, transparent);
+  background: none;
+  box-shadow: none;
+}
+
+.mk-map p {
+  margin: 0;
+  font-weight: 650;
+}
+
+.mk-map .mk-map-label {
+  color: var(--ink-2);
+  font-size: var(--fs-small);
+  font-weight: 400;
+}
+
+.mk-map ul,
+.mk-names,
+.mk-steps {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mk-map ul {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-3);
+}
+
+.mk-map-market ul {
+  grid-template-columns: 1fr;
+}
+
+.mk-map li {
+  display: grid;
+  place-items: center;
+  padding-block: var(--space-3);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-3);
+  background: var(--surface);
+  color: var(--accent);
+}
+
+.mk-map-home li {
+  background: var(--sunken);
+}
+
+.mk-map-join {
+  color: var(--accent);
+}
+
+/* The arrow points from the marketplace into HomeSM. */
+.mk-map-join svg {
+  display: block;
+  rotate: 180deg;
+}
+
+/* The two parts: the same questions, answered side by side. */
+.mk-part .card-title {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.mk-part .card-icon {
+  margin: 0;
+}
+
+.mk-part dl {
+  margin: 0;
+}
+
+.mk-part dl > div {
+  padding-block: var(--space-4);
+  border-block-start: 1px solid var(--line);
+}
+
+.mk-part dl > div:last-child {
+  padding-block-end: 0;
+}
+
+.mk-part dt {
+  color: var(--ink-3);
+  font-size: var(--fs-small);
+}
+
+.mk-part dd {
+  margin: var(--space-1) 0 0;
+}
+
+/* The answers of the two parts stand on the same lines where the cards
+   stand side by side. */
+@media (min-width: 64rem) {
+  @supports (grid-template-rows: subgrid) {
+    .mk-part,
+    .mk-part dl {
+      display: grid;
+      grid-template-rows: subgrid;
+      gap: 0;
+    }
+
+    .mk-part {
+      grid-row: span 6;
+    }
+
+    .mk-part dl {
+      grid-row: 2 / span 5;
+    }
+  }
+}
+
+/* What the integrations connect: a heading for each group, the standards as
+   links to the docs, the kinds of things as plain words. */
+.mk-group {
+  display: grid;
+  gap: var(--space-3);
+  padding-block: var(--space-5);
+  border-block-start: 1px solid var(--line);
+}
+
+.mk-group h3 {
+  display: flex;
+  align-items: center;
+  align-self: start;
+  gap: var(--space-3);
+  min-block-size: 2.75rem;
+  margin: 0;
+  font-size: var(--fs-text);
+}
+
+.mk-group h3 svg {
+  flex: none;
+  color: var(--accent);
+}
+
+.mk-names {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.mk-names a,
+.mk-names span {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-block-size: 2.75rem;
+  padding-inline: var(--space-4);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.mk-names a:hover {
+  border-color: var(--accent-line);
+  color: var(--accent-text);
+}
+
+.mk-names svg {
+  inline-size: 1.25rem;
+  block-size: 1.25rem;
+  color: var(--accent);
+}
+
+@media (min-width: 64rem) {
+  .mk-group {
+    grid-template-columns: 16rem 1fr;
+  }
+}
+
+.mk-example {
+  color: var(--ink-3);
+  font-size: var(--fs-small);
+}
+
+/* The way of an item from one home to every home: steps on one line, or one
+   under the other. */
+.mk-steps {
+  display: grid;
+  gap: var(--space-5);
+  counter-reset: step;
+}
+
+.mk-steps li {
+  position: relative;
+  padding-inline-start: 3.25rem;
+}
+
+.mk-steps li::before {
+  content: counter(step);
+  counter-increment: step;
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline-start: 0;
+  display: grid;
+  place-items: center;
+  inline-size: 2.25rem;
+  block-size: 2.25rem;
+  border: 1px solid var(--accent-line);
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--accent-text);
+  font-family: var(--font-mono);
+}
+
+/* The line from one step to the next. */
+.mk-steps li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  inset-block: 2.75rem calc(-1 * var(--space-4));
+  inset-inline-start: 1.125rem;
+  inline-size: 1px;
+  background: var(--accent-line);
+}
+
+.mk-steps h3 {
+  margin: 0.25rem 0 var(--space-2);
+  font-size: var(--fs-text);
+}
+
+.mk-steps p {
+  margin: 0;
+  color: var(--ink-2);
+}
+
+@media (min-width: 64rem) {
+  .mk-steps {
+    grid-template-columns: repeat(5, 1fr);
+  }
+
+  .mk-steps li {
+    padding: 3.25rem 0 0;
+  }
+
+  .mk-steps li:not(:last-child)::after {
+    inset-block: 1.125rem auto;
+    inset-inline: 2.75rem calc(-1 * var(--space-5) + 0.5rem);
+    inline-size: auto;
+    block-size: 1px;
+  }
+}
+
+.mk-repo {
+  margin-block-start: var(--space-6);
+}

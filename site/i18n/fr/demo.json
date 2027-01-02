@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "title": "Démo en direct",
+    "description": "La démo en direct de HomeSM : la vraie app avec les maisons d'une famille, que chaque visiteur peut parcourir. Sans compte, et rien de ce que vous changez n'est conservé.",
+    "descriptionSoon": "La démo en direct de HomeSM ouvre avec la première version publique. D'ici là, une visite de ses écrans."
+  },
+  "hero": {
+    "eyebrow": "Démo en direct",
+    "title": "Faites le tour des maisons d'une famille",
+    "lead": "La vraie app, avec {homes} maisons d'une même famille, {rooms} pièces, {devices} appareils et une année d'historique. Ouvrez chaque page, regardez à travers les caméras, allumez et éteignez les lumières, lisez le chat de la famille. Quelques minutes plus tard, la maison remet tout comme avant.",
+    "leadSoon": "À son ouverture, la démo en direct fera tourner la vraie app avec {homes} maisons d'une même famille : {rooms} pièces, {devices} appareils et une année d'historique."
+  },
+  "launch": {
+    "soon": "La démo en direct ouvre avec la première version publique. D'ici là, [la visite ci-dessous](try) la montre écran par écran.",
+    "open": "Ouvrir la démo en direct",
+    "why": "Elle s'ouvre avec le mot de passe de la semaine, que vous obtenez ici.",
+    "script": "La démo en direct a besoin de JavaScript. Activez-le dans ce navigateur, puis rechargez la page.",
+    "alt": "L'écran d'accueil de la démo : le plan du rez-de-chaussée, les caméras de la porte d'entrée et du jardin, la météo, et qui est à la maison."
+  },
+  "password": {
+    "wait": "Un instant, s'il vous plaît",
+    "title": "Le mot de passe de la semaine",
+    "use": "La démo vous le demande à la page suivante. Il change chaque lundi.",
+    "go": "Aller à la démo",
+    "silent": "La démo ne répond pas pour le moment. Elle repart de zéro chaque nuit, ce qui prend environ une minute.",
+    "busy": "Beaucoup de personnes le demandent en ce moment. Patientez un peu, puis réessayez.",
+    "again": "Réessayer"
+  },
+  "try": {
+    "eyebrow": "La visite",
+    "title": "À essayer",
+    "leadSoon": "De petites tâches pour l'ouverture de la démo, chacune avec l'écran où elle commence et ce que vous y trouverez.",
+    "leadOpen": "De petites tâches, chacune avec l'écran où elle commence et ce que vous y trouverez. Dans la démo, le bouton {look} vous guide aussi.",
+    "startsOn": "Commence sur {screen}",
+    "room": {
+      "title": "Allumer une lampe",
+      "body": "Ouvrez {room} et touchez une lampe, ou choisissez une ambiance comme {mood}. La réponse est immédiate. Quelques minutes plus tard, la maison remet tout comme avant.",
+      "alt": "Le salon dans l'ambiance Coucher de soleil : deux lampes allumées aux couleurs du couchant, le chauffage, la musique et les stores."
+    },
+    "plan": {
+      "title": "Voir la maison d'en haut",
+      "body": "Chaque étage et le jardin sont dessinés tels qu'ils sont en vrai. Touchez une lampe sur le plan pour l'allumer ou l'éteindre, ou faites un appui long sur n'importe quel appareil pour l'ouvrir.",
+      "alt": "Le plan du rez-de-chaussée avec ses pièces, ses meubles et ses appareils, et le garage à côté."
+    },
+    "energy": {
+      "title": "Suivre l'énergie",
+      "body": "Voyez comment l'énergie du jour est venue du soleil, de la batterie et du réseau, et où elle est allée. {year} montre les mois précédents, {now} l'instant présent.",
+      "alt": "L'énergie du jour dessinée sous forme de flux : du réseau, du soleil et de la batterie vers la maison, puis vers la voiture, la pompe à chaleur et les autres appareils."
+    },
+    "kids": {
+      "title": "Voir la journée comme un enfant",
+      "body": "Derrière les trois points, choisissez {kids} : ce qui se passe maintenant et ce qui vient ensuite, en images, pour ceux qui ne savent pas encore lire. {read} le leur fait entendre.",
+      "alt": "La vue du calendrier pour les enfants sur un téléphone : un bonjour, la météo, qui conseille une veste, et ce qui se passe maintenant."
+    },
+    "chat": {
+      "title": "Lire le chat de la famille",
+      "body": "Dans {family}, tout le monde s'écrit. Dans {ask}, c'est la maison elle-même qui répond, d'après ce que disent ses appareils.",
+      "alt": "Le chat de la famille sur un téléphone : Eva est rentrée de la piscine, Mia veut des pâtes, et Leo a compté les couloirs du bassin."
+    },
+    "mia": {
+      "title": "Regarder avec les yeux d'un enfant",
+      "body": "Appuyez sur {look} et choisissez {mia} sous {as}. Elle a neuf ans : elle voit ses tâches et ses étoiles, sa chambre et sa lampe, et aucune serrure ni alarme ne lui obéit.",
+      "alt": "L'écran d'accueil tel que Mia le voit : les tâches des enfants, ce qui vient ensuite, la température de sa chambre et sa lampe."
+    },
+    "flow": {
+      "title": "Lire une règle en image",
+      "body": "Ouvrez {rule} et choisissez {flow} : quand la nuit est finie, les volets s'ouvrent, la cuisine s'éclaire et le salon se réchauffe.",
+      "alt": "Une règle dans la vue Déroulement : quand la maison se réveille le matin, trois chemins ouvrent les volets, éclairent la cuisine et règlent le chauffage."
+    },
+    "why": {
+      "title": "Demander pourquoi la lumière s'est allumée",
+      "body": "L'horloge à côté de {rule} montre chaque exécution de la règle : ce qui l'a lancée, ce qu'elle a vérifié et comment la lampe a répondu.",
+      "alt": "Les exécutions d'une règle : l'interrupteur de l'entrée a été actionné, il faisait sombre dehors, et la lampe de l'entrée s'est allumée."
+    },
+    "homes": {
+      "title": "Visiter les autres maisons",
+      "body": "Passez de la maison de la famille à l'appartement {flat}, au chalet au bord du lac et à l'atelier d'Eva. Chaque lieu est une maison à part entière, le tout dans une seule app.",
+      "alt": "Les maisons sur une seule page, chacune avec ses réseaux, ses appareils et l'indication que rien ne demande d'attention."
+    }
+  },
+  "about": {
+    "eyebrow": "À propos de la démo",
+    "title": "Ce qu'est la démo",
+    "lead": "Le même programme qui fait tourner une maison, lancé en mode démo, avec les maisons d'une famille.",
+    "build": {
+      "title": "La vraie dernière version",
+      "body": "La démo fait tourner la version la plus récente de {product}. Ce que vous voyez, c'est ce que fait le programme."
+    },
+    "alive": {
+      "title": "Des maisons qui continuent de tourner",
+      "body": "Les appareils continuent d'envoyer leurs valeurs et les règles de s'exécuter pendant que vous regardez. Chaque nuit, la démo repart de zéro, si bien que la journée de la famille est toujours celle d'aujourd'hui."
+    },
+    "eyes": {
+      "title": "Une autre personne, une autre vue",
+      "body": "Vous entrez en tant qu'Eva, qui s'occupe de toutes les maisons. Vous pouvez aussi regarder en tant que Mia, mamie Vera ou Tom, qui fait le ménage le jeudi, et découvrir ce que chacun peut voir et faire."
+    },
+    "switch": {
+      "title": "Ce que vous pouvez commander",
+      "body": "Les lumières, les stores, le chauffage, les ventilateurs, la musique, les scènes et le robot aspirateur vous obéissent. Les serrures, l'alarme, les réglages et les messages indiquent qu'ils sont désactivés dans la démo."
+    },
+    "made": {
+      "title": "Une famille inventée",
+      "body": "Les personnes, leurs maisons et leurs journées sont inventées, et leurs images ont été créées avec l'IA."
+    },
+    "out": {
+      "title": "Ce qu'elle laisse de côté",
+      "maps": "Les cartes et le radar de pluie : la démo n'atteint rien en dehors de sa propre machine.",
+      "market": "L'installation de quoi que ce soit depuis la place de marché.",
+      "radios": "Les vraies radios : les appareils font partie de l'histoire.",
+      "homes": "Les liens vers des maisons sur d'autres hubs.",
+      "home": "Vos propres appareils ont besoin de {product} chez vous : sur un petit hub ou un ordinateur que vous avez déjà.",
+      "download": "L'installer chez vous"
+    }
+  }
+}

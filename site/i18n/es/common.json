@@ -1,0 +1,134 @@
+{
+  "site": {
+    "skip": "Ir al contenido",
+    "title": "{page} · {product}",
+    "meaning": "{product} significa {name}."
+  },
+  "nav": {
+    "label": "Principal",
+    "menu": "Menú",
+    "home": "Inicio",
+    "features": "Funciones",
+    "download": "Descargar",
+    "marketplace": "Marketplace",
+    "demo": "Demo en vivo",
+    "docs": "Documentación",
+    "github": "HomeSM en GitHub",
+    "close": "Cerrar el menú"
+  },
+  "language": {
+    "menu": "Idioma",
+    "offer": "Esta página también está en español.",
+    "offerLink": "Leerla en español",
+    "dismiss": "No, gracias"
+  },
+  "theme": {
+    "dark": "Tema oscuro"
+  },
+  "depth": {
+    "simple": "Sencilla",
+    "technical": "Técnica",
+    "show": "Ver:"
+  },
+  "status": {
+    "available": "Disponible",
+    "ready": "Listo",
+    "testing": "Para probar ahora",
+    "soon": "Muy pronto",
+    "planned": "Previsto"
+  },
+  "stage": {
+    "production": "Producción",
+    "candidate": "Versión candidata",
+    "dev": "Versión de desarrollo"
+  },
+  "release": {
+    "ready": "HomeSM se abre al público con su primera versión. Listo marca lo que ya está hecho para ella."
+  },
+  "cta": {
+    "tour": "Hacer el recorrido",
+    "demo": "Probar la demo en vivo",
+    "download": "Descargar",
+    "docs": "Leer la documentación",
+    "compare": "HomeSM frente a otros sistemas"
+  },
+  "close": {
+    "eyebrow": "Empieza",
+    "title": "Menos hardware. Más hogar.",
+    "lead": {
+      "soon": "Haz ya el recorrido por la app. La demo en vivo y la descarga se abren con la primera versión pública.",
+      "demo": "Recorre ya un hogar en la demo en vivo. La descarga se abre con la primera versión pública.",
+      "release": "Haz el recorrido por la app, o instala HomeSM en un equipo que ya tengas.",
+      "both": "Recorre un hogar en la demo en vivo, o instala HomeSM en un equipo que ya tengas."
+    },
+    "story": "La historia de HomeSM"
+  },
+  "hood": {
+    "label": "Por dentro"
+  },
+  "copy": {
+    "copy": "Copiar",
+    "copied": "Copiado",
+    "failed": "No copiado"
+  },
+  "figure": {
+    "note": "Nota {mark}",
+    "about": "unos {value}",
+    "under": "menos de {value}",
+    "plus": "{value}+"
+  },
+  "footer": {
+    "tagline": "Domótica ligera, hecha por HomeSM.",
+    "product": "Producto",
+    "explore": "Explorar",
+    "project": "Proyecto",
+    "features": "Funciones",
+    "compare": "Comparativa",
+    "download": "Descargar",
+    "install": "Guía de instalación",
+    "releases": "Notas de la versión",
+    "demo": "Demo en vivo",
+    "marketplace": "Marketplace",
+    "docs": "Documentación",
+    "remoteLink": "Remote Link",
+    "about": "Acerca de",
+    "github": "GitHub",
+    "provided": "{product} es un proyecto independiente de código abierto.",
+    "trademarks": "Los nombres de productos son marcas de sus propietarios. HomeSM no está afiliado a ellos ni cuenta con su respaldo."
+  },
+  "art": {
+    "memory": {
+      "label": "La memoria de los programas de HomeSM, uno junto a otro: unos {total} MB en total.",
+      "added": "Solo se cargan cuando los activas",
+      "running": "con sus programas clave en marcha",
+      "mb": "{mb} MB"
+    },
+    "compare": {
+      "label": "HomeSM, con sus programas clave en marcha, usa unos {ours} MB. Un sistema de domótica abierto típico pide una máquina con {gb} GB o más.",
+      "theirs": "La máquina que pide un sistema de domótica abierto típico",
+      "theirsValue": "{gb} GB o más"
+    },
+    "homes": {
+      "label": "Una sola app llega a dos hogares y a un edificio de apartamentos. En el primer hogar funcionan a la vez dos redes Zigbee y una red Z-Wave.",
+      "app": "Una app",
+      "home": "Hogar",
+      "second": "Segundo hogar",
+      "building": "Edificio de apartamentos"
+    },
+    "arch": {
+      "label": "Cómo está hecho HomeSM: el núcleo guarda el modelo, las reglas y los permisos. La app web, la API y los webhooks hablan con él. Cada familia de dispositivos es un módulo propio, unido al núcleo por JSON-RPC sobre un socket local, y un módulo que falla se reinicia solo.",
+      "ui": "App web",
+      "uiNote": "en cualquier pantalla",
+      "api": "API",
+      "webhooks": "cualquier servicio puede iniciar una regla",
+      "core": "Núcleo",
+      "model": "Modelo",
+      "rules": "Reglas",
+      "permissions": "Permisos",
+      "contract": "JSON-RPC sobre un socket local",
+      "restarting": "reiniciando",
+      "more": "Más módulos",
+      "restart": "Un fallo reinicia esa parte, nunca el hogar."
+    }
+  }
+}

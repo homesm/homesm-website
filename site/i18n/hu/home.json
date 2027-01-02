@@ -1,0 +1,768 @@
+{
+  "meta": {
+    "title": "{product} · Okosotthon, amelyet otthon mindenki tud használni",
+    "description": "A {product} egyetlen egyszerű alkalmazásban fogja össze a lámpáidat, érzékelőidet és eszközeidet. Egy kis hubon vagy egy már meglévő PC-n fut, akkor is működik, ha nincs internet, és kezdettől fogva MI-re tervezték."
+  },
+  "hero": {
+    "eyebrow": "Okosotthon mindenkinek",
+    "eyebrowTech": "Takarékos otthonautomatizálás",
+    "title": "Okosotthon, amelyet otthon mindenki tud használni",
+    "titleTech": "Egy egész okosotthon {memory} alatt",
+    "lead": "A {product} egyetlen egyszerű alkalmazásban fogja össze a lámpáidat, érzékelőidet és eszközeidet. Egy már meglévő PC-n vagy egy kis hubon fut, és akkor is működik, ha nincs internet.",
+    "leadTech": "Maradj a mostani PC-dnél: nem kell szerver. A {product} képernyő nélkül fut, és bármelyik böngészőben megnyílik, azon a PC-n vagy egy Macen, egy Raspberry Pi-n, egy kis hubon, de még a fiók mélyén lapuló régi androidos telefonon is. Rustban íródott, nagyjából egy másodperc alatt elindul, és nem kell hozzá sem felhő, sem felhasználói fiók.",
+    "pause": "Animáció szüneteltetése",
+    "tags": {
+      "hub": "Hub",
+      "car": "Érkezik az autó",
+      "garage": "Garázskapu · nyílik",
+      "porch": "Verandalámpa · be",
+      "post": "Posta érkezett",
+      "you": "Te",
+      "door": "Bejárati ajtó · nyitva",
+      "hall": "Előszobai lámpa · be",
+      "evening": "Esti jelenet",
+      "blinds": "Redőny · zárul",
+      "heating": "Fűtés · {warm}",
+      "vacuum": "Porszívó · vissza a dokkba",
+      "livingRoom": "Nappali · {warm}",
+      "kitchen": "Konyha",
+      "hallRoom": "Előszoba",
+      "bedroom": "Hálószoba · {cool}",
+      "bathroom": "Fürdőszoba",
+      "garageRoom": "Garázs"
+    }
+  },
+  "film": {
+    "eyebrow": "A film",
+    "title": "Egy nap otthon a {product} rendszerrel",
+    "titleTech": "A {product} azoknak, akik építik és üzemeltetik",
+    "lead": "Rövid néma film: egy család, az otthona és az egyetlen közös alkalmazásuk.",
+    "leadTech": "Rövid néma film: a valódi alkalmazás, a számai és a felépítése.",
+    "alt": "Világos ház elülső fal nélkül, a család a szobáiban.",
+    "altTech": "Egy egész okosotthon {memory} alatt, az alkalmazás kezdőképernyője mellett.",
+    "controls": {
+      "play": "Film lejátszása",
+      "pause": "Szünet",
+      "replay": "Újra",
+      "time": "Idő a filmben"
+    },
+    "story": "Mit mutat a film",
+    "family": [
+      "A ház felépül, megjelenik a család; sorban felelnek a lámpák, a listák, a naptár, a chat, a gyerekek és az energia.",
+      "Egy laptop három lépésben telepíti, és azon fut, ami már megvan.",
+      "Egy koppintás a telefonon felkapcsolja a lámpát; egy szabály három koppintás.",
+      "A család naptára, bevásárlólistája és chatje, minden képernyőn ugyanúgy.",
+      "Mia saját nézete: a napja, a feladatai és csillagai, a csillaglámpája. A zárak a felnőtteknél maradnak.",
+      "A fali tablet megmutatja, hová ment a nap energiája: a napból, a hálózatból és az akkumulátorból a tűzhelyhez, a hűtőhöz és a többihez.",
+      "Sokféle eszköz, aztán más otthonok, mind egy alkalmazásban.",
+      "Egy MI-asszisztens ellenőrzi a lámpákat, és rákérdezés után bezárja az ajtót.",
+      "Beesteledik, a ház világos marad, nincs szükség felhőre, és posztkvantum biztonsági intézkedések is be vannak építve."
+    ],
+    "tech": [
+      "Egy egész okosotthon {memory} alatt, nyílt forráskóddal, otthon.",
+      "A számítógépek, rendszerek és processzorok, amelyeken fut.",
+      "A memóriája, programról programra.",
+      "Milyen gyorsan indul és válaszol, és a letöltés.",
+      "Az alkalmazás minden képernyőn: kezdőképernyő, alaprajz, fali panel.",
+      "Hová megy az energia: az áramlás, a mostani teljesítmény, egy év havonta, és a mérők, amelyekről egyszer megkérdezi, mik.",
+      "Naptár és listák, amelyeket a szabályok használhatnak.",
+      "Chat a családdal és az otthonnal.",
+      "Egy gyerek saját naptára.",
+      "Jogok csoportonként.",
+      "Sok otthon egy telepítésben.",
+      "Minden fajtából több hálózat.",
+      "Egy szabály négy nézetben.",
+      "Egy szabály kipróbálása, mielőtt lefut.",
+      "Mit tett az egyes futások során.",
+      "Egy mag, körülötte modulok.",
+      "Posztkvantum biztonsági intézkedések, beépítve: hibrid kulcscsere a saját kapcsolatain és egy kapcsoló, amely kívülről kötelezővé teszi.",
+      "Rustban írva, és megszámolva.",
+      "Kevesebb hardver. Több otthon."
+    ]
+  },
+  "numbers": {
+    "title": "Milyen kevés kell neki",
+    "simple": {
+      "title": "Könnyű mindenkinek otthon",
+      "oneApp": { "title": "Egy alkalmazás mindenhez", "text": "Sok márka lámpái, érzékelői és eszközei, együtt egy helyen." },
+      "noCode": { "title": "Szabályok kód nélkül", "text": "Közérthető kártyákból építsd fel, mit csináljon az otthonod." },
+      "anyScreen": { "title": "Bármilyen képernyőn", "text": "A telefonodon, egy fali tableten vagy egy számítógépen, közvetlenül a böngészőben." },
+      "offline": { "title": "Internet nélkül is működik", "text": "Az otthonod akkor is tovább működik, ha megszakad a kapcsolat." }
+    },
+    "memory": "Egy egész otthon memóriaigénye, ha minden rádióprogram fut",
+    "download": "A letöltés, rendszertől függően",
+    "latency": "Egy érzékelő jelentésétől egy szabály parancsáig",
+    "start": "Az indulás ideje",
+    "note": "Mérve {date} napján egy {machine} gépen ({board}), egy {devices} eszközös tesztotthonban: a mag, a telefonprogram, valamint a Zigbee-, Z-Wave-, Matter- és Thread-program rezidens memóriája {all}, {product} {version} verzióval. Csak Zigbee-vel ez {zigbee}. A Tailscale-program, amellyel távolról is eléred az otthonodat, további {outside} memóriát foglal. A letöltés mérete a rendszertől függ. A jelentéstől a parancsig eltelt idő a {product} rendszeren belüli medián. Az indulás a magé, az elindítástól az első válaszig, amikor újra elindul."
+  },
+  "hardware": {
+    "eyebrow": "Hardver",
+    "title": "Szinte semmin elfut",
+    "lead": "A kártyák, amelyeken fut, és a laptop, PC, mini PC, telefon vagy tablet, ami talán már megvan. Mindegyik chipje és memóriája [a Letöltés oldalon](download) található.",
+    "examples": "{first}, {second} és társai",
+    "pause": "A forgó kártyasor szüneteltetése",
+    "simple": {
+      "title": "Elég neki egy kis doboz",
+      "lead": "Tegyél egy kis hubot a polcra, vagy használj egy laptopot vagy PC-t, ami már megvan.",
+      "hub": {
+        "title": "Egy kis hub",
+        "text": "Minden SMHUB-ba be vannak építve a lámpáidhoz és érzékelőidhez szükséges rádiók. Tedd a polcra, és hagyd bekapcsolva."
+      },
+      "pc": {
+        "title": "Egy számítógép, ami már megvan",
+        "text": "Egy otthon folyamatosan bekapcsolva tartott laptop vagy PC is futtathatja az otthonodat, Linuxszal, Windowsszal vagy macOS-szel."
+      }
+    },
+    "built": "A {product} Rustban készült. Ezek a buildjei, más szoftvert egyikhez sem kell telepíteni:",
+    "start": {
+      "title": "A leggyorsabb kezdés",
+      "pause": "A két lehetőség váltakozásának szüneteltetése",
+      "pc": {
+        "tab": "A mostani PC-d",
+        "title": "Futtasd a mostani PC-den",
+        "get": "Töltsd le a {product} alkalmazást Windowsra, Linuxra vagy macOS-re, és csomagold ki.",
+        "run": "Kattints rá duplán, és az otthonod megnyílik a böngészőben.",
+        "radios": "A Wi-Fi-s és Ethernetes eszközökhöz nem kell semmi más. A Zigbee-, Z-Wave- és Thread-eszközökhöz kell egy USB-s rádióstick is.",
+        "note": "Az USB-s rádióstickek Windowson és Linuxon működnek, Macen még nem. A Threadhez Linux kell."
+      },
+      "smhub": {
+        "title": "Szerezz be egy SMHUB-ot, és indítsd el",
+        "radios": "Minden egy teljes okosotthonhoz egyetlen kis dobozban: Zigbee, Thread, infravörös, Z-Wave és még 4G is.",
+        "note": "Infravörös, valamint hely egy Z-Wave-rádiónak és egy 4G-modemnek az Essentials és a Premium modellben van. A Nanóban egy rádió van, Zigbee-hez vagy Threadhez.",
+        "models": "Az SMHUB-modellek megtekintése"
+      },
+      "on": "Kapcsold be az SMHUB-ot.",
+      "install": "Nyisd meg ezt: {apps}, és telepítsd a {product} alkalmazást.",
+      "word": {
+        "apps": "Alkalmazások",
+        "install": "Telepítés",
+        "start": "Indítás"
+      },
+      "kind": "Okosotthon"
+    }
+  },
+  "footprint": {
+    "eyebrow": "Erőforrásigény",
+    "title": "A memória megdrágult. A {product} alig használ belőle.",
+    "lead": "A memória ára meredeken emelkedett {year} folyamán{n1}, és egy tipikus nyílt otthonautomatizálási rendszer legalább {gb} memóriájú gépet kér{n2}. A {product} egy egész otthont futtat, és ehhez {memory} sem kell neki{n3}, így egy kicsi vagy egy régi gép is megteszi.",
+    "prices": "{source}, sajtóközlemény a PC-s DRAM szerződéses árairól, {date}.",
+    "timing": "Indulás: a mag az elindítástól az első válaszig, amikor újra elindul, és az adatai már ott vannak; a legelső indulás {first} alatt megvan. Processzor: csak a mag, {minutes} percen át, egy {devices} eszközös tesztotthonban. Mindkettő a {product} {version} kiadási buildjével, {date} napján.",
+    "caption": "Mérve egy {machine} gépen{n4}",
+    "start": "Indulás, az elindítástól az első válaszig",
+    "startValue": "{seconds} s",
+    "cpu": "A mag processzorhasználata egy átlagos otthonban",
+    "cpuValue": "egy processzormag {percent}%-a",
+    "installed": "Telepítve, minden rádióprogrammal együtt",
+    "installedValue": "~{mb} MB",
+    "download": "A letöltés, rendszertől függően",
+    "downloadValue": "~{mb} MB",
+    "simple": {
+      "eyebrow": "A tiéd, otthon",
+      "title": "Az otthonod a tiéd marad",
+      "lead": "Minden az otthonodban fut, a saját hubodon vagy számítógépeden.",
+      "offline": {
+        "title": "Akkor is működik, ha nincs internet",
+        "text": "A lámpák, a fűtés és a szabályaid internet nélkül is tovább működnek."
+      },
+      "private": {
+        "title": "Az adataid otthon maradnak",
+        "text": "Ami otthon történik, az a saját hubodon vagy számítógépeden marad."
+      },
+      "account": {
+        "title": "Nincs szükség fiókra",
+        "text": "Kívülről semmi sem kapcsolhatja ki: nincs licencellenőrzés és nincs fiók."
+      },
+      "quick": {
+        "title": "Azonnal reagál",
+        "text": "A lámpák és a szabályok azonnal reagálnak, mert semmi sem vár egy távoli szerverre."
+      }
+    }
+  },
+  "platforms": {
+    "eyebrow": "Platformok",
+    "title": "Azon fut, ami már megvan",
+    "lead": "Minden build egyetlen archívum, semmi mást nem kell telepíteni. Lent minden platform a processzorával és a buildjével; egyetlen mentési fájl viszi át a szobáidat, szabályaidat, lakóidat és előzményeidet egyikről a másikra.",
+    "arch": "{arch}, build: {build}",
+    "noBuild": "{arch}, még nincs build",
+    "simple": {
+      "title": "Használd minden képernyődön",
+      "lead": "Futtasd egyszer otthon, aztán nyisd meg az otthonodat a telefonodon, egy fali tableten vagy bármelyik számítógépen.",
+      "phone": {
+        "title": "A telefonod",
+        "text": "Nyisd meg az otthonodat a telefonod böngészőjében. Nincs mit telepíteni."
+      },
+      "wall": {
+        "title": "Tablet a falon",
+        "text": "Bármely tablet fali képernyővé válik az egész családnak. Nincs mit telepíteni."
+      },
+      "browser": {
+        "title": "Bármelyik otthoni számítógép",
+        "text": "Nyisd meg az otthonodat a böngészőben, a ház bármelyik számítógépén."
+      },
+      "move": {
+        "title": "Költözz, amikor csak akarsz",
+        "text": "Kezdd a laptopodon vagy PC-den, és később költözz át egy kis hubra. Egyetlen mentési fájl viszi át a szobáidat, szabályaidat, lakóidat és előzményeidet."
+      }
+    },
+    "yours": "A te rendszered",
+    "more": "Válaszd ki a platformodat",
+    "releases": "Minden kiadás a GitHubon"
+  },
+  "screens": {
+    "eyebrow": "Minden nap",
+    "title": "Barátságos az egész családnak",
+    "lead": "Alapból egyszerű. Minden beállítás egy kapcsolónyira.",
+    "label": "A HomeSM képernyői",
+    "tabs": {
+      "home": {
+        "tab": "Otthon",
+        "title": "Az egész otthonod egy képernyőn.",
+        "text": "Az alaprajz, a kamerák, a meleg, és hogy ki hol van, egy általad választott kép fölött.",
+        "alt": "A kezdőképernyő egy tó fotója fölött: a földszint alaprajza, egy térkép a családdal, a kert és a bejárati ajtó kamerája, egy termosztát és egy lámpa."
+      },
+      "garden": {
+        "tab": "Egy fotón",
+        "title": "Kapcsolj mindent ott, ahol van.",
+        "text": "Fotózz le egy szobát vagy a kertet, és tedd a fotóra a lámpáit, a redőnyeit és az értékeit.",
+        "alt": "Egy ház és a kertje fotója, rajta kerek gombokkal: a lámpák, a napellenző, a hangszóró, az öntözés és a kinti hőmérséklet."
+      },
+      "look": {
+        "tab": "A saját stílusod",
+        "title": "Mindenki a magáévá teszi.",
+        "text": "Mindenki maga választja a színeket, a képernyő háttérképét és a kártyákat.",
+        "alt": "Egy gyerek kezdőképernyője lilában, egy zsírkrétával rajzolt dinoszaurusz fölött: a házimunka, a következő programok, a hálószoba és a lámpái."
+      },
+      "rule": {
+        "tab": "Szabály",
+        "title": "Szabályok közérthető kártyákból.",
+        "text": "Ha ez történik, csak ha az igaz, akkor csináld ezt. Nem kell kódot írni.",
+        "alt": "Egy szabály az egyszerű nézetben: ha, csak ha, akkor."
+      },
+      "flow": {
+        "tab": "Folyamatként",
+        "title": "Ugyanaz a szabály folyamatként.",
+        "text": "Minden lépés és hogy hová vezet, mellette a hozzáadható lépésekkel.",
+        "alt": "Ugyanaz a szabály folyamatként, mellette a hozzáadható lépésekkel."
+      },
+      "history": {
+        "tab": "Előzmények",
+        "title": "Minden eszköz emlékszik.",
+        "text": "A mostani értékei, és hogyan változtak az elmúlt napban.",
+        "alt": "Egy klímaérzékelő az értékeivel és 24 óra hőmérsékletével."
+      },
+      "phone": {
+        "tab": "Telefonon",
+        "title": "Elsősorban telefonra készült.",
+        "text": "Ugyanaz az otthon a zsebedben, bármilyen böngészőben.",
+        "alt": "A nappali telefonon: a hangulatai, a világítása és az eszközei."
+      }
+    },
+    "points": {
+      "builds": {
+        "title": "A kezdőképernyő magától felépül",
+        "text": "Az otthonod szobáról szobára jelenik meg. Előtte semmit sem kell elrendezni."
+      },
+      "rules": {
+        "title": "Szabályok közérthető kártyákból, kód nélkül",
+        "text": "Válaszd ki: ha, csak ha és akkor. A HomeSM mentéskor ellenőrzi a szabályt."
+      },
+      "people": {
+        "title": "Mindenki saját jogosultságokat kap",
+        "text": "Egy vendég egy szobát kap. A gyerek nem nyithatja ki az ajtót."
+      }
+    },
+    "pointsTech": {
+      "builds": {
+        "title": "A szobákból és az eszközökből elrendezve",
+        "text": "A kezdőképernyő minden szobát a benne lévő eszközökből rendez el. Mindenki saját elrendezést tart a telefonra, a széles képernyőre és a fali panelre."
+      },
+      "rules": {
+        "title": "Mentéskor ellenőrzött szabályok",
+        "text": "A működésképtelen szabályt a rendszer futás előtt elutasítja, minden hibát megnevezve. Ugyanaz a szabály négy nézetben nyílik meg: egyszerű, haladó, szöveges és folyamat."
+      },
+      "people": {
+        "title": "Személyenkénti jogosultságok, szobáról szobára",
+        "text": "A vendégek, a gyerekek és a rendszergazdák mind saját jogosultságokat kapnak, és minden változás rögzíti a mögötte álló szabályt, személyt vagy gombot."
+      }
+    },
+    "plan": {
+      "title": "Az otthonod felülről",
+      "lead": "Rajzold meg egyszer az egyes szinteket. Ettől kezdve az alaprajz olyannak mutatja az otthonodat, amilyen éppen most.",
+      "label": "Napszak az alaprajzon",
+      "day": {
+        "tab": "Nappal",
+        "text": "Nappal a nap besüt a felé néző ablakokon.",
+        "alt": "Egy ház alaprajza nappal: a garázs külön a ház mellett, benne egy autóval, a konyha, a nappali és az előszoba, napfény az ablakokon át, a teraszajtó nyitva, minden lámpa lekapcsolva, és az utca felőli postaláda nyitva."
+      },
+      "night": {
+        "tab": "Éjjel",
+        "text": "Éjjel minden bekapcsolt lámpa a saját színében világítja meg maga körül a padlót.",
+        "alt": "Ugyanaz a szint éjjel: a lámpák meleg fehérben, narancsban, lilában és türkizben világítanak, a nappali redőnye lent, a konyhaablak nyitva, a garázskapu zárva, a postaláda csukva."
+      },
+      "points": {
+        "tap": {
+          "title": "Koppints egy lámpára a kapcsoláshoz",
+          "text": "Koppints egy lámpára az alaprajzon a fel- vagy lekapcsoláshoz. Tarts nyomva bármelyik eszközt, hogy lásd, mit jelent."
+        },
+        "state": {
+          "title": "Ajtók és ablakok úgy, ahogy vannak",
+          "text": "Az ajtók, az ablakok, a redőnyök és a garázskapu a valódi állapotukat mutatják: nyitva vagy zárva, mennyire lehúzva, bezárva vagy sem. Egy érzékelő a postaládában jelzi, ha megjött a posta."
+        },
+        "sun": {
+          "title": "A nap ott, ahol valóban van",
+          "text": "Állítsd be, merre van észak, és a nap a megfelelő ablakokon süt be, az otthonod helye és a napszak szerint. Alkonyattól az alaprajz sötétebb lesz, így kiemelkednek a bekapcsolt lámpák."
+        }
+      },
+      "hood": {
+        "rooms": "Egy szint minden helyisége egyetlen alaprajzon van: egyszerre látod mindet, és bármelyiket onnan vezérelheted.",
+        "drawn": "Minden képernyőn és minden mentésben ugyanaz az alaprajz van.",
+        "place": "Egy eszköz elhelyezéséhez húzd ki azoknak az eszközöknek a listájából, amelyek még nincsenek az alaprajzon. A szobákat, falakat, ajtókat, ablakokat, bútorokat és szövegeket rácsra rajzolod.",
+        "network": "Egy eszköz kártyája megmutathatja a hálózatát az alaprajzon: egy vonalat onnan, ahol a hálózat kezdődik, az egyes eszközeiig, a jelerősségnek megfelelő színben. Ez működik ezekkel: {zigbee}, {zwave}, {thread}, {bluetooth} és {wifi}.",
+        "floors": "Rajzolj annyi szintet, ahány az otthonodnak van, mindegyiket saját alaprajzzal."
+      }
+    },
+    "wall": {
+      "title": "Bármely tablet fali panellé válik",
+      "lead": "Tegyél egy tabletet a falra, és a kezdőképernyőd egy oldalát mutatja, semmi mást. Egy látogató kapcsolhatja a lámpákat, de a beállításokhoz nem fér hozzá.",
+      "label": "Hol jelenik meg a kezdőképernyő",
+      "app": {
+        "tab": "Az alkalmazásban",
+        "text": "Az alkalmazásban a kezdőképernyő mellett ott a menü, és az otthonod minden része egy koppintásnyira van.",
+        "alt": "A kezdőképernyő böngészőben: mellette a menü, valamint az alaprajz, a térkép, a kamerák és egy lámpa egy tó fotója fölött."
+      },
+      "wall": {
+        "tab": "A falon",
+        "text": "A falon a kezdőképernyő kitölti a tabletet, saját elrendezéssel, nagyobb gombokkal, menük nélkül. A sarokban lévő lakat a kilépés.",
+        "alt": "A fali panel egy tableten: az idő, az időjárás, az alaprajz, a mai következő programok és két lámpa, menü nélkül, és egy lakat az alsó sarokban."
+      },
+      "idle": {
+        "caption": "Amíg senki sem érinti",
+        "alt": "A fali panel, amíg senki sem érinti: egy tóparti faház fotója, a sarokban az idő és a dátum."
+      },
+      "how": "Hogyan használd",
+      "steps": {
+        "start": "A tableten jelentkezz be, és nyisd meg ezt: {settings} › {browser} › {panel}. Válaszd ki, mit mutasson: {home} vagy egy saját oldalt, és koppints erre: {make}. Vagy nyisd meg az otthonod címét a végére írt {code} paraméterrel.",
+        "startSimple": "A tableten jelentkezz be, és nyisd meg ezt: {settings} › {browser} › {panel}. Válaszd ki, mit mutasson: {home} vagy egy saját oldalt, és koppints erre: {make}.",
+        "use": "Az első érintésre kitölti a képernyőt, és bekapcsolva tartja. A kártyák és a gombok nagyobbak, és nincsenek menük. Ha két percig senki sem érinti, nagy méretben mutatja az időt és a dátumot, vagy nappal egymás után az otthonod fotóit. Napnyugtától napkeltéig elsötétítve van, és egy koppintás egy percre kivilágosítja.",
+        "leave": "A kilépéshez tartsd nyomva két másodpercig az alsó sarokban lévő lakatot, és jelentkezz be. Vagy add meg azt a PIN-kódot, amelyet egy rendszergazda adott a panelnek."
+      },
+      "hood": {
+        "address": "Nyisd meg ezt: {home} a kezdőképernyő paneljéhez, vagy ezt: {page} egy saját oldalhoz. A beállítások megmutatják a pontos címet.",
+        "home": "http://<gép>:{port}/?panel",
+        "page": "http://<gép>:{port}/?panel=<oldal>",
+        "known": "Egy rendszergazda a hub által ismert panellé teheti, névvel, saját elrendezéssel és 4–8 számjegyű PIN-kóddal. Indulhat a kezdőképernyőn, egy oldalon vagy az alaprajzon, és az órája kikapcsolható.",
+        "layouts": "A kezdőképernyő szerkesztőjében minden képernyőfajtának lehet saját elrendezése: {phone}, {wide} és {panel}.",
+        "app": "A panel ugyanaz a webes alkalmazás, bármely modern böngészőben. Nincs külön telepítendő alkalmazás."
+      }
+    }
+  },
+  "family": {
+    "eyebrow": "Családi élet",
+    "title": "A családod napja, egy alkalmazásban",
+    "lead": "A naptár, a bevásárlólista és a családi chat ott van a lámpák és a fűtés mellett. Mindenki azt látja, ami az övé.",
+    "leadTech": "A naptárak, a listák és a chat magában az otthonban, a saját hubodon tárolódnak, és a szabályok használhatják őket.",
+    "label": "A család napjának képernyői",
+    "tabs": {
+      "calendar": {
+        "tab": "Naptár",
+        "text": "A család hete: minden naptár a saját színében, és minden eseménynél látszik, kié.",
+        "alt": "A naptár egy hete: iskola, fogorvos, csapatmegbeszélés, zongora, úszás és foci, minden naptár a saját színében, és minden eseménynél látszik, kié."
+      },
+      "kids": {
+        "tab": "Gyerekek",
+        "text": "Egy gyerek saját nézete: a nap mint egy út, feladatok és csillagok.",
+        "alt": "Mia nézete a napjáról: mi zajlik most és mi következik, a napja mint egy út, és a csillagot érő feladatai."
+      },
+      "chat": {
+        "tab": "Chat",
+        "text": "A család beszélget, és az otthon is válaszolhat.",
+        "alt": "A család beszélgetése az alkalmazás chatjében, az üzenetekre adott reakciókkal."
+      },
+      "lists": {
+        "tab": "Listák",
+        "text": "Egy bevásárlólista mindenkinek, szakaszokba rendezve.",
+        "alt": "A bevásárlólista olyan szakaszokba rendezve, mint a zöldség és gyümölcs, minden tételnél a mennyiséggel."
+      }
+    },
+    "points": {
+      "calendar": {
+        "title": "Egy naptár az egész családnak",
+        "text": "Mindenki eseményei egy helyen. Kapcsold hozzá a naptárakat, amelyeket már használsz, és még idejében lásd, ha két esemény ütközik."
+      },
+      "kids": {
+        "title": "Gyerekeknek készült nézet",
+        "text": "Nagy képek és kevés szó: mi zajlik most és mi következik, csillagot érő feladatok, és hányat kell még aludni a születésnapig."
+      },
+      "chat": {
+        "title": "Chat a családdal és az otthonnal",
+        "text": "Beszélgess mindenkivel otthon. Kívánj jó éjszakát az otthonnak, és megteszi, amit kiválasztottál, majd válaszol."
+      },
+      "alarm": {
+        "title": "Ébresztő, amely ismeri a napodat",
+        "text": "Korábban ébreszt, ha az első eseményed korán van: a telefonodon megjelenik az ébresztő, és lassan felkapcsolnak a lámpák."
+      }
+    },
+    "pointsTech": {
+      "calendar": {
+        "title": "Otthon tárolt, szinkronban tartott naptárak",
+        "text": "Nap, Hét, Hónap és Közelgő. Bármely CalDAV-szerver mindkét irányban, a telefonod saját naptáralkalmazása, naptárak megosztási hivatkozásról, ünnepnapok és iskolai szünetek, megjelölt ütközések, és az időjárás az esemény helyszínén."
+      },
+      "kids": {
+        "title": "A Gyerekek nézet",
+        "text": "Egy gyereknek ez indul, és egy fali panel is indulhat ezzel: a most és a következő egy telítődő gyűrűben, házimunkák a listákról csillagokért, és „Olvasd fel” az otthon egyik hangszóróján."
+      },
+      "chat": {
+        "title": "Chat, amelyre szabályok válaszolhatnak",
+        "text": "Családi, csoportos és kettesben folyó beszélgetések, a hubodon tárolva. Egy szabály meghallja az otthonnak szóló üzenetet és válaszol rá, gombokkal, és megvárja a választ."
+      },
+      "alarm": {
+        "title": "Ébresztő kész szabállyal",
+        "text": "Riasztás Szundi és Leállítás gombbal, korábban korai eseményeknél; kihagyja a szabadnapokat, és a csendes órák sosem tartják vissza. Az „Ébredj az otthonnal” szabály fokozatosan felkapcsolja a lámpákat, felhúzza a redőnyöket és előre fűt."
+      }
+    }
+  },
+  "energy": {
+    "eyebrow": "Energia",
+    "title": "Lásd, hová megy az energiád",
+    "lead": "Áram, gáz és víz, napról napra, és ha van, a napelem és az akkumulátor is.",
+    "leadTech": "Minden mérőről egyszer megkérdezi, mit mér, és minden nap összesítése örökre megmarad az otthonban: eszközönként, szobánként és forrásonként, a saját tarifád szerint.",
+    "alt": "Az Energia oldal: egy nap energiája befelé a hálózatból, a napelemekből és az akkumulátorból, kifelé az eszközökhöz.",
+    "points": {
+      "where": {
+        "title": "Hová ment",
+        "text": "Az egész nap egy képen: be a hálózatból, a napelemekből és az akkumulátorból, ki a szobákba és az eszközökhöz."
+      },
+      "most": {
+        "title": "Mi fogyasztott a legtöbbet",
+        "text": "A legtöbbet fogyasztó eszközök és szobák, ami mindig be van kapcsolva, és értesítés, ha valami bekapcsolva maradt."
+      },
+      "sun": {
+        "title": "A napelem és az akkumulátor",
+        "text": "Mennyi energiád jött a saját tetődről, és mit tartogatott az akkumulátor estére."
+      },
+      "hours": {
+        "title": "Jobb órák",
+        "text": "A ma esti terv megnevezi a legjobb órákat a mosógépnek, a mosogatógépnek és a szárítónak."
+      }
+    },
+    "pointsTech": {
+      "where": {
+        "title": "Az áramlás és az összesítések",
+        "text": "Áttekintés, Áram, Szobák, Gáz, Víz és Most, napi, heti, havi, éves vagy elszámolási időszakos bontásban, a tavalyi évvel összevetve, a hálózat alacsony szén-dioxid-kibocsátású részarányával."
+      },
+      "most": {
+        "title": "Riasztások és mindig bekapcsolt fogyasztók",
+        "text": "Kész riasztások, mindegyik akkor kapcsol be, ha te választod: bekapcsolva maradt, néma mérő, jóval a szokásos felett, folyó víz, költségkeret, teljesítménykorlát és fázisok. A mindig bekapcsolt fogyasztást magától megtalálja."
+      },
+      "sun": {
+        "title": "Napelemek, akkumulátorok és mérők",
+        "text": "SMA, SolarEdge, KOSTAL és mások SunSpecen keresztül, Fronius, Tesla Powerwall 2 és Powerwall+, Huawei és Sungrow, OpenDTU, P1-es okosmérők, valamint Shelly-, ESPHome-, MQTT-, Z-Wave- és Matter-mérők."
+      },
+      "hours": {
+        "title": "Tarifák és tervek",
+        "text": "Fix, napszak szerinti vagy negyedórás árak, teljesítménydíjjal; a legjobb órák a háztartási gépeknek, célok és költségkeretek, és áramvadászat a gyerekeknek."
+      }
+    }
+  },
+  "editors": {
+    "eyebrow": "Szerkesztők",
+    "title": "Szabd a magadra",
+    "lead": "Minden szerkesztő egy koppintásnyira mutat mindent, amit hozzáadhatsz.",
+    "label": "A HomeSM szerkesztői",
+    "home": {
+      "tab": "Kezdőképernyő",
+      "text": "A kezdőképernyő szerkesztő módban, megnyitott {add} panellel.",
+      "alt": "A kezdőképernyő szerkesztő módban, nyitott kártyagalériával: házimunka, esőradar, a háztartás térképe, a következő programok, egy kamera képe, az alaprajz egy szintje, egy kép vezérlőkkel, egy weboldal és mások által készített kártyák.",
+      "figure": "Hozzáadható kártyafajta",
+      "note": "Megszámolva a {product} forráskódjában, {date} napján: a galéria kártyafajtái, a chatkártya, amely bekapcsolt chat mellett jelenik meg, és a szűrőkártya, amelyet a {more} kapcsoló ad hozzá.",
+      "points": {
+        "cards": {
+          "title": "Kártya mindenhez",
+          "text": "Eszközök, szobák, kamerák, térkép, az alaprajz, egy fotó vezérlőkkel, az előrejelzés, energia, listák és még sok más."
+        },
+        "pages": {
+          "title": "Saját oldalak és kedvencek",
+          "text": "Adj hozzá egy oldalt a napod minden részéhez, és jelöld csillaggal a kártyákat, amelyeket felül szeretnél látni."
+        },
+        "own": {
+          "title": "Mindenki maga rendezi el a sajátját",
+          "text": "Mindenki megtartja a saját képernyőjét, külön elrendezéssel a telefonra, a széles képernyőre és a fali panelre."
+        }
+      }
+    },
+    "rules": {
+      "tab": "Szabályok",
+      "text": "Egy szabály a {flow} nézetben, mellette minden hozzáadható lépésfajtával.",
+      "textSimple": "Egy szabály a lépéseiről készült rajzként, mellette minden hozzáadható lépésfajtával.",
+      "alt": "Egy szabály a Folyamat nézetben: napnyugtakor, ha valaki otthon van, tompítsd a nappali lámpáit, várj 10 percet, aztán engedd le a redőnyöket, és szólj mindenkinek, aki otthon van. A hozzáadható lépések bal oldalt vannak felsorolva.",
+      "figure": "Kiváltó esemény, feltétel és lépés fajtája",
+      "note": "Megszámolva a {product} forráskódjában, {date} napján: amit a szabályszerkesztő hozzáadásra kínál, a haladó fajtákat is beleértve.",
+      "points": {
+        "views": {
+          "title": "Egy szabály négy nézete",
+          "text": "Válts egy szabályt négy nézet között: {simple}, {advanced}, {text} és {flow}."
+        },
+        "viewsSimple": {
+          "title": "Először egyszerű, több, amikor szeretnéd",
+          "text": "Kezdd a szabály egyszerű nézetével. Válts részletesebb nézetre, vagy a lépéseiről készült rajzra, amikor csak akarsz."
+        },
+        "blocks": {
+          "title": "Kész építőelemek",
+          "text": "Indulj egy kész szabályból, például egy mozgást követő lámpából, és töltsd ki az üres helyeket."
+        },
+        "checked": {
+          "title": "Építés közben ellenőrizve",
+          "text": "A HomeSM építés közben ellenőrzi a szabályt, és még futás előtt megnevez minden hibát."
+        }
+      }
+    },
+    "plan": {
+      "tab": "Alaprajz",
+      "text": "Az alaprajz az {edit} gomb megnyomása után: a rajzeszközök és az elhelyezhető bútorok.",
+      "alt": "Az alaprajzszerkesztő: eszközök szobák, falak, ajtók, ablakok, bútorok, szövegek és sraffozott területek rajzolásához, az elhelyezhető bútorok, például ágy, kanapé, autó és postaláda, a ház földszintje, és az alaprajzon még nem szereplő eszközök.",
+      "figure": "Bútordarab",
+      "note": "Megszámolva a {product} forráskódjában, {date} napján: az alaprajzszerkesztő által kínált bútorok.",
+      "points": {
+        "draw": {
+          "title": "Centiméterre pontos rajz",
+          "text": "Rajzold meg a szobákat és a falakat egy centiméteres rácson. Minden szoba rajzolás közben mutatja a területét."
+        },
+        "drawSimple": {
+          "title": "Rajzold meg az otthonodat",
+          "text": "Rajzold meg minden szint szobáit, falait, ajtóit és ablakait. Minden szoba rajzolás közben mutatja a méretét."
+        },
+        "follow": {
+          "title": "Követő ajtók és ablakok",
+          "text": "Kapcsolj össze egy ajtót vagy ablakot az érzékelőjével, egy redőnyt, egy zsalut vagy a garázskaput pedig a motorjával."
+        },
+        "followSimple": {
+          "title": "Ajtók és ablakok úgy, ahogy vannak",
+          "text": "Párosíts egy ajtót vagy ablakot az érzékelőjével, egy redőnyt vagy a garázskaput a motorjával, és az alaprajz nyitva vagy zárva mutatja őket."
+        },
+        "drag": {
+          "title": "Húzd rá az eszközöket",
+          "text": "Az alaprajzon még nem szereplő eszközök egy listában várnak mellette. Húzd mindegyiket oda, ahol van."
+        }
+      }
+    }
+  },
+  "unique": {
+    "eyebrow": "A megszokotton túl",
+    "title": "Megoldja, amit mások megkerülnek",
+    "networks": {
+      "title": "Egyszerre több hálózat minden fajtából",
+      "text": "Legfeljebb {networks} Zigbee-hálózat, rádiónként egy, összesen legfeljebb {devices} eszközzel; legfeljebb {thread} Thread-hálózat; vezérlőnként egy Z-Wave-hálózat, több egymás mellett; több Matter-hálózat, mindegyik saját kulcsokkal."
+    },
+    "homes": {
+      "title": "Sok otthon egy alkalmazásban",
+      "text": "Legfeljebb {homes} otthon egy telepítésben, mindegyik privát, például egy társasház lakásai. Egy otthon más gépeken futó otthonokhoz is kapcsolódhat, legfeljebb {links} kapcsolattal."
+    },
+    "diagram": "Egy alkalmazás két otthont és egy társasházat ér el. Az első otthonban több eszközhálózat fut egymás mellett.",
+    "pause": "A sok otthont bemutató animáció szüneteltetése",
+    "drawing": {
+      "hub": "Hub",
+      "title": "Otthonok",
+      "home": "Otthon",
+      "cabin": "Hétvégi ház",
+      "parents": "Szülők lakása",
+      "office": "Iroda",
+      "building": "Társasház",
+      "buildingTag_one": "{count} lakásos ház",
+      "buildingTag_other": "{count} lakásos ház",
+      "evening": "Esti jelenet",
+      "heating": "Fűtés: {temp}",
+      "lightsOn": "Lámpák be",
+      "lightsOff": "Lámpák ki",
+      "flats_one": "{count} lakás",
+      "flats_other": "{count} lakás"
+    },
+    "simple": {
+      "title": "Együtt nő az otthonoddal és a családoddal",
+      "homes": {
+        "title": "Minden otthonod egy alkalmazásban",
+        "text": "A házad, a szüleid lakása és egy hétvégi ház, mindegyik a saját hubján, egymás mellett egy alkalmazásban."
+      },
+      "devices": {
+        "title": "Hely minden eszköznek",
+        "text": "Adj hozzá lámpákat, érzékelőket és kapcsolókat, ahogy az otthonod nő. Egy társasház is belefér, minden lakás privát."
+      },
+      "replay": {
+        "title": "Próbálj ki egy szabályt a tegnapi napon",
+        "text": "Nézd meg, mit csinált volna egy új szabály tegnap, mielőtt hagyod futni."
+      },
+      "explain": {
+        "title": "Kérdezd meg, miért",
+        "text": "Kérdezd meg bármelyik lámpát, miért kapcsolt fel, és lásd a mögötte álló szabályt, személyt vagy gombot."
+      }
+    },
+    "replay": {
+      "title": "Teszteld a szabályt a tegnapi napon",
+      "text": "Játssz le egy új szabályt azon, ami valóban történt, és nézd meg, mit csinált volna, mielőtt megbízol benne."
+    },
+    "explain": {
+      "title": "Minden művelet megmagyarázva",
+      "text": "Kérdezd meg bármelyik eszközt, miért változott meg. A HomeSM megmutatja a mögötte álló szabályt, személyt vagy gombot."
+    },
+    "linked": "Kapcsolj hozzá egy másik gépen futó otthont, például a szüleid lakását. Azt látod és vezérled, amit megoszt, és az eszközei részt vehetnek a szabályaidban.",
+    "lan": "Az otthoni hálózatodon vagy a saját VPN-eden keresztül",
+    "relay": "A HomeSM Remote Linken keresztül"
+  },
+  "ai": {
+    "eyebrow": "MI az első helyen",
+    "title": "Kezdettől fogva MI-re tervezve",
+    "lead": "A {product} beépített helyi MCP-szervert tartalmaz: az otthoni hálózatodon egy MI-asszisztens {count} MCP-eszközön keresztül dolgozik az otthonoddal, a te jogosultságaiddal és semmi többel. A szerver jelenleg tesztelés alatt áll.",
+    "simple": {
+      "title": "Kérdezd az otthonodat a saját szavaiddal",
+      "lead": "Beszélj egy MI-asszisztenssel az otthonodról, ahogy egy emberrel beszélnél. Csak azt teszi, amit te is megtehetsz, és megkérdez, mielőtt kinyit egy ajtót vagy a garázst. Ez jelenleg tesztelés alatt áll.",
+      "words": {
+        "title": "Csak amit te is megtehetsz",
+        "text": "Az asszisztens csak azt látja és teszi, amit te is, és a hozzáférését bármikor visszavonhatod."
+      },
+      "ask": {
+        "title": "Megkérdez, mielőtt kinyit",
+        "text": "Előbb megkérdez, mielőtt kinyit egy ajtót, kikapcsolja a riasztót vagy kinyitja a garázst."
+      },
+      "drafts": {
+        "title": "Az ötletek az igenedre várnak",
+        "text": "Javasolhat neked egy új szabályt. Semmi sem történik, amíg jóvá nem hagyod."
+      },
+      "step": {
+        "title": "Szabályok, amelyek kérdezhetnek egy MI-t",
+        "text": "Egy szabály az egyik lépéseként kérdést tehet fel egy MI-nek, a saját MI-fiókoddal."
+      }
+    },
+    "chat": {
+      "label": "Példabeszélgetés egy MI-asszisztenssel az otthonról",
+      "head": "Egy példa az MI-asszisztenseddel",
+      "you": "Te",
+      "assistant": "Asszisztens",
+      "tools": "Használt eszközök",
+      "q1": "Van még valami bekapcsolva a földszinten?",
+      "a1": "Két dolog van még bekapcsolva a földszinten: a konyhai lámpa és a tévé. Kikapcsoljam őket?",
+      "q2": "Nyisd ki a garázst.",
+      "a2": "A garázs kinyitásához a megerősítésed kell. A HomeSM most rákérdez nálad.",
+      "confirm": "Kinyissam a garázskaput?",
+      "yes": "Megerősítés",
+      "no": "Mégse"
+    },
+    "words": {
+      "title": "A te jogosultságaid, az asszisztens nevén rögzítve",
+      "text": "Az asszisztens annak a személynek a jogosultságaival jár el, aki csatlakoztatta, a Beállítások menüben létrehozott tokennel. Mindent, amit tesz, az asszisztens nevén rögzít a rendszer, annak a személynek, és a hozzáférése bármikor visszavonható."
+    },
+    "ask": {
+      "title": "A zárak és a riasztók rád várnak",
+      "text": "A zárak, riasztók, garázskapuk és kapuk parancsai a személy megerősítésére várnak. Az az asszisztens, amely nem tud kérdezni, elutasítást kap."
+    },
+    "drafts": {
+      "title": "A tervezetek jóváhagyásra várnak",
+      "text": "Egy asszisztens megírja egy szabály, rutin vagy jelenet tervezetét. A tervezet semmit sem tesz, amíg egy ember jóvá nem hagyja."
+    },
+    "step": {
+      "title": "MI-lépés egy szabályban",
+      "text": "Egy szabály egyik lépése kérdést tesz fel egy MI-modellnek, a saját kulcsoddal."
+    },
+    "protocol": "Az MCP-szerver helyi: a {product} része a saját gépeden, és az otthoni hálózatodon lévő MI-asszisztenseknek válaszol, mindegyiknek a Beállítások menüben létrehozott tokennel. Az internet felé nem nyitott. Az MCP az a nyílt protokoll, amelyet az MI-asszisztensek, például a {claude}, használnak; itt {transport} felett fut, ezen a címen: {endpoint}.",
+    "tools_one": "{count} eszköz:",
+    "tools_other": "{count} eszköz:",
+    "typed": "Minden eszköz típusát a képességei és a fajtája adja meg, így a modell a típusokból olvassa ki az otthonodat, nem csak a nevekből.",
+    "contracts": "Más programok ugyanezt az otthont az API-n keresztül használják, amely [OpenAPI-szerződésként](api) van leírva. A részletek az [MCP-szerződésben](mcp) vannak."
+  },
+  "runs": {
+    "eyebrow": "A 2027-es architektúra",
+    "title": "Magától működik",
+    "lead": "A HomeSM minden része magától újraindul, és minden változtatást ellenőriznek, mielőtt bekerül a kódba.",
+    "simple": {
+      "eyebrow": "Gondtalan",
+      "title": "Gondoskodik magáról",
+      "lead": "Újraindítja, ami leáll, az otthonodat egyetlen mentési fájlban tartja, és elkapja a hibákat, mielőtt bajt okoznának.",
+      "restart": {
+        "title": "Ha valami leáll, újraindul",
+        "text": "Minden rész gondoskodik magáról. Ha egy leáll, magától újraindul, és az otthonod többi része tovább működik."
+      },
+      "checked": {
+        "title": "Korán elkapott hibák",
+        "text": "A működésképtelen szabályt a rendszer futás előtt elutasítja, minden hibát megnevezve."
+      },
+      "backup": {
+        "title": "Egy fájl mindent megőriz",
+        "text": "A szobáid, szabályaid, lakóid és előzményeid egyetlen mentési fájlban, visszaállításra készen."
+      },
+      "updates": {
+        "title": "A frissítésekről te döntesz",
+        "text": "A HomeSM szól, ha új verzió érhető el. Ha megnyomod a „Frissítés” gombot, előbb mentést készít az otthonodról, aztán telepíti az új verziót."
+      }
+    },
+    "restart": {
+      "title": "Egy összeomlás egy részt indít újra",
+      "text": "Minden eszközcsalád külön program. Ha egy meghibásodik, csak az a rész indul újra, sosem az egész otthon."
+    },
+    "offline": {
+      "title": "Internet nélkül is működik",
+      "text": "Minden az otthonodban fut. Semmi sem kapcsolhatja ki: nincs licencellenőrzés, nincs fiók."
+    },
+    "backup": {
+      "title": "Egy fájl menti az otthonodat",
+      "text": "A rádiós hálózatokat is. Állítsd vissza egy ugyanolyan fajtájú gépen, ugyanolyan típusú Zigbee-rádióval, és az eszközeid párosítva maradnak. A Remote Linket, a telefonokat és a VPN-t utána újra össze kell kapcsolni."
+    },
+    "updates": {
+      "title": "Nélküled semmi sem frissül",
+      "text": "A HomeSM megmondja, mi az újdonság, mekkora a letöltés, és körülbelül mennyi ideig tart. Ha megnyomod a „Frissítés” gombot, ellenőrzi a letöltést, mentést készít az otthonról, és az új verzióval újraindul."
+    },
+    "pq": {
+      "title": "Posztkvantum biztonsági intézkedések",
+      "text": "A HomeSM saját kapcsolatai egy klasszikus és egy posztkvantum kulcscserét használnak együtt. A Beállítások menü minden bejelentkezett eszközről megmutatja, hogy a kívülről jövő kapcsolatai posztkvantum védelemmel futottak-e, és egyetlen kapcsolóval ez kötelezővé tehető."
+    },
+    "aidev": {
+      "title": "Nyitott az MI-vel végzett fejlesztésre",
+      "text": "A szerződések, a dokumentumok és az ellenőrzések embereknek és MI-alapú programozóeszközöknek egyaránt íródnak, így mindkettő építhet a HomeSM-re."
+    },
+    "figures": {
+      "tests": "Automatizált teszt",
+      "contracts": "Gépileg ellenőrzött szerződés",
+      "apiPaths": "API-útvonal",
+      "crates": "Rust crate"
+    },
+    "band": "Rustban írva. Minden változtatás átmegy a teszteken és a szerződéseken, mielőtt bekerül a kódba.",
+    "open": "A mag, a webes alkalmazás és a modulkészlet az első nyilvános kiadással {licence} licenc alatt nyílt forráskódként jelenik meg.",
+    "openPublic": "A mag, a webes alkalmazás és a modulkészlet {licence} licenc alatt nyílt forráskódú.",
+    "doc": "Olvasd el, [hogyan épül fel a HomeSM](architecture).",
+    "note": "Megszámolva a {product} forráskódjában, {date} napján: {tests} tesztfüggvény a Rust crate-jeiben, a szerződéstáblázatának sorai, amelyeket a teljes ellenőrzése igazol, az OpenAPI-szerződésének útvonalai és a workspace crate-jei."
+  },
+  "networks": {
+    "eyebrow": "Hálózatok",
+    "title": "Beszéli az eszközeid minden nyelvét",
+    "count": "Sok beépített integráció",
+    "several": "Több hálózat egymás mellett",
+    "simple": {
+      "count": "Sok beépített eszközcsalád és szolgáltatás",
+      "title": "Működik a meglévő eszközeiddel",
+      "lead": "Sok gyártó lámpái, érzékelői és kapcsolói működnek együtt egy alkalmazásban.",
+      "kinds": {
+        "lights": "Lámpák és konnektorok",
+        "heating": "Fűtés és radiátorszelepek",
+        "blinds": "Redőnyök és zsaluk",
+        "locks": "Ajtózárak",
+        "sensors": "Ajtó-, mozgás- és szivárgásérzékelők",
+        "buttons": "Gombok és kapcsolók",
+        "remotes": "A távirányítóid",
+        "media": "Tévék és hangszórók"
+      }
+    }
+  },
+  "remote": {
+    "eyebrow": "Bárhonnan",
+    "title": "Érd el az otthonodat bárhonnan. A routerhez ne nyúlj.",
+    "simple": {
+      "title": "Érd el az otthonodat, amikor nem vagy otthon",
+      "lead": "Biztonságosan, és anélkül, hogy bármit módosítanál a routereden.",
+      "own": {
+        "title": "Privát kapcsolaton keresztül",
+        "text": "Kapcsold össze a telefonodat az otthonoddal egy privát hálózaton keresztül, amelyet egyszer beállítasz az alkalmazás beállításaiban."
+      },
+      "link": {
+        "title": "Remote Link",
+        "text": "Semmit sem kell magadnak beállítanod: egy kattintás, és a világ bármely pontjáról megnyithatod az otthonodat, posztkvantum biztonságú kapcsolaton keresztül. Még dolgozunk rajta, de tesztelésre már elérhető."
+      }
+    }
+  }
+}

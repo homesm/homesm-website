@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "title": "Atsisiųsti",
+    "description": "Kur veikia HomeSM, ką atsisiunti, kokios įrangos reikia ir kaip patikrinti atsisiųstą failą."
+  },
+  "hero": {
+    "eyebrow": "Atsisiųsti",
+    "title": "Veikia su tuo, ką jau turi",
+    "lead": "Viename archyve yra visa HomeSM: programa, jos radijo ryšio programos ir žiniatinklio programėlė, o kitos programinės įrangos diegti nereikia. Įdiek ją valdiklyje arba kompiuteryje, kurį jau turi, ir atidaryk savo namus naršyklėje. Paskyros nereikia. Mac kompiuteriams radijo ryšio programų dar nėra.",
+    "version": "Versija {version}",
+    "released": "Išleista {date}",
+    "notes": "Versijos naujienos",
+    "notYet": "Pirmoji vieša versija dar ruošiama. Kaip bus galima įdiegti HomeSM, rodo [diegimo vadovas](install)."
+  },
+  "platforms": {
+    "eyebrow": "Platformos",
+    "title": "Pasirink savo platformą",
+    "lead": "Pasirink ir pamatysi, ką atsisiųsti, kokie žingsniai ir kas ten kitaip.",
+    "elsewhere": "Skaitai telefone? Atidaryk savo namus telefono naršyklėje. Pati HomeSM veikia visose platformose, kurios čia pažymėtos ženklu {ready}, net ir sename Android telefone.",
+    "label": "Platformos",
+    "yours": "Tavo sistema",
+    "get": "Ką atsisiunti",
+    "file": "Failas",
+    "size": "Dydis",
+    "download": "Atsisiųsti",
+    "github": "Atsisiųsti iš {github}",
+    "sizes": "Failų, sukurtų {date}, dydžiai; paskelbti failai gali skirtis.",
+    "steps": "Žingsniai",
+    "different": "Kas čia kitaip",
+    "guide": "Visos komandos diegimo vadove",
+    "docs": "Daugiau skyriuje „Running HomeSM“",
+    "image": "Minimalus atvaizdas x86-64 ir 64 bitų ARM procesoriams, su kiekviena versija skelbiamas viešame GitHub registre.",
+    "imageLink": "Žiūrėti komandą",
+    "nothing": "Nieko atsisiųsti nereikia. Sieninis ekranas yra žiniatinklio programėlė, atidaryta planšetės naršyklėje.",
+    "later": "Daugiau platformų"
+  },
+  "docker": {
+    "eyebrow": "Konteineriai",
+    "title": "Paleisk su Docker",
+    "lead": "Minimalus atvaizdas: HomeSM ir jos žiniatinklio programėlė, ir nieko daugiau, net komandų apvalkalo. Veikia paprasto naudotojo teisėmis ir tavo namus laiko tome.",
+    "registry": "Kiekvienos versijos atvaizdas skelbiamas viešame GitHub registre, pradedant pirmąja. Atsisiųsti galima be paskyros.",
+    "label": "Docker komanda",
+    "image": "{image} yra naujausias stabilus atvaizdas. Tavo namai laikomi tome {volume}, kuris išlieka ir pašalinus konteinerį.",
+    "network": "Per paskelbtą prievadą HomeSM negirdi įrenginių, kurie apie save praneša patys. Linux kompiuteryje tai išsprendžia {host} vietoj {port}.",
+    "more": "HomeSM su Docker"
+  },
+  "hardware": {
+    "eyebrow": "Įranga",
+    "title": "Kur veikia HomeSM",
+    "lead": "Užtenka mažo valdiklio, kompiuterio arba seno telefono, kurį jau turi.",
+    "caption": "Įranga, kurioje veikia HomeSM",
+    "machine": "Įranga",
+    "chip": "Lustas",
+    "memory": "Atmintis",
+    "none": "Nenurodyta",
+    "radios": "Ko reikia radijo ryšiui",
+    "radiosLead": "HomeSM įrenginius pasiekia radijo ryšiu: per valdiklyje įtaisytą radijo adapterį, USB radijo adapterį arba koordinatorių tavo tinkle. Android telefone tai visada koordinatorius tinkle. Wi-Fi ir Ethernet įrenginiams nieko papildomo nereikia.",
+    "linux": "Thread ryšiui ir Matter įrenginiams pridėti per Bluetooth reikia Linux."
+  },
+  "box": {
+    "eyebrow": "Kas viduje",
+    "title": "Kas yra archyve",
+    "lead": "Viskas viename archyve. Be paskyros ir be debesijos.",
+    "core": {
+      "title": "Branduolys",
+      "text": "Visi tavo namai vienoje programoje: įrenginiai, kambariai, taisyklės, žmonės ir jų teisės, istorija ir atsarginės kopijos."
+    },
+    "app": {
+      "title": "Žiniatinklio programėlė",
+      "text": "Programėlė visiems ekranams, kurią pateikia branduolys. Atidaryk ją telefono, planšetės ar kompiuterio naršyklėje."
+    },
+    "radios": {
+      "title": "Radijo ryšio programos",
+      "text": "Zigbee, Z-Wave, Matter ir Thread, taip pat Tailscale ir WireGuard, kad namus pasiektum iš kitur. Kiekviena veikia kaip atskira programa, o sustojusi paleidžiama iš naujo. Mac versijoje jų dar nėra."
+    },
+    "account": {
+      "title": "Be paskyros",
+      "text": "Namus susikuri savo įrangoje. Pirmas pridėtas žmogus yra jų administratorius."
+    },
+    "cloud": {
+      "title": "Be debesijos",
+      "text": "Tavo namai veikia tavo įrangoje ir nesustoja net atjungus internetą."
+    },
+    "updates": {
+      "title": "Naujiniai",
+      "text": "HomeSM praneša apie naują versiją: kas naujo, kiek reikės atsisiųsti ir kiek maždaug tai užtruks. Niekas neįdiegiama, kol nepaspaudi „Atnaujinti“. Tada HomeSM padaro tavo namų atsarginę kopiją, įdiegia versiją ir pasileidžia iš naujo. Android įrenginyje atsisiunčiama nauja programėlė, o prieš ją įdiegiant Android tavęs paklausia."
+    }
+  },
+  "verify": {
+    "eyebrow": "Kontrolinės sumos",
+    "title": "Patikrink, ką atsisiuntei",
+    "lead": "Visų kiekvienos versijos failų kontrolinės sumos surašytos faile {sums}, šalia pačių failų. Aplanke, į kurį atsisiuntei, paleisk:",
+    "label": "Patikrinti kontrolines sumas",
+    "ok": "Prie kiekvieno sutampančio failo parašoma {ok}.",
+    "windows": "Sistemoje Windows failo kontrolinę sumą parodo PowerShell. Palygink ją su to failo eilute sąraše {sums}.",
+    "windowsLabel": "Failo kontrolinė suma sistemoje Windows",
+    "origin": "GitHub taip pat įrašo, kur sukurtas kiekvienas failas. GitHub komandų eilutės įrankiu gali patikrinti, ar failas sukurtas iš HomeSM pirminio kodo, jos versijų leidimo procese:",
+    "originLabel": "Patikrinti, kur failas sukurtas",
+    "updates": "Kai HomeSM pati įdiegia naujinį, nieko iš to daryti nereikia: failą ji ima tik iš savo saugyklos GitHub, patikrina jo SHA-512 kontrolinę sumą ir neįdiegia nieko, kas nesutampa."
+  },
+  "needs": {
+    "eyebrow": "Reikalavimai",
+    "title": "Kiek reikia atminties ir vietos",
+    "lead": "Visiems namams užtenka mažiau nei {memory} atminties, o programa, kurios nenaudoji, neįkeliama. Tipiška atvira namų automatikos sistema reikalauja kompiuterio, turinčio {gb} ar daugiau{note}.",
+    "memory": "Visų namų atmintis, kai įjungtos visos radijo ryšio programos",
+    "disk": "Vieta diske su visomis radijo ryšio programomis",
+    "download": "Atsisiunčiamas failas, priklausomai nuo sistemos"
+  }
+}

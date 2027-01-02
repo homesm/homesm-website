@@ -1,0 +1,780 @@
+{
+  "meta": {
+    "title": "{product} · Evdeki herkesin kullanabileceği bir akıllı ev",
+    "description": "{product} ışıklarınızı, sensörlerinizi ve cihazlarınızı tek ve basit bir uygulamada bir araya getirir. Küçük bir hub'da ya da zaten sahip olduğunuz bir PC'de çalışır, internet kesildiğinde de çalışmaya devam eder ve en baştan yapay zekâ için yapılmıştır."
+  },
+  "hero": {
+    "eyebrow": "Herkes için akıllı ev",
+    "eyebrowTech": "Yalın ev otomasyonu",
+    "title": "Evdeki herkesin kullanabileceği bir akıllı ev",
+    "titleTech": "{memory} altında bütün bir akıllı ev",
+    "lead": "{product} ışıklarınızı, sensörlerinizi ve cihazlarınızı tek ve basit bir uygulamada bir araya getirir. Zaten sahip olduğunuz bir PC'de ya da küçük bir hub'da çalışır ve internet kesildiğinde de çalışmaya devam eder.",
+    "leadTech": "Şimdiki PC'niz kalsın: sunucuya gerek yok. {product} ekransız çalışır ve her tarayıcıda açılır; o PC'de ya da bir Mac'te, bir Raspberry Pi'de, küçük bir hub'da, hatta çekmecenizdeki eski Android telefonda. Rust ile yazılmıştır, yaklaşık bir saniyede ayağa kalkar; ne bulut ister ne hesap.",
+    "pause": "Animasyonu duraklat",
+    "tags": {
+      "hub": "Hub",
+      "car": "Araba geliyor",
+      "garage": "Garaj kapısı · açılıyor",
+      "porch": "Giriş ışığı · açık",
+      "post": "Posta geldi",
+      "you": "Siz",
+      "door": "Ön kapı · açık",
+      "hall": "Hol ışığı · açık",
+      "evening": "Akşam sahnesi",
+      "blinds": "Perdeler · kapanıyor",
+      "heating": "Isıtma · {warm}",
+      "vacuum": "Süpürge · istasyona dönüyor",
+      "livingRoom": "Oturma odası · {warm}",
+      "kitchen": "Mutfak",
+      "hallRoom": "Hol",
+      "bedroom": "Yatak odası · {cool}",
+      "bathroom": "Banyo",
+      "garageRoom": "Garaj"
+    }
+  },
+  "film": {
+    "eyebrow": "Film",
+    "title": "{product} ile evde bir gün",
+    "titleTech": "Onu kuranlar ve işletenler için {product}",
+    "lead": "Sessiz kısa bir film: bir aile, evi ve paylaştıkları tek uygulama.",
+    "leadTech": "Sessiz kısa bir film: gerçek uygulama, rakamları ve nasıl yapıldığı.",
+    "alt": "Ön duvarı kaldırılmış aydınlık bir ev; aile odalarında.",
+    "altTech": "{memory} altında bütün bir akıllı ev, uygulamanın ana ekranının yanında.",
+    "controls": {
+      "play": "Filmi oynat",
+      "pause": "Duraklat",
+      "replay": "Yeniden oynat",
+      "time": "Filmdeki zaman"
+    },
+    "story": "Filmde neler var",
+    "family": [
+      "Ev kendini kurar ve aile belirir; ışıklar, listeler, takvim, sohbet, çocuklar ve enerji sırayla yanıt verir.",
+      "Bir dizüstü bilgisayar onu üç adımda kurar; zaten sahip olduğunuz donanımda çalışır.",
+      "Telefona bir dokunuş lambayı yakar; bir kural üç dokunuş ister.",
+      "Ailenin takvimi, alışveriş listesi ve sohbeti, her ekranda aynı.",
+      "Mia'nın kendi görünümü: günü, görevleri ve yıldızları, yıldız lambası. Kilitler büyüklerde kalır.",
+      "Duvardaki tablet günün enerjisinin nereye gittiğini gösterir: güneşten, şebekeden ve bataryadan ocağa, buzdolabına ve geri kalana.",
+      "Pek çok türde cihaz, ardından başka evler, hepsi tek uygulamada.",
+      "Bir yapay zekâ asistanı ışıkları kontrol eder ve sorduktan sonra kapıyı kilitler.",
+      "Akşam olur, ev aydınlık kalır, buluta gerek kalmaz ve kuantum sonrası güvenlik önlemleri yerleşiktir."
+    ],
+    "tech": [
+      "{memory} altında bütün bir akıllı ev; açık kaynak, evde.",
+      "Çalıştığı bilgisayarlar, sistemler ve işlemciler.",
+      "Belleği, program program.",
+      "Ne kadar hızlı başladığı ve yanıt verdiği, bir de indirme.",
+      "Her ekranda uygulama: ana ekran, plan, duvar paneli.",
+      "Enerji nereye gidiyor: akış, şu anki güç, ay ay bir yıl ve ne oldukları bir kez sorulan sayaçlar.",
+      "Kuralların kullanabildiği takvim ve listeler.",
+      "Aileyle ve evle sohbet.",
+      "Bir çocuğun kendi takvimi.",
+      "Gruba göre yetkiler.",
+      "Tek kurulumda birçok ev.",
+      "Her türden birkaç ağ.",
+      "Dört görünümde tek kural.",
+      "Bir kuralı çalışmadan önce denemek.",
+      "Her çalıştırmanın ne yaptığı.",
+      "Etrafında modüller olan tek bir çekirdek.",
+      "Kuantum sonrası güvenlik önlemleri, yerleşik: kendi bağlantılarında hibrit anahtar değişimi ve dışarıdan bağlantılarda bunu zorunlu kılan tek bir ayar.",
+      "Rust ile yazılmış ve ölçülmüş.",
+      "Daha az donanım. Daha çok ev."
+    ]
+  },
+  "numbers": {
+    "title": "Ne kadar az şeye ihtiyaç duyar",
+    "simple": {
+      "title": "Evdeki herkes için kolay",
+      "oneApp": {
+        "title": "Her şey için tek uygulama",
+        "text": "Birçok markanın ışıkları, sensörleri ve cihazları tek bir yerde bir arada."
+      },
+      "noCode": {
+        "title": "Kodsuz kurallar",
+        "text": "Evinizin ne yapacağını sade dilli kartlarla kurun."
+      },
+      "anyScreen": {
+        "title": "Her ekranda",
+        "text": "Telefonunuz, duvardaki bir tablet ya da bir bilgisayar; doğrudan tarayıcıda."
+      },
+      "offline": {
+        "title": "İnternet olmadan çalışır",
+        "text": "Bağlantı kesildiğinde eviniz çalışmaya devam eder."
+      }
+    },
+    "memory": "Tüm radyo programları açıkken bütün bir evin belleği",
+    "download": "İndirme, sisteme göre değişir",
+    "latency": "Bir sensörün bildiriminden bir kuralın komutuna",
+    "start": "Başlama süresi",
+    "note": "{date} tarihinde bir {machine} ({board}) üzerinde, {devices} cihazlı bir test evinde ölçüldü: {product} {version} sürümünde çekirdeğin, telefonlar programının ve Zigbee, Z-Wave, Matter ile Thread programlarının yerleşik belleği {all}. Yalnızca Zigbee ile {zigbee}. Eve dışarıdan ulaşmayı sağlayan Tailscale programı buna {outside} ekler. İndirme boyutu sisteme göre değişir. Bildirimden komuta geçen süre, {product} içinde ölçülen ortanca değerdir. Başlama süresi, çekirdek yeniden başladığında, başlatılmasından ilk yanıtına kadar geçen süredir."
+  },
+  "hardware": {
+    "eyebrow": "Donanım",
+    "title": "Neredeyse hiçbir şeyle çalışır",
+    "lead": "Üzerinde çalıştığı kartlar ve belki zaten sahip olduğunuz dizüstü bilgisayar, PC, mini PC, telefon ya da tablet. Her birinin yongası ve belleği [İndir sayfasında](download) yer alır.",
+    "examples": "{first}, {second} ve diğerleri",
+    "pause": "Dönen kart sırasını duraklat",
+    "simple": {
+      "title": "Küçük bir kutu yeterli",
+      "lead": "Bir rafa küçük bir hub koyun ya da zaten sahip olduğunuz bir dizüstü bilgisayarı veya PC'yi kullanın.",
+      "hub": {
+        "title": "Küçük bir hub",
+        "text": "Bir SMHUB, ışıklarınız ve sensörleriniz için radyolarla birlikte gelir. Onu bir rafa koyun ve açık bırakın."
+      },
+      "pc": {
+        "title": "Zaten sahip olduğunuz bir bilgisayar",
+        "text": "Evde açık kalan bir dizüstü bilgisayar ya da PC de Linux, Windows veya macOS ile evinizi çalıştırabilir."
+      }
+    },
+    "built": "{product} Rust ile yazılmıştır. Kurulacak başka bir yazılım gerektirmeyen derlemeleri şunlardır:",
+    "start": {
+      "title": "Başlamanın en hızlı yolu",
+      "pause": "İkisi arasındaki geçişi duraklat",
+      "pc": {
+        "tab": "Şimdiki PC'niz",
+        "title": "Şimdiki PC'nizde çalıştırın",
+        "get": "{product} uygulamasını Windows, Linux ya da macOS için indirin ve arşivden çıkarın.",
+        "run": "Çift tıklayın, eviniz tarayıcıda açılsın.",
+        "radios": "Wi-Fi ve Ethernet'teki cihazlar için ek bir şey gerekmez. Zigbee, Z-Wave ve Thread cihazları için bir USB radyo çubuğu ekleyin.",
+        "note": "USB radyo çubukları Windows ve Linux'ta çalışır, Mac'te henüz çalışmaz. Thread, Linux gerektirir."
+      },
+      "smhub": {
+        "title": "Bir SMHUB alın ve çalıştırın",
+        "radios": "Eksiksiz bir akıllı ev için her şey tek bir küçük kutuda: Zigbee, Thread, kızılötesi, Z-Wave ve hatta 4G.",
+        "note": "Kızılötesi ile Z-Wave radyosu ve 4G modem için yer, Essentials ve Premium modellerinde vardır. Nano'da Zigbee ya da Thread için tek radyo bulunur.",
+        "models": "SMHUB modellerini görün"
+      },
+      "on": "SMHUB'ınızı açın.",
+      "install": "{apps} bölümünü açın ve {product} uygulamasını kurun.",
+      "word": {
+        "apps": "Uygulamalar",
+        "install": "Kur",
+        "start": "Başlat"
+      },
+      "kind": "Akıllı ev"
+    }
+  },
+  "footprint": {
+    "eyebrow": "Ayak izi",
+    "title": "Bellek pahalandı. {product} neredeyse hiç kullanmıyor.",
+    "lead": "Bellek fiyatları {year} yılında hızla yükseldi{n1}; tipik bir açık kaynaklı ev otomasyon sistemi ise {gb} veya daha fazla belleği olan bir makine istiyor{n2}. {product}, bütün bir evi {memory} altında bellekle çalıştırır{n3}; bu yüzden küçük ya da eski bir makine yeterlidir.",
+    "prices": "{source}, PC DRAM sözleşme fiyatları üzerine basın bülteni, {date}.",
+    "timing": "Başlama: Verileri yerindeyken yeniden başlayan çekirdeğin başlatılmasından ilk yanıtına kadar; ilk başlatma {first} sürer. İşlemci: {devices} cihazlı bir test evinde {minutes} dakika boyunca yalnızca çekirdek. İkisi de {date} tarihinde {product} {version} sürüm derlemesiyle.",
+    "caption": "Bir {machine} üzerinde ölçüldü{n4}",
+    "start": "Başlama, başlatmadan yanıt vermeye kadar",
+    "startValue": "{seconds} s",
+    "cpu": "Tipik bir evde çekirdeğin işlemci kullanımı",
+    "cpuValue": "Tek çekirdeğin %{percent} kadarı",
+    "installed": "Kurulu hâli, tüm radyo programları dahil",
+    "installedValue": "~{mb} MB",
+    "download": "İndirme, sisteme göre değişir",
+    "downloadValue": "~{mb} MB",
+    "simple": {
+      "eyebrow": "Sizin, evinizde",
+      "title": "Eviniz sizin kalır",
+      "lead": "Her şey evinizde, kendi hub'ınızda ya da bilgisayarınızda çalışır.",
+      "offline": {
+        "title": "İnternet kesildiğinde de çalışır",
+        "text": "Işıklar, ısıtma ve kurallarınız internet olmadan çalışmaya devam eder."
+      },
+      "private": {
+        "title": "Verileriniz evde kalır",
+        "text": "Evde olanlar kendi hub'ınızda ya da bilgisayarınızda tutulur."
+      },
+      "account": {
+        "title": "Hesap gerekmez",
+        "text": "Hiçbir şey onu dışarıdan kapatamaz: Lisans denetimi yok, hesap yok."
+      },
+      "quick": {
+        "title": "Anında yanıt verir",
+        "text": "Işıklar ve kurallar hemen yanıt verir, çünkü hiçbir şey uzaktaki bir sunucuyu beklemez."
+      }
+    }
+  },
+  "platforms": {
+    "eyebrow": "Platformlar",
+    "title": "Zaten sahip olduklarınızda çalışır",
+    "lead": "Her derleme, kurulacak başka hiçbir şey gerektirmeyen tek bir arşivdir. Aşağıda her platform işlemcisi ve derlemesiyle yer alır; tek bir yedek dosyası odalarınızı, kurallarınızı, kişilerinizi ve geçmişinizi birinden ötekine taşır.",
+    "arch": "{arch}, derleme {build}",
+    "noBuild": "{arch}, henüz derleme yok",
+    "simple": {
+      "title": "Sahip olduğunuz her ekranda kullanın",
+      "lead": "Evde bir kez çalıştırın, sonra evinizi telefonunuzda, duvardaki bir tablette ya da herhangi bir bilgisayarda açın.",
+      "phone": {
+        "title": "Telefonunuz",
+        "text": "Evinizi telefonunuzun tarayıcısında açın. Kurulacak bir şey yok."
+      },
+      "wall": {
+        "title": "Duvarda bir tablet",
+        "text": "Her tablet, bütün aile için duvarda bir ekrana dönüşür. Kurulacak bir şey yok."
+      },
+      "browser": {
+        "title": "Evdeki herhangi bir bilgisayar",
+        "text": "Evinizi evdeki herhangi bir bilgisayarın tarayıcısında açın."
+      },
+      "move": {
+        "title": "İstediğiniz zaman taşıyın",
+        "text": "Dizüstü bilgisayarınızda ya da PC'nizde başlayın, sonra küçük bir hub'a geçin. Tek bir yedek dosyası odalarınızı, kurallarınızı, kişilerinizi ve geçmişinizi taşır."
+      }
+    },
+    "yours": "Sisteminiz",
+    "more": "Platformunuzu seçin",
+    "releases": "GitHub'daki tüm sürümler"
+  },
+  "screens": {
+    "eyebrow": "Her gün",
+    "title": "Evdeki herkes için kolay",
+    "lead": "Varsayılan olarak basit. Her seçenek tek bir anahtar uzaklıkta.",
+    "label": "HomeSM ekranları",
+    "tabs": {
+      "home": {
+        "tab": "Ana ekran",
+        "title": "Bütün eviniz tek ekranda.",
+        "text": "Evinizin planı, kameralar, sıcaklık ve herkesin nerede olduğu, seçtiğiniz bir resmin üzerinde.",
+        "alt": "Bir göl fotoğrafının üzerinde ana ekran: Zemin katın planı, aileyi gösteren bir harita, bahçedeki ve ön kapıdaki kameralar, bir termostat ve bir lamba."
+      },
+      "garden": {
+        "tab": "Fotoğraf üzerinde",
+        "title": "Her şeyi tam bulunduğu yerde yönetin.",
+        "text": "Bir odanın ya da bahçenin fotoğrafını çekin; lambalarını, panjurlarını ve değerlerini üzerine yerleştirin.",
+        "alt": "Üzerinde yuvarlak düğmeler olan bir ev ve bahçe fotoğrafı: Lambalar, tente, hoparlör, sulama ve dışarıdaki sıcaklık."
+      },
+      "look": {
+        "tab": "Size özel görünüm",
+        "title": "Herkes onu kendine göre düzenler.",
+        "text": "Her kişi renkleri, ekranın arkasındaki resmi ve üzerindeki kartları seçer.",
+        "alt": "Mum boyayla çizilmiş bir dinozor resminin üzerinde, bir çocuğun mor renkli ana ekranı: Ev işleri, sırada ne olduğu, yatak odası ve lambaları."
+      },
+      "rule": {
+        "tab": "Bir kural",
+        "title": "Sade dilli kartlardan kurallar.",
+        "text": "Bu olduğunda, yalnızca şu doğruysa, şunu yap. Yazılacak kod yok.",
+        "alt": "Basit görünümde bir kural: ne zaman, yalnızca şu durumda, o zaman."
+      },
+      "flow": {
+        "tab": "Akış olarak",
+        "title": "Aynı kural akış olarak.",
+        "text": "Her adım ve nereye vardığı; ekleyebileceğiniz adımlar yanında.",
+        "alt": "Aynı kural akış olarak; eklenebilecek adımlar yanında."
+      },
+      "history": {
+        "tab": "Geçmiş",
+        "title": "Her cihaz hatırlar.",
+        "text": "Şu anki değerleri ve son bir günde nasıl değiştikleri.",
+        "alt": "Değerleri ve 24 saatlik sıcaklığıyla bir iklim sensörü."
+      },
+      "phone": {
+        "tab": "Telefonda",
+        "title": "Önce telefon için yapıldı.",
+        "text": "Aynı ev cebinizde, herhangi bir tarayıcıda.",
+        "alt": "Telefonda oturma odası: Atmosferleri, ışığı ve cihazları."
+      }
+    },
+    "points": {
+      "builds": {
+        "title": "Ana ekran kendini kurar",
+        "text": "Eviniz oda oda görünür. Önceden düzenlenecek bir şey yok."
+      },
+      "rules": {
+        "title": "Sade dilli kartlardan kurallar, kod yok",
+        "text": "Ne zaman, yalnızca şu durumda ve o zaman seçin. HomeSM kuralı kaydederken denetler."
+      },
+      "people": {
+        "title": "Herkes kendi haklarını alır",
+        "text": "Bir misafir tek bir oda görür. Bir çocuk kapıyı açamaz."
+      }
+    },
+    "pointsTech": {
+      "builds": {
+        "title": "Odalardan ve cihazlardan düzenlenir",
+        "text": "Ana ekran her odayı içindeki cihazlardan düzenler. Her kişi telefon, geniş ekran ve duvar paneli için kendine ait bir düzen tutar."
+      },
+      "rules": {
+        "title": "Kaydettiğinizde denetlenen kurallar",
+        "text": "Çalışamayacak bir kural, her sorun adlandırılarak çalışmadan önce reddedilir. Aynı kural dört görünümde açılır: Basit, gelişmiş, metin ve akış."
+      },
+      "people": {
+        "title": "Her kişi için oda oda haklar",
+        "text": "Misafirler, çocuklar ve yöneticiler kendi haklarını alır; her değişiklik arkasındaki kuralı, kişiyi ya da düğmeyi kaydeder."
+      }
+    },
+    "plan": {
+      "title": "Eviniz yukarıdan",
+      "lead": "Her katı bir kez çizin. Bundan sonra plan, evinizi tam şu anki hâliyle gösterir.",
+      "label": "Planda günün saati",
+      "day": {
+        "tab": "Gündüz",
+        "text": "Gündüz güneş, ona bakan pencerelerden içeri girer.",
+        "alt": "Bir evin gündüz planı: Evin yanında ayrı duran ve içinde araba olan garaj, mutfak, oturma odası ve hol; pencerelerden giren güneş ışığı, açık teras kapısı, tüm lambalar kapalı ve sokak tarafındaki posta kutusu açık."
+      },
+      "night": {
+        "tab": "Gece",
+        "text": "Gece, açık olan her lamba çevresindeki zemini kendi renginde aydınlatır.",
+        "alt": "Aynı kat gece: Lambalar sıcak beyaz, turuncu, mor ve turkuaz yanıyor, oturma odasının panjuru inik, mutfak penceresi açık, garaj kapısı kapalı ve posta kutusu kapalı."
+      },
+      "points": {
+        "tap": {
+          "title": "Açıp kapatmak için bir lambaya dokunun",
+          "text": "Açmak ya da kapatmak için plandaki bir lambaya dokunun. Neyi bildirdiğini görmek için herhangi bir cihaza basılı tutun."
+        },
+        "state": {
+          "title": "Kapılar ve pencereler oldukları gibi",
+          "text": "Kapılar, pencereler, perdeler ve garaj kapısı gerçek durumlarını gösterir: Açık ya da kapalı, ne kadar inik, kilitli ya da değil. Posta kutusundaki bir sensör postanın geldiğini gösterir."
+        },
+        "sun": {
+          "title": "Güneş gerçekte olduğu yerde",
+          "text": "Kuzeyin hangi yönde olduğunu ayarlayın; güneş, evinizin konumuna ve günün saatine göre doğru pencerelerden girer. Akşam karanlığından itibaren plan kararır, böylece açık lambalar öne çıkar."
+        }
+      },
+      "hood": {
+        "rooms": "Bir kattaki tüm odalar tek bir plandadır: hepsini aynı anda görür, herhangi birini oradan kontrol edersiniz.",
+        "drawn": "Her ekranda ve her yedekte aynı plan vardır.",
+        "place": "Bir cihazı yerleştirmek için onu henüz planda olmayan cihazlar listesinden sürükleyin. Odalar, duvarlar, kapılar, pencereler, mobilyalar ve metinler bir ızgara üzerine çizilir.",
+        "network": "Bir cihazın kartı, ağını planda gösterebilir: Ağın başladığı yerden her cihazına, sinyalinin renginde bir çizgi. Bu {zigbee}, {zwave}, {thread}, {bluetooth} ve {wifi} için çalışır.",
+        "floors": "Evinizde kaç kat varsa o kadar kat çizin, her biri kendi planıyla."
+      }
+    },
+    "wall": {
+      "title": "Her tablet bir duvar paneline dönüşür",
+      "lead": "Duvara bir tablet koyun; ana ekranınızın tek bir sayfasını gösterir, başka hiçbir şeyi değil. Bir ziyaretçi ışıkları açıp kapatabilir ama ayarlara ulaşamaz.",
+      "label": "Ana ekranın gösterildiği yer",
+      "app": {
+        "tab": "Uygulamada",
+        "text": "Uygulamada ana ekranın yanında menü vardır ve evinizin her bölümü tek dokunuş uzaklıktadır.",
+        "alt": "Tarayıcıda ana ekran: Yanında menü; bir göl fotoğrafının üzerinde plan, harita, kameralar ve bir lamba."
+      },
+      "wall": {
+        "tab": "Duvarda",
+        "text": "Duvarda ana ekran tableti doldurur; kendi düzeni ve daha büyük düğmelerle, menüsüz. Köşedeki kilit çıkış yoludur.",
+        "alt": "Bir tablette duvar paneli: Saat, hava durumu, kat planı, bugün sırada ne olduğu ve iki lamba; menü yok ve alt köşede bir kilit."
+      },
+      "idle": {
+        "caption": "Kimse dokunmazken",
+        "alt": "Kimse dokunmazken duvar paneli: Göl kenarında bir kulübe fotoğrafı, köşede saat ve tarih."
+      },
+      "how": "Nasıl kullanılır",
+      "steps": {
+        "start": "Tablette oturum açın ve {settings} › {browser} › {panel} bölümünü açın. Ne göstereceğini seçin, {home} ya da size ait bir sayfa, ve {make} düğmesine dokunun. Ya da evinizin adresini sonuna {code} ekleyerek açın.",
+        "startSimple": "Tablette oturum açın ve {settings} › {browser} › {panel} bölümünü açın. Ne göstereceğini seçin, {home} ya da size ait bir sayfa, ve {make} düğmesine dokunun.",
+        "use": "İlk dokunuşta ekranı doldurur ve açık tutar. Kartlar ve düğmeler daha büyüktür, menü yoktur. İki dakika dokunulmazsa saati ve tarihi büyük olarak ya da gündüzleri evinizin fotoğraflarını sırayla gösterir. Gün batımıyla gün doğumu arasında karartılır; bir dokunuş onu bir dakikalığına aydınlatır.",
+        "leave": "Çıkmak için alt köşedeki kilidi iki saniye basılı tutun ve oturum açın. Ya da bir yöneticinin panele verdiği PIN'i girin."
+      },
+      "hood": {
+        "address": "Ana ekranın paneli için {home}, size ait bir sayfanın paneli için {page} adresini açın. Ayarlar tam adresi gösterir.",
+        "home": "http://<makine>:{port}/?panel",
+        "page": "http://<makine>:{port}/?panel=<sayfa>",
+        "known": "Bir yönetici onu hub'ın tanıdığı bir panel yapabilir; bir adı, kendine ait bir düzeni ve 4 ila 8 haneli bir PIN'i olur. Ana ekranda, bir sayfada ya da planda başlayabilir ve saati kapatılabilir.",
+        "layouts": "Ana ekranın düzenleyicisinde her ekran türünün kendine ait bir düzeni olabilir: {phone}, {wide} ve {panel}.",
+        "app": "Panel, herhangi bir modern tarayıcıdaki aynı web uygulamasıdır. Kurulacak ayrı bir uygulama yoktur."
+      }
+    }
+  },
+  "family": {
+    "eyebrow": "Aile hayatı",
+    "title": "Ailenizin günü, tek uygulamada",
+    "lead": "Takvim, alışveriş listesi ve aile sohbeti, ışıkların ve ısıtmanın yanında yer alır. Herkes kendine ait olanı görür.",
+    "leadTech": "Takvimler, listeler ve sohbet evin kendisinde, kendi hub'ınızda tutulur; kurallar da onları kullanabilir.",
+    "label": "Ailenin gününden ekranlar",
+    "tabs": {
+      "calendar": {
+        "tab": "Takvim",
+        "text": "Ailenin haftası: Her takvim kendi renginde, her etkinlikte kime ait olduğu belirtilmiş.",
+        "alt": "Takvimde hafta: Okul, diş hekimi, ekip toplantısı, piyano, yüzme ve futbol; her takvim kendi renginde, her etkinlikte kime ait olduğu belirtilmiş."
+      },
+      "kids": {
+        "tab": "Çocuklar",
+        "text": "Bir çocuğun kendi görünümü: Yol gibi çizilmiş gün, görevler ve yıldızlar.",
+        "alt": "Mia'nın kendi görünümünde günü: Şimdi ve sırada ne olduğu, yol gibi çizilmiş günü ve yıldızlı görevleri."
+      },
+      "chat": {
+        "tab": "Sohbet",
+        "text": "Aile konuşur, ev de yanıt verebilir.",
+        "alt": "Uygulamanın sohbetinde ailenin konuşması, mesajlara verilen tepkilerle."
+      },
+      "lists": {
+        "tab": "Listeler",
+        "text": "Herkes için tek bir alışveriş listesi, bölümlere ayrılmış.",
+        "alt": "Meyve ve sebze gibi bölümlere ayrılmış alışveriş listesi; her ürünün miktarıyla birlikte."
+      }
+    },
+    "points": {
+      "calendar": {
+        "title": "Bütün aile için tek takvim",
+        "text": "Herkesin etkinlikleri tek yerde. Zaten kullandığınız takvimleri bağlayın ve iki etkinliğin çakışacağını, çakışmadan önce görün."
+      },
+      "kids": {
+        "title": "Çocuklar için yapılmış bir görünüm",
+        "text": "Büyük resimler ve az söz: Şimdi ve sırada ne olduğu, yıldız kazandıran görevler ve bir doğum gününe kaç uyku kaldığı."
+      },
+      "chat": {
+        "title": "Aileyle ve evle sohbet",
+        "text": "Evdeki herkesle konuşun. Eve iyi geceler deyin; seçtiklerinizi yapar ve size yanıt verir."
+      },
+      "alarm": {
+        "title": "Gününüzü bilen bir çalar saat",
+        "text": "İlk etkinliğiniz erken olduğunda sizi daha erken uyandırır: Telefonunuz alarmı gösterir, ışıklar da yavaşça yanar."
+      }
+    },
+    "pointsTech": {
+      "calendar": {
+        "title": "Evde tutulan, eşitlenen takvimler",
+        "text": "Gün, Hafta, Ay ve Yaklaşanlar. Herhangi bir CalDAV sunucusuyla iki yönlü eşitleme, telefonunuzun kendi takvim uygulaması, paylaşılan bağlantıdan takvimler, resmî tatiller ve okul tatilleri, işaretlenen çakışmalar ve bir etkinliğin yerindeki hava durumu."
+      },
+      "kids": {
+        "title": "Çocuk görünümü",
+        "text": "Bir çocuk için açılır, bir duvar paneli de onunla başlayabilir: Dolan bir halkada şimdi ve sırada olan, listelerden yıldızlı ev işleri ve evin bir hoparlöründen “Bana oku”."
+      },
+      "chat": {
+        "title": "Kuralların yanıtlayabildiği sohbet",
+        "text": "Ailenin, grupların ve iki kişinin konuşmaları, hub'ınızda tutulur. Bir kural eve yazılan bir mesajı duyar ve onu düğmeler sunarak, cevabı bekleyerek yanıtlar."
+      },
+      "alarm": {
+        "title": "Hazır kurallı bir çalar saat",
+        "text": "“Ertele” ve “Durdur” düğmeli bir uyarı; erken etkinliklerde daha erken, tatiller atlanır, sessiz saatler onu asla engellemez. “Evle birlikte uyanış” ışıkları yavaşça yakar, perdeleri açar ve evi önceden ısıtır."
+      }
+    }
+  },
+  "energy": {
+    "eyebrow": "Enerji",
+    "title": "Enerjinizin nereye gittiğini görün",
+    "lead": "Elektrik, gaz ve su, gün gün; varsa güneş ve batarya da.",
+    "leadTech": "Her sayaca ne ölçtüğü bir kez sorulur ve her günün özeti evde süresiz tutulur: Cihaza, odaya ve kaynağa göre, kendi tarifenizle.",
+    "alt": "Enerji sayfası: Bir gün içinde şebekeden, güneşten ve bataryadan gelen ve cihazlara giden enerji.",
+    "points": {
+      "where": {
+        "title": "Nereye gitti",
+        "text": "Günün bir resmi: Şebekeden, güneşten ve bataryadan gelen; odalara ve cihazlara giden."
+      },
+      "most": {
+        "title": "En çok ne kullandı",
+        "text": "En çok kullanan cihazlar ve odalar, neyin hep açık olduğu ve bir şey açık kaldığında bir bildirim."
+      },
+      "sun": {
+        "title": "Güneş ve batarya",
+        "text": "Enerjinizin ne kadarının kendi çatınızdan geldiği ve bataryanın akşama ne kadar sakladığı."
+      },
+      "hours": {
+        "title": "Daha iyi saatler",
+        "text": "Bu akşamın planı çamaşır makinesi, bulaşık makinesi ve kurutma makinesi için en iyi saatleri söyler."
+      }
+    },
+    "pointsTech": {
+      "where": {
+        "title": "Akış ve toplamlar",
+        "text": "Genel Bakış, Elektrik, Odalar, Gaz, Su ve Şimdi; gün, hafta, ay, yıl ya da fatura dönemine göre, geçen yılla karşılaştırmalı ve şebekenin düşük karbonlu payıyla."
+      },
+      "most": {
+        "title": "Uyarılar ve hep açık olanlar",
+        "text": "Her biri siz seçtiğinizde açılan hazır uyarılar: Açık kaldı, sayaç sessiz, olağanın çok üstünde, su akıyor, bütçe, kapasite ve fazlar. Hep açık güç kendiliğinden bulunur."
+      },
+      "sun": {
+        "title": "Güneş, bataryalar ve sayaçlar",
+        "text": "SunSpec üzerinden SMA, SolarEdge, KOSTAL ve diğerleri, Fronius, Tesla Powerwall 2 ve Powerwall+, Huawei ve Sungrow, OpenDTU, P1 akıllı sayaçlar ve Shelly, ESPHome, MQTT, Z-Wave ve Matter'daki sayaçlar."
+      },
+      "hours": {
+        "title": "Tarifeler ve planlar",
+        "text": "Sabit, günün saatine göre ya da çeyrek saatlik, kapasite ücretleriyle; ev aletleri için en iyi saatler, hedefler ve bütçeler, çocuklar için de bir güç avı."
+      }
+    }
+  },
+  "editors": {
+    "eyebrow": "Düzenleyiciler",
+    "title": "Kendinize göre yapın",
+    "lead": "Her düzenleyici, ekleyebileceğiniz her şeyi tek dokunuş uzaklıkta gösterir.",
+    "label": "HomeSM düzenleyicileri",
+    "home": {
+      "tab": "Ana ekran",
+      "text": "Düzenleme modunda ana ekran, {add} açık.",
+      "alt": "Düzenleme modunda, kart galerisi açık ana ekran: Ev işleri, yağmur radarı, ev halkının haritası, sırada ne olduğu, bir kamera görüntüsü, planın bir katı, denetimli bir resim, bir web sayfası ve başkalarının yaptığı kartlar.",
+      "figure": "Eklenebilecek kart türleri",
+      "note": "{date} tarihinde {product} kaynak kodunda sayıldı: Galerideki kart türleri, sohbet açıkken görünen sohbet kartı ve {more} seçeneğinin eklediği filtre kartı.",
+      "points": {
+        "cards": {
+          "title": "Her şey için bir kart",
+          "text": "Cihazlar, odalar, kameralar, harita, kat planı, denetimli bir fotoğraf, hava tahmini, enerji, listeler ve daha fazlası."
+        },
+        "pages": {
+          "title": "Size ait sayfalar ve favoriler",
+          "text": "Gününüzün her bölümü için bir sayfa ekleyin ve en üstte istediğiniz kartları yıldızlayın."
+        },
+        "own": {
+          "title": "Herkes kendininkini düzenler",
+          "text": "Her kişi kendi ekranını tutar; telefon, geniş ekran ve duvar paneli için birer düzenle."
+        }
+      }
+    },
+    "rules": {
+      "tab": "Kurallar",
+      "text": "{flow} görünümünde bir kural; eklenebilecek her adım türü yanında.",
+      "textSimple": "Adımlarının resmi olarak çizilmiş bir kural; ekleyebileceğiniz her adım türü yanında.",
+      "alt": "Flow görünümünde bir kural: Gün batımında, evde biri varsa oturma odası lambalarını kıs, 10 dakika bekle, sonra panjurları kapat ve evdeki herkese haber ver. Eklenebilecek adımlar solda listelenmiş.",
+      "figure": "Tetikleyici, koşul ve adım türleri",
+      "note": "{date} tarihinde {product} kaynak kodunda sayıldı: Kural düzenleyicisinin eklemek için sunduğu her şey, gelişmiş türler dahil.",
+      "points": {
+        "views": {
+          "title": "Tek kuralın dört görünümü",
+          "text": "Bir kuralı dört görünüm arasında değiştirin: {simple}, {advanced}, {text} ve {flow}."
+        },
+        "viewsSimple": {
+          "title": "Önce basit, istediğinizde daha fazlası",
+          "text": "Kuralın sade bir görünümüyle başlayın. İstediğinizde daha ayrıntılı bir görünüme ya da adımlarının resmine geçin."
+        },
+        "blocks": {
+          "title": "Hazır bloklar",
+          "text": "Hareketi izleyen bir ışık gibi hazır bir kuralla başlayın ve boşlukları doldurun."
+        },
+        "checked": {
+          "title": "Kurarken denetlenir",
+          "text": "HomeSM kuralı siz kurarken denetler ve çalışmadan önce her sorunu adlandırır."
+        }
+      }
+    },
+    "plan": {
+      "tab": "Kat planı",
+      "text": "{edit} sonrasında plan: Çizim araçları ve yerleştirilecek mobilyalar.",
+      "alt": "Plan düzenleyicisi: Odaları, duvarları, kapıları, pencereleri, mobilyaları, metinleri ve taralı alanları çizme araçları; yatak, kanepe, araba ve posta kutusu gibi yerleştirilecek mobilyalar; evin zemin katı ve henüz planda olmayan cihazlar.",
+      "figure": "Mobilya parçaları",
+      "note": "{date} tarihinde {product} kaynak kodunda sayıldı: Plan düzenleyicisinin sunduğu mobilyalar.",
+      "points": {
+        "draw": {
+          "title": "Santimetresine kadar çizin",
+          "text": "Odaları ve duvarları santimetre cinsinden bir ızgara üzerine çizin. Her oda, siz çizerken alanını gösterir."
+        },
+        "drawSimple": {
+          "title": "Evinizi çizin",
+          "text": "Her katın odalarını, duvarlarını, kapılarını ve pencerelerini çizin. Her oda, siz çizerken büyüklüğünü gösterir."
+        },
+        "follow": {
+          "title": "Durumu izleyen kapılar ve pencereler",
+          "text": "Bir kapıyı ya da pencereyi sensörüne, bir perdeyi, panjuru ya da garaj kapısını da motoruna bağlayın."
+        },
+        "followSimple": {
+          "title": "Kapılar ve pencereler oldukları gibi",
+          "text": "Bir kapıyı ya da pencereyi sensörüyle, bir perdeyi ya da garaj kapısını motoruyla eşleştirin; plan onları açık ya da kapalı gösterir."
+        },
+        "drag": {
+          "title": "Cihazları üzerine sürükleyin",
+          "text": "Henüz planda olmayan cihazlar yanındaki bir listede bekler. Her birini bulunduğu yere sürükleyin."
+        }
+      }
+    }
+  },
+  "unique": {
+    "eyebrow": "Alışılmışın ötesinde",
+    "title": "Başkalarının etrafından dolaştığını yapar",
+    "networks": {
+      "title": "Aynı anda her türden birkaç ağ",
+      "text": "Her radyo için bir tane olmak üzere {networks} Zigbee ağına kadar, toplamda {devices} cihaza kadar; {thread} Thread ağına kadar; her denetleyici için bir Z-Wave ağı, birkaçı yan yana; her biri kendi anahtarlarına sahip birkaç Matter ağı."
+    },
+    "homes": {
+      "title": "Tek uygulamada birçok ev",
+      "text": "Tek kurulumda en fazla {homes} ev, her biri özel; örneğin bir apartmanın daireleri. Bir ev, başka makinelerde çalışan evlere {links} bağlantıya kadar bağlanır."
+    },
+    "diagram": "Tek bir uygulama iki eve ve bir apartmana ulaşır. İlk evde birkaç cihaz ağı yan yana çalışır.",
+    "pause": "Birçok ev animasyonunu duraklat",
+    "drawing": {
+      "hub": "Hub",
+      "title": "Evler",
+      "home": "Ev",
+      "cabin": "Dağ evi",
+      "parents": "Annemlerin dairesi",
+      "office": "Ofis",
+      "building": "Apartman",
+      "buildingTag_one": "{count} daireli apartman",
+      "buildingTag_other": "{count} daireli apartman",
+      "evening": "Akşam sahnesi",
+      "heating": "Isıtma: {temp}",
+      "lightsOn": "Işıklar açık",
+      "lightsOff": "Işıklar kapalı",
+      "flats_one": "{count} daire",
+      "flats_other": "{count} daire"
+    },
+    "simple": {
+      "title": "Eviniz ve ailenizle birlikte büyür",
+      "homes": {
+        "title": "Tüm evleriniz tek uygulamada",
+        "text": "Eviniz, annenizle babanızın dairesi ve bir dağ evi; her biri kendi hub'ında, tek uygulamada yan yana."
+      },
+      "devices": {
+        "title": "Her cihaza yer var",
+        "text": "Eviniz büyüdükçe lambalar, sensörler ve anahtarlar ekleyin. Bir apartman da sığar, her daire özel kalır."
+      },
+      "replay": {
+        "title": "Bir kuralı dün üzerinde deneyin",
+        "text": "Yeni bir kuralın dün ne yapacağını, onu çalıştırmadan önce görün."
+      },
+      "explain": {
+        "title": "Nedenini sorun",
+        "text": "Herhangi bir ışığa neden yandığını sorun; arkasındaki kuralı, kişiyi ya da düğmeyi görün."
+      }
+    },
+    "replay": {
+      "title": "Bir kuralı düne karşı test edin",
+      "text": "Yeni bir kuralı gerçekte olanlara karşı yeniden oynatın ve ona güvenmeden önce ne yapacağını görün."
+    },
+    "explain": {
+      "title": "Her eylem açıklanır",
+      "text": "Herhangi bir cihaza neden değiştiğini sorun. HomeSM arkasındaki kuralı, kişiyi ya da düğmeyi gösterir."
+    },
+    "linked": "Başka bir makinede çalışan bir evi, örneğin annenizle babanızın dairesini bağlayın. Onun paylaştıklarını görür ve kontrol edersiniz; cihazları da kurallarınızda yer alabilir.",
+    "lan": "Ev ağınız ya da kendi VPN'iniz üzerinden",
+    "relay": "HomeSM Remote Link üzerinden"
+  },
+  "ai": {
+    "eyebrow": "Önce yapay zekâ",
+    "title": "En baştan yapay zekâ için yapıldı",
+    "lead": "{product} içinde yerleşik, yerel bir MCP sunucusu vardır: Ev ağınızdaki bir yapay zekâ asistanı evinizle {count} araç üzerinden, sizin haklarınızla çalışır; fazlasıyla değil. Sunucu şu anda test aşamasında.",
+    "simple": {
+      "title": "Evinize kendi sözlerinizle sorun",
+      "lead": "Bir yapay zekâ asistanıyla evinizi, bir insanla konuşur gibi konuşun. Yalnızca sizin yapabildiklerinizi yapar ve bir kapının kilidini açmadan ya da garajı açmadan önce size sorar. Bu özellik şu anda test aşamasında.",
+      "words": {
+        "title": "Yalnızca sizin yapabildikleriniz",
+        "text": "Asistan yalnızca sizin görebildiklerinizi görür ve yapabildiklerinizi yapar; erişimini istediğiniz zaman geri alabilirsiniz."
+      },
+      "ask": {
+        "title": "Açmadan önce sorar",
+        "text": "Bir kapının kilidini açmadan, alarmı kapatmadan ya da garajı açmadan önce size sorar."
+      },
+      "drafts": {
+        "title": "Fikirler onayınızı bekler",
+        "text": "Size yeni bir kural önerebilir. Siz onaylayana kadar hiçbir şey olmaz."
+      },
+      "step": {
+        "title": "Yapay zekâya soru sorabilen kurallar",
+        "text": "Bir kural, adımlarından biri olarak, kendi yapay zekâ hesabınızla bir yapay zekâya soru sorabilir."
+      }
+    },
+    "chat": {
+      "label": "Bir yapay zekâ asistanıyla ev hakkında örnek bir konuşma",
+      "head": "Yapay zekâ asistanınızla bir örnek",
+      "you": "Siz",
+      "assistant": "Asistan",
+      "tools": "Kullanılan araçlar",
+      "q1": "Alt katta hâlâ açık bir şey var mı?",
+      "a1": "Alt katta hâlâ iki şey açık: Mutfak ışığı ve televizyon. Kapatayım mı?",
+      "q2": "Garajı aç.",
+      "a2": "Garajı açmak için onayınız gerekiyor. HomeSM şu anda size soruyor.",
+      "confirm": "Garaj kapısı açılsın mı?",
+      "yes": "Onayla",
+      "no": "İptal"
+    },
+    "words": {
+      "title": "Sizin haklarınız, asistanınki olarak kaydedilir",
+      "text": "Bir asistan, onu Settings bölümünde oluşturulan bir token ile bağlayan kişinin haklarıyla hareket eder. Yaptığı her şey, o kişi adına asistanın yaptığı olarak kaydedilir ve erişimi istendiği zaman geri alınabilir."
+    },
+    "ask": {
+      "title": "Kilitler ve alarmlar sizi bekler",
+      "text": "Kilitlere, alarmlara, garaj kapılarına ve bahçe kapılarına giden komutlar kişinin onayını bekler. Soramayan bir asistan reddedilir."
+    },
+    "drafts": {
+      "title": "Taslaklar onay bekler",
+      "text": "Bir asistan bir kural, rutin ya da sahne taslağı hazırlar. Bir taslak, bir kişi onaylayana kadar hiçbir şey yapmaz."
+    },
+    "step": {
+      "title": "Kuralda bir yapay zekâ adımı",
+      "text": "Bir kuralın bir adımı, kendi anahtarınızla bir yapay zekâ modeline soru sorar."
+    },
+    "protocol": "MCP sunucusu yereldir: Kendi makinenizdeki {product}'in bir parçasıdır ve ev ağınızdaki yapay zekâ asistanlarına, her birine Settings bölümünde oluşturulan bir token ile yanıt verir. İnternete açık değildir. MCP, {claude} gibi yapay zekâ asistanlarının kullandığı açık protokoldür; burada {endpoint} adresinde {transport} üzerinden çalışır.",
+    "tools_one": "{count} araç:",
+    "tools_other": "{count} araç:",
+    "typed": "Her cihaz yetenekleri ve türüyle türlenmiştir; böylece bir model evinizi yalnızca adlardan değil, türlerinden okur.",
+    "contracts": "Diğer programlar aynı evi, bir [OpenAPI sözleşmesi](api) olarak yazılmış API üzerinden kullanır. Ayrıntılar [MCP sözleşmesinde](mcp) yer alır."
+  },
+  "runs": {
+    "eyebrow": "2027'nin mimarisi",
+    "title": "Kendi kendini yönetir",
+    "lead": "HomeSM'in her parçası kendi kendine yeniden başlar ve her değişiklik birleştirilmeden önce denetlenir.",
+    "simple": {
+      "eyebrow": "Dertsiz",
+      "title": "Kendine kendi bakar",
+      "lead": "Duranı yeniden başlatır, evinizi tek bir yedek dosyasında tutar ve hataları sorun çıkarmadan yakalar.",
+      "restart": {
+        "title": "Bir şey durursa yeniden başlar",
+        "text": "Her parça kendine bakar. Biri durursa kendiliğinden yeniden başlar ve evinizin geri kalanı çalışmaya devam eder."
+      },
+      "checked": {
+        "title": "Hatalar erken yakalanır",
+        "text": "Çalışamayacak bir kural, her sorun adlandırılarak çalışmadan önce reddedilir."
+      },
+      "backup": {
+        "title": "Tek dosya hepsini tutar",
+        "text": "Odalarınız, kurallarınız, kişileriniz ve geçmişiniz tek bir yedek dosyasında, geri yüklenmeye hazır."
+      },
+      "updates": {
+        "title": "Güncellemeye siz karar verirsiniz",
+        "text": "HomeSM yeni bir sürüm çıktığında size söyler. “Update” düğmesine bastığınızda önce evinizin bir yedeğini alır, sonra yeni sürümü kurar."
+      }
+    },
+    "restart": {
+      "title": "Bir çökme tek bir parçayı yeniden başlatır",
+      "text": "Her cihaz ailesi kendi programıdır. Biri arızalanırsa o parça yeniden başlar, asla ev değil."
+    },
+    "offline": {
+      "title": "İnternet bağlantısı kesikken de çalışır",
+      "text": "Her şey evinizde çalışır. Hiçbir şey onu kapatamaz: Lisans denetimi yok, hesap yok."
+    },
+    "backup": {
+      "title": "Tek dosya evinizi yedekler",
+      "text": "Radyo ağları dahil. Onu aynı türden bir makinede, aynı tipte bir Zigbee radyosuyla geri yükleyin; cihazlarınız eşleşmiş kalır. Remote Link, telefonlar ve VPN'in yeniden bağlanması gerekir."
+    },
+    "updates": {
+      "title": "Siz olmadan hiçbir şey güncellenmez",
+      "text": "HomeSM ne yenilik olduğunu, ne kadar indirileceğini ve aşağı yukarı ne kadar süreceğini söyler. “Update” düğmesine bastığınızda indirilen dosyayı denetler, evin bir yedeğini alır ve yeni sürümle yeniden başlar."
+    },
+    "pq": {
+      "title": "Kuantum sonrası güvenlik önlemleri",
+      "text": "HomeSM'in kendi bağlantıları klasik ve kuantum sonrası anahtar değişimini birlikte kullanır. Settings bölümü, oturum açmış her cihaz için dışarıdan gelen bağlantılarının kuantum sonrası korumalı olup olmadığını gösterir ve tek bir ayar bunu zorunlu kılabilir."
+    },
+    "aidev": {
+      "title": "Yapay zekâ ile geliştirmeye açık",
+      "text": "Sözleşmeler, belgeler ve denetimler hem insanlar hem de yapay zekâ kodlama araçları için yazılır; böylece ikisi de HomeSM üzerine bir şeyler kurabilir."
+    },
+    "figures": {
+      "tests": "Otomatik testler",
+      "contracts": "Makine tarafından denetlenen sözleşmeler",
+      "apiPaths": "API yolları",
+      "crates": "Rust crate'leri"
+    },
+    "band": "Rust ile yazıldı. Her değişiklik birleştirilmeden önce testlerden ve sözleşmelerden geçer.",
+    "open": "Çekirdek, web uygulaması ve modül kiti ilk herkese açık sürümle {licence} lisansıyla açık kaynak olarak yayımlanacak.",
+    "openPublic": "Çekirdek, web uygulaması ve modül kiti {licence} lisansıyla açık kaynaktır.",
+    "doc": "[HomeSM'in nasıl yapıldığını](architecture) okuyun.",
+    "note": "{date} tarihinde {product} kaynak kodunda sayıldı: Rust crate'lerindeki {tests} test fonksiyonu, tam denetiminin kanıtladığı sözleşmeler tablosunun satırları, OpenAPI sözleşmesinin yolları ve çalışma alanının crate'leri."
+  },
+  "networks": {
+    "eyebrow": "Ağlar",
+    "title": "Cihazlarınızın konuştuğu her dili konuşur",
+    "count": "Birçok yerleşik entegrasyon",
+    "several": "Yan yana birkaç ağ",
+    "simple": {
+      "count": "Birçok yerleşik cihaz ailesi ve hizmet",
+      "title": "Sahip olduğunuz cihazlarla çalışır",
+      "lead": "Birçok üreticinin ışıkları, sensörleri ve anahtarları tek uygulamada birlikte çalışır.",
+      "kinds": {
+        "lights": "Işıklar ve prizler",
+        "heating": "Isıtma ve radyatör vanaları",
+        "blinds": "Perdeler ve panjurlar",
+        "locks": "Kapı kilitleri",
+        "sensors": "Kapı, hareket ve su kaçağı sensörleri",
+        "buttons": "Düğmeler ve anahtarlar",
+        "remotes": "Uzaktan kumandalarınız",
+        "media": "Televizyonlar ve hoparlörler"
+      }
+    }
+  },
+  "remote": {
+    "eyebrow": "Her yerden",
+    "title": "Evinize her yerden ulaşın. Yönlendiriciye dokunmayın.",
+    "simple": {
+      "title": "Uzaktayken evinize ulaşın",
+      "lead": "Güvenle ve yönlendiricinizde hiçbir şeyi değiştirmeden.",
+      "own": {
+        "title": "Özel bir bağlantı üzerinden",
+        "text": "Telefonunuzu evinize, uygulamanın ayarlarından bir kez kurduğunuz özel bir ağ üzerinden bağlayın."
+      },
+      "link": {
+        "title": "Remote Link",
+        "text": "Kendiniz kurmanız gereken bir şey yok: Tek tıkla, evinizi dünyanın her yerinden, kuantum sonrası güvenliğe sahip bir bağlantı üzerinden açabilirsiniz. Üzerinde hâlâ çalışıyoruz ve şimdiden testlere açık."
+      }
+    }
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "site": {
+    "skip": "본문으로 건너뛰기",
+    "title": "{page} · {product}",
+    "meaning": "{product}은 {name}의 줄임말이에요."
+  },
+  "nav": {
+    "label": "주 메뉴",
+    "menu": "메뉴",
+    "home": "홈",
+    "features": "기능",
+    "download": "다운로드",
+    "marketplace": "마켓플레이스",
+    "demo": "라이브 데모",
+    "docs": "문서",
+    "github": "GitHub의 HomeSM",
+    "close": "메뉴 닫기"
+  },
+  "language": {
+    "menu": "언어",
+    "offer": "이 페이지는 한국어로도 볼 수 있어요.",
+    "offerLink": "한국어로 읽기",
+    "dismiss": "괜찮아요"
+  },
+  "theme": {
+    "dark": "어두운 테마"
+  },
+  "depth": {
+    "simple": "간단히",
+    "technical": "기술 정보",
+    "show": "보기:"
+  },
+  "status": {
+    "available": "사용 가능",
+    "ready": "준비 완료",
+    "testing": "지금 테스트 가능",
+    "soon": "곧 출시",
+    "planned": "계획 중"
+  },
+  "stage": {
+    "production": "정식",
+    "candidate": "릴리스 후보",
+    "dev": "개발 빌드"
+  },
+  "release": {
+    "ready": "HomeSM은 첫 번째 릴리스와 함께 공개돼요. '준비 완료'는 그 릴리스를 위해 만들어진 것을 표시해요."
+  },
+  "cta": {
+    "tour": "둘러보기",
+    "demo": "라이브 데모 체험하기",
+    "download": "다운로드",
+    "docs": "문서 읽기",
+    "compare": "HomeSM과 다른 시스템 비교하기"
+  },
+  "close": {
+    "eyebrow": "시작하기",
+    "title": "하드웨어는 적게, 집은 더 넓게.",
+    "lead": {
+      "soon": "지금 앱을 둘러보세요. 라이브 데모와 다운로드는 첫 번째 공개 릴리스와 함께 열려요.",
+      "demo": "지금 라이브 데모에서 집 하나를 직접 눌러 보세요. 다운로드는 첫 번째 공개 릴리스와 함께 열려요.",
+      "release": "앱을 둘러보거나, 이미 가진 컴퓨터에 HomeSM을 설치해 보세요.",
+      "both": "라이브 데모에서 집 하나를 직접 눌러 보거나, 이미 가진 컴퓨터에 HomeSM을 설치해 보세요."
+    },
+    "story": "HomeSM이 걸어온 이야기"
+  },
+  "hood": {
+    "label": "내부 구조"
+  },
+  "copy": {
+    "copy": "복사",
+    "copied": "복사됨",
+    "failed": "복사 실패"
+  },
+  "figure": {
+    "note": "주석 {mark}",
+    "about": "약 {value}",
+    "under": "{value} 미만",
+    "plus": "{value}+"
+  },
+  "footer": {
+    "tagline": "가벼운 홈 오토메이션, HomeSM이 만들어요.",
+    "product": "제품",
+    "explore": "둘러보기",
+    "project": "프로젝트",
+    "features": "기능",
+    "compare": "비교",
+    "download": "다운로드",
+    "install": "설치 안내",
+    "releases": "릴리스 노트",
+    "demo": "라이브 데모",
+    "marketplace": "마켓플레이스",
+    "docs": "문서",
+    "remoteLink": "Remote Link",
+    "about": "소개",
+    "github": "GitHub",
+    "provided": "{product}은 독립 오픈 소스 프로젝트예요.",
+    "trademarks": "제품 이름은 각 소유자의 상표예요. HomeSM은 그들과 제휴하거나 그들의 보증을 받지 않았어요."
+  },
+  "art": {
+    "memory": {
+      "label": "HomeSM의 프로그램들이 쓰는 메모리를 나란히 놓은 그림: 모두 합쳐 약 {total} MB예요.",
+      "added": "켤 때에만 불러와요",
+      "running": "주요 프로그램 실행 중",
+      "mb": "{mb} MB"
+    },
+    "compare": {
+      "label": "주요 프로그램을 실행 중인 HomeSM은 약 {ours} MB를 사용해요. 일반적인 오픈 홈 오토메이션 시스템은 {gb} GB 이상의 기기를 요구해요.",
+      "theirs": "일반적인 오픈 홈 오토메이션 시스템이 요구하는 기기",
+      "theirsValue": "{gb} GB 이상"
+    },
+    "homes": {
+      "label": "앱 하나로 집 두 곳과 아파트 한 동에 연결해요. 첫 번째 집에서는 Zigbee 네트워크 두 개와 Z-Wave 네트워크 하나가 나란히 작동해요.",
+      "app": "앱 하나",
+      "home": "집",
+      "second": "두 번째 집",
+      "building": "아파트 건물"
+    },
+    "arch": {
+      "label": "HomeSM의 구조: 코어가 모델, 규칙, 권한을 담고 있어요. 웹 앱, API, 웹훅이 코어와 통신해요. 각 기기 제품군은 독립된 모듈이고, 로컬 소켓 위의 JSON-RPC로 코어와 연결돼요. 모듈이 멈추면 스스로 다시 시작돼요.",
+      "ui": "웹 앱",
+      "uiNote": "모든 화면에서",
+      "api": "API",
+      "webhooks": "어떤 서비스든 규칙을 시작할 수 있어요",
+      "core": "코어",
+      "model": "모델",
+      "rules": "규칙",
+      "permissions": "권한",
+      "contract": "로컬 소켓 위의 JSON-RPC",
+      "restarting": "다시 시작 중",
+      "more": "더 많은 모듈",
+      "restart": "멈추면 그 부분만 다시 시작돼요. 집 전체는 절대 아니에요."
+    }
+  }
+}

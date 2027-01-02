@@ -1,0 +1,303 @@
+/* Download: the platform tiles are tabs over their panels. */
+.dl-art {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  align-items: end;
+}
+
+.dl-release,
+.dl-tag {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-4);
+}
+
+.dl-release,
+.dl-panel h4 {
+  font-family: var(--font-mono);
+  font-size: var(--fs-small);
+}
+
+.dl-tiles,
+.dl-list,
+.dl-steps {
+  padding: 0;
+  list-style: none;
+}
+
+/* Six tiles: three beside each other, so no tile stands alone in a row. */
+.dl-tiles {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-4) var(--space-3);
+}
+
+.dl-tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  block-size: 100%;
+  padding: var(--space-5);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-4);
+  background: var(--surface);
+  color: var(--ink-2);
+  font-size: var(--fs-small);
+  text-decoration: none;
+}
+
+.dl-tile:hover {
+  border-color: var(--accent-line);
+}
+
+.dl-tile[aria-selected="true"] {
+  border-color: var(--accent);
+  box-shadow: inset 0 0 0 1px var(--accent), var(--shadow-2);
+}
+
+.dl-tile b,
+.dl-list b {
+  color: var(--ink);
+  font-size: 1.0625rem;
+}
+
+.dl-tile code,
+.dl-text code {
+  white-space: nowrap;
+}
+
+/* A name or a command inside a sentence keeps its own direction on a page
+   written right to left; a code box is written left to right by codeBox. */
+.page-download :not(pre) > code {
+  unicode-bidi: plaintext;
+}
+
+:is(.dl-tile, .dl-list) .card-icon {
+  flex: none;
+  margin: 0 0 var(--space-2);
+}
+
+.dl-tag {
+  margin-block-start: auto;
+  padding-block-start: var(--space-2);
+}
+
+/* "Your system" is a solid badge on the upper edge of the tile, as on the
+   first page, and the tile has a ring in the accent; the chip keeps its
+   place at the foot. */
+.dl-yours {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline-end: var(--space-4);
+  translate: 0 -50%;
+  padding: 0.35rem 0.8rem;
+  border-radius: var(--radius-pill);
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-weight: 650;
+  line-height: 1.2;
+}
+
+[data-yours] > .dl-tile {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 8%, var(--surface));
+  box-shadow: inset 0 0 0 1px var(--accent), 0 0 0 4px var(--glow-soft);
+}
+
+.dl-list li {
+  position: relative;
+}
+
+.dl-list .dl-yours {
+  inset-inline-end: 0;
+  translate: none;
+}
+
+.dl-panel {
+  display: grid;
+  gap: var(--space-5) var(--space-7);
+  padding: clamp(1.25rem, 4vw, 2.5rem);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-card);
+  background: var(--surface);
+  box-shadow: var(--shadow-1);
+}
+
+.dl-panel h4 {
+  margin-block: 0 var(--space-3);
+  color: var(--ink-3);
+  font-size: var(--fs-mono-small);
+  letter-spacing: var(--tracking-eyebrow);
+  text-transform: uppercase;
+}
+
+.dl-name {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin: 0;
+  font-size: var(--fs-card);
+}
+
+.dl-get {
+  align-self: start;
+  padding: var(--space-5);
+  border-radius: var(--radius-3);
+  background: var(--sunken);
+}
+
+.dl-get dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: var(--space-2) var(--space-4);
+}
+
+.dl-get dd {
+  margin: 0;
+}
+
+/* A second file of the platform (a Mac with the other processor). */
+.dl-get .button + dl {
+  margin-block-start: var(--space-6);
+}
+
+.dl-list .button {
+  margin-block-start: var(--space-3);
+}
+
+.dl-steps {
+  margin-block-end: var(--space-6);
+}
+
+.dl-steps li {
+  position: relative;
+  margin-block-end: var(--space-3);
+  padding-inline-start: 2.25rem;
+}
+
+.dl-steps li::before {
+  content: counter(list-item);
+  position: absolute;
+  inset-inline-start: 0;
+  display: grid;
+  place-items: center;
+  inline-size: 1.5rem;
+  block-size: 1.5rem;
+  border: 1px solid var(--accent-line);
+  border-radius: 50%;
+  color: var(--accent-text);
+  font: var(--fs-mono-small) var(--font-mono);
+}
+
+.dl-panel p,
+.dl-text,
+.dl-list p,
+.dl-note {
+  max-inline-size: var(--measure);
+  color: var(--ink-2);
+}
+
+.dl-more {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-weight: 600;
+}
+
+/* Where a finger touches, a link that stands alone is 44 px high. */
+@media (pointer: coarse) {
+  .dl-more,
+  .dl-release a,
+  .dl-table th a {
+    display: inline-flex;
+    align-items: center;
+    min-block-size: 2.75rem;
+  }
+}
+
+.dl-later-title {
+  margin-block: var(--space-7) var(--space-4);
+  font-size: var(--fs-card);
+}
+
+.dl-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+  gap: var(--space-5) var(--space-6);
+}
+
+.dl-list li {
+  display: flex;
+  gap: var(--space-4);
+}
+
+.dl-list p {
+  margin-block: var(--space-1) 0;
+  font-size: var(--fs-small);
+}
+
+/* The machines: three short columns, kept together. */
+.dl-table {
+  max-inline-size: 48rem;
+}
+
+.dl-table :is(th, td) {
+  min-inline-size: 0;
+  padding-inline: var(--space-3);
+  vertical-align: middle;
+  white-space: normal;
+}
+
+.dl-table small,
+.dl-note {
+  display: block;
+  color: var(--ink-3);
+  font-weight: 400;
+}
+
+.dl-note {
+  font-size: var(--fs-small);
+}
+
+@media (min-width: 64rem) {
+  .dl-panel {
+    grid-template-columns: 5fr 7fr;
+  }
+
+  .dl-name {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (width < 48rem) {
+  .dl-tiles {
+    grid: none / auto-flow 15rem;
+    overflow-x: auto;
+    margin-inline: -4px;
+    padding: 1.125rem 4px 4px;
+  }
+
+  .dl-figs > :last-child {
+    grid-column: 1 / -1;
+  }
+}
+
+/* On a narrow phone a figure takes the whole line: "from 50 MB" and its
+   note do not fit in half of it. */
+@media (width < 30rem) {
+  .dl-figs {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .dl-figs > .figure,
+  .dl-figs > .figure:nth-child(odd) {
+    padding-inline: 0;
+    border-inline-start: 0;
+  }
+
+  .dl-figs > .figure + .figure {
+    border-block-start: 1px solid var(--line);
+  }
+}

@@ -1,0 +1,245 @@
+{
+  "meta": {
+    "title": "Despre",
+    "description": "Povestea HomeSM, un proiect open source independent pentru casa inteligentă: cum a început, cine va avea grijă de el, ce reprezintă și cum tratează HomeSM Remote Link și acest site datele tale."
+  },
+  "hero": {
+    "eyebrow": "Despre",
+    "title": "A început cu un hub mic",
+    "lead": "{product} înseamnă {name}. Este un sistem independent, open source, pentru casa inteligentă, gratuit pentru folosirea acasă."
+  },
+  "story": {
+    "eyebrow": "Povestea noastră",
+    "title": "Cum a apărut {product}",
+    "hub": {
+      "title": "Un hub, un plan modest",
+      "first": "A început cu un hub mic pentru casa inteligentă, SMHUB, și cu o dorință simplă: un software care să poată conduce singur o casă pe el. Planul era modest: să aprindă luminile, să citească senzorii și să încapă în memoria unei plăci foarte mici.",
+      "second": "Tocmai ultima parte a hotărât tot ce a urmat. Când memoria e puțină, te gândești de două ori la fiecare lucru pe care îl adaugi și îl faci cum trebuie din prima."
+    },
+    "appetite": {
+      "title": "Una a dus la alta",
+      "first": "Apoi luminile mergeau și am vrut reguli care să spună de ce au rulat. Regulile mergeau și am vrut un plan al locuinței pe care să le vedem. După plan au venit listele de cumpărături, apoi un calendar, pentru că o casă trebuie să știe și când începe școala, un chat pentru familie, un ecran făcut pentru copii și o pagină care arată unde merge energia.",
+      "second": "Nimeni nu plănuise toate astea. Fiecare lucru care mergea ne arăta următorul care ne lipsea."
+    },
+    "whole": {
+      "title": "Hub-ul i-a rămas mic",
+      "first": "Într-o zi nu mai era software pentru un singur hub. Rula și pe un PC, vorbea cu dispozitivele multor producători și devenise un sistem întreg pentru casa inteligentă. Așa că a primit un nume al lui: {product}."
+    }
+  },
+  "join": {
+    "eyebrow": "Alătură-te",
+    "title": "Ușa este deschisă",
+    "lead": "Oricine poate ajuta {product}, de oriunde, cu ce știe să facă. Nu trebuie să fii programator.",
+    "build": {
+      "title": "Construiește",
+      "body": "Scrie cod, descrie un dispozitiv pe care {product} nu îl cunoaște încă sau proiectează o placă de circuit ori o carcasă."
+    },
+    "shape": {
+      "title": "Dă-i formă",
+      "body": "Desenează un ecran, simplifică o frază sau fă aplicația ușor de înțeles în limba ta."
+    },
+    "try": {
+      "title": "Încearcă",
+      "body": "Folosește-l acasă, spune-ne ce nu a mers și ce și-ar dori familia ta."
+    },
+    "share": {
+      "title": "Dă mai departe",
+      "body": "Scrie un ghid, ajută un vecin cu prima lui lampă sau adu ce știi despre energie, siguranță ori despre cum se duce un proiect împreună."
+    },
+    "state": "Vrei să ajuți sau ai o idee? Proiectul trăiește pe GitHub, iar acela este locul în care să o spui."
+  },
+  "values": {
+    "eyebrow": "Valori",
+    "title": "Ce reprezintă",
+    "lead": "O singură idee stă la baza lui {product}: o casă mare cu o amprentă minusculă. Șase lucruri o fac reală.",
+    "lean": {
+      "title": "Merge aproape cu nimic",
+      "body": "O casă întreagă cu mai puțin de {memory} de memorie. Ajunge un hub mic sau un calculator pe care îl ai deja."
+    },
+    "own": {
+      "title": "Merge pe ce ai deja",
+      "body": "Un laptop, un PC, un Raspberry Pi sau un {smhub}, și un NAS cu {docker}. Un singur fișier de backup duce camerele, regulile și istoricul casei de pe unul pe altul."
+    },
+    "friendly": {
+      "title": "Prietenos pentru toți cei de acasă",
+      "body": "Simplu din start, orice opțiune la un comutator distanță. Ecranul principal se construiește singur, iar regulile se fac din carduri în limbaj obișnuit."
+    },
+    "more": {
+      "title": "Face ce alții doar ocolesc",
+      "body": "Mai multe rețele {zigbee}, {zwave} și {thread} în același timp, mai multe case într-o singură aplicație, reguli testate pe ziua de ieri și fiecare acțiune explicată."
+    },
+    "ai": {
+      "title": "Gândit pentru AI de la început",
+      "body": "Fiecare dispozitiv și fiecare valoare are un tip, așa că un model AI poate citi casa. Un asistent are drepturile tale și nimic mai mult, iar încuietorile, alarmele și garajul au nevoie mai întâi de confirmarea ta. Proiectul însuși este deschis dezvoltării cu AI."
+    },
+    "itself": {
+      "title": "Se descurcă singur",
+      "body": "Fiecare parte este un program separat și repornește singură. Funcționează cu internetul deconectat și nimic nu îl poate opri: nicio verificare de licență, niciun cont. Verifică fiecare regulă înainte să o ruleze și face un backup înaintea fiecărei actualizări."
+    }
+  },
+  "source": {
+    "eyebrow": "Codul",
+    "title": "Open source",
+    "lead": "Nucleul, aplicația web și kitul de module ale lui {product} vor fi open source sub licența {licence}.",
+    "leadPublic": "Nucleul, aplicația web și kitul de module ale lui {product} sunt open source sub licența {licence}.",
+    "code": {
+      "title": "Nucleul, aplicația web și kitul de module",
+      "soon": "Depozitele lor se deschid odată cu prima versiune publică. Atunci vei putea citi fiecare rând și îl vei putea compila singur.",
+      "public": "Depozitele lor sunt publice: citește fiecare rând și compilează-l singur."
+    },
+    "market": {
+      "title": "Marketplace-ul",
+      "body": "Lista de aplicații, descrieri de dispozitive și rețete pentru {product}, într-un depozit public. Partajarea printr-un formular se deschide odată cu marketplace-ul.",
+      "link": "Marketplace-ul pe GitHub"
+    }
+  },
+  "association": {
+    "title": "Asociația",
+    "first": "Înființăm o asociație non-profit care va administra {product} și proiecte similare: {association} ({site}).",
+    "second": "Fiecare abonament Remote Link ajută proiectul să crească: merge în întregime, sută la sută, în dezvoltarea lui."
+  },
+  "remote": {
+    "eyebrow": "Acces la distanță",
+    "title": "Ce este {link}",
+    "lead": "{product} îți conduce casa și fără el, gratuit și fără cont. Remote Link este ceva în plus, pentru timpul în care nu ești acasă.",
+    "first": "Este o conexiune cu un singur clic la casa ta, de oriunde din lume. Apeși „Conectează această casă”, îți confirmi adresa de e-mail, iar casa ta primește propria adresă. Nu ai nimic de setat pe router.",
+    "second": "Casa ta deschide singură conexiunea, iar un releu o transmite mai departe fără să o poată citi. Schimbul de chei post-cuantic funcționează alături de cel clasic. Încă lucrăm la Remote Link și este deja disponibil pentru teste.",
+    "more": "Cum funcționează Remote Link",
+    "date": "Versiunea din {date}.",
+    "privacy": {
+      "title": "Confidențialitate",
+      "lead": "Într-o singură frază: casa ta rămâne acasă, iar noi păstrăm doar ce este necesar ca să o conectăm.",
+      "home": {
+        "title": "Ce rămâne în casa ta",
+        "text": "Dispozitivele tale, istoricul tău, regulile tale, datele despre persoanele din casa ta și parolele lor rămân pe propriul tău aparat. Nimic din toate acestea nu ajunge la noi."
+      },
+      "keep": {
+        "title": "Ce păstrăm",
+        "text": "Adresa ta de e-mail și, pentru fiecare casă pe care o conectezi, numele ei, modelul aparatului pe care rulează, versiunea de {product}, adresa, abonamentul și cât trafic a folosit într-o lună. Când plătești, și țara din adresa ta de facturare."
+      },
+      "relay": {
+        "title": "Ce vede releul",
+        "text": "La ce casă vrea cineva să ajungă, câte date trec și, cât timp durează conexiunea, adresa IP de la care vine. Conținutul este criptat pe tot drumul până la casa ta. Releul nu îl poate citi sau modifica. Păstrează doar două cifre: cantitatea de date și numărul de conexiuni."
+      },
+      "helpers": {
+        "title": "Cine lucrează pentru noi",
+        "text": "{aws} operează serviciul de conturi în Germania și trimite codurile de autentificare; o cerere poate trece printr-una dintre locațiile acestei companii din altă țară. {hetzner} operează releele în Germania. {stripe} încasează plățile, așa că datele cardului tău nu ajung niciodată la noi."
+      },
+      "cookies": {
+        "title": "Cookie-uri",
+        "text": "Paginile contului setează doar cookie-urile necesare pentru autentificare și plată. Nimeni nu este urmărit, nu se vând date și nu există reclame. Împotriva abuzurilor, numărăm încercările de autentificare timp de circa o oră, fără să îți stocăm adresa IP."
+      },
+      "public": {
+        "title": "Ce poate vedea oricine",
+        "text": "Adresa casei tale este un nume aleatoriu, cu un certificat emis de {letsencrypt}. Ca orice certificat de pe web, se află într-o listă publică. Lista arată adresa și nimic despre cine locuiește acolo."
+      },
+      "long": {
+        "title": "Cât timp păstrăm datele",
+        "text": "Până când îți ștergi contul: atunci adresa ta de e-mail și casele tale sunt eliminate imediat. Jurnalele tehnice se șterg după 30 de zile, iar backupurile după 35. O evidență a ceea ce s-a făcut, fără adresa ta de e-mail, rămâne doi ani, iar numele aleatoriu al unei case eliminate, un an. {stripe} păstrează facturile atât timp cât cere legea. Dacă un cod de autentificare nu ți-a putut fi livrat sau l-ai marcat ca spam, {aws} îți păstrează adresa de e-mail pe lista sa de adrese la care nu mai scrie."
+      },
+      "rights": {
+        "title": "Drepturile tale",
+        "text": "Poți întreba ce date se păstrează despre tine, poți cere să fie corectate sau șterse, le poți lua cu tine sau te poți opune folosirii lor. Poți și să depui o plângere la autoritatea pentru protecția datelor din țara în care locuiești."
+      },
+      "who": {
+        "title": "Cine este responsabil",
+        "text": "Până când proiectul {product} va avea o formă juridică proprie, oferim Remote Link prin partenerul nostru. Acest partener, compania {company}, este responsabil de aceste date. Adresa poștală: {address}."
+      }
+    },
+    "terms": {
+      "title": "Termeni de utilizare",
+      "lead": "Acești termeni sunt doar pentru Remote Link. {product} în sine este acoperit de licența sa open source.",
+      "what": {
+        "title": "Ce primești",
+        "text": "Casa ta primește propria adresă și ajungi la ea de oriunde, cât timp casa funcționează și este online. Remote Link este acum pentru testare, așa că încă se poate schimba, se poate opri temporar sau poate eșua."
+      },
+      "account": {
+        "title": "Contul tău",
+        "text": "Te autentifici cu adresa ta de e-mail și cu un cod trimis la ea. Ai grijă de acea căsuță de e-mail: cine o poate citi se poate și autentifica. Conectează doar case care sunt ale tale sau al căror proprietar este de acord, cel mult 20."
+      },
+      "price": {
+        "title": "Cât costă",
+        "text": "Plătești pentru fiecare casă, lunar sau anual. [Prețul](price) este pe pagina Remote Link, iar suma totală, cu taxe, o vezi înainte să plătești. Un abonament se reînnoiește singur până când îl anulezi."
+      },
+      "cancel": {
+        "title": "Anularea",
+        "text": "Poți anula abonamentul oricând, din paginile contului. Remote Link funcționează apoi până la sfârșitul perioadei plătite și nu se mai percepe nimic. Dacă elimini casa sau ștergi contul, serviciul se încheie imediat, iar banii pentru restul perioadei nu se returnează, cu excepția celor 14 zile de mai jos. Casa ta în sine merge mai departe ca înainte."
+      },
+      "withdraw": {
+        "title": "Dacă te răzgândești",
+        "text": "Consumatorii din Uniunea Europeană se pot retrage din contract în termen de 14 zile de la abonare, fără să dea un motiv, și își primesc banii înapoi. Dacă ne-ai cerut să începem imediat, plătești doar pentru zilele de până la retragere. Este de ajuns o scrisoare la adresa de mai jos."
+      },
+      "failed": {
+        "title": "Dacă o plată nu reușește",
+        "text": "Plata se încearcă din nou, iar casa ta rămâne accesibilă 14 zile. După aceea, accesul de la distanță se oprește până când o plată reușește."
+      },
+      "fair": {
+        "title": "Utilizare corectă",
+        "text": "Fiecare casă are 50 GB de trafic pe lună. Peste această cantitate, conexiunea este mai lentă până la sfârșitul lunii, dar nu este întreruptă niciodată. Te rugăm să nu ataci și să nu supraîncarci serviciul și să nu îl folosești pentru nimic ilegal."
+      },
+      "promise": {
+        "title": "Ce nu putem promite",
+        "text": "Remote Link poate fi întrerupt. Nu te baza doar pe el pentru alarme, nevoi medicale sau orice situație în care cineva ar putea fi rănit. Răspundem pe deplin pentru daunele pe care le provocăm intenționat sau din culpă gravă și oriunde legea prevede acest lucru. În rest, în măsura permisă de lege, nu răspundem pentru culpă ușoară, daune indirecte sau profit pierdut."
+      },
+      "changes": {
+        "title": "Dacă acești termeni se schimbă",
+        "text": "Termenii în vigoare sunt mereu aici. Înainte ca o schimbare a termenilor sau a prețului să ajungă la abonamentul tău, te anunțăm din timp, ca să îl poți anula. O perioadă pe care ai plătit-o rămâne așa cum a fost."
+      },
+      "law": {
+        "title": "Protecția ta",
+        "text": "Legile care protejează consumatorii în țara în care locuiești se aplică întotdeauna."
+      },
+      "who": {
+        "title": "Cine oferă serviciul",
+        "text": "Până când proiectul {product} va avea o formă juridică proprie, oferim Remote Link prin partenerul nostru. Închei acest contract cu acest partener: {company}, {address}."
+      }
+    }
+  },
+  "website": {
+    "eyebrow": "Acest site",
+    "title": "Nu colectează nimic despre tine",
+    "lead": "Fără cont, fără cookie-uri, fără formulare, fără numărarea vizitatorilor, iar de pe alte site-uri nu se încarcă nimic decât dacă ceri tu.",
+    "visit": {
+      "title": "Ce se întâmplă când îl vizitezi",
+      "choices": {
+        "title": "Alegerile tale rămân la tine",
+        "text": "Ce alegi aici, de exemplu tema luminoasă sau întunecată ori o limbă, este ținut minte de propriul tău browser. Nu ne este trimis niciodată."
+      },
+      "language": {
+        "title": "Limba browserului tău",
+        "text": "Paginile se deschid în limba cerută de browserul tău sau, dacă nu o avem, în engleză. Asta se decide în browserul tău: noi nu colectăm și nu stocăm această informație."
+      },
+      "host": {
+        "title": "Cum ajung paginile la tine",
+        "text": "Paginile vin de la {aws}, care are nevoie de adresa ta IP ca să îți răspundă, la fel ca orice site. Nu ținem niciun jurnal al vizitelor."
+      },
+      "demo": {
+        "title": "Demo-ul live",
+        "text": "Până nu apeși butonul pentru parola săptămânii, nu se cere nimic. Apoi browserul tău cere parola de la serverul demo-ului, care are nevoie de adresa ta IP ca să îți răspundă, la fel ca orice site. Pagina nu păstrează parola nicăieri."
+      },
+      "city": {
+        "title": "Orașul tău în demo",
+        "text": "Acțiunea demo-ului se petrece la Londra până când îți alegi orașul pe prima lui pagină. Serverul demo-ului îl caută în lista lui și nu îl păstrează. Orașul ales este ținut minte de browserul tău."
+      },
+      "app": {
+        "title": "{product} în sine",
+        "text": "Fără Remote Link, {product} nu ne trimite nimic. Actualizările sale și lista marketplace-ului sunt fișiere pe care le descarcă de pe {github}, care vede adresa IP de la care vine cererea. Nu este nevoie de cont și nimic din cerere nu te numește pe tine sau casa ta."
+      }
+    },
+    "terms": {
+      "title": "Termeni de utilizare a acestui site",
+      "use": {
+        "title": "Folosește-l liber",
+        "text": "Citește-l, pune linkuri către el, citează-l și dă-l mai departe."
+      },
+      "care": {
+        "title": "Scris cu grijă",
+        "text": "Avem grijă ca paginile să fie corecte, dar pot exista greșeli, iar {product} se poate să se fi schimbat de când a fost scrisă o pagină."
+      },
+      "others": {
+        "title": "Nume și linkuri",
+        "text": "Numele de produse aparțin proprietarilor lor. Linkurile duc la site-urile altora, care au propriile reguli."
+      }
+    }
+  }
+}

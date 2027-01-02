@@ -1,0 +1,509 @@
+{
+  "meta": {
+    "title": "Akıllı ev sistemleri karşılaştırması",
+    "description": "HomeSM'in yerleşik özellikleri, tipik bir kapalı kaynaklı akıllı ev sistemi ve tipik bir açık kaynaklı sistemle yan yana: kurulum, ekranlar, aile hayatı, kurallar, enerji, haklar, cihazlar ve güncellemeler, satır satır."
+  },
+  "hero": {
+    "eyebrow": "Karşılaştırma",
+    "title": "{product}'i diğerleriyle karşılaştırın.",
+    "lead": "{product}'in yerleşik özellikleri, ilk akşamdan elektrik faturasına kadar; tipik bir kapalı kaynaklı sistem ve tipik bir açık kaynaklı sistemle yan yana.",
+    "note": "Diğer iki sütunun her biri, kendi türünün tipik bir sistemini temsil eder. [Nasıl karşılaştırdık](how)"
+  },
+  "short": {
+    "label": "Kısa özet: Her sistemde neler yerleşik",
+    "rules": "Bir kuralı güvenle denemek ve çekişen kuralları bulmak",
+    "all_one": "{count} karşılaştırma",
+    "all_other": "{count} karşılaştırmanın tümü"
+  },
+  "cols": {
+    "what": "Özellik",
+    "closed": "Kapalı kaynaklı sistemler",
+    "open": "Diğer açık kaynaklı sistemler",
+    "closedShort": "Kapalı kaynak",
+    "openShort": "Diğer açık kaynak"
+  },
+  "marks": {
+    "yes": "Yerleşik",
+    "part": "Kısmen ya da sınırlı",
+    "no": "Yerleşik değil"
+  },
+  "nav": {
+    "label": "Özellik grupları"
+  },
+  "fold_one": "{count} karşılaştırma",
+  "fold_other": "{count} karşılaştırma",
+  "groups": {
+    "start": {
+      "name": "Başlangıç",
+      "title": "Nerede çalışır ve sizden ne ister."
+    },
+    "screens": {
+      "name": "Ekranlar",
+      "title": "Telefon, tablet, duvar."
+    },
+    "family": {
+      "name": "Aile hayatı",
+      "title": "Açıp kapatmaktan fazlası."
+    },
+    "rules": {
+      "name": "Kurallar",
+      "title": "Oluşturun, denetleyin, anlayın."
+    },
+    "energy": {
+      "name": "Enerji",
+      "title": "Yalnızca ne kullandığınız değil, neye mal olduğu da."
+    },
+    "people": {
+      "name": "Kişiler",
+      "title": "Kim neyi, nerede ve ne zaman yapabilir."
+    },
+    "homes": {
+      "name": "Birçok ev",
+      "title": "Dağ evi, annenizle babanızın evi, bir apartman."
+    },
+    "devices": {
+      "name": "Cihazlar",
+      "title": "Bir mevsim için değil, yıllar için."
+    },
+    "safe": {
+      "name": "Uzun ömürlü",
+      "title": "Bir şeyler ters gittiğinde."
+    },
+    "remote": {
+      "name": "Her yerden",
+      "title": "Dışarıdan ve yapay zekâ ile, sizin koşullarınızla."
+    },
+    "build": {
+      "name": "Geliştiriciler için",
+      "title": "Üzerine geliştirin."
+    }
+  },
+  "rows": {
+    "runs": {
+      "what": "Elinizdeki bir bilgisayarda çalışır",
+      "ours": "Linux, Windows ya da Docker için tek bir küçük program",
+      "closed": "Ücretli lisans; Windows'ta sanal makine içinde",
+      "open": "Windows'ta yalnızca sanal makine içinde"
+    },
+    "phone": {
+      "what": "Hub olarak eski bir Android telefon ya da tablet",
+      "ours": "Android 8 ve üstü için tek uygulama; radyolar ağ üzerinden"
+    },
+    "memory": {
+      "what": "{board} bellekli, tek kartlı küçük bir bilgisayar yeterli",
+      "ours": "HomeSM {memory} altında bellek kullanır",
+      "closed": "{needs} boş bellek gerektirir",
+      "open": "En az {asks} ister"
+    },
+    "processors": {
+      "what": "Desteklenen işlemciler"
+    },
+    "notext": {
+      "what": "Cihazlar, odalar ve kurallar uygulamada ayarlanır",
+      "ours": "Düzenlenecek metin dosyası yok",
+      "open": "Bazı cihazlar ve özellikler metin dosyası ister"
+    },
+    "account": {
+      "what": "Çevrimiçi hesap olmadan çalışır",
+      "ours": "Evde saklanan bir ad ve parola",
+      "closed": "Kurulum için hesap gerekli",
+      "open": "Evde saklanan bir hesapla"
+    },
+    "offline": {
+      "what": "İnternet olmadan da çalışmaya devam eder",
+      "ours": "Evdeki cihazlar, kurallar ve uygulama",
+      "closed": "Evde çalışır; bulut sürümü durur"
+    },
+    "free": {
+      "what": "Evdeki her şey ücretsiz",
+      "ours": "Ödeme gerektiren bir sınır yok, yedekler dahil",
+      "closed": "Bulutunda {devices} cihaza kadar ücretsiz; bunun dışında ücretli"
+    },
+    "open": {
+      "what": "Açık kaynak",
+      "ours": "Radyoların programları da"
+    },
+    "homescreen": {
+      "what": "Odalarınıza göre kendini kuran bir ana ekran",
+      "ours": "İlk günden hazır, dilediğiniz gibi değiştirin",
+      "closed": "Odalar kendiliğinden listelenir; ana ekranı siz doldurursunuz"
+    },
+    "plan": {
+      "what": "Canlı bir kat planı",
+      "ours": "Uygulamada çizilir: mobilya, parlayan lambalar, pencereden giren güneş",
+      "closed": "Yalnızca topluluk uygulamalarıyla",
+      "open": "Bir resim yükler, her simgeyi elle yerleştirirsiniz"
+    },
+    "radar": {
+      "what": "Kat planında hareket eden kişiler",
+      "ours": "Bir radar sensöründen canlı, asla kaydedilmez"
+    },
+    "wall": {
+      "what": "Duvar paneli olarak eski bir tablet",
+      "ours": "Her tarayıcıda: PIN, saat, aile fotoğrafları, geceleri kararan ekran",
+      "closed": "Tabletler için tam ekran modu ya da kendi kontrol cihazı",
+      "open": "Tam kiosk modu yalnızca iPad ve iPhone'da"
+    },
+    "menu": {
+      "what": "Her kişi, grup ve ekran türü için ayrı bir menü",
+      "closed": "Her telefonun kendi ana ekranı var",
+      "open": "Herkes kenar çubuğunu kendine göre sıralar"
+    },
+    "chat": {
+      "what": "Evin de katıldığı bir aile sohbeti",
+      "ours": "Ev haber verir, soru sorar, yanıt verir; dış hizmet olmadan",
+      "closed": "Yalnızca yanıtlayabildiğiniz anlık bildirimler"
+    },
+    "calendar": {
+      "what": "Bir aile takvimi",
+      "ours": "Çakışan etkinlikleri işaretler, etkinlik yerindeki havayı gösterir",
+      "closed": "Yalnızca topluluk uygulamalarıyla",
+      "open": "Etkinlik eklenir, düzenlenir, yinelenir; çakışınca uyarı yok"
+    },
+    "caldav": {
+      "what": "Evin takvimleri telefonunuzun kendi takvim uygulamasında",
+      "ours": "Android'de ücretsiz bir uygulamayla; iPhone'da hâlâ test aşamasında"
+    },
+    "lists": {
+      "what": "Alışveriş ve ev işleri",
+      "ours": "Markette alışveriş modu; ev işleri sırayla, yıldız ve ödülle",
+      "closed": "Yalnızca topluluk uygulamalarıyla",
+      "open": "Sade yapılacaklar listeleri"
+    },
+    "kids": {
+      "what": "Çocuk görünümü",
+      "ours": "Büyük resimler, bugünün yıldız kazandıran görevleri; günü de sesli okur"
+    },
+    "holidays": {
+      "what": "Resmî tatiller ve okul tatilleri",
+      "ours": "Yerleşik, {countries} ülkenin okul tatilleriyle",
+      "closed": "Yalnızca topluluk uygulamalarıyla",
+      "open": "Resmî tatiller; okul tatilleri az sayıda ülkede"
+    },
+    "wake": {
+      "what": "Takvimi izleyen bir çalar saat",
+      "ours": "Erken etkinlikte daha erken, tatil gününde sessiz",
+      "closed": "Haftanın gününe göre alarm; takvimi dikkate almaz"
+    },
+    "flow": {
+      "what": "Bir kuralı telefonda da akış şeması olarak çizmek",
+      "ours": "Şema, kuralın denemede ya da dün gece nasıl çalıştığını da gösterir",
+      "closed": "Web uygulamasında var, telefon uygulamasında yok",
+      "open": "Şeması yalnızca geçmiş çalışmaları gösterir"
+    },
+    "views": {
+      "what": "Aynı kural birkaç görünümde",
+      "ours": "Basit, gelişmiş, akış şeması ve metin; birindeki değişiklik hepsinde görünür",
+      "closed": "İki ayrı düzenleyici",
+      "open": "Görsel düzenleyici ve metin"
+    },
+    "checked": {
+      "what": "Kaydedilmeden önce denetlenen kurallar",
+      "ours": "Olmayan cihaz, yanlış değer ve birim; her biri yerinde işaretlenir",
+      "closed": "Bozuk kartları ve bağlantıları işaretler",
+      "open": "Form alanları denetlenir; olmayan cihaz ancak kural çalışınca fark edilir"
+    },
+    "dry": {
+      "what": "Bir kuralı hiçbir şeyi açıp kapatmadan denemek",
+      "ours": "Her adımı gösterir, hiçbir şey göndermez",
+      "closed": "Deneme çalıştırması gerçek cihazları açıp kapatır",
+      "open": "Koşullar canlı görünür; deneme çalıştırması gerçek cihazları açıp kapatır"
+    },
+    "replay": {
+      "what": "Bir kuralı geçen haftanız üzerinde denemek",
+      "ours": "Evin kayıtlarına göre ne zaman çalışmış olacağını gösterir"
+    },
+    "versions": {
+      "what": "Bir kuralın eski sürümleri",
+      "ours": "Değişiklikler cümlelerle anlatılır, geri dönülebilir",
+      "closed": "Yalnızca bir topluluk uygulamasıyla"
+    },
+    "waits": {
+      "what": "Bekleyen bir kural yeniden başlatmada kaybolmaz",
+      "ours": "Kaldığı yerden devam eder",
+      "closed": "Bekleme kaybolur",
+      "open": "Bekleme kaybolur"
+    },
+    "fight": {
+      "what": "Aynı cihaz için çekişen iki kuralı bulur",
+      "ours": "İki kuralı, cihazı ve ne sıklıkta olduğunu söyler"
+    },
+    "skip": {
+      "what": "Planlı tek bir işe “Bu akşam olmasın” demek, örneğin araba şarjına",
+      "ours": "Bu akşamın enerji planında tek dokunuş, geri alınabilir",
+      "closed": "Kuralı kapatın ve yeniden açmayı unutmayın",
+      "open": "Kuralı kapatın ve yeniden açmayı unutmayın"
+    },
+    "hunches": {
+      "what": "Alışkanlıklarınızdan kurallar önerir",
+      "ours": "Geceleri evde hesaplanır, yapay zekâ olmadan"
+    },
+    "mode": {
+      "what": "Ev için bir mod: evde, dışarıda, gece ya da tatil",
+      "ours": "Evde yaşayanlara göre değişir; tatili bir takvim başlatabilir",
+      "closed": "Her kişi için evde, dışarıda ya da uykuda",
+      "open": "Her kişi için evde ya da dışarıda; modlar yalnızca alarm sistemiyle"
+    },
+    "emptying": {
+      "what": "Evde telefonsuz biri varsa ev boş sayılmaz",
+      "ours": "Ev, sensörlerinde hareket kalmayana kadar bekleyebilir",
+      "closed": "Yalnızca topluluk uygulamalarıyla",
+      "open": "Kendiniz kurarsınız"
+    },
+    "quiet": {
+      "what": "Bütün ev için sessiz saatler",
+      "ours": "Kurallar ışıkları ve sesi kısar, mesajları sessiz gönderir"
+    },
+    "adaptive": {
+      "what": "Gün ışığını izleyen ışıklar",
+      "ours": "Işıkları seçin, kural gerekmez",
+      "closed": "Yalnızca topluluk uygulamalarıyla",
+      "open": "Eski bir özellik, metin dosyasında ayarlanır"
+    },
+    "roomlight": {
+      "what": "Kural yazmadan harekete göre çalışan ışıklar",
+      "ours": "Her oda için tek ekran",
+      "closed": "Hareket koşulu olan bir zaman programı",
+      "open": "Basit bir kural için şablon"
+    },
+    "needsnet": {
+      "what": "Hangi kuralların internet gerektirdiğini söyler",
+      "open": "Yalnızca entegrasyonları işaretler"
+    },
+    "why": {
+      "what": "“Bu neden oldu?” sorusunu yanıtlar",
+      "ours": "Arkasındaki kural, kişi ya da düğme",
+      "closed": "Kuralı söyler, adımlarını değil"
+    },
+    "devcost": {
+      "what": "Her cihazın ve her odanın neye mal olduğu",
+      "ours": "Para olarak, her saatin kendi fiyatıyla",
+      "closed": "Cihazlar için var, odalar için yok",
+      "open": "Ev için para, cihazlar için kWh"
+    },
+    "alwayson": {
+      "what": "Evin gece gündüz çektiği elektrik",
+      "ours": "Hep açık kalanların çektiği güç ve yılda neye mal olduğu",
+      "closed": "Tek tek cihazların bekleme tüketimi"
+    },
+    "bill": {
+      "what": "Elektrik şirketinin faturasını denetler",
+      "ours": "Faturayı girin, nerede farklı olduğunu görün"
+    },
+    "budget": {
+      "what": "Aylık bir bütçe",
+      "ours": "Ayın nereye gittiğini erkenden söyler",
+      "closed": "Yalnızca topluluk uygulamalarıyla",
+      "open": "Yalnızca birkaç elektrik şirketinin tahmini"
+    },
+    "tariffs": {
+      "what": "Gerçek tarifeniz",
+      "ours": "Tek zamanlı, çok zamanlı, çeyrek saatlik, sabit ücret, güç bedeli, şebekeye satış",
+      "closed": "Tek zamanlı ya da saatlik fiyat ve şebekeye satış",
+      "open": "Bir fiyat ya da fiyat sensörü ve sabit giderler"
+    },
+    "besttime": {
+      "what": "Bu akşam çamaşır, bulaşık ve kurutma makinesi için en iyi saat",
+      "ours": "Güneş enerjisi tahmininize ya da saatlik fiyatlara göre",
+      "closed": "Kendi kurallarınız için ucuz saat koşulları",
+      "open": "Yalnızca birkaç elektrik şirketinden en ucuz saati bildiren sensör"
+    },
+    "estimates": {
+      "what": "Sayacı olmayan cihazların enerjisi",
+      "ours": "Ölçerek bulur: Cihazları kapatıp açar ve evin sayacını okur",
+      "closed": "Bilinen modeller ya da girdiğiniz watt değeri"
+    },
+    "letter": {
+      "what": "Her hafta bir satır, her ay bir mektup",
+      "ours": "Neyin değiştiği ve bunun arkasındaki iki cihaz",
+      "closed": "Yalnızca grafikler; hiçbir şey gönderilmez"
+    },
+    "alerts": {
+      "what": "Hazır enerji uyarıları",
+      "ours": "İstediklerinizi açın: açık kalan cihaz, sürekli akan su, zayıf güneş üretimi",
+      "closed": "Aşırı yüklenen faz, susan sayaç",
+      "open": "Kapılar ve duman için var, enerji için yok"
+    },
+    "import": {
+      "what": "Elektrik şirketinizin dosyasından geçmiş enerji kullanımı",
+      "ours": "Şirketin sitesinden indirilen dosyayı okur, {years} yıl geriye kadar",
+      "open": "Birkaç elektrik şirketinin çevrimiçi hesabından, dosyadan değil"
+    },
+    "correct": {
+      "what": "Yanlış bir sayaç değerini düzeltmek",
+      "ours": "Sıfırlanır ya da saatlere yayılır, geri alınabilir",
+      "closed": "Bütün günü silersiniz",
+      "open": "Doğru değeri yazarsınız"
+    },
+    "games": {
+      "what": "Aile oyunu olarak enerji tasarrufu",
+      "ours": "Çocuklara elektrik avı, herkese tasarruf saati"
+    },
+    "rights": {
+      "what": "Oda ve cihaz bazında haklar",
+      "ours": "Görmek, kullanmak, ayarlamak ya da her şey",
+      "closed": "Bütün ev için dört rol",
+      "open": "Ya yönetici ya değil"
+    },
+    "protected": {
+      "what": "Kilitler, alarmlar ve garaj kapıları ayrı bir hak ister",
+      "ours": "Çocuklar lambaları açıp kapatır, kapı kilidini değil",
+      "open": "En fazla bir kod, kilitte varsa"
+    },
+    "hours": {
+      "what": "Belirli günler ve saatler için haklar",
+      "ours": "Temizliğe gelen kişi: yalnızca salı sabahları",
+      "closed": "Yalnızca misafirlere, bütün ev için",
+      "open": "Yalnızca Matter kilitlerindeki kapı kodları"
+    },
+    "groups": {
+      "what": "Kişi grupları ve iç içe gruplar, devralınan haklarla",
+      "ours": "Hafta sonu misafirleri, her misafirin yapabildiğini ve fazlasını yapabilir",
+      "closed": "Dört sabit rol"
+    },
+    "places": {
+      "what": "Kişileri gösteren harita iz bırakmaz",
+      "ours": "Yalnızca en son yer tutulur, asla kaydedilmez",
+      "closed": "Harita yok; telefon yalnızca evde olup olmadığınızı bildirir",
+      "open": "Evde tutulur, ama geçmişte {days} gün kalır"
+    },
+    "unlock": {
+      "what": "Biri eve geldiğinde kilidin açılması",
+      "ours": "Gelen kişiye sorar; o evet demeden hiçbir şey açılmaz",
+      "closed": "Soruyu kendiniz kurarsınız",
+      "open": "Soru için bir şablon; gerisini siz kurarsınız"
+    },
+    "homes": {
+      "what": "Uygulamada birkaç ev arasında geçiş yapmak",
+      "ours": "Ofisinizi, yazlığınızı ya da annenizle babanızın dairesini kontrol edin; birbirine yakın en fazla {homes} ev tek hub'ı paylaşabilir",
+      "closed": "Evet, ama her ev için ayrı hub ya da lisans gerekir",
+      "open": "Evet, telefon uygulamasında; her ev için ayrı kurulum gerekir"
+    },
+    "flats": {
+      "what": "Daireleriyle bir apartman",
+      "ours": "Kiracı değişimi ve bütün binanın paylaştığı cihazlar"
+    },
+    "linked": {
+      "what": "Seçilen cihazları paylaşan evler",
+      "ours": "Canlı, diğer eve verdiğiniz haklarla",
+      "closed": "Kendi hub'ları arasında, daha az işlevle",
+      "open": "MQTT üzerinden, metin dosyasında ayarlanır"
+    },
+    "replace": {
+      "what": "Bozulan bir cihazı yenisiyle değiştirmek",
+      "ours": "Yenisi adı, odayı, kuralları, ekranları ve geçmişi devralır",
+      "closed": "Yalnızca aynı model Zigbee cihazları",
+      "open": "Bir cihaz ailesinde otomatik, gerisinde elle"
+    },
+    "networks": {
+      "what": "Aynı anda en fazla {networks} Zigbee ağı",
+      "ours": "Her biri kendi radyosunda, örneğin her kata bir tane",
+      "closed": "Bir tane",
+      "open": "Biri yerleşik; fazlası ek sunucular ister"
+    },
+    "takeover": {
+      "what": "Bir Zigbee ağını başka bir sistemden, yeniden eşleştirmeden getirmek",
+      "ours": "USB radyo çubuğunun kendisinden ya da eski sistemin yedeğinden",
+      "closed": "Yalnızca aynı markanın daha eski bir hub'ından",
+      "open": "Yalnızca kendi aldığı bir yedekten"
+    },
+    "netmap": {
+      "what": "Radyo ağındaki bağlantıları görmek",
+      "ours": "Zigbee ve Thread, kat planında",
+      "closed": "Geliştirici araçlarında bir tablo",
+      "open": "Zigbee ve Z-Wave, şema olarak"
+    },
+    "describe": {
+      "what": "Tanınmayan bir cihazı kod yazmadan eklemek",
+      "ours": "HTTP, MQTT ya da Modbus; düzenleyici bunu cihazda dener",
+      "closed": "Yalnızca genel Zigbee ve Z-Wave cihazları",
+      "open": "MQTT uygulamada; HTTP ve Modbus metin dosyasında"
+    },
+    "silent": {
+      "what": "Bir cihaz yanıt vermeyince yardım",
+      "ours": "Yol gösteren adımlar ya da bakılacaklar listesi",
+      "closed": "Uyarır; onarımı siz başlatırsınız",
+      "open": "Nedenini ve ne zamandır sürdüğünü gösterir"
+    },
+    "undo": {
+      "what": "Geri alma",
+      "ours": "Evdeki çoğu değişiklik, bir yıl geriye kadar",
+      "closed": "Yalnızca düzenleyici açıkken",
+      "open": "Yalnızca düzenleyici açıkken"
+    },
+    "crash": {
+      "what": "Çöken bir entegrasyon gerisini durdurmaz",
+      "ours": "Her biri ayrı çalışır ve yeniden başlatılır",
+      "closed": "Her uygulama ayrı çalışır",
+      "open": "Çoğu hata yayılmaz, ama tüm entegrasyonlar tek bir programda çalışır"
+    },
+    "backup": {
+      "what": "Radyo ağlarını da içeren ücretsiz bir yedek",
+      "ours": "Tek dokunuş, tek dosya",
+      "closed": "USB üzerinden elle; her gece alınanlar ek ücretli",
+      "open": "Zigbee de dahil; Z-Wave çubuğu ayrı yedeklenir"
+    },
+    "updates": {
+      "what": "Yalnızca siz istediğinizde güncelleme",
+      "ours": "Hiçbir şey kendiliğinden güncellenmez",
+      "closed": "Siz kapatana kadar otomatik",
+      "open": "Evet, kendini güncelleyen tek bir sistem parçası dışında"
+    },
+    "vpn": {
+      "what": "Eve dışarıdan, abonelik olmadan ulaşmak",
+      "ours": "Tailscale, kendi WireGuard sunucunuz ya da Dinamik DNS; uygulamada ayarlanır",
+      "closed": "Üreticisinin bulutu üzerinden",
+      "open": "Dinamik DNS yerleşik, VPN ise ek yazılım"
+    },
+    "aidraft": {
+      "what": "Yapay zekânın yazdığı kurallar onayınızı bekler",
+      "ours": "Siz onaylayana kadar taslak hiçbir şey yapmaz",
+      "closed": "Hemen devreye girer",
+      "open": "Hemen devreye girer"
+    },
+    "airights": {
+      "what": "Yalnızca sizin haklarınıza sahip bir yapay zekâ asistanı",
+      "ours": "Kilitler, alarmlar ve garaj kapıları da onayınızı ister",
+      "closed": "Sizin hesabınızla oturum açar",
+      "open": "Hesabınızı denetler, ama yalnızca iki düzey tanır"
+    },
+    "anylang": {
+      "what": "İstediğiniz dilde entegrasyon yazmak",
+      "ours": "Belgelenmiş bir protokolle konuşan ayrı bir program",
+      "closed": "JavaScript, TypeScript ya da Python",
+      "open": "Python; diğer diller MQTT ya da API üzerinden"
+    },
+    "openapi": {
+      "what": "OpenAPI dosyası olarak API",
+      "ours": "Çalışan programla karşılaştırılarak denetlenir",
+      "closed": "Belgelenmiş, kendine özgü bir biçimde"
+    },
+    "cards": {
+      "what": "Başkalarının yaptığı kartlar",
+      "ours": "Her biri, başka hiçbir şeye ulaşamayan bir çerçevede",
+      "closed": "Uygulama mağazasından widget'lar",
+      "open": "Sayfaya tam erişimle çalışır"
+    }
+  },
+  "how": {
+    "eyebrow": "Nasıl karşılaştırdık",
+    "title": "Neler sayılır, neler sayılmaz.",
+    "one": {
+      "title": "Her türden tipik bir sistem",
+      "text": "Diğer iki sütunun her biri, kendi türünün tipik bir sistemini {date} tarihindeki hâliyle anlatır. Başka sistemler daha fazlasını ya da daha azını yapabilir."
+    },
+    "addons": {
+      "title": "Yalnızca yerleşik olanlar",
+      "text": "Topluluk eklentileri her sistemde bazı boşlukları doldurabilir. Bunlar sayılmaz."
+    },
+    "doubt": {
+      "title": "Kararsız kalınca, diğerlerinin lehine",
+      "text": "Bir işaretin iki türlü yorumlanabildiği yerde, daha iyi olanı diğer sisteme verdik."
+    },
+    "off": {
+      "title": "Bazı şeyler sizi bekler",
+      "text": "{product}'in yerleşik özelliklerinden bazıları, örneğin sohbet ve “Enerji” sayfası, siz açana kadar kapalıdır."
+    },
+    "wrong": "Burada yanlış ya da güncelliğini yitirmiş bir şey mi var? [Bize GitHub'da bildirin](github)."
+  }
+}

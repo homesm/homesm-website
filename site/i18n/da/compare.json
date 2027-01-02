@@ -1,0 +1,509 @@
+{
+  "meta": {
+    "title": "Sammenligning af systemer til det smarte hjem",
+    "description": "Hvad der er indbygget i HomeSM, sammenlignet med et typisk proprietært system til det smarte hjem og et typisk open source-system: opsætning, skærme, familieliv, regler, energi, rettigheder, enheder og opdateringer, række for række."
+  },
+  "hero": {
+    "eyebrow": "Sammenligning",
+    "title": "Se, hvordan {product} klarer sig.",
+    "lead": "Hvad {product} har indbygget, fra den første aften til elregningen, sammenlignet med et typisk proprietært system og et typisk open source-system.",
+    "note": "Hver af de to andre kolonner står for et typisk system af sin slags. [Sådan har vi sammenlignet](how)"
+  },
+  "short": {
+    "label": "Den korte version: hvad der er indbygget i hvert system",
+    "rules": "Prøv en regel uden risiko, og find regler, der slås",
+    "all_one": "{count} sammenligning",
+    "all_other": "Alle {count} sammenligninger"
+  },
+  "cols": {
+    "what": "Funktion",
+    "closed": "Proprietære systemer",
+    "open": "Andre open source-systemer",
+    "closedShort": "Proprietær",
+    "openShort": "Anden open source"
+  },
+  "marks": {
+    "yes": "Indbygget",
+    "part": "Delvist eller begrænset",
+    "no": "Ikke indbygget"
+  },
+  "nav": {
+    "label": "Grupper af funktioner"
+  },
+  "fold_one": "{count} sammenligning",
+  "fold_other": "{count} sammenligninger",
+  "groups": {
+    "start": {
+      "name": "Første skridt",
+      "title": "Hvad det kører på, og hvad det kræver af dig."
+    },
+    "screens": {
+      "name": "Skærme",
+      "title": "Telefonen, tabletten, væggen."
+    },
+    "family": {
+      "name": "Familieliv",
+      "title": "Mere end tænd og sluk."
+    },
+    "rules": {
+      "name": "Regler",
+      "title": "Byg dem, tjek dem, forstå dem."
+    },
+    "energy": {
+      "name": "Energi",
+      "title": "Ikke kun hvad du bruger, men også hvad det koster."
+    },
+    "people": {
+      "name": "Personer",
+      "title": "Hvem der må gøre hvad, hvor og hvornår."
+    },
+    "homes": {
+      "name": "Mange hjem",
+      "title": "Sommerhuset, forældrene, en etageejendom."
+    },
+    "devices": {
+      "name": "Enheder",
+      "title": "Lavet til mange år, ikke til en sæson."
+    },
+    "safe": {
+      "name": "Solidt bygget",
+      "title": "Når noget går galt."
+    },
+    "remote": {
+      "name": "Hvorfra som helst",
+      "title": "Udefra og med AI, på dine vilkår."
+    },
+    "build": {
+      "name": "For udviklere",
+      "title": "Byg videre på det."
+    }
+  },
+  "rows": {
+    "runs": {
+      "what": "Kører på en computer, du allerede har",
+      "ours": "Ét lille program til Linux, Windows eller Docker",
+      "closed": "Med betalt licens; på Windows i en virtuel maskine",
+      "open": "På Windows kun i en virtuel maskine"
+    },
+    "phone": {
+      "what": "En gammel Android-telefon eller -tablet som hub",
+      "ours": "Én app, fra Android 8; radioer over netværket"
+    },
+    "memory": {
+      "what": "En minicomputer med {board} hukommelse er nok",
+      "ours": "HomeSM bruger under {memory} af den",
+      "closed": "Kræver {needs} ledig hukommelse",
+      "open": "Beder om mindst {asks}"
+    },
+    "processors": {
+      "what": "Processorer, det er bygget til"
+    },
+    "notext": {
+      "what": "Enheder, rum og regler sættes op i appen",
+      "ours": "Ingen tekstfiler at redigere",
+      "open": "Nogle enheder og funktioner kræver en tekstfil"
+    },
+    "account": {
+      "what": "Virker uden onlinekonto",
+      "ours": "Et navn og en adgangskode, gemt derhjemme",
+      "closed": "Konto kræves til opsætningen",
+      "open": "Med en konto gemt derhjemme"
+    },
+    "offline": {
+      "what": "Kører videre uden internet",
+      "ours": "Enhederne derhjemme, reglerne og appen",
+      "closed": "Ja, derhjemme; versionen i skyen stopper"
+    },
+    "free": {
+      "what": "Alt, der kører i hjemmet, er gratis",
+      "ours": "Ingen grænser, du skal betale for; sikkerhedskopier er med",
+      "closed": "Gratis for {devices} enheder i skyen; ellers mod betaling"
+    },
+    "open": {
+      "what": "Open source",
+      "ours": "Også programmerne til radioerne"
+    },
+    "homescreen": {
+      "what": "En startskærm, der bygger sig selv ud fra dine rum",
+      "ours": "Klar fra første dag, og du kan ændre den",
+      "closed": "Rummene vises af sig selv; startskærmen fylder du selv"
+    },
+    "plan": {
+      "what": "En levende plantegning",
+      "ours": "Tegnet i appen: møbler, lamper, der lyser, og sol gennem vinduerne",
+      "closed": "Kun med apps fra fællesskabet",
+      "open": "Kom selv med et billede, og placér hvert ikon manuelt"
+    },
+    "radar": {
+      "what": "Personer i bevægelse på plantegningen",
+      "ours": "Live fra en radarsensor, gemmes aldrig"
+    },
+    "wall": {
+      "what": "En gammel tablet som vægskærm",
+      "ours": "I enhver browser: pinkode, ur, familiefotos, dæmpet om natten",
+      "closed": "Fuldskærm på tablets eller systemets egen styreenhed",
+      "open": "Fuld kiosktilstand, men kun på iPad og iPhone"
+    },
+    "menu": {
+      "what": "Egen menu til hver person, gruppe og slags skærm",
+      "closed": "Hver telefon har sin egen startskærm",
+      "open": "Hver person sorterer sin egen sidemenu"
+    },
+    "chat": {
+      "what": "En familiechat, hvor hjemmet er med",
+      "ours": "Hjemmet giver besked, spørger og svarer, uden eksterne tjenester",
+      "closed": "Kun pushbeskeder, du kan svare på"
+    },
+    "calendar": {
+      "what": "En familiekalender",
+      "ours": "Markerer begivenheder, der støder sammen, og viser vejret på stedet",
+      "closed": "Kun med apps fra fællesskabet",
+      "open": "Tilføj, redigér og gentag begivenheder; ingen advarsel, når de støder sammen"
+    },
+    "caldav": {
+      "what": "Hjemmets kalendere i din telefons egen kalenderapp",
+      "ours": "På Android med en gratis app; iPhone er stadig i testfasen"
+    },
+    "lists": {
+      "what": "Indkøb og pligter",
+      "ours": "En visning til indkøbsturen; pligter på skift, med stjerner og belønninger",
+      "closed": "Kun med apps fra fællesskabet",
+      "open": "Almindelige opgavelister"
+    },
+    "kids": {
+      "what": "En børnevisning",
+      "ours": "Store billeder, dagens opgaver med stjerner og dagen læst højt"
+    },
+    "holidays": {
+      "what": "Helligdage og skoleferier",
+      "ours": "Indbygget, med skoleferierne i {countries} lande",
+      "closed": "Kun med apps fra fællesskabet",
+      "open": "Helligdage; skoleferier i få lande"
+    },
+    "wake": {
+      "what": "Et vækkeur, der følger kalenderen",
+      "ours": "Tidligere ved en tidlig begivenhed, stille på en fridag",
+      "closed": "Vækning efter ugedag, uden hensyn til kalenderen"
+    },
+    "flow": {
+      "what": "Tegn en regel som et forløbsdiagram, også på telefonen",
+      "ours": "Det viser også, hvordan reglen kørte i nat eller i en test",
+      "closed": "I webappen, ikke i mobilappen",
+      "open": "Diagrammet viser kun tidligere kørsler"
+    },
+    "views": {
+      "what": "Den samme regel i flere visninger",
+      "ours": "Enkel, avanceret, forløbsdiagram og tekst; en ændring i én ses i alle",
+      "closed": "To adskilte editorer",
+      "open": "En visuel editor og tekst"
+    },
+    "checked": {
+      "what": "Regler tjekkes, før de gemmes",
+      "ours": "Manglende enheder, forkerte værdier og måleenheder, markeret der, hvor fejlen er",
+      "closed": "Markerer defekte kort og forbindelser",
+      "open": "Felter tjekkes; en manglende enhed viser sig først, når reglen kører"
+    },
+    "dry": {
+      "what": "Prøv en regel uden at tænde eller slukke noget",
+      "ours": "Viser hvert trin, sender intet",
+      "closed": "En testkørsel tænder og slukker de rigtige enheder",
+      "open": "Betingelser vises live; en testkørsel tænder og slukker de rigtige enheder"
+    },
+    "replay": {
+      "what": "Prøv en regel på den seneste uge",
+      "ours": "Viser, hvornår den ville have kørt, ud fra det, hjemmet har registreret"
+    },
+    "versions": {
+      "what": "Ældre versioner af en regel",
+      "ours": "Hvad der er ændret, skrevet i sætninger, og en vej tilbage",
+      "closed": "Kun med en app fra fællesskabet"
+    },
+    "waits": {
+      "what": "En ventende regel overlever en genstart",
+      "ours": "Den fortsætter, hvor den slap",
+      "closed": "Ventetiden går tabt",
+      "open": "Ventetiden går tabt"
+    },
+    "fight": {
+      "what": "Finder to regler, der slås om den samme enhed",
+      "ours": "Nævner begge regler, enheden og hvor ofte"
+    },
+    "skip": {
+      "what": "”Ikke i aften” til én planlagt opgave, f.eks. at lade bilen op",
+      "ours": "Ét tryk i aftenens energiplan; kan fortrydes",
+      "closed": "Slå reglen fra, og husk at slå den til igen",
+      "open": "Slå reglen fra, og husk at slå den til igen"
+    },
+    "hunches": {
+      "what": "Foreslår regler ud fra dine vaner",
+      "ours": "Regnet ud derhjemme om natten, uden AI"
+    },
+    "mode": {
+      "what": "En tilstand for hjemmet: hjemme, ude, nat eller ferie",
+      "ours": "Følger dem, der bor der; en kalender kan starte ferien",
+      "closed": "For hver person: hjemme, ude eller sover",
+      "open": "For hver person: hjemme eller ude; tilstande kun med en alarm"
+    },
+    "emptying": {
+      "what": "Hjemme uden telefon tæller ikke som ude",
+      "ours": "Hjemmet kan vente, til sensorerne ikke mærker nogen",
+      "closed": "Kun med apps fra fællesskabet",
+      "open": "Byg det selv"
+    },
+    "quiet": {
+      "what": "Stille timer for hele hjemmet",
+      "ours": "Regler dæmper lyset, skruer ned for lyden og sender beskeder lydløst"
+    },
+    "adaptive": {
+      "what": "Lys, der følger dagslyset",
+      "ours": "Vælg lamperne, ingen regel nødvendig",
+      "closed": "Kun med apps fra fællesskabet",
+      "open": "En gammel funktion, der sættes op i en tekstfil"
+    },
+    "roomlight": {
+      "what": "Lys, der følger bevægelse, uden at du skriver en regel",
+      "ours": "Én side for hvert rum",
+      "closed": "En tidsplan med bevægelse som betingelse",
+      "open": "En skabelon til en enkel regel"
+    },
+    "needsnet": {
+      "what": "Viser, hvilke regler der kræver internet",
+      "open": "Markerer kun integrationer"
+    },
+    "why": {
+      "what": "Svarer på ”Hvorfor skete det?”",
+      "ours": "Reglen, personen eller knappen bag",
+      "closed": "Nævner reglen, ikke dens trin"
+    },
+    "devcost": {
+      "what": "Hvad hver enhed og hvert rum koster",
+      "ours": "I penge, efter prisen time for time",
+      "closed": "For enheder, ikke for rum",
+      "open": "I penge for hjemmet, i kWh for enheder"
+    },
+    "alwayson": {
+      "what": "Hvad hjemmet bruger døgnet rundt",
+      "ours": "Grundforbruget, og hvad det koster på et år",
+      "closed": "Standbyforbrug for den enkelte enhed"
+    },
+    "bill": {
+      "what": "Tjekker elselskabets regning",
+      "ours": "Tast den ind, og se, hvor den afviger"
+    },
+    "budget": {
+      "what": "Et månedsbudget",
+      "ours": "Siger tidligt, hvor måneden er på vej hen",
+      "closed": "Kun med apps fra fællesskabet",
+      "open": "Kun en prognose fra nogle få elselskaber"
+    },
+    "tariffs": {
+      "what": "Din faktiske tarif",
+      "ours": "Fast, efter tid på dagen, pr. kvarter, abonnement, effektgebyr, salg til nettet",
+      "closed": "Fast pris eller timepris samt salg til nettet",
+      "open": "En pris eller en prissensor samt faste udgifter"
+    },
+    "besttime": {
+      "what": "Det bedste tidspunkt i aften til vaskemaskine, opvaskemaskine og tørretumbler",
+      "ours": "Ud fra din solprognose eller timepriser",
+      "closed": "Betingelser for billige timer, til selv at bygge med",
+      "open": "Kun sensorer for den billigste time, fra nogle få elselskaber"
+    },
+    "estimates": {
+      "what": "Energiforbrug for enheder uden måler",
+      "ours": "Målt: slukker og tænder dem og aflæser hjemmets måler",
+      "closed": "Kendte modeller eller watt, du selv taster ind"
+    },
+    "letter": {
+      "what": "En linje om ugen, et brev om måneden",
+      "ours": "Hvad der har ændret sig, og de to enheder bag",
+      "closed": "Kun grafer; intet bliver sendt"
+    },
+    "alerts": {
+      "what": "Færdige energiadvarsler",
+      "ours": "Slå dem til, du vil have: noget står tændt, vandet løber, solpanelerne yder for lidt",
+      "closed": "Overbelastet fase, måler uden signal",
+      "open": "For døre og røg, ikke for energi"
+    },
+    "import": {
+      "what": "Tidligere energiforbrug fra elselskabets fil",
+      "ours": "Læser filen fra selskabets portal, op til {years} år tilbage",
+      "open": "Fra onlinekonti hos nogle få elselskaber, ikke fra en fil"
+    },
+    "correct": {
+      "what": "Ret en forkert måleraflæsning",
+      "ours": "Nulstil den, eller fordel den; kan fortrydes",
+      "closed": "Slet hele dagen",
+      "open": "Tast den rigtige værdi ind"
+    },
+    "games": {
+      "what": "At spare energi som en leg for familien",
+      "ours": "En strømjagt for børn, en slukketime for alle"
+    },
+    "rights": {
+      "what": "Rettigheder pr. rum og pr. enhed",
+      "ours": "Se, bruge, sætte op eller det hele",
+      "closed": "Fire roller for hele hjemmet",
+      "open": "Administrator eller ej"
+    },
+    "protected": {
+      "what": "Låse, alarmer og garageporte kræver en særskilt rettighed",
+      "ours": "Børn styrer lamperne, ikke dørlåsen",
+      "open": "Højst en kode, hvis låsen har en"
+    },
+    "hours": {
+      "what": "Rettigheder på bestemte dage og tidspunkter",
+      "ours": "Rengøringshjælpen: kun tirsdag formiddag",
+      "closed": "Kun for gæster, for hele hjemmet",
+      "open": "Kun dørkoder på Matter-låse"
+    },
+    "groups": {
+      "what": "Grupper af personer med undergrupper, der arver rettighederne",
+      "ours": "Weekendgæster må det, alle gæster må, og mere til",
+      "closed": "Fire faste roller"
+    },
+    "places": {
+      "what": "Kortet over personer efterlader ingen spor",
+      "ours": "Kender kun det seneste sted og gemmer det aldrig",
+      "closed": "Intet kort; telefonen melder kun hjemme eller ude",
+      "open": "Gemmes derhjemme, men bliver i historikken i {days} dage"
+    },
+    "unlock": {
+      "what": "Oplåsning, når nogen kommer hjem",
+      "ours": "Spørger den, der kommer; intet åbner uden et ja",
+      "closed": "Byg selv spørgsmålet",
+      "open": "En skabelon til spørgsmålet; resten bygger du selv"
+    },
+    "homes": {
+      "what": "Skift mellem flere hjem i appen",
+      "ours": "Styr kontoret, sommerhuset eller dine forældres lejlighed; op til {homes} hjem tæt på hinanden kan dele én hub",
+      "closed": "Ja, men hvert hjem kræver sin egen hub eller licens",
+      "open": "Ja, i mobilappen; hvert hjem kræver sin egen installation"
+    },
+    "flats": {
+      "what": "En etageejendom",
+      "ours": "Ind- og udflytning og fælles enheder for hele ejendommen"
+    },
+    "linked": {
+      "what": "Hjem, der deler udvalgte enheder",
+      "ours": "Live, med de rettigheder, du giver det andet hjem",
+      "closed": "Mellem dets egne hubs, med færre funktioner",
+      "open": "Via MQTT, sat op i en tekstfil"
+    },
+    "replace": {
+      "what": "Udskift en defekt enhed med en ny",
+      "ours": "Den nye overtager navn, rum, regler, plads på skærmen og historik",
+      "closed": "Kun Zigbee-enheder af samme model",
+      "open": "Automatisk for én enhedsfamilie, manuelt for resten"
+    },
+    "networks": {
+      "what": "Op til {networks} Zigbee-netværk på én gang",
+      "ours": "Hvert med sin egen radio, f.eks. ét til hver etage",
+      "closed": "Ét",
+      "open": "Ét indbygget; flere kræver ekstra servere"
+    },
+    "takeover": {
+      "what": "Flyt et Zigbee-netværk over fra et andet system uden at parre enhederne igen",
+      "ours": "Fra selve Zigbee-radioen eller en sikkerhedskopi af det gamle system",
+      "closed": "Kun fra en ældre hub af samme mærke",
+      "open": "Kun fra en sikkerhedskopi, det selv har lavet"
+    },
+    "netmap": {
+      "what": "Se, hvordan radionetværket hænger sammen",
+      "ours": "Zigbee og Thread, på plantegningen",
+      "closed": "En tabel i udviklerværktøjerne",
+      "open": "Zigbee og Z-Wave, som et diagram"
+    },
+    "describe": {
+      "what": "Tilføj en ukendt enhed uden at programmere",
+      "ours": "HTTP, MQTT eller Modbus, i en editor, der prøver det på enheden",
+      "closed": "Kun generiske Zigbee- og Z-Wave-enheder",
+      "open": "MQTT i appen; HTTP og Modbus i en tekstfil"
+    },
+    "silent": {
+      "what": "Hjælp, når en enhed holder op med at svare",
+      "ours": "Vejledning trin for trin eller en tjekliste",
+      "closed": "Advarer; du starter selv reparationen",
+      "open": "Viser årsagen og siden hvornår"
+    },
+    "undo": {
+      "what": "Fortryd",
+      "ours": "De fleste ændringer i hjemmet, op til et år tilbage",
+      "closed": "Kun mens editoren er åben",
+      "open": "Kun mens editoren er åben"
+    },
+    "crash": {
+      "what": "Én integration, der går ned, stopper ikke resten",
+      "ours": "Hver kører for sig og startes igen",
+      "closed": "Hver app kører for sig",
+      "open": "De fleste fejl spreder sig ikke, men alle integrationer deler én proces"
+    },
+    "backup": {
+      "what": "En gratis sikkerhedskopi med radionetværkene",
+      "ours": "Ét tryk, én fil",
+      "closed": "Manuelt via USB; kopier hver nat koster ekstra",
+      "open": "Også Zigbee; Z-Wave-radioen gemmes for sig"
+    },
+    "updates": {
+      "what": "Opdaterer kun, når du siger til",
+      "ours": "Intet opdateres af sig selv",
+      "closed": "Automatisk, indtil du slår det fra",
+      "open": "Ja, bortset fra én systemdel, der opdaterer sig selv"
+    },
+    "vpn": {
+      "what": "Nå hjemmet udefra uden abonnement",
+      "ours": "Tailscale, din egen WireGuard-server eller dynamisk DNS, sat op i appen",
+      "closed": "Gennem producentens skytjeneste",
+      "open": "Dynamisk DNS er indbygget, VPN er ekstra software"
+    },
+    "aidraft": {
+      "what": "Regler skrevet af AI venter på din godkendelse",
+      "ours": "Et udkast gør intet, før du godkender det",
+      "closed": "De træder i kraft med det samme",
+      "open": "De træder i kraft med det samme"
+    },
+    "airights": {
+      "what": "En AI-assistent med kun dine egne rettigheder",
+      "ours": "Og låse, alarmer og garageporte kræver din bekræftelse",
+      "closed": "Logget ind som dig",
+      "open": "Tjekker din konto, men kender kun to niveauer"
+    },
+    "anylang": {
+      "what": "Skriv en integration i ethvert programmeringssprog",
+      "ours": "Et selvstændigt program bag en dokumenteret protokol",
+      "closed": "JavaScript, TypeScript eller Python",
+      "open": "Python; andre sprog via MQTT eller API'et"
+    },
+    "openapi": {
+      "what": "API'et som OpenAPI-fil",
+      "ours": "Tjekket mod det kørende program",
+      "closed": "Dokumenteret, i sit eget format"
+    },
+    "cards": {
+      "what": "Kort lavet af andre",
+      "ours": "Hvert i sin egen ramme uden adgang til andet",
+      "closed": "Widgets fra dets appbutik",
+      "open": "Kører med fuld adgang til siden"
+    }
+  },
+  "how": {
+    "eyebrow": "Sådan har vi sammenlignet",
+    "title": "Hvad der tæller med, og hvad der ikke gør.",
+    "one": {
+      "title": "Et typisk system af hver slags",
+      "text": "Hver af de to andre kolonner beskriver et typisk system af sin slags, som det så ud den {date}. Andre kan måske mere, måske mindre."
+    },
+    "addons": {
+      "title": "Kun det, der er indbygget",
+      "text": "Tilføjelser fra fællesskabet kan udfylde nogle af hullerne, hos alle tre. De tæller ikke med."
+    },
+    "doubt": {
+      "title": "Tvivlen kommer de andre til gode",
+      "text": "Hvor to markeringer kunne være rigtige, har det andet system fået den bedste."
+    },
+    "off": {
+      "title": "Nogle ting venter på dig",
+      "text": "Noget af det, {product} har indbygget, såsom chatten og Energi, er slået fra, indtil du slår det til."
+    },
+    "wrong": "Er noget her forkert eller forældet? [Fortæl os det på GitHub](github)."
+  }
+}

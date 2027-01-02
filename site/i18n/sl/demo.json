@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "title": "Živi demo",
+    "description": "Živi demo HomeSM: prava aplikacija z domovi ene družine. Vsak obiskovalec lahko vse preklika. Brez računa, tvoje spremembe pa se ne ohranijo.",
+    "descriptionSoon": "Živi demo HomeSM se odpre s prvo javno izdajo. Do takrat si oglej predstavitev njegovih zaslonov."
+  },
+  "hero": {
+    "eyebrow": "Živi demo",
+    "title": "Razglej se po domovih ene družine",
+    "lead": "Prava aplikacija, v njej pa {homes} domovi ene družine, {rooms} prostorov, {devices} naprav in celo leto zgodovine. Odpri vsako stran, poglej skozi kamere, prižgi luči, preberi družinski klepet. Čez nekaj minut dom sam poskrbi, da je vse spet kot prej.",
+    "leadSoon": "Ko se živi demo odpre, te bo v njem čakala prava aplikacija s {homes} domovi ene družine: {rooms} prostorov, {devices} naprav in celo leto zgodovine."
+  },
+  "launch": {
+    "soon": "Živi demo se odpre s prvo javno izdajo. Do takrat ga [predstavitev spodaj](try) pokaže zaslon za zaslonom.",
+    "open": "Odpri živi demo",
+    "why": "Odpre se z geslom tega tedna, ki ga dobiš tukaj.",
+    "script": "Živi demo potrebuje JavaScript. Vklopi ga v tem brskalniku in nato znova naloži stran.",
+    "alt": "Domači zaslon dema: tloris pritličja, kameri pri vhodnih vratih in na vrtu, vreme in kdo je doma."
+  },
+  "password": {
+    "wait": "Trenutek, prosim",
+    "title": "Geslo tega tedna",
+    "use": "Demo te bo zanj vprašal na naslednji strani. Zamenja se vsak ponedeljek.",
+    "go": "Pojdi v demo",
+    "silent": "Demo se trenutno ne odziva. Vsako noč se postavi na novo, kar traja približno minuto.",
+    "busy": "Za geslo trenutno sprašuje veliko ljudi. Malo počakaj in nato poskusi znova.",
+    "again": "Poskusi znova"
+  },
+  "try": {
+    "eyebrow": "Predstavitev",
+    "title": "Kaj lahko preizkusiš",
+    "leadSoon": "Majhne naloge za čas, ko se demo odpre, vsaka z zaslonom, na katerem se začne, in s tem, kar te tam čaka.",
+    "leadOpen": "Majhne naloge, vsaka z zaslonom, na katerem se začne, in s tem, kar te tam čaka. V samem demu te naokrog popelje tudi gumb {look}.",
+    "startsOn": "Začne se na zaslonu {screen}",
+    "room": {
+      "title": "Prižgi luč",
+      "body": "Odpri prostor {room} in tapni svetilko ali izberi razpoloženje, na primer {mood}. Luč se odzove takoj. Čez nekaj minut dom sam poskrbi, da je vse spet kot prej.",
+      "alt": "Dnevna soba v razpoloženju Sončni zahod: dve svetilki, prižgani v njegovih barvah, ogrevanje, glasba in senčila."
+    },
+    "plan": {
+      "title": "Poglej hišo od zgoraj",
+      "body": "Vsa nadstropja in vrt so narisani tako, kot so v resnici. Tapni svetilko na tlorisu, da jo prižgeš ali ugasneš, ali pridrži katero koli napravo, da jo odpreš.",
+      "alt": "Tloris pritličja s prostori, pohištvom in napravami, poleg njega pa garaža."
+    },
+    "energy": {
+      "title": "Sledi energiji",
+      "body": "Poglej, kako je čez dan energija prihajala od sonca, iz baterije in iz omrežja ter kam je šla. {year} pokaže prejšnje mesece, {now} pa prav ta trenutek.",
+      "alt": "Energija enega dneva, narisana kot tokovi: iz omrežja, od sonca in iz baterije v hišo ter naprej v avto, toplotno črpalko in druge naprave."
+    },
+    "kids": {
+      "title": "Poglej dan, kot ga vidi otrok",
+      "body": "Tapni tri pike in izberi {kids}: kaj je zdaj in kaj sledi, v slikah, za tiste, ki še ne znajo brati. Gumb {read} vse prebere na glas.",
+      "alt": "Pogled koledarja za otroke na telefonu: pozdrav, vreme z nasvetom, naj vzameš jakno, in kaj je zdaj."
+    },
+    "chat": {
+      "title": "Preberi družinski klepet",
+      "body": "V pogovoru {family} si družina piše med seboj. V pogovoru {ask} odgovarja kar dom sam, po tem, kar povedo njegove naprave.",
+      "alt": "Družinski klepet na telefonu: Eva se je vrnila z bazena, Mia hoče rezance, Leo pa je preštel proge."
+    },
+    "mia": {
+      "title": "Poglej z otroškimi očmi",
+      "body": "Pritisni {look} in pod napisom {as} izberi {mia}. Stara je devet let: vidi svoja opravila in zvezdice, svojo sobo in svojo svetilko, ključavnice in alarm pa je ne ubogajo.",
+      "alt": "Domači zaslon, kot ga vidi Mia: otroška opravila, kaj sledi, temperatura v njeni sobi in njena svetilka."
+    },
+    "flow": {
+      "title": "Preberi pravilo kot sliko",
+      "body": "Odpri pravilo {rule} in izberi {flow}: ko je noči konec, se rolete dvignejo, v kuhinji se prižge luč in dnevna soba se ogreje.",
+      "alt": "Pravilo v pogledu Diagram: ko se dom zjutraj zbudi, tri veje dvignejo rolete, prižgejo luč v kuhinji in nastavijo ogrevanje."
+    },
+    "why": {
+      "title": "Vprašaj, zakaj se je prižgala luč",
+      "body": "Ura poleg pravila {rule} pokaže vsak njegov zagon: kaj ga je sprožilo, kaj je pravilo preverilo in kako se je odzvala svetilka.",
+      "alt": "Zagoni pravila: nekdo je pritisnil stikalo v predsobi, zunaj je bila tema in svetilka v predsobi se je prižgala."
+    },
+    "homes": {
+      "title": "Obišči druge domove",
+      "body": "Iz družinske hiše pojdi v {flat}, v kočo ob jezeru in v Evin studio. Vsak od njih je dom zase, vsi pa so v eni aplikaciji.",
+      "alt": "Domovi na eni strani, vsak s svojimi omrežji in napravami ter s sporočilom, da nič ne potrebuje pozornosti."
+    }
+  },
+  "about": {
+    "eyebrow": "O demu",
+    "title": "Kaj je demo",
+    "lead": "Isti program, ki upravlja dom, zagnan v načinu demo, z domovi ene družine.",
+    "build": {
+      "title": "Prava najnovejša različica",
+      "body": "Demo poganja najnovejšo različico {product}. Kar vidiš, je to, kar program zares počne."
+    },
+    "alive": {
+      "title": "Domovi, ki ves čas delujejo",
+      "body": "Medtem ko gledaš, naprave še naprej pošiljajo podatke in pravila se izvajajo. Vsako noč se demo postavi na novo, zato je pri družini vedno današnji dan."
+    },
+    "eyes": {
+      "title": "Druga oseba, drugačen pogled",
+      "body": "Prideš kot Eva, ki skrbi za vse domove. Pogledaš lahko tudi kot Mia, kot babica Vera ali kot Tom, ki ob četrtkih čisti, in vidiš, kaj sme kdo od njih videti in početi."
+    },
+    "switch": {
+      "title": "Kaj lahko upravljaš",
+      "body": "Luči, senčila, ogrevanje, ventilatorji, glasba, scene in robotski sesalnik te ubogajo. Ključavnice, alarm, nastavitve in sporočila pa povedo, da so v demu izklopljeni."
+    },
+    "made": {
+      "title": "Izmišljena družina",
+      "body": "Ljudje, njihovi domovi in njihovi dnevi so izmišljeni, njihove slike pa so narejene z AI."
+    },
+    "out": {
+      "title": "Česa ne vsebuje",
+      "maps": "Zemljevidov in radarja padavin: demo ne doseže ničesar zunaj svojega računalnika.",
+      "market": "Nameščanja česar koli s tržnice.",
+      "radios": "Pravih radijskih vmesnikov: naprave so del zgodbe.",
+      "homes": "Povezav z domovi na drugih zvezdiščih.",
+      "home": "Za tvoje lastne naprave potrebuješ {product} doma: na majhnem zvezdišču ali računalniku, ki ga že imaš.",
+      "download": "Zaženi ga doma"
+    }
+  }
+}

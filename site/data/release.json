@@ -1,0 +1,73 @@
+{
+  "kind": "channel",
+  "channel": "stable",
+  "version": "1.0.0",
+  "build": "58b998d6a61a",
+  "made": 1798856435,
+  "released": 1798856484,
+  "issued": 1798856484,
+  "notes": "https://github.com/homesm/homesm/releases/tag/v1.0.0",
+  "changes": "The first version of HomeSM.\n\n- The release is built for Linux on x86-64, ARM 64-bit, ARM 32-bit and RISC-V, for the SMHUB, for Windows, for macOS and for Android, and as a container image for x86-64 and ARM 64-bit.\n- HomeSM looks for a new version 24 hours after its last look and tells its administrators when there is one: what is new, how much it downloads and about how long it takes. Nothing is installed until an administrator presses Update. HomeSM then downloads the release from its own repository on GitHub, checks its SHA-512 checksum, backs up the home and restarts into the new version.\n- This is the same on Linux, in Docker, on an SMHUB, on Windows and on a Mac. On Android the button downloads the new app, and Android asks before it installs it.",
+  "files": [
+    {
+      "platform": "aarch64-android",
+      "url": "https://github.com/homesm/homesm/releases/download/v1.0.0/homesm-1.0.0-android-aarch64.tar.gz",
+      "sha512": "5fc0535e8e43e2aba16302c9dd3386a4eb2fca9c17f9ef472c80f2fd30e30a7307846ad5033d0ccdbf992ee0751618b090ac6849f74b9f98cd6e22232b51a932",
+      "size": 55101066
+    },
+    {
+      "platform": "armv7-android",
+      "url": "https://github.com/homesm/homesm/releases/download/v1.0.0/homesm-1.0.0-android-armv7.tar.gz",
+      "sha512": "109886f583d32348212379095baaeeaab1ba15a76e49f89a8d7888f0c87a8d2014b18ca10a120fe48ca4211e6ad3f91981b17dc093c3e180a3c82654011dadbe",
+      "size": 53074133
+    },
+    {
+      "platform": "aarch64-linux-musl",
+      "url": "https://github.com/homesm/homesm/releases/download/v1.0.0/homesm-1.0.0-linux-aarch64.tar.gz",
+      "sha512": "b5f81e900ec74c19a493e3c51e8aa9f2ce7601c92331357118e417e384cad9466a98c6ff460072b3bda0c273d4abf5dea8c95e8cc95db1abfddfb8f0bc9d28f0",
+      "size": 65498753
+    },
+    {
+      "platform": "armv7-linux-musl",
+      "url": "https://github.com/homesm/homesm/releases/download/v1.0.0/homesm-1.0.0-linux-armv7.tar.gz",
+      "sha512": "91bd5e29b5b593e6a9c439b33dde8813d4317ab8816c043d8dcc2c6180726e80c2845b138ecf7ccfe05006f458228cd2e8fbf69cb8408981799fe31d4493862b",
+      "size": 58709747
+    },
+    {
+      "platform": "riscv64-linux-musl",
+      "url": "https://github.com/homesm/homesm/releases/download/v1.0.0/homesm-1.0.0-linux-riscv64.tar.gz",
+      "sha512": "ec2e6a1aa31fc74d13a9dfc1fd834b0fe11f7e52abcb83086115d8fd568208a366e704939058461b350aa15ffdb31d9cb2c4bc07d81eac10bf3ffa443a1951b6",
+      "size": 58987005
+    },
+    {
+      "platform": "x86_64-linux-musl",
+      "url": "https://github.com/homesm/homesm/releases/download/v1.0.0/homesm-1.0.0-linux-x86_64.tar.gz",
+      "sha512": "3bf6c059909c42bbcaaf03b6d1807e9d07fb640e489804f8c3bde03e80d8487ac3c95a0a1b38d75c107510fb22ef2de482f8cfc134cb4db6f817789ef77255b7",
+      "size": 68885771
+    },
+    {
+      "platform": "aarch64-macos",
+      "url": "https://github.com/homesm/homesm/releases/download/v1.0.0/homesm-1.0.0-macos-aarch64.tar.gz",
+      "sha512": "ac6fe6f4a1bbf96398665e8101a3e32092d4d7266afe920b2b8be87a306f20e6001e9c745b7b64e7e1b531317bba644d4f215db8fd19090268185755e6061273",
+      "size": 37729623
+    },
+    {
+      "platform": "x86_64-macos",
+      "url": "https://github.com/homesm/homesm/releases/download/v1.0.0/homesm-1.0.0-macos-x86_64.tar.gz",
+      "sha512": "f1a42b6ca43e012cd7448c181092831d0f8500d01743ec3ff01eacdc7d43cb7f81cd6e41bfd09248508c9bea3dacda37703309cde3f9c6d86f55ae744ed943af",
+      "size": 39472223
+    },
+    {
+      "platform": "x86_64-windows",
+      "url": "https://github.com/homesm/homesm/releases/download/v1.0.0/homesm-1.0.0-windows-x86_64.zip",
+      "sha512": "3de96095a50970806d49c78c31a52202b9a57b00d4f9f8af4ca41ad6d3e77fb04c26c5818c5aa1565665c4e73e3fc0db1cdae612eb00776a102c8e4bcbb39f6e",
+      "size": 65508471
+    },
+    {
+      "platform": "android-app",
+      "url": "https://github.com/homesm/homesm/releases/download/v1.0.0/homesm-server-1.0.0-android.apk",
+      "sha512": "aa0b5ac9dd0e07cf852154186073e561e61eca87662c7608f60d8c9e6bb36e95bbdb1b2b7653457a7707ef2040621d443aac1617c58ffb79c7f2a6eb49c2a8bd",
+      "size": 96499656
+    }
+  ]
+}

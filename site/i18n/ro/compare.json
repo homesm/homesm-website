@@ -1,0 +1,511 @@
+{
+  "meta": {
+    "title": "Comparație între sisteme de casă inteligentă",
+    "description": "Ce include HomeSM, față în față cu un sistem proprietar tipic de casă inteligentă și cu unul open source tipic: instalare, ecrane, viața de familie, reguli, energie, drepturi, dispozitive și actualizări, rând cu rând."
+  },
+  "hero": {
+    "eyebrow": "Comparație",
+    "title": "Vezi cum stă {product} față de alte sisteme.",
+    "lead": "Ce include {product}, de la prima seară până la factura de curent, față în față cu un sistem proprietar tipic și cu unul open source tipic.",
+    "note": "Fiecare dintre celelalte două coloane reprezintă un sistem tipic pentru categoria sa. [Cum am comparat](how)"
+  },
+  "short": {
+    "label": "Pe scurt: ce include fiecare sistem",
+    "rules": "Încearcă o regulă în siguranță și găsește regulile care se ceartă",
+    "all_one": "{count} comparație",
+    "all_few": "Toate cele {count} comparații",
+    "all_other": "Toate cele {count} de comparații"
+  },
+  "cols": {
+    "what": "Funcție",
+    "closed": "Sisteme proprietare",
+    "open": "Alte sisteme open source",
+    "closedShort": "Proprietare",
+    "openShort": "Alte open source"
+  },
+  "marks": {
+    "yes": "Inclus",
+    "part": "Parțial sau cu limite",
+    "no": "Nu este inclus"
+  },
+  "nav": {
+    "label": "Grupuri de funcții"
+  },
+  "fold_one": "{count} comparație",
+  "fold_few": "{count} comparații",
+  "fold_other": "{count} de comparații",
+  "groups": {
+    "start": {
+      "name": "Primii pași",
+      "title": "Pe ce rulează și ce îți cere."
+    },
+    "screens": {
+      "name": "Ecrane",
+      "title": "Telefonul, tableta, peretele."
+    },
+    "family": {
+      "name": "Familie",
+      "title": "Mai mult decât întrerupătoare."
+    },
+    "rules": {
+      "name": "Reguli",
+      "title": "Le creezi, le verifici, le înțelegi."
+    },
+    "energy": {
+      "name": "Energie",
+      "title": "Nu doar cât consumi, ci și cât te costă."
+    },
+    "people": {
+      "name": "Persoane",
+      "title": "Cine ce are voie să facă, unde și când."
+    },
+    "homes": {
+      "name": "Multe case",
+      "title": "Cabana, părinții, un bloc de apartamente."
+    },
+    "devices": {
+      "name": "Dispozitive",
+      "title": "Pentru ani de zile, nu pentru un sezon."
+    },
+    "safe": {
+      "name": "De durată",
+      "title": "Când ceva nu merge bine."
+    },
+    "remote": {
+      "name": "De oriunde",
+      "title": "Din afara casei și cu AI, așa cum hotărăști tu."
+    },
+    "build": {
+      "name": "Pentru programatori",
+      "title": "Construiește pe baza lui."
+    }
+  },
+  "rows": {
+    "runs": {
+      "what": "Rulează pe un calculator pe care îl ai deja",
+      "ours": "Un singur program mic pentru Linux, Windows sau Docker",
+      "closed": "Cu licență plătită; pe Windows, într-o mașină virtuală",
+      "open": "Pe Windows, doar într-o mașină virtuală"
+    },
+    "phone": {
+      "what": "Un telefon vechi sau o tabletă veche cu Android, ca hub",
+      "ours": "O singură aplicație, de la Android 8 în sus; radiouri prin rețea"
+    },
+    "memory": {
+      "what": "Ajunge un minicalculator cu {board} de memorie",
+      "ours": "HomeSM ocupă sub {memory} din ea",
+      "closed": "Cere {needs} de memorie liberă",
+      "open": "Cere cel puțin {asks}"
+    },
+    "processors": {
+      "what": "Procesoarele pentru care este făcut"
+    },
+    "notext": {
+      "what": "Dispozitivele, camerele și regulile se configurează în aplicație",
+      "ours": "Niciun fișier text de editat",
+      "open": "Unele dispozitive și funcții cer un fișier text"
+    },
+    "account": {
+      "what": "Funcționează fără cont online",
+      "ours": "Un nume și o parolă, păstrate acasă",
+      "closed": "Contul e necesar la configurare",
+      "open": "Cu un cont păstrat acasă"
+    },
+    "offline": {
+      "what": "Continuă să funcționeze fără internet",
+      "ours": "Dispozitivele din casă, regulile și aplicația",
+      "closed": "Acasă, da; versiunea lui din cloud se oprește"
+    },
+    "free": {
+      "what": "În casă, totul este gratuit",
+      "ours": "Nu plătești ca să scapi de limite, nici pentru backupuri",
+      "closed": "Gratuit pentru {devices} dispozitive în cloudul lui; în rest, cu plată"
+    },
+    "open": {
+      "what": "Open source",
+      "ours": "Și programele pentru radiouri"
+    },
+    "homescreen": {
+      "what": "Un ecran principal care se construiește singur din camerele tale",
+      "ours": "Gata din prima zi, îl schimbi cum vrei",
+      "closed": "Camerele apar singure; ecranul principal îl completezi tu"
+    },
+    "plan": {
+      "what": "Un plan live al locuinței",
+      "ours": "Desenat în aplicație: mobilă, lămpi care strălucesc, soare prin ferestre",
+      "closed": "Doar prin aplicații ale comunității",
+      "open": "Aduci o imagine și așezi manual fiecare pictogramă"
+    },
+    "radar": {
+      "what": "Mișcarea oamenilor pe planul locuinței",
+      "ours": "Live de la un senzor radar, niciodată înregistrată"
+    },
+    "wall": {
+      "what": "O tabletă veche ca panou de perete",
+      "ours": "În orice browser: PIN, ceas, fotografii de familie; noaptea se estompează",
+      "closed": "Un mod ecran complet pentru tablete sau propriul controler",
+      "open": "Un mod chioșc complet, doar pe iPad și iPhone"
+    },
+    "menu": {
+      "what": "Un meniu propriu pentru fiecare persoană, grup și tip de ecran",
+      "closed": "Fiecare telefon are propriul ecran principal",
+      "open": "Fiecare persoană își ordonează bara laterală"
+    },
+    "chat": {
+      "what": "Un chat de familie în care este și casa",
+      "ours": "Casa te anunță, te întreabă și îți răspunde, fără servicii din afară",
+      "closed": "Doar notificări la care poți răspunde"
+    },
+    "calendar": {
+      "what": "Un calendar al familiei",
+      "ours": "Marchează evenimentele care se suprapun și arată vremea acolo unde au loc",
+      "closed": "Doar prin aplicații ale comunității",
+      "open": "Adaugi, editezi și repeți evenimente; fără avertisment când se suprapun"
+    },
+    "caldav": {
+      "what": "Calendarele casei în aplicația de calendar a telefonului tău",
+      "ours": "Pe Android, printr-o aplicație gratuită; pe iPhone e încă în testare"
+    },
+    "lists": {
+      "what": "Cumpărături și treburi casnice",
+      "ours": "Un mod pentru mersul la magazin; treburi cu rândul, cu stele și recompense",
+      "closed": "Doar prin aplicații ale comunității",
+      "open": "Liste simple de sarcini"
+    },
+    "kids": {
+      "what": "Un ecran pentru copii",
+      "ours": "Imagini mari, sarcinile de azi cu stele și ziua citită cu voce tare"
+    },
+    "holidays": {
+      "what": "Sărbători legale și vacanțe școlare",
+      "ours": "Incluse, cu vacanțele școlare din {countries} de țări",
+      "closed": "Doar prin aplicații ale comunității",
+      "open": "Sărbători legale; vacanțe școlare din puține țări"
+    },
+    "wake": {
+      "what": "O alarmă de trezire care ține cont de calendar",
+      "ours": "Mai devreme pentru un eveniment matinal, tăcută în zilele libere",
+      "closed": "Alarme pe zilele săptămânii; nu țin cont de calendar"
+    },
+    "flow": {
+      "what": "Desenează o regulă ca diagramă de flux, și pe telefon",
+      "ours": "Arată și cum a mers un test sau rularea de azi-noapte",
+      "closed": "În aplicația lui web, nu și în cea pentru telefon",
+      "open": "Diagrama lui doar arată rulările anterioare"
+    },
+    "views": {
+      "what": "Aceeași regulă, văzută în mai multe feluri",
+      "ours": "Simplu, avansat, diagramă de flux și text; ce schimbi într-unul se vede în toate",
+      "closed": "Două editoare separate",
+      "open": "Un editor vizual și text"
+    },
+    "checked": {
+      "what": "Reguli verificate înainte de salvare",
+      "ours": "Dispozitive lipsă, valori și unități greșite, toate marcate la locul lor",
+      "closed": "Marchează cardurile și conexiunile defecte",
+      "open": "Câmpurile sunt verificate; un dispozitiv lipsă se vede abia când rulează regula"
+    },
+    "dry": {
+      "what": "Încearcă o regulă fără să se schimbe nimic în casă",
+      "ours": "Arată fiecare pas, nu trimite nimic",
+      "closed": "Testul acționează dispozitivele reale",
+      "open": "Condițiile se văd live; testul acționează dispozitivele reale"
+    },
+    "replay": {
+      "what": "Încearcă o regulă pe ultima săptămână",
+      "ours": "Arată când ar fi rulat, după datele înregistrate de casă"
+    },
+    "versions": {
+      "what": "Versiunile mai vechi ale unei reguli",
+      "ours": "Ce s-a schimbat, în propoziții, cu cale de întoarcere",
+      "closed": "Doar printr-o aplicație a comunității"
+    },
+    "waits": {
+      "what": "O regulă în așteptare rezistă la o repornire",
+      "ours": "Continuă de unde a rămas",
+      "closed": "Așteptarea se pierde",
+      "open": "Așteptarea se pierde"
+    },
+    "fight": {
+      "what": "Găsește două reguli care se ceartă pe același dispozitiv",
+      "ours": "Spune care sunt, pe ce dispozitiv și cât de des"
+    },
+    "skip": {
+      "what": "„Nu în seara asta” pentru o singură pornire planificată, cum ar fi încărcarea mașinii",
+      "ours": "O apăsare în planul de energie pentru diseară; o poți anula",
+      "closed": "Oprești regula și ții minte să o pornești din nou",
+      "open": "Oprești regula și ții minte să o pornești din nou"
+    },
+    "hunches": {
+      "what": "Sugerează reguli după obiceiurile tale",
+      "ours": "Calculate acasă, noaptea, fără AI"
+    },
+    "mode": {
+      "what": "Un mod pentru casă: Acasă, Plecat, Noapte sau Vacanță",
+      "ours": "Se schimbă după cei care locuiesc acolo; un calendar poate porni vacanța",
+      "closed": "Acasă, plecat sau adormit pentru fiecare persoană",
+      "open": "Acasă sau plecat pentru fiecare persoană; moduri doar cu un sistem de alarmă"
+    },
+    "emptying": {
+      "what": "Cine rămâne acasă fără telefon nu e considerat plecat",
+      "ours": "Casa poate aștepta până se liniștesc senzorii",
+      "closed": "Doar prin aplicații ale comunității",
+      "open": "Soluția o construiești tu"
+    },
+    "quiet": {
+      "what": "Ore de liniște pentru toată casa",
+      "ours": "Regulile reduc lumina, dau sonorul mai încet și trimit mesaje fără sunet"
+    },
+    "adaptive": {
+      "what": "Lumini care urmează lumina zilei",
+      "ours": "Alegi luminile, fără nicio regulă",
+      "closed": "Doar prin aplicații ale comunității",
+      "open": "O funcție veche, configurată într-un fișier text"
+    },
+    "roomlight": {
+      "what": "Lumini care reacționează la mișcare, fără să scrii o regulă",
+      "ours": "Câte un ecran pentru fiecare cameră",
+      "closed": "Un program orar cu condiție de mișcare",
+      "open": "Un șablon pentru o regulă simplă"
+    },
+    "needsnet": {
+      "what": "Spune ce reguli au nevoie de internet",
+      "open": "Marchează doar integrările"
+    },
+    "why": {
+      "what": "Răspunde la „De ce s-a întâmplat asta?”",
+      "ours": "Regula, persoana sau butonul din spatele schimbării",
+      "closed": "Numește regula, nu și pașii ei"
+    },
+    "devcost": {
+      "what": "Cât te costă fiecare dispozitiv și fiecare cameră",
+      "ours": "În bani, la prețul fiecărei ore",
+      "closed": "Pentru dispozitive, nu și pentru camere",
+      "open": "În bani pentru casă, în kWh pentru dispozitive"
+    },
+    "alwayson": {
+      "what": "Ce consumă casa zi și noapte",
+      "ours": "Consumul ei permanent și cât costă într-un an",
+      "closed": "Consumul în standby, pe dispozitiv"
+    },
+    "bill": {
+      "what": "Verifică factura de curent de la furnizor",
+      "ours": "O introduci și vezi unde diferă"
+    },
+    "budget": {
+      "what": "Un buget lunar",
+      "ours": "Spune din timp încotro se îndreaptă luna",
+      "closed": "Doar prin aplicații ale comunității",
+      "open": "Doar o prognoză de la câțiva furnizori"
+    },
+    "tariffs": {
+      "what": "Tariful tău real",
+      "ours": "Fix, pe intervale orare, la sfert de oră, abonament, taxă pe puterea maximă, energie livrată în rețea",
+      "closed": "Un preț fix sau orar și energia livrată în rețea",
+      "open": "Un preț sau un senzor de preț și costuri fixe"
+    },
+    "besttime": {
+      "what": "Cea mai bună oră de diseară pentru mașina de spălat, cea de vase și uscător",
+      "ours": "După prognoza panourilor tale solare sau prețurile orare",
+      "closed": "Condiții pentru ore ieftine, de pus în reguli",
+      "open": "Doar senzori pentru cea mai ieftină oră, de la câțiva furnizori"
+    },
+    "estimates": {
+      "what": "Consumul dispozitivelor fără contor",
+      "ours": "Măsurat: le oprește, le pornește și citește contorul casei",
+      "closed": "Modele cunoscute sau wați introduși de tine"
+    },
+    "letter": {
+      "what": "Un rând pe săptămână, o scrisoare pe lună",
+      "ours": "Ce s-a schimbat și cele două dispozitive responsabile",
+      "closed": "Doar grafice; nu se trimite nimic"
+    },
+    "alerts": {
+      "what": "Avertizări de energie gata făcute",
+      "ours": "Le activezi pe cele dorite: ceva rămas pornit, apă care curge, producție solară slabă",
+      "closed": "Fază supraîncărcată, contor care tace",
+      "open": "Pentru uși și fum, nu pentru energie"
+    },
+    "import": {
+      "what": "Consumul din trecut, dintr-un fișier de la furnizor",
+      "ours": "Citește fișierul de pe portalul furnizorului, până la {years} ani în urmă",
+      "open": "Din conturile online de la câțiva furnizori, nu dintr-un fișier"
+    },
+    "correct": {
+      "what": "Corectează o citire greșită a contorului",
+      "ours": "O pui pe zero sau o împarți pe ore; poți anula",
+      "closed": "Ștergi ziua întreagă",
+      "open": "Introduci valoarea corectă"
+    },
+    "games": {
+      "what": "Economisirea energiei ca joc de familie",
+      "ours": "O vânătoare de risipă pentru copii, o oră de consum minim pentru toți"
+    },
+    "rights": {
+      "what": "Drepturi pe cameră și pe dispozitiv",
+      "ours": "Vezi, folosești, configurezi sau faci orice",
+      "closed": "Patru roluri pentru toată casa",
+      "open": "Administrator sau nu"
+    },
+    "protected": {
+      "what": "Încuietorile, alarmele și ușile de garaj cer un drept separat",
+      "ours": "Copiii comandă lămpile, nu și încuietoarea ușii",
+      "open": "Cel mult un cod, acolo unde încuietoarea are unul"
+    },
+    "hours": {
+      "what": "Drepturi pentru anumite zile și ore",
+      "ours": "Cine face curat: doar marțea dimineața",
+      "closed": "Doar pentru oaspeți, în toată casa",
+      "open": "Doar coduri de ușă la încuietorile Matter"
+    },
+    "groups": {
+      "what": "Grupuri și subgrupuri de persoane, cu drepturi moștenite",
+      "ours": "Oaspeții de weekend au drepturile tuturor oaspeților, plus altele",
+      "closed": "Patru roluri fixe"
+    },
+    "places": {
+      "what": "Harta persoanelor nu lasă urme",
+      "ours": "Se ține minte doar ultimul loc, nu se salvează niciodată",
+      "closed": "Fără hartă; telefonul spune doar dacă ești acasă sau plecat",
+      "open": "Păstrate acasă, dar rămân {days} zile în istoric"
+    },
+    "unlock": {
+      "what": "Descuierea ușii când ajunge cineva acasă",
+      "ours": "Întreabă persoana care sosește; nimic nu se deschide fără acordul ei",
+      "closed": "Întrebarea o construiești tu",
+      "open": "Un șablon pentru întrebare; restul îl construiești tu"
+    },
+    "homes": {
+      "what": "Treci de la o casă la alta în aplicație",
+      "ours": "Controlezi biroul, casa de vacanță sau apartamentul părinților; până la {homes} de case apropiate pot împărți un singur hub",
+      "closed": "Da, dar fiecare casă cere propriul hub sau propria licență",
+      "open": "Da, în aplicația pentru telefon; fiecare casă cere propria instalare"
+    },
+    "flats": {
+      "what": "Un bloc de apartamente",
+      "ours": "Locatari noi, locatari care pleacă și dispozitive comune pentru tot blocul"
+    },
+    "linked": {
+      "what": "Case care împart dispozitivele alese de tine",
+      "ours": "Live, cu drepturile pe care le dai celeilalte case",
+      "closed": "Între propriile huburi, cu mai puține funcții",
+      "open": "Prin MQTT, configurat într-un fișier text"
+    },
+    "replace": {
+      "what": "Înlocuiește un dispozitiv stricat cu unul nou",
+      "ours": "Cel nou preia numele, camera, regulile, ecranele și istoricul",
+      "closed": "Doar dispozitive Zigbee de același model",
+      "open": "Automat pentru o singură familie de dispozitive, manual pentru rest"
+    },
+    "networks": {
+      "what": "Până la {networks} rețele Zigbee în același timp",
+      "ours": "Fiecare cu propriul radio, de exemplu câte una pe etaj",
+      "closed": "Una",
+      "open": "Una inclusă; celelalte cer servere în plus"
+    },
+    "takeover": {
+      "what": "Adu o rețea Zigbee din alt sistem, fără o nouă asociere",
+      "ours": "Direct de pe stickul radio sau dintr-un backup al vechiului sistem",
+      "closed": "Doar de pe un hub mai vechi de aceeași marcă",
+      "open": "Doar dintr-un backup făcut chiar de el"
+    },
+    "netmap": {
+      "what": "Vezi cum este legată rețeaua radio",
+      "ours": "Zigbee și Thread, pe planul locuinței",
+      "closed": "Un tabel în instrumentele pentru programatori",
+      "open": "Zigbee și Z-Wave, ca diagramă"
+    },
+    "describe": {
+      "what": "Adaugă un dispozitiv necunoscut fără să programezi",
+      "ours": "HTTP, MQTT sau Modbus, într-un editor care testează direct pe dispozitiv",
+      "closed": "Doar dispozitive generice Zigbee și Z-Wave",
+      "open": "MQTT în aplicație; HTTP și Modbus într-un fișier text"
+    },
+    "silent": {
+      "what": "Ajutor când un dispozitiv nu mai răspunde",
+      "ours": "Pași ghidați sau o listă cu ce e de verificat",
+      "closed": "Te avertizează; repararea o pornești tu",
+      "open": "Arată motivul și de când"
+    },
+    "undo": {
+      "what": "Anularea schimbărilor",
+      "ours": "Cele mai multe schimbări aduse casei, până la un an în urmă",
+      "closed": "Doar cât timp editorul este deschis",
+      "open": "Doar cât timp editorul este deschis"
+    },
+    "crash": {
+      "what": "O integrare care cade nu oprește restul",
+      "ours": "Fiecare rulează separat și este repornită",
+      "closed": "Fiecare aplicație rulează separat",
+      "open": "Cele mai multe erori sunt izolate, dar integrările împart același proces"
+    },
+    "backup": {
+      "what": "Un backup gratuit cu tot cu rețelele radio",
+      "ours": "O apăsare, un fișier",
+      "closed": "Manual, prin USB; cele din fiecare noapte costă în plus",
+      "open": "Și Zigbee; stickul Z-Wave se salvează separat"
+    },
+    "updates": {
+      "what": "Actualizări doar când spui tu",
+      "ours": "Nimic nu se actualizează singur",
+      "closed": "Automate, până când oprești asta",
+      "open": "Da, în afară de o parte a sistemului care se actualizează singură"
+    },
+    "vpn": {
+      "what": "Ajungi la casa ta de oriunde, fără abonament",
+      "ours": "Tailscale, DNS dinamic sau propriul tău server WireGuard, configurate în aplicație",
+      "closed": "Prin cloudul producătorului",
+      "open": "DNS-ul dinamic este inclus, VPN-ul e un program în plus"
+    },
+    "aidraft": {
+      "what": "Regulile scrise de un AI așteaptă aprobarea ta",
+      "ours": "O schiță nu face nimic până nu o aprobi",
+      "closed": "Se aplică imediat",
+      "open": "Se aplică imediat"
+    },
+    "airights": {
+      "what": "Un asistent AI doar cu drepturile tale",
+      "ours": "Iar încuietorile, alarmele și ușile de garaj au nevoie de confirmarea ta",
+      "closed": "Conectat cu contul tău",
+      "open": "Îți verifică contul, dar cunoaște doar două niveluri"
+    },
+    "anylang": {
+      "what": "Scrie o integrare în orice limbaj de programare",
+      "ours": "Un program separat, în spatele unui protocol documentat",
+      "closed": "JavaScript, TypeScript sau Python",
+      "open": "Python; alte limbaje prin MQTT sau API"
+    },
+    "openapi": {
+      "what": "API-ul ca fișier OpenAPI",
+      "ours": "Verificat pe programul în funcțiune",
+      "closed": "Documentat, într-un format propriu"
+    },
+    "cards": {
+      "what": "Carduri făcute de alții",
+      "ours": "Fiecare într-un cadru fără acces la altceva",
+      "closed": "Widgeturi din magazinul lui de aplicații",
+      "open": "Rulează cu acces complet la pagină"
+    }
+  },
+  "how": {
+    "eyebrow": "Cum am comparat",
+    "title": "Ce am luat în calcul și ce nu.",
+    "one": {
+      "title": "Câte un sistem tipic de fiecare fel",
+      "text": "Fiecare dintre celelalte două coloane descrie un sistem tipic pentru categoria sa, așa cum era pe {date}. Altele pot face mai mult sau mai puțin."
+    },
+    "addons": {
+      "title": "Doar ce este inclus",
+      "text": "Extensiile comunității pot umple unele goluri, la fiecare dintre sisteme. Nu sunt luate în calcul."
+    },
+    "doubt": {
+      "title": "La îndoială, în favoarea celorlalte",
+      "text": "Acolo unde un marcaj putea fi înțeles în două feluri, celălalt sistem l-a primit pe cel mai bun."
+    },
+    "off": {
+      "title": "Unele lucruri te așteaptă pe tine",
+      "text": "O parte din ce include {product}, cum ar fi chatul și pagina Energie, este oprită până o pornești tu."
+    },
+    "wrong": "Ceva de aici este greșit sau nu mai este actual? [Spune-ne pe GitHub](github)."
+  }
+}

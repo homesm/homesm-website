@@ -1,0 +1,416 @@
+{
+  "meta": {
+    "title": "Funkciók",
+    "description": "Mit csinál a HomeSM egy otthonban: látod és vezérled, automatizálod, kérdezhetsz róla egy MI-asszisztenst, megosztod benne a család napját, látod, hová megy az energia, és bárhonnan eléred."
+  },
+  "hero": {
+    "eyebrow": "Funkciók",
+    "title": "Ami egy otthonnak kell, felesleg nélkül.",
+    "lead": "Lásd és vezéreld minden szobádat, automatizáld olvasható szabályokkal, és kérdezd róla az MI-asszisztensedet. Oszd meg a naptárat, a listákat és a chatet mindenkivel, aki ott él, és lásd, hová megy az energiád.",
+    "alt": "Egy szoba a HomeSM-ben: a hangulatai, a napot követő világítás és az eszközei kártyákként."
+  },
+  "nav": {
+    "label": "Funkciócsoportok"
+  },
+  "see": {
+    "name": "Látás és vezérlés",
+    "title": "Az egész otthonod egy nyugodt képernyőn.",
+    "lead": "A szobák és az eszközök csatlakozáskor megjelennek, ugyanolyan egyszerű elrendezésben laptopon, telefonon vagy a falon lévő tableten. Minden beállítás egy kapcsolónyira van.",
+    "alt": "A HomeSM kezdőképernyője telefonon, egy tó fotója fölött: ki van otthon, a bejárati ajtó kamerája, egy lámpa, a zár és a zene.",
+    "items": {
+      "home": {
+        "name": "Kezdőképernyő, amely magától felépül",
+        "text": "A szobák és az eszközök maguktól megtalálják a helyüket. Tűzd ki, amit a legtöbbet használsz, és rejtsd el, amihez sosem nyúlsz.",
+        "tech": "A képernyő az otthonból áll össze; mindenki csak a saját módosításait tárolja, minden képernyőfajtához: telefon, széles képernyő és fali panel. A további beállítások kapcsolója minden beállítást megmutat, és semmit sem változtat azon, amit valaki megtehet."
+      },
+      "look": {
+        "name": "A saját stílusod",
+        "text": "Válassz egy témát, és tegyél egy fotót a kezdőképernyőd mögé. Tedd a lámpákat és a redőnyöket annak a szobának a fotójára, ahol vannak.",
+        "tech": "Mindenki maga választ kész témát, kiemelőszínt, világos vagy sötét módot, és képet a kezdőképernyő vagy egy oldal mögé. A képkártyán az eszközök, az értékek és a gombok ott vannak, ahová teszed őket. A böngésző minden képet lekicsinyít, az otthonod pedig megőrzi."
+      },
+      "attention": {
+        "name": "Elsőként az, ami rád vár",
+        "text": "A víz, a füst, egy merülő elem vagy egy elhallgatott érzékelő a kezdőképernyő tetején jelenik meg.",
+        "tech": "Sáv a kezdőképernyő felett, csak addig, amíg valami nincs rendben: riasztás, ha megszólal a riasztó, vagy vizet, füstöt vagy szén-monoxidot észlel; figyelmeztetés a néma eszközökre, a merülő elemekre és a sikertelen szabályokra."
+      },
+      "rooms": {
+        "name": "Szobák és eszközök",
+        "text": "Minden szoba összegyűjti a lámpáit, redőnyeit és klímáját. Minden eszköz megmutatja, mire képes, minden gyártónál ugyanúgy.",
+        "tech": "Minden eszközt típusos képességek írnak le, amelyek a Matter jelentéseit követik. Egy érték hordozza a mértékegységét, az idejét és a minőségét."
+      },
+      "plan": {
+        "name": "Alaprajz",
+        "text": "Rajzold meg egyszer a szinteket. A lámpák világítanak az alaprajzon, az ajtók, ablakok és redőnyök pedig a valódiakkal együtt mozognak.",
+        "tech": "A szinteket a böngészőben rajzolod meg, és az otthonodban tárolódnak. Az alaprajzon a hálózatok nézete megmutatja, hogyan érik el egymást a Zigbee-, Z-Wave-, Thread-, Bluetooth- és Wi-Fi-eszközök. Radaros érzékelővel az alaprajz azt is mutatja, hol van valaki a szobában, csak élőben."
+      },
+      "weather": {
+        "name": "Az időjárás és a közelgő eső",
+        "text": "Az előrejelzés a kezdőképernyőn van, és egy térkép mutatja az esőt az otthonod körül, ahol egy meteorológiai szolgálat kínálja.",
+        "tech": "Az előrejelzés a MET Norway adataiból jön. Az esőradar mindig egy nemzeti meteorológiai szolgálat sajátja, köztük Németországé, Szlovéniáé, az USA-é és Kanadáé; egy szabály felhasználhatja, hogy esik-e, és milyen messze van a legközelebbi eső."
+      },
+      "panel": {
+        "name": "Tablet a falon",
+        "text": "Bármely tablet fali panellé válik a böngészőjében: nagyobb gombok, menük nélkül, és az oldal éjjel elsötétül. A konyhában mutathatja a családi naptárat. Amíg senki sem érinti, mutathatja az otthonod fotóit.",
+        "tech": "Nyisd meg az otthonod címét a végére írt {code} paraméterrel, vagy válaszd a „Legyen ez fali panel” lehetőséget az adott böngésző beállításaiban. Indulhat a kezdőképernyővel, egy oldallal, az alaprajzzal, a családi naptárral, a Gyerekek nézettel vagy az Energia oldallal. Azt, hogy a képernyő bekapcsolva maradjon, magán a tableten állítsd be. A kilépéshez tartsd nyomva két másodpercig a sarokban lévő lakatot."
+      },
+      "phone": {
+        "name": "Telefonra tervezve",
+        "text": "Minden képernyő elsősorban telefonon működik, a böngészőben, ami már megvan. Az androidos alkalmazás jelszó nélkül megnyitja az otthonodat, ha egyszer beolvastál egy kódot.",
+        "tech": "A webes alkalmazás elsőként kis képernyőkre készül, világos vagy sötét, ahogy az eszközöd is, nagy érintési felületekkel, billentyűzethez és képernyőolvasóhoz is, és nyugton marad, ha az eszközöd kevesebb mozgást kér."
+      }
+    }
+  },
+  "automate": {
+    "name": "Automatizálás",
+    "title": "Szabályok, amelyeket elolvashatsz, és még futás előtt megbízhatsz bennük.",
+    "lead": "Közérthető kártyákkal mondd meg, mi történjen. A HomeSM mentéskor ellenőrzi a szabályt, kipróbálhatod a tegnapi napon, és minden futásról megmondja, miért azt tette, amit tett.",
+    "tabs": {
+      "label": "Egy szabály, két nézet",
+      "cards": "Kártyák",
+      "flow": "Folyamat"
+    },
+    "alt": {
+      "cards": "Egy szabály a szerkesztő egyszerű nézetében: ha az előszobai mozgásérzékelő észlel valakit, az előszobai lámpa 70 százalékra áll.",
+      "flow": "Ugyanez a szabály folyamatként: a kiváltó esemény és a lépés vonallal összekötve, mellettük a hozzáadható lépések listája."
+    },
+    "items": {
+      "cards": {
+        "name": "Szabályok közérthető kártyákból",
+        "text": "Ha történik valami, csak ha a feltétel teljesül, akkor csináld ezt. Nincs kód, és nem kell szkriptnyelvet tanulni.",
+        "tech": "A szabály kiváltó eseményekből, feltételekből, lépésekből és egy módból álló típusos dokumentum, amelyet JSON Schema ír le. A szerkesztő ugyanazt a szabályt négyféleképpen mutatja: egyszerű, haladó, szöveges és folyamat nézetben. Egy másik szolgáltatásból érkező webes kérés is elindíthat egy szabályt."
+      },
+      "checked": {
+        "name": "Mentéskor ellenőrizve",
+        "text": "A működésképtelen szabályt a rendszer még az első futás előtt elutasítja, és minden hibát egyszerre látsz.",
+        "tech": "A kifejezések típusát és mértékegységét mentéskor ellenőrzi; a válasz minden hibát megnevez, nem csak az elsőt."
+      },
+      "replay": {
+        "name": "Kipróbálva a tegnapi napon",
+        "text": "Próbálj ki egy szabályt kitalált értékekkel, vagy játszd le újra korábbi napokon, mielőtt megbízol benne.",
+        "tech": "A próbafuttatás kitalált értékekkel és kimenetekkel dolgozik, és semmit sem küld el; az újrajátszás a rögzített előzményeken futtatja a szabályt."
+      },
+      "why": {
+        "name": "Minden futás megmagyarázva",
+        "text": "Minden futás megmutatja, mi indította, és hogyan válaszoltak az egyes eszközök. Bármelyik eszköztől megkérdezheted, miért változott meg.",
+        "tech": "Minden futás nyomot hagy, és az otthon minden változása hordozza az okát, így az otthon tevékenységnaplója megmondja, miért."
+      },
+      "hunches": {
+        "name": "Szabályok, amelyeket ő javasol",
+        "text": "A HomeSM észreveszi, mit csinálsz minden este, és felajánlja, hogy szabályt készít belőle.",
+        "tech": "Otthon számolja ki, éjszakánként egyszer, abból, ami az elmúlt két hétben történt: nincs benne MI, és semmi sem hagyja el a hubot. Egy javaslat semmit sem tesz, amíg szabályt nem készítesz belőle."
+      },
+      "health": {
+        "name": "Szabályok, amelyekre rá kell nézni",
+        "text": "A HomeSM szól, ha egy szabály már nem működik, vagy ha két szabály ugyanazon a lámpán vitatkozik.",
+        "tech": "Egy lista megnevez minden gondban lévő szabályt, és azt is, mi a baj: egy eltűnt eszköz, sikertelen futások, egy önmagát indító szabály, két szabály, amely egymással szemben állítgat egy eszközt."
+      },
+      "scenes": {
+        "name": "Jelenetek, módok és a napot követő fény",
+        "text": "Egy koppintás a filmes estéhez. Otthon, Távol, Éjszaka és Szabadság mód. A napot követő fény, és éjjel csendes órák.",
+        "tech": "Jelenetek és szobahangulatok; egyetlen otthoni mód, amelyet minden szabály olvashat, és amely abból áll össze, hogy ki van otthon; adaptív világítás, valamint mozgás és fényerő szerinti világítás; csendes órák, amelyek éjjel tompítják és szelídítik a szabályok működését. Segédek időzítőkhöz, számlálókhoz, heti ütemezésekhez, képletekhez, statisztikákhoz, valamint munkanapokhoz az ünnepnapokkal."
+      },
+      "speak": {
+        "name": "Zene, rádió és egy hang",
+        "text": "Játssz le egy rádióadót vagy a NAS-odon lévő zenét, és mondja be egy hangszóró, hogy kész a mosás.",
+        "tech": "Rádióadók és UPnP-s médiatárak (NAS, Plex, Jellyfin) Sonoson, Chromecaston és más lejátszókon. Egy szabály egyik lépése kimond egy mondatot a hangszóróidon, az ElevenLabs egyik hangján, a saját kulcsoddal."
+      }
+    }
+  },
+  "ai": {
+    "name": "MI-vel",
+    "title": "Kezdettől fogva MI-re tervezve.",
+    "lead": "Kérdezz az otthonodról a saját szavaiddal, MI-asszisztenseken keresztül, például a {claude} segítségével. A te jogosultságaiddal járnak el, és semmi többel, a HomeSM-ben futó helyi MCP-szerveren keresztül, a saját otthonodban. A szerver jelenleg tesztelés alatt áll.",
+    "items": {
+      "rights": {
+        "name": "A te szavaid, a te jogosultságaid",
+        "text": "Az asszisztens csak azt látja és teszi, amit te láthatsz és tehetsz. Egy vendég asszisztense vendégként látja az otthont.",
+        "tech": "Az MCP-szerver helyi: a HomeSM része, és az otthoni hálózatodon válaszol, {transport} felett, ezen a címen: {code}, a Beállítások menüben létrehozott tokennel. Az internet felé nem nyitott. Mindent, amit egy asszisztens tesz, az asszisztens nevén rögzít a rendszer, annak a személynek, aki bármikor visszavonhatja a hozzáférését. Az eszközök az [MCP-szerződésben](mcp) vannak."
+      },
+      "confirm": {
+        "name": "A zárakhoz, a riasztóhoz és a garázshoz a te megerősítésed kell",
+        "text": "Egy asszisztens nem nyithat ki ajtót, nem kapcsolhatja ki a riasztót, és nem mozgathatja a garázskaput, amíg meg nem erősíted.",
+        "tech": "A védett típusoknak (zárak, riasztók, garázskapuk és kapuk) küldött parancsokhoz a személy megerősítése kell. Az az asszisztens, amely nem tud kérdezni, elutasítást kap, és az a parancs is, amelyet a személy nem küldhet."
+      },
+      "drafts": {
+        "name": "Szabálytervezetek jóváhagyásra",
+        "text": "Egy asszisztens megírhatja egy szabály, rutin vagy jelenet tervezetét. Semmit sem tesz, amíg egy ember jóvá nem hagyja.",
+        "tech": "A tervezetet a rendszer úgy ellenőrzi, mint bármely szabályt, és a szerkesztőben várakozik. Csak ember kapcsolhatja be."
+      },
+      "step": {
+        "name": "MI mint egy szabály lépése",
+        "text": "Egy szabály az egyik lépéseként kérdést tehet fel egy MI-modellnek, a Claude-nak vagy a Gemininek, a saját kulcsoddal.",
+        "tech": "A lépés elküldi a kérdést és az általad választott értékeket a modellnek, a saját kulcsoddal."
+      },
+      "typed": {
+        "name": "Otthon, amelyet egy modell megért",
+        "text": "Minden eszköznek, szobának és értéknek típusa van, így a modell a típusokból olvassa ki az otthonodat, nem csak a nevekből.",
+        "tech": "Az eszközöket a képességeik és a fajtájuk írja le, a szabályok formátuma pedig egy eszköz, amelyet az asszisztens elolvas. A programok ugyanezt az OpenAPI-szerződésen keresztül kapják meg."
+      },
+      "develop": {
+        "name": "Nyitott az MI-vel végzett fejlesztésre",
+        "text": "Maga a HomeSM is nyitott az MI-vel végzett fejlesztésre: egy MI-alapú programozóeszköz világos szerződéseket, dokumentumokat és ellenőrzéseket talál, amelyekkel dolgozhat.",
+        "tech": "Minden interfésznek géppel olvasható szerződése van, ellenőrzött példákkal, a tároló elmondja a programozó asszisztensnek a projekt szabályait, és egyetlen parancs lefuttat minden ellenőrzést, mielőtt egy változtatás bekerül a kódba."
+      }
+    }
+  },
+  "family": {
+    "name": "Családi élet",
+    "title": "A családod napja, egy alkalmazásban.",
+    "lead": "Naptár mindenkinek, közös listák, chat és egy gyerekeknek készült nézet, a lámpák és a fűtés mellett. Mindenki azt látja, ami az övé.",
+    "alt": "A család hete a naptárban: minden naptár a saját színében, és minden eseménynél látszik, kié.",
+    "items": {
+      "calendar": {
+        "name": "Családi naptár",
+        "text": "Mindenki eseményei egy helyen, a napi nézettől a haviig, egy androidos telefon saját naptáralkalmazásában is. Lásd, ha valakinek két eseménye ütközik, és milyen idő lesz ott, ahol egy esemény zajlik.",
+        "tech": "Nap, Hét, Hónap és Közelgő nézet, valamint naptárcsoportok, például Család vagy Én. Egy eseményt egyetlen sorban is beírhatsz, például így: Úszás @Amy péntek 17:00 hetente. A HomeSM-ben tárolt naptárak, amelyeket egy Mac, a Thunderbird és az Android a DAVx5-tel a saját alkalmazásában mutat és módosít; bármely CalDAV-szerverrel mindkét irányban szinkronban tartott naptárak, és megosztási hivatkozásukról beolvasott naptárak; ünnepnapok és iskolai szünetek; emlékeztetők. Fali panelen ez a család táblája: legfeljebb hét nap, a mai házimunkákkal. Az ütközést megjelöli és figyelmeztet rá, de sosem akadályozza meg. Az időjárás a MET Norway adataiból jön, nagyjából kilenc napra előre: csak a hely hagyja el az otthont, nagyjából egy kilométerre kerekítve. Egy esemény elindíthat egy szabályt, egy szabály pedig hozzáadhat eseményt."
+      },
+      "kids": {
+        "name": "Gyerekeknek készült nézet",
+        "text": "Nagy képek és kevés szó: a nap mint egy út, mi zajlik most és mi következik, csillagot érő feladatok, és hányat kell még aludni a születésnapig.",
+        "tech": "Egy gyereknek alapból a Gyerekek nézet indul, és egy fali panel is indulhat ezzel: a most zajló esemény egy telítődő gyűrűben, mit vigyen magával rá, a hét napbuborékokként, házimunkák a listákról csillagokért, négy kívánság, és „Olvasd fel” a böngészőn vagy az otthon egyik hangszóróján keresztül."
+      },
+      "chat": {
+        "name": "Chat a családdal és az otthonnal",
+        "text": "Beszélgess mindenkivel otthon, és ossz meg képeket. Kívánj jó éjszakát az otthonnak, és megteszi, amit kiválasztottál, majd válaszol.",
+        "tech": "Családi, csoportos és kettesben folyó beszélgetések, a saját hubodon tárolva; még egy rendszergazda sem nyithat meg olyat, amelyben nincs benne. Egy szabály meghallja, amit az otthonnak mondanak, és válaszol rá, gombokkal, és megvárja a választ."
+      },
+      "lists": {
+        "name": "Közös listák",
+        "text": "Bevásárló-, teendő- és házimunkalisták az egész háztartásnak. Jelezd, hogy vásárolni mész, és a család hozzáírja, ami kell, amíg a boltban vagy.",
+        "tech": "Írd be, hogy Tej, 2 l, és a mennyiség már be is van állítva. Szakaszok a boltod sorrendjében, fényképek, sablonok, felváltva végzett feladatok, ismétlések, emlékeztetők és jutalmak, és hogy ki mit adott hozzá."
+      },
+      "alarm": {
+        "name": "Ébresztő, amely ismeri a napodat",
+        "text": "Korábban ébreszt, ha az első eseményed korán van, és kihagyja a szabadnapokat. Az otthon is felébredhet veled: a lámpák lassan felkapcsolnak, és felmennek a redőnyök.",
+        "tech": "Időpont a hét minden napjára; korábban szól korai eseményeknél, alapból 45 perccel az első előtt, de sosem 05:30 előtt; kihagyja az ünnepnapokat, a szabadnapokat és a szabadságokat. Az ébresztő egy riasztás Szundi és Leállítás gombbal a személy telefonján, megnyitott böngészőiben és fali panelén, és a csendes órák sosem tartják vissza. A kész „Ébredj az otthonnal” szabály meleg fehérből indulva fokozatosan felkapcsolja a lámpákat, felhúzza a redőnyöket, köszön egy hangszórón, és előre fűt."
+      }
+    }
+  },
+  "energy": {
+    "name": "Energia",
+    "title": "Lásd, hová megy az energiád.",
+    "lead": "Áram, gáz és víz, és ha van, a napelem és az akkumulátor is: mennyit fogyasztott az egyes szoba és eszköz, mi van mindig bekapcsolva, és melyek a mosógép legjobb órái.",
+    "alt": "Az Energia oldal: honnan jött és hová ment egy nap energiája.",
+    "items": {
+      "flow": {
+        "name": "Honnan jött, hová ment",
+        "text": "Az egész nap egy képen: be a hálózatból, a napelemekből és az akkumulátorból, ki a szobákba és az eszközökhöz.",
+        "tech": "Az Energia oldalnak van egy Áttekintés lapja, valamint Áram, Szobák, Gáz, Víz és Most lapja, napi, heti, havi, éves vagy elszámolási időszakos bontásban, összevetve az előző időszakkal és a tavalyi évvel. Minden nap összesítése örökre megmarad, a hálózat alacsony szén-dioxid-kibocsátású részarányával együtt. Egy fali panel ezen az oldalon is indulhat."
+      },
+      "prices": {
+        "name": "A saját áraiddal",
+        "text": "Mennyit fogyasztott az egyes eszköz és szoba, és mennyibe került ez a tarifád szerint.",
+        "tech": "Tarifák otthononként, áramra, betáplálásra, gázra, vízre és hőre: fix, napszak szerinti, vagy negyedórás árak országonkénti előbeállításokkal, alapdíjak és teljesítménydíjak. A mérőkről egyszer megkérdezi, mit mérnek. Hozd be a szolgáltatód fájlját, ellenőrizz egy villanyszámlát, és ments el bármely időszakot CSV-ként."
+      },
+      "solar": {
+        "name": "Napelem és akkumulátor",
+        "text": "Napelemek és otthoni akkumulátor ugyanazon a képen, és hogy az egyes eszközök fogyasztásában mekkora volt a napenergia aránya.",
+        "tech": "Napelemes inverterek és akkumulátorok: SMA, SolarEdge, KOSTAL és mások SunSpecen keresztül, Fronius, Tesla Powerwall 2 és Powerwall+, Huawei és Sungrow; erkélyes napelemek OpenDTU-val, okosmérők a P1-portjukon, valamint Shelly-, ESPHome-, MQTT-, Z-Wave- és Matter-mérők. Az akkumulátor energiamixe napokon át megmarad, így a tárolt napenergia napenergia marad. Többletenergia-kezelő, és a hőszivattyú COP-értéke."
+      },
+      "alerts": {
+        "name": "Időben értesülsz",
+        "text": "Értesítés, ha valami bekapcsolva maradt, egy mérő elhallgat, folyamatosan folyik a víz, vagy egy nap fogyasztása jóval a szokásos felett van.",
+        "tech": "Az otthon Energia eszközének kész riasztásai vannak, mindegyik akkor kapcsol be, ha te választod: bekapcsolva maradt, néma mérő, jóval a szokásos felett, ár, folyó víz, költségkeret, teljesítménykorlát és fázisok. A mindig bekapcsolt fogyasztókat és az állandó teljesítményfelvételt magától megtalálja."
+      },
+      "family": {
+        "name": "Az egész család segít",
+        "text": "A ma esti terv megnevezi a legjobb órákat a mosógépnek, a mosogatógépnek és a szárítónak, a gyerekek pedig csillagokért vadásznak arra, ami mindig be van kapcsolva.",
+        "tech": "Heti egysoros összefoglaló és havi levél; célok és költségkeretek, elszámolási időszakonként egy emlékeztetővel; áramvadászat a csapat csillagaival; lekapcsolási óra a háztartásnak; közös napelem egy társasházban, megadott felosztási kulcs szerint."
+      }
+    }
+  },
+  "remember": {
+    "name": "Emlékezés",
+    "title": "Mi történt, és mennyit fogyasztott.",
+    "lead": "A HomeSM megőrzi az otthonod történetét: minden mérést diagramként, és minden változás nyilvántartását, visszaúttal.",
+    "alt": "Egy klímaérzékelő oldala: a jelenlegi hőmérséklet és páratartalom, és egy nap hőmérséklete diagramon.",
+    "items": {
+      "history": {
+        "name": "Előzmények és diagramok",
+        "text": "Nézd meg bármely mérést egy napra, egy hétre vagy egy hónapra, áttekinthető diagramon.",
+        "tech": "A mintákat és az ötperces statisztikákat tíz napig őrzi, az óránkénti statisztikákat korlátlanul. A mérések egy saját, 1-es, 2-es vagy 3-as verziójú InfluxDB-be is másolhatók, olyan eszközökhöz, mint a Grafana."
+      },
+      "undo": {
+        "name": "Visszavonható változtatások",
+        "text": "A beállításaid legtöbb változtatása visszavonható, így visszaléphetsz, ha valami nem stimmel.",
+        "tech": "A konfiguráció verziózott: egy évnyi változtatás, mindegyik egy koppintással visszavonható. Egy eltávolított eszköz vagy személy így nem jön vissza. A szabályok megőrzik a mentett verzióikat."
+      }
+    }
+  },
+  "together": {
+    "name": "Közös élet",
+    "title": "Mindenkinek, aki ott él.",
+    "lead": "Mindenki úgy látja az otthont, ahogy kell. Egy vendég egy szobát kap, a gyerek nem nyithatja ki a bejárati ajtót, és mindenkinek saját menüje van.",
+    "alt": "Egy személy oldala: otthon van, mióta meghallotta a rendszer az iskolatáskájában lévő címkét, honnan tudja ezt a HomeSM, ki láthatja, és a csoportok.",
+    "items": {
+      "people": {
+        "name": "Lakók, csoportok és vendégek",
+        "text": "Adj jogosultságokat minden személynek, csoportnak vagy vendégnek szobánként és eszközönként, az általad választott órákra.",
+        "tech": "Szobánkénti és eszközönkénti jogosultságok az egyetlen parancsúton; csoportok a csoportokon belül; órák, amikor a jogosultságok érvényesek; csak az otthoni hálózat; bejelentkezés második lépéssel, hitelesítő alkalmazásból."
+      },
+      "presence": {
+        "name": "Ki van otthon, és hol",
+        "text": "A HomeSM a telefonokból és a címkékből tudja, ki van otthon, és mindenki maga dönti el, hogy kövesse-e őt. Mindenki megoszthatja a telefonjáról, hol van, és a térkép olyan helyekkel együtt mutatja őket, mint a munkahely vagy az iskola.",
+        "tech": "Jelenlét a Wi-Fi-n lévő telefonokból (Linuxon és SMHUB-on), Bluetooth-címkékből és a router által látott eszközökből. Aki kikapcsolja a sajátját, azt csak ő kapcsolhatja vissza. Ha egy szabály érkezéskor kinyitja az ajtót, a telefonod előbb megkérdez. A zónák helyek körüli körök, és csak a legutóbbi helyet őrzi meg, a memóriában: a HomeSM soha nem tárol helyet a térképen. A telefon csak az otthon biztonságos címén osztja meg a helyét, például a Remote Linkén."
+      },
+      "menu": {
+        "name": "Saját menü",
+        "text": "Tedd előre, amit a legtöbbet használsz, külön menüvel a telefonra, a tabletre és a számítógépre.",
+        "tech": "Mindenkit minden böngészőbe követ a saját sorrendje és elemválasztása. A rendszergazdák döntik el, mi lehet az egyes menükben, mindenkinek vagy egy személynek; a jogosultságok a Lakók oldalon maradnak, és a menüből kihagyott oldal a címéről továbbra is megnyílik."
+      },
+      "notify": {
+        "name": "Értesítések",
+        "text": "Riasztások a megnyitott alkalmazásban, az androidos alkalmazásban, egy csevegőalkalmazásban vagy e-mailben, a megfelelő személynek, fényképpel, ha segít.",
+        "tech": "A böngésző, amíg a HomeSM meg van nyitva benne, az androidos alkalmazás válaszgombokkal, a Telegram saját szavakkal, amelyek rutinokat indítanak, a Slack, a Microsoft Teams, az Element, e-mail, ntfy, Pushover, webes kérés, és SMS, ahol az SMHUB-ban van modem, személyenként kiválasztva."
+      }
+    }
+  },
+  "connect": {
+    "name": "Csatlakoztatás",
+    "title": "Az eszközeid, bármilyen nyelvet beszélnek.",
+    "lead": "Rádiós hálózatok, Wi-Fi, kábelek és MQTT futnak egymás mellett egy otthonban. Egy második, ugyanolyan fajtájú hálózatot ugyanúgy adsz hozzá, mint az elsőt, saját rádión.",
+    "items": {
+      "several": {
+        "name": "Több hálózat egy fajtából",
+        "tech": "Minden hálózatnak saját rádiója, csatornája, kulcsai és mentése van."
+      },
+      "bring": {
+        "name": "Hozd magaddal a Zigbee-hálózatodat",
+        "text": "Zigbee2MQTT-ről váltasz, vagy olyan rádiód van, amelynek már van hálózata? A HomeSM átveszi a hálózatot, és az eszközeid párosítva maradnak.",
+        "tech": "Magából a rádióból, vagy a Zigbee2MQTT coordinator_backup.json fájljából. Ezután adj hozzá lámpákat Touchlinkkel vagy eszközöket telepítési kóddal, köss egy távirányítót közvetlenül egy lámpához, hozz létre csoportokat, keresd meg a legjobb csatornát, és ellenőrizd a hálózatot."
+      },
+      "replace": {
+        "name": "Elromlott eszköz cseréje",
+        "text": "Egy új konnektor vagy érzékelő átveszi a régi helyét, akkor is, ha más fajta: a neve, a szobája, a szabályai és az előzményei megmaradnak.",
+        "tech": "A csere előtt egy lista megmutatja, mi mindenben szerepel a régi eszköz, és hogy az új is tudja-e ugyanazt. A csak elhallgatott eszközt lépésről lépésre hozhatod vissza, mindennel, ami hozzá tartozott."
+      },
+      "guide": {
+        "name": "Lépésről lépésre végigvezet",
+        "text": "Mondd meg, hogyan csatlakozik egy eszköz, és a HomeSM megkeresi a hálózatodon, vagy megnyitja a párosítást, és végigvezet a többin.",
+        "tech": "Minden integrációnak saját, vezetett beállítása van az alkalmazásban. A csatlakozó eszköz nevet kap, bekerül egy szobába, és megjelenik a kezdőképernyőn."
+      },
+      "described": {
+        "name": "Kód nélkül leírt eszközök",
+        "text": "Adj hozzá egy egyszerű, HTTP-t, MQTT-t vagy Modbus TCP-t beszélő eszközt úgy, hogy egy fájlban leírod.",
+        "tech": "A leírás az eszköz értékeit és parancsait képességekhez rendeli, az alkalmazásban pedig szerkesztő és tesztelő van hozzá."
+      },
+      "integrations": {
+        "name": "Sok beépített integráció",
+        "text": "Eszközmárkák, média, hálózati eszközök és online szolgáltatások, mind egyetlen letöltésben.",
+        "tech": "Minden integráció a HomeSM egy modulja, és vele együtt kerül karbantartásra és frissítésre."
+      }
+    }
+  },
+  "homes": {
+    "name": "Sok otthon",
+    "title": "Egy alkalmazás minden otthonhoz, amelyről gondoskodsz.",
+    "lead": "Egy ház a kerti lakásával, egy nyaraló, a szüleid lakása vagy egy egész épület: a HomeSM minden otthont külön tart, és egy helyről éred el mindet.",
+    "items": {
+      "several": {
+        "name": "Több otthon egy telepítésben",
+        "text": "Legfeljebb {homes} otthon osztozik egy HomeSM-en és a rádióin, mindegyik saját szobákkal, szabályokkal, lakókkal és időzónával.",
+        "tech": "Az otthonok egy magon belül elkülönülnek. Egy eszköz átkerülhet egyik otthonból a másikba, egy hálózat pedig minden otthont vagy csak a kiválasztottakat szolgálja ki."
+      },
+      "building": {
+        "name": "Társasház",
+        "text": "Egy rendszer egy egész épületnek. Minden lakás privát marad, a bejárat és a garázs közös.",
+        "tech": "Lakásokból és közös terekből álló telepítés, lakásonkénti tagokkal, beköltözési kódokkal, és kiköltözéssel, amely átadja a lakást."
+      },
+      "linked": {
+        "name": "Összekapcsolt otthonok",
+        "text": "Gondoskodj a szüleid lakásáról a saját otthonod alkalmazásából. Azt látod és vezérled, amit megosztanak, semmi többet.",
+        "tech": "A kapcsolat a másik otthon egyszer használatos kódjával jön létre, és egy otthonnak legfeljebb {links} kapcsolata lehet. Annak az otthonnak a kiválasztott eszközei ezután élőben megjelennek a tiédben, szabályokhoz, jelenetekhez és kártyákhoz.",
+        "lan": "A hálózatodon vagy VPN-en keresztül",
+        "relay": "A Remote Linken keresztül"
+      }
+    }
+  },
+  "remote": {
+    "name": "Bárhonnan",
+    "title": "Érd el az otthonodat távolról.",
+    "lead": "Használd a HomeSM-be épített Tailscale-t, egy saját WireGuard-szervert vagy a már meglévő VPN-edet. Vagy próbáld ki a Remote Linket, az egykattintásos kapcsolatot, amelyen még dolgozunk, de tesztelésre már elérhető. Ezek egyike sem igényel változtatást a routereden. A dinamikus DNS-hez, amellyel saját neved lehet, nyitott port kell.",
+    "more": "A Remote Linkről"
+  },
+  "trust": {
+    "name": "Megbízhatóság",
+    "title": "Magától is megy tovább.",
+    "lead": "Az otthonod a saját hardvereden fut, internet és fiók nélkül. Ha egy rész meghibásodik, magától újraindul, és egyetlen fájl visszahozza az otthonodat.",
+    "items": {
+      "offline": {
+        "name": "Internet nélkül is működik",
+        "text": "A lámpák, a szabályok és az alkalmazás internet nélkül is tovább működnek. Nincs szükség fiókra.",
+        "tech": "Elsősorban helyi: a HomeSM csak az általa megnevezett dolgokhoz kapcsolódik az internethez, például a frissítésekhez és a térképhez, és minden szabály jelzi, hogy kell-e neki internet."
+      },
+      "restart": {
+        "name": "A meghibásodott rész önállóan újraindul",
+        "text": "Minden eszközfajta külön program. Ha valamelyik leáll, újraindul, és az otthonod többi része tovább működik.",
+        "tech": "Minden modulnak saját memóriakorlátja van (Windowson nem), és egyre hosszabb szünet után indul újra; amelyik folyamatosan hibázik, azt a rendszer leállítja, és megnevezi a modulok oldalán. A mag csökkentett módban indul, ha normál módon nem tud elindulni."
+      },
+      "backup": {
+        "name": "Mentések a rádiós hálózatokkal együtt",
+        "text": "Egyetlen fájl tartalmazza az otthonodat, a Zigbee-hálózattal együtt. Állítsd vissza egy ugyanolyan fajtájú gépen, ugyanolyan típusú Zigbee-rádióval, és az eszközeid újrapárosítás nélkül követik.",
+        "tech": "Konzisztens másolat minden adatbázisról és minden modul adatairól, SHA-256 manifeszttel. Minden frissítés előtt mentés készül. Több otthon közül egy önmagában is visszaállítható vagy áthelyezhető. Visszaállítás után a Remote Linket és a párosított telefonokat újra csatlakoztatni kell; egy másik gépen a VPN-t és a kapcsolt naptárfiókokat is."
+      },
+      "path": {
+        "name": "Egyetlen út minden parancsnak",
+        "text": "Egy koppintás, egy szabály, egy asszisztens vagy egy másik program: minden parancs ugyanazon az ellenőrzésen megy át, hogy ki mit tehet.",
+        "tech": "A jogosultságok, a védett típusok és a csendes órák az egyetlen parancsúton ülnek, és minden parancs megőrzi, ki vagy mi küldte."
+      },
+      "updates": {
+        "name": "Frissítés, amikor te mondod",
+        "text": "A HomeSM szól, ha új verzió érhető el: milyen újdonságok vannak benne, mekkora a letöltés, és körülbelül mennyi ideig tart. Semmi sem települ, amíg meg nem nyomod a „Frissítés” gombot.",
+        "tech": "A HomeSM az utolsó megtekintés után 24 órával nézi meg újra a saját verziólistáját a GitHubon, és szól a rendszergazdáknak, ha új verzió van. A „Frissítés” gomb megnyomása után a fájlt csak a HomeSM saját tárolójából veszi, ellenőrzi az SHA-512 ellenőrzőösszegét, mentést készít az otthonról, telepíti az új verziót, és újraindul. Ez Linuxon, Dockerben, az SMHUB-on, Windowson és macOS-en ugyanígy működik; Androidon az alkalmazás töltődik le, és az Android telepítés előtt rákérdez."
+      },
+      "pq": {
+        "name": "Posztkvantum biztonsági intézkedések",
+        "text": "Ahol a HomeSM egy kapcsolat mindkét végét kezeli, ott egy klasszikus és egy posztkvantum módszer együtt védi, így egy támadónak mindkettőt fel kellene törnie.",
+        "tech": "Hibrid kulcscsere, X25519 és ML-KEM-768 (FIPS 203), az otthon és a Remote Link között, valamint a HomeSM alkalmazás és az otthon között; a Remote Linken keresztül az a böngésző is megkapja, amely felkínálja. A Beállítások menü minden bejelentkezett eszközről megmutatja, hogy a kívülről jövő kapcsolatai posztkvantum védelemmel futottak-e, és egyetlen kapcsolóval ez kötelezővé tehető. A böngésződ továbbra is klasszikus módon ellenőrzi az otthonod tanúsítványát, az eszközök megtartják a saját védelmüket, és ezt a kialakítást a HomeSM-en kívül még senki sem vizsgálta át."
+      }
+    }
+  },
+  "build": {
+    "name": "Építs rá",
+    "title": "Nyitott az általad írt programok előtt.",
+    "lead": "Mindent, amit az alkalmazás tud, egy program is meg tud tenni. A modulkészlettel egy saját modul olyan eszközöket is behozhat, amelyeket a HomeSM még nem ismer.",
+    "items": {
+      "api": {
+        "name": "Az API",
+        "text": "REST és élő események WebSocketen, így a saját programjaid olvashatják és vezérelhetik az otthont.",
+        "tech": "Az [OpenAPI-szerződés](api) az egyetlen hiteles forrás: ebből készülnek a webes alkalmazás típusai, és a mag minden válaszát ehhez tesztelik. Webhookkal bármely szolgáltatás elindíthat egy szabályt."
+      },
+      "kit": {
+        "name": "A modulkészlet",
+        "text": "Írj modult egy új eszközcsaládhoz Rustban, egy működő példát és annak tesztjeit tartalmazó sablonból.",
+        "tech": "A modul egy verziózott [JSON-RPC-szerződésen](modules) keresztül beszél a maggal, helyi socketen, és külön programként fut."
+      },
+      "market": {
+        "name": "A Piactér",
+        "text": "Alkalmazások, eszközleírások és szabályreceptek, a HomeSM-től és a közösségtől, az alkalmazás beállításaiból telepítve.",
+        "tech": "Az eszközleírások és a receptek adatok, soha nem kód. A Piactér alkalmazásai a szerzőjük saját GitHub-tárolójából származó programok, és külön folyamatként futnak, a HomeSM jogaival a gépen. Megosztani a Piactér megnyitásától lehet: űrlappal, és egy automatikus ellenőrzés dönt."
+      }
+    },
+    "licence": {
+      "closed": "A mag, a webes alkalmazás és a modulkészlet az első nyilvános kiadással {licence} licenc alatt nyílt forráskódként jelenik meg.",
+      "open": "A mag, a webes alkalmazás és a modulkészlet {licence} licenc alatt nyílt forráskódú."
+    }
+  },
+  "status": {
+    "eyebrow": "Állapot",
+    "title": "Hol tartunk",
+    "lead": "A HomeSM jelenlegi verziója: {version}. Nem minden része tart ugyanott, ezért itt láthatod, melyiktől mire számíthatsz.",
+    "part": {
+      "label": "A HomeSM részei, és hogy melyik hol tart",
+      "name": "Rész",
+      "stage": "Szakasz",
+      "means": "Mire számíthatsz",
+      "via": "{network}, {app} alkalmazással",
+      "core": "A mag: az alkalmazás, a szobák, a szabályok, a lakók, az előzmények és a mentések"
+    },
+    "means": {
+      "production": "Készen áll a mindennapi használatra.",
+      "candidate": "Teljes, és az utolsó teszteken esik át, mielőtt éles üzemre késznek számít. Azokon az eszközmodelleken, amelyeket még senki sem próbált ki, lehet még munka.",
+      "dev": "Működik, és azért van itt, hogy kipróbáld. Még változhat, és hibázhat is."
+    },
+    "unreleased": "Az első nyilvános kiadás előkészítés alatt áll."
+  }
+}

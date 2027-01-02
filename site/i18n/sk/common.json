@@ -1,0 +1,134 @@
+{
+  "site": {
+    "skip": "Preskočiť na obsah",
+    "title": "{page} · {product}",
+    "meaning": "Názov {product} znamená {name}."
+  },
+  "nav": {
+    "label": "Hlavné menu",
+    "menu": "Menu",
+    "home": "Úvod",
+    "features": "Funkcie",
+    "download": "Stiahnuť",
+    "marketplace": "Trhovisko",
+    "demo": "Živé demo",
+    "docs": "Dokumentácia",
+    "github": "HomeSM na GitHube",
+    "close": "Zavrieť menu"
+  },
+  "language": {
+    "menu": "Jazyk",
+    "offer": "Táto stránka je aj v slovenčine.",
+    "offerLink": "Čítať po slovensky",
+    "dismiss": "Nie, ďakujem"
+  },
+  "theme": {
+    "dark": "Tmavý motív"
+  },
+  "depth": {
+    "simple": "Jednoducho",
+    "technical": "Technicky",
+    "show": "Zobraziť:"
+  },
+  "status": {
+    "available": "Dostupné",
+    "ready": "Hotové",
+    "testing": "Teraz na testovanie",
+    "soon": "Čoskoro",
+    "planned": "Plánované"
+  },
+  "stage": {
+    "production": "Produkcia",
+    "candidate": "Kandidát na vydanie",
+    "dev": "Vývojová verzia"
+  },
+  "release": {
+    "ready": "HomeSM sa otvorí verejnosti prvým vydaním. Značka Hotové označuje, čo je preň už pripravené."
+  },
+  "cta": {
+    "tour": "Prehliadka aplikácie",
+    "demo": "Vyskúšať živé demo",
+    "download": "Stiahnuť",
+    "docs": "Čítať dokumentáciu",
+    "compare": "HomeSM v porovnaní s inými"
+  },
+  "close": {
+    "eyebrow": "Začnite",
+    "title": "Menej hardvéru. Viac domova.",
+    "lead": {
+      "soon": "Prezrite si aplikáciu už teraz. Živé demo a stiahnutie sa otvoria s prvým verejným vydaním.",
+      "demo": "Preklikajte si domácnosť v živom deme už teraz. Stiahnutie sa otvorí s prvým verejným vydaním.",
+      "release": "Prezrite si aplikáciu alebo nainštalujte HomeSM na počítač, ktorý už máte.",
+      "both": "Preklikajte si domácnosť v živom deme alebo nainštalujte HomeSM na počítač, ktorý už máte."
+    },
+    "story": "Príbeh HomeSM"
+  },
+  "hood": {
+    "label": "Pod kapotou"
+  },
+  "copy": {
+    "copy": "Kopírovať",
+    "copied": "Skopírované",
+    "failed": "Neskopírované"
+  },
+  "figure": {
+    "note": "Poznámka {mark}",
+    "about": "asi {value}",
+    "under": "menej ako {value}",
+    "plus": "{value}+"
+  },
+  "footer": {
+    "tagline": "Úsporná automatizácia domácnosti od HomeSM.",
+    "product": "Produkt",
+    "explore": "Preskúmať",
+    "project": "Projekt",
+    "features": "Funkcie",
+    "compare": "Porovnanie",
+    "download": "Stiahnuť",
+    "install": "Návod na inštaláciu",
+    "releases": "Poznámky k vydaniam",
+    "demo": "Živé demo",
+    "marketplace": "Trhovisko",
+    "docs": "Dokumentácia",
+    "remoteLink": "Remote Link",
+    "about": "O nás",
+    "github": "GitHub",
+    "provided": "{product} je nezávislý projekt s otvoreným zdrojovým kódom.",
+    "trademarks": "Názvy produktov sú ochranné známky ich vlastníkov. HomeSM s nimi nie je spojený ani nimi nie je podporovaný."
+  },
+  "art": {
+    "memory": {
+      "label": "Pamäť programov HomeSM vedľa seba: spolu asi {total} MB.",
+      "added": "Načítajú sa, len keď ich zapnete",
+      "running": "so spustenými hlavnými programami",
+      "mb": "{mb} MB"
+    },
+    "compare": {
+      "label": "HomeSM so spustenými hlavnými programami využíva asi {ours} MB. Typický otvorený systém automatizácie domácnosti vyžaduje počítač s {gb} GB alebo viac.",
+      "theirs": "Počítač, ktorý vyžaduje typický otvorený systém automatizácie domácnosti",
+      "theirsValue": "{gb} GB alebo viac"
+    },
+    "homes": {
+      "label": "Jedna aplikácia dosiahne na dve domácnosti a bytový dom. V prvej domácnosti bežia vedľa seba dve siete Zigbee a jedna sieť Z-Wave.",
+      "app": "Jedna aplikácia",
+      "home": "Domov",
+      "second": "Druhý domov",
+      "building": "Bytový dom"
+    },
+    "arch": {
+      "label": "Ako je HomeSM postavený: jadro drží model, pravidlá a oprávnenia. Webová aplikácia, API a webhooky komunikujú s ním. Každá rodina zariadení je samostatný modul, pripojený k jadru cez JSON-RPC na lokálnom sockete, a modul, ktorý spadne, sa sám reštartuje.",
+      "ui": "Webová aplikácia",
+      "uiNote": "na každej obrazovke",
+      "api": "API",
+      "webhooks": "pravidlo môže spustiť ktorákoľvek služba",
+      "core": "Jadro",
+      "model": "Model",
+      "rules": "Pravidlá",
+      "permissions": "Oprávnenia",
+      "contract": "JSON-RPC cez lokálny socket",
+      "restarting": "reštartuje sa",
+      "more": "Ďalšie moduly",
+      "restart": "Pád reštartuje len tú časť, nikdy celú domácnosť."
+    }
+  }
+}

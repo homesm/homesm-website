@@ -1,0 +1,134 @@
+{
+  "site": {
+    "skip": "本文へ移動",
+    "title": "{page} · {product}",
+    "meaning": "{product}は{name}の略です。"
+  },
+  "nav": {
+    "label": "メイン",
+    "menu": "メニュー",
+    "home": "ホーム",
+    "features": "機能",
+    "download": "ダウンロード",
+    "marketplace": "マーケットプレイス",
+    "demo": "ライブデモ",
+    "docs": "ドキュメント",
+    "github": "GitHubのHomeSM",
+    "close": "メニューを閉じる"
+  },
+  "language": {
+    "menu": "言語",
+    "offer": "このページは日本語でもご覧いただけます。",
+    "offerLink": "日本語で読む",
+    "dismiss": "いいえ、結構です"
+  },
+  "theme": {
+    "dark": "ダークテーマ"
+  },
+  "depth": {
+    "simple": "シンプル",
+    "technical": "テクニカル",
+    "show": "表示："
+  },
+  "status": {
+    "available": "提供中",
+    "ready": "準備完了",
+    "testing": "テスト提供中",
+    "soon": "近日公開",
+    "planned": "予定"
+  },
+  "stage": {
+    "production": "正式版",
+    "candidate": "リリース候補版",
+    "dev": "開発版"
+  },
+  "release": {
+    "ready": "HomeSMは最初の公開リリースで一般公開されます。「準備完了」は、そのために完成しているものを示します。"
+  },
+  "cta": {
+    "tour": "ツアーを見る",
+    "demo": "ライブデモを試す",
+    "download": "ダウンロード",
+    "docs": "ドキュメントを読む",
+    "compare": "HomeSMをほかと比べる"
+  },
+  "close": {
+    "eyebrow": "はじめよう",
+    "title": "機器は少なく、暮らしは豊かに。",
+    "lead": {
+      "soon": "今すぐアプリのツアーをご覧ください。ライブデモとダウンロードは、最初の公開リリースとともに始まります。",
+      "demo": "今すぐライブデモで家の中を見て回れます。ダウンロードは、最初の公開リリースとともに始まります。",
+      "release": "アプリのツアーを見るか、お手持ちのコンピューターにHomeSMを入れてみてください。",
+      "both": "ライブデモで家の中を見て回るか、お手持ちのコンピューターにHomeSMを入れてみてください。"
+    },
+    "story": "HomeSMが生まれるまで"
+  },
+  "hood": {
+    "label": "しくみ"
+  },
+  "copy": {
+    "copy": "コピー",
+    "copied": "コピーしました",
+    "failed": "コピーできませんでした"
+  },
+  "figure": {
+    "note": "注{mark}",
+    "about": "約{value}",
+    "under": "{value}未満",
+    "plus": "{value}以上"
+  },
+  "footer": {
+    "tagline": "HomeSMがつくる、軽量なホームオートメーション。",
+    "product": "製品",
+    "explore": "見る",
+    "project": "プロジェクト",
+    "features": "機能",
+    "compare": "比較",
+    "download": "ダウンロード",
+    "install": "インストールガイド",
+    "releases": "リリースノート",
+    "demo": "ライブデモ",
+    "marketplace": "マーケットプレイス",
+    "docs": "ドキュメント",
+    "remoteLink": "Remote Link",
+    "about": "概要",
+    "github": "GitHub",
+    "provided": "{product}は、独立したオープンソースプロジェクトです。",
+    "trademarks": "製品名は各所有者の商標です。HomeSMはこれらの所有者と提携しておらず、承認も受けていません。"
+  },
+  "art": {
+    "memory": {
+      "label": "HomeSMの各プログラムが使うメモリを並べた図：全部で約{total} MBです。",
+      "added": "オンにしたときだけ読み込まれます",
+      "running": "主要なプログラムを動かした状態",
+      "mb": "{mb} MB"
+    },
+    "compare": {
+      "label": "主要なプログラムを動かした状態で、HomeSMが使うのは約{ours} MBです。一般的なオープンソースのホームオートメーションシステムは、{gb} GB以上のマシンを求めています。",
+      "theirs": "一般的なオープンソースのホームオートメーションシステムが求めるマシン",
+      "theirsValue": "{gb} GB以上"
+    },
+    "homes": {
+      "label": "1つのアプリで、2軒の家と1棟の集合住宅を管理できます。1軒目の家では、2つのZigbeeネットワークと1つのZ-Waveネットワークが並んで動いています。",
+      "app": "1つのアプリ",
+      "home": "家",
+      "second": "2軒目の家",
+      "building": "集合住宅"
+    },
+    "arch": {
+      "label": "HomeSMのしくみ：コアがモデル、ルール、権限を持ちます。Webアプリ、API、Webhookがコアとやり取りします。デバイスの種類ごとに独立したモジュールがあり、ローカルソケット上のJSON-RPCでコアとつながります。クラッシュしたモジュールは自動で再起動します。",
+      "ui": "Webアプリ",
+      "uiNote": "あらゆる画面で",
+      "api": "API",
+      "webhooks": "どのサービスからもルールを開始",
+      "core": "コア",
+      "model": "モデル",
+      "rules": "ルール",
+      "permissions": "権限",
+      "contract": "ローカルソケット上のJSON-RPC",
+      "restarting": "再起動中",
+      "more": "その他のモジュール",
+      "restart": "クラッシュしても再起動するのはその部分だけで、家全体ではありません。"
+    }
+  }
+}

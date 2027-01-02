@@ -1,0 +1,134 @@
+{
+  "site": {
+    "skip": "Skip to content",
+    "title": "{page} · {product}",
+    "meaning": "{product} stands for {name}."
+  },
+  "nav": {
+    "label": "Main",
+    "menu": "Menu",
+    "home": "Home",
+    "features": "Features",
+    "download": "Download",
+    "marketplace": "Marketplace",
+    "demo": "Live demo",
+    "docs": "Docs",
+    "github": "HomeSM on GitHub",
+    "close": "Close the menu"
+  },
+  "language": {
+    "menu": "Language",
+    "offer": "This page is also in English.",
+    "offerLink": "Read it in English",
+    "dismiss": "No, thanks"
+  },
+  "theme": {
+    "dark": "Dark theme"
+  },
+  "depth": {
+    "simple": "Simple",
+    "technical": "Technical",
+    "show": "Show:"
+  },
+  "status": {
+    "available": "Available",
+    "ready": "Ready",
+    "testing": "For testing now",
+    "soon": "Coming soon",
+    "planned": "Planned"
+  },
+  "stage": {
+    "production": "Production",
+    "candidate": "Release candidate",
+    "dev": "Dev build"
+  },
+  "release": {
+    "ready": "HomeSM opens to the public with its first release. Ready marks what is built for it."
+  },
+  "cta": {
+    "tour": "Take the tour",
+    "demo": "Try the live demo",
+    "download": "Download",
+    "docs": "Read the docs",
+    "compare": "How HomeSM compares"
+  },
+  "close": {
+    "eyebrow": "Get started",
+    "title": "Less hardware. More home.",
+    "lead": {
+      "soon": "Take the tour of the app now. The live demo and the download open with the first public release.",
+      "demo": "Click through a home in the live demo now. The download opens with the first public release.",
+      "release": "Take the tour of the app, or put HomeSM on a computer you already have.",
+      "both": "Click through a home in the live demo, or put HomeSM on a computer you already have."
+    },
+    "story": "The story behind HomeSM"
+  },
+  "hood": {
+    "label": "Under the hood"
+  },
+  "copy": {
+    "copy": "Copy",
+    "copied": "Copied",
+    "failed": "Not copied"
+  },
+  "figure": {
+    "note": "Note {mark}",
+    "about": "about {value}",
+    "under": "under {value}",
+    "plus": "{value}+"
+  },
+  "footer": {
+    "tagline": "Lean home automation, made by HomeSM.",
+    "product": "Product",
+    "explore": "Explore",
+    "project": "Project",
+    "features": "Features",
+    "compare": "Compare",
+    "download": "Download",
+    "install": "Install guide",
+    "releases": "Release notes",
+    "demo": "Live demo",
+    "marketplace": "Marketplace",
+    "docs": "Docs",
+    "remoteLink": "Remote Link",
+    "about": "About",
+    "github": "GitHub",
+    "provided": "{product} is an independent open-source project.",
+    "trademarks": "Product names are trademarks of their owners. HomeSM is not affiliated with or endorsed by them."
+  },
+  "art": {
+    "memory": {
+      "label": "The memory of HomeSM's programs, side by side: about {total} MB in all.",
+      "added": "Loaded only when you turn them on",
+      "running": "with its key programs running",
+      "mb": "{mb} MB"
+    },
+    "compare": {
+      "label": "HomeSM with its key programs running uses about {ours} MB. A typical open home automation system asks for a machine with {gb} GB or more.",
+      "theirs": "The machine a typical open home automation system asks for",
+      "theirsValue": "{gb} GB or more"
+    },
+    "homes": {
+      "label": "One app reaches two homes and a building of flats. In the first home, two Zigbee networks and a Z-Wave network run side by side.",
+      "app": "One app",
+      "home": "Home",
+      "second": "Second home",
+      "building": "Building of flats"
+    },
+    "arch": {
+      "label": "How HomeSM is built: the core holds the model, the rules and the permissions. The web app, the API and webhooks talk to it. Every device family is a module of its own, joined to the core by JSON-RPC over a local socket, and a module that crashes is restarted on its own.",
+      "ui": "Web app",
+      "uiNote": "on every screen",
+      "api": "API",
+      "webhooks": "any service can start a rule",
+      "core": "Core",
+      "model": "Model",
+      "rules": "Rules",
+      "permissions": "Permissions",
+      "contract": "JSON-RPC over a local socket",
+      "restarting": "restarting",
+      "more": "More modules",
+      "restart": "A crash restarts that part, never the home."
+    }
+  }
+}

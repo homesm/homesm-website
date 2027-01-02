@@ -1,0 +1,36 @@
+# The check of every pull request and of every push to main: the same
+# sh tools/check.sh a contributor runs, with Node.js 24. The private documents
+# of the homesm repository are not here, so the build takes the public
+# stand-in of tests/fixture/docs (README.md, "Build and check"), and it reads
+# the marketplace catalogue and the release index from the copies in
+# site/data/, so a pull request is checked against what it holds. The deploy
+# runs the full check, on the real documents (docs/deploy.md).
+#
+# It reads the repository and nothing else: no secret, no token beyond
+# reading, and every action pinned to a full commit. Dependabot proposes
+# their updates (.github/dependabot.yml).
+name: check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 24
+      - name: Build and check
+        run: sh tools/check.sh
+        env:
+          HOMESM_WEBSITE_OFFLINE: '1'

@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "title": "Live-demo",
+    "description": "Live-demoen af HomeSM: den rigtige app med en families hjem, som alle besøgende kan klikke sig igennem. Ingen konto, og intet af det, du ændrer, bliver gemt.",
+    "descriptionSoon": "Live-demoen af HomeSM åbner med den første offentlige udgivelse. Indtil da en rundtur i dens skærme."
+  },
+  "hero": {
+    "eyebrow": "Live-demo",
+    "title": "Se dig omkring hjemme hos en familie",
+    "lead": "Den rigtige app med en families {homes} hjem, {rooms} rum og {devices} enheder, og et helt års historik. Åbn alle sider, kig gennem kameraerne, tænd og sluk lyset, læs familiens chat. Et par minutter senere stiller hjemmet selv alting tilbage, som det var.",
+    "leadSoon": "Når den åbner, kører live-demoen den rigtige app med en families {homes} hjem: {rooms} rum, {devices} enheder og et helt års historik."
+  },
+  "launch": {
+    "soon": "Live-demoen åbner med den første offentlige udgivelse. Indtil da viser [rundturen herunder](try) den skærm for skærm.",
+    "open": "Åbn live-demoen",
+    "why": "Den åbner med ugens adgangskode, som du får her.",
+    "script": "Live-demoen kræver JavaScript. Slå det til i denne browser, og indlæs så siden igen.",
+    "alt": "Demoens startskærm: planen over stueetagen, kameraerne ved hoveddøren og i haven, vejret, og hvem der er hjemme."
+  },
+  "password": {
+    "wait": "Et øjeblik, tak",
+    "title": "Ugens adgangskode",
+    "use": "Demoen spørger efter den på næste side. Den skifter hver mandag.",
+    "go": "Gå til demoen",
+    "silent": "Demoen svarer ikke lige nu. Den bliver bygget op på ny hver nat, og det tager cirka et minut.",
+    "busy": "Der er mange, der spørger lige nu. Vent lidt, og prøv så igen.",
+    "again": "Prøv igen"
+  },
+  "try": {
+    "eyebrow": "Rundturen",
+    "title": "Ting, du kan prøve",
+    "leadSoon": "Små opgaver til når demoen åbner, hver med den skærm, den starter på, og det, du finder der.",
+    "leadOpen": "Små opgaver, hver med den skærm, den starter på, og det, du finder der. I demoen viser knappen {look} dig også rundt.",
+    "startsOn": "Starter på {screen}",
+    "room": {
+      "title": "Tænd eller sluk en lampe",
+      "body": "Åbn {room}, og tryk på en lampe, eller vælg en stemning som {mood}. Lyset svarer med det samme. Et par minutter senere stiller hjemmet selv alting tilbage, som det var.",
+      "alt": "Stuen i stemningen Solnedgang: to lamper, der lyser i stemningens farver, varmen, musikken og persiennerne."
+    },
+    "plan": {
+      "title": "Se huset oppefra",
+      "body": "Hver etage og haven er tegnet, som de er bygget. Tryk på en lampe på planen for at tænde eller slukke den, eller hold fingeren på en hvilken som helst enhed for at åbne den.",
+      "alt": "Planen over stueetagen med rum, møbler og enheder, og garagen ved siden af."
+    },
+    "energy": {
+      "title": "Følg energien",
+      "body": "Se, hvordan dagens energi kom fra solen, batteriet og nettet, og hvor den gik hen. {year} viser månederne før, {now} netop dette øjeblik.",
+      "alt": "Dagens energi tegnet som strømme: fra nettet, solen og batteriet ind i huset og videre til bilen, varmepumpen og de andre enheder."
+    },
+    "kids": {
+      "title": "Se dagen, som et barn gør",
+      "body": "Vælg {kids} bag de tre prikker: hvad der sker nu, og hvad der kommer bagefter, i billeder, til dem, der ikke kan læse endnu. {read} læser det højt.",
+      "alt": "Kalenderens visning til børn på en telefon: en hilsen, vejret med et råd om at tage en jakke med, og hvad der sker nu."
+    },
+    "chat": {
+      "title": "Læs familiens chat",
+      "body": "I {family} skriver de til hinanden. I {ask} svarer hjemmet selv ud fra det, dets enheder melder.",
+      "alt": "Familiens chat på en telefon: Eva er tilbage fra svømmehallen, Mia vil have nudler, og Leo har talt banerne."
+    },
+    "mia": {
+      "title": "Se med et barns øjne",
+      "body": "Tryk på {look}, og vælg {mia} under {as}. Hun er ni år: hun ser sine pligter og sine stjerner, sit værelse og sin lampe, og ingen lås eller alarm lystrer hende.",
+      "alt": "Startskærmen, som Mia ser den: børnenes pligter, hvad der kommer bagefter, hvor varmt der er på hendes værelse, og hendes lampe."
+    },
+    "flow": {
+      "title": "Læs en regel som et billede",
+      "body": "Åbn {rule}, og vælg {flow}: når natten er forbi, går persiennerne op, lyset tænder i køkkenet, og stuen bliver varm.",
+      "alt": "En regel i visningen Forløb. Når hjemmet vågner om morgenen, går det videre ad tre veje: persiennerne går op, lyset tænder i køkkenet, og varmen bliver indstillet."
+    },
+    "why": {
+      "title": "Spørg, hvorfor lyset tændte",
+      "body": "Uret ved siden af {rule} viser hver gang, reglen har kørt: hvad der startede den, hvad den tjekkede, og hvordan lampen svarede.",
+      "alt": "En regels kørsler: der blev trykket på kontakten i entréen, det var mørkt udenfor, og lampen i entréen tændte."
+    },
+    "homes": {
+      "title": "Besøg de andre hjem",
+      "body": "Gå fra familiens hus til {flat}, til hytten ved søen og til Evas studie. Hvert af dem er et hjem for sig, og de er alle i én app.",
+      "alt": "Hjemmene på én side, hvert med sine netværk, sine enheder og beskeden om, at intet kræver opmærksomhed."
+    }
+  },
+  "about": {
+    "eyebrow": "Om demoen",
+    "title": "Hvad demoen er",
+    "lead": "Det samme program, som styrer et hjem, startet i demotilstand og fyldt med en families hjem.",
+    "build": {
+      "title": "Den rigtige, nyeste version",
+      "body": "Demoen kører den nyeste version af {product}. Det, du ser, er det, programmet gør."
+    },
+    "alive": {
+      "title": "Hjem, der bliver ved med at køre",
+      "body": "Enhederne bliver ved med at melde, og reglerne bliver ved med at køre, mens du kigger. Hver nat bliver demoen bygget op på ny, så familiens dag altid er i dag."
+    },
+    "eyes": {
+      "title": "En anden person, en anden visning",
+      "body": "Du kommer ind som Eva, der tager sig af alle hjemmene. Du kan også se dig omkring som Mia, som mormor Vera eller som Tom, der gør rent om torsdagen, og se, hvad hver af dem må se og gøre."
+    },
+    "switch": {
+      "title": "Hvad du må styre",
+      "body": "Lys, persienner, varme, ventilatorer, musik, scener og robotstøvsugeren lystrer dig. Låsene, alarmen, indstillingerne og beskederne fortæller, at de er slået fra i demoen."
+    },
+    "made": {
+      "title": "En opdigtet familie",
+      "body": "Menneskene, deres hjem og deres dage er opdigtede, og billederne af dem er lavet med AI."
+    },
+    "out": {
+      "title": "Det, den udelader",
+      "maps": "Kort og regnradar: demoen når intet uden for sin egen maskine.",
+      "market": "At installere noget fra markedspladsen.",
+      "radios": "Rigtige radioer: enhederne hører til historien.",
+      "homes": "Forbindelser til hjem på andre hubs.",
+      "home": "Dine egne enheder kræver {product} i dit hjem: på en lille hub eller en computer, du allerede ejer.",
+      "download": "Kør det derhjemme"
+    }
+  }
+}

@@ -1,0 +1,391 @@
+{
+  "platforms": {
+    "smhub": {
+      "name": "SMHUB",
+      "note": "Referans hub. HomeSM onun üzerinde bir uygulamadır.",
+      "steps": [
+        "SMHUB'ınızı açın.",
+        "Sayfasında Uygulamalar bölümünü açın ve HomeSM'i kurun.",
+        "{address} adresini açın ve evinizi kurun."
+      ],
+      "different": "HomeSM, hub'ın kendi sayfalarının yanında {port} numaralı bağlantı noktasında yanıt verir ve hub ile birlikte başlar. Hub'da zeesm veya Zigbee2MQTT çalışıyorsa önce Uygulamalar bölümünden kapatın: HomeSM aynı Zigbee radyosunu kullanır."
+    },
+    "linux-x86-64": {
+      "name": "Linux, x86-64",
+      "note": "Tek arşiv, bağımlılık yok.",
+      "steps": [
+        "Arşivi /opt içine açın.",
+        "homesm sistem kullanıcısını ekleyin.",
+        "İki systemd birimini kopyalayın ve başlatın.",
+        "{address} adresini açın."
+      ],
+      "different": "Radyo programları arşivin içindedir. systemd olmadan da herhangi bir hizmet yöneticisi HomeSM'i başlatabilir. Yalnızca denemek için arşivi açın ve homesm dosyasına çift tıklayın."
+    },
+    "windows-x64": {
+      "name": "Windows, x64",
+      "note": "Açın ve çalıştırın: Tek program, kurulum programı gerekmez.",
+      "steps": [
+        "Zip dosyasını açın.",
+        "homesm.exe dosyasına çift tıklayın.",
+        "Tarayıcınız {address} adresini açar."
+      ],
+      "different": "HomeSM başlangıçta yalnızca bu PC'de yanıt verir. Onu {command} ile başlatın; evdeki telefonlar ve tabletler de açabilir. Kendi penceresi yoktur: simgesi saatin yanında görünür ve menüsünden HomeSM'i açabilir veya kapatabilirsiniz. İlk başlatmada, PC yeniden başladıktan sonra eviniz yine erişilebilir olsun diye, Windows ile birlikte başlayıp başlamayacağını sorar. Yalnızca Windows'ta oturumunuz açıkken çalışır. Kurulum programı ve hizmet yoktur. Eviniz programın yanındaki data klasöründe tutulur ve modüller bellek sınırı olmadan çalışır. Thread ve Matter cihazlarının Bluetooth üzerinden kurulumu Linux gerektirir."
+    },
+    "docker-x86-64": {
+      "name": "Docker",
+      "note": "x86-64 ve 64 bit ARM için, her sürümle birlikte GitHub'da yayımlanan minimal bir imaj.",
+      "steps": [
+        "İmajı GitHub'ın kayıt deposundan çekin.",
+        "Evinizin verileri için bir birimle çalıştırın.",
+        "{address} adresini açın."
+      ],
+      "different": "İmaj HomeSM'i içerir, başka hiçbir şeyi değil, bir kabuğu bile; sıradan bir kullanıcı olarak çalışır. HomeSM'i burada da uygulamadan güncellersiniz: Yeni sürüm, evinizle birlikte birimde tutulur. Yayımlanan bir bağlantı noktasının arkasında HomeSM, kendini duyuran cihazları duymaz; Linux'ta host ağı bunu çözer."
+    },
+    "linux-arm64": {
+      "name": "Linux, ARM 64 bit",
+      "note": "Raspberry Pi 3, 4 ya da 5 gibi 64 bit ARM kartlar için tek arşiv, radyo programlarıyla birlikte."
+    },
+    "linux-armv7": {
+      "name": "Linux, ARM 32 bit",
+      "note": "Eski bir Raspberry Pi gibi 32 bit ARM kartlar için tek arşiv, radyo programlarıyla birlikte."
+    },
+    "riscv-generic": {
+      "name": "Linux, RISC-V",
+      "note": "Milk-V Duo S gibi 64 bit RISC-V kartlar için tek arşiv, radyo programlarıyla birlikte."
+    },
+    "macos": {
+      "name": "macOS",
+      "note": "Apple silicon ve Intel işlemcili Mac'ler için bir derleme. Radyo programları henüz yok, daha sonra gelecek.",
+      "steps": [
+        "Arşivi açın.",
+        "README dosyasında anlatıldığı gibi Terminal'de programa bir kez izin verin ve homesm programını başlatın.",
+        "Tarayıcınız {address} adresini açar."
+      ],
+      "different": "Mac derlemesinde henüz Zigbee, Z-Wave, Matter, Thread, Tailscale ya da WireGuard yok; ağınızdaki cihazlar çalışır. macOS ilk seferde sizden programa izin vermenizi ister. Eviniz programın yanındaki data klasöründe tutulur ve tek bir yedek dosyası onu başka herhangi bir makineye taşır."
+    },
+    "android-hub": {
+      "name": "Android telefon ya da tablet",
+      "note": "HomeSM Server uygulaması, Android 8'den başlayarak, eski olsa bile bir Android telefonu ya da tableti evinizin hub'ı yapar. Radyoları SLZB gibi ağdadır; USB çubuklara ve Bluetooth'a ulaşamaz."
+    },
+    "wall-panel": {
+      "name": "Duvar paneli olarak bir Android tablet",
+      "note": "Tabletin tarayıcısında, ?panel ile. Kurulacak bir şey yok.",
+      "steps": [
+        "Tablette oturum açın.",
+        "Settings › This browser › Wall panel bölümünü açın ve Make this a wall panel düğmesine dokunun.",
+        "Ya da evinizin adresini sonuna ?panel ekleyerek açın."
+      ],
+      "different": "Panel, ana ekranın tek bir sayfasını daha büyük düğmelerle ve menüsüz gösterir. Ekranı açık tutar ve geceleri karartır. Çıkmak için köşedeki kilidi iki saniye basılı tutun."
+    }
+  },
+  "boards": {
+    "smhub-nano": {
+      "note": "Bir yerleşik radyo. SMHUB Essentials ile aynı yonga ve sistem."
+    },
+    "smhub-essentials": {
+      "note": "Zigbee ve Thread radyoları yerleşik, Z-Wave için de bir yuva."
+    },
+    "milk-v-duo-s": {
+      "note": "SMHUB ile aynı yonga."
+    },
+    "luckfox-pico-ultra": {
+      "note": "32 bit ARM işlemcili çok küçük bir kart."
+    },
+    "laptop": {
+      "name": "Dizüstü bilgisayar",
+      "note": "Linux ya da Windows, 64 bit. Evde açık kalan bir tane."
+    },
+    "pc": {
+      "name": "PC",
+      "note": "Linux ya da Windows, 64 bit. Evde açık kalan bir masaüstü PC."
+    },
+    "mini-pc": {
+      "name": "Mini PC",
+      "note": "Linux ya da Windows, 64 bit. Küçük ve sessiz, açık kalmak için yapılmış."
+    },
+    "single-board": {
+      "name": "Tek kartlı bilgisayar"
+    },
+    "android-tablet": {
+      "name": "Android telefon ya da tablet",
+      "note": "HomeSM'in kendisi bir Android telefonda ya da tablette, eski olsa bile."
+    },
+    "macbook": {
+      "note": "Apple silicon üzerinde macOS."
+    }
+  },
+  "footprint": {
+    "core": {
+      "label": "Çekirdek"
+    },
+    "zigbee": {
+      "label": "Zigbee"
+    },
+    "matter": {
+      "label": "Matter"
+    },
+    "zwave": {
+      "label": "Z-Wave"
+    },
+    "thread": {
+      "label": "Thread"
+    },
+    "tailscale": {
+      "label": "Tailscale"
+    },
+    "phones": {
+      "label": "Telefonlar"
+    },
+    "all": {
+      "label": "Yukarıdakilerin hepsi"
+    },
+    "values": {
+      "memory": "~{mb} MB"
+    }
+  },
+  "remote-access": {
+    "tailscale": {
+      "title": "Tailscale",
+      "what": "Settings bölümünden açın, ardından hub'ı tailnet'inizde onaylayın.",
+      "how": "HomeSM'in kendi Tailscale istemcisi vardır, bu yüzden hub'da hiçbir Tailscale uygulaması çalışmaz. Bir SMHUB üzerinde yaklaşık {own} bellek kullanır; Tailscale'in kendi uygulaması ise yaklaşık {app}{note} kullanır. Tailscale'in denetim sunucusu ve Headscale için yapılmıştır ve Headscale ile test edilmiştir. Tailscale 1.106 ya da daha yenisini çalıştıran cihazlarla Tailscale'in kendi kuantum sonrası el sıkışmasını kullanır."
+    },
+    "remote-link": {
+      "title": "Remote Link",
+      "what": "Kendiniz kurduğunuz araçların alternatifi: üzerinde çalıştığımız, tek tıkla bir bağlantı. Evinize dünyanın her yerinden, kuantum sonrası güvenlikle ulaşmanızı sağlar. Şimdiden testlere açık.",
+      "how": "Connect this home düğmesine basın, e-postanızı onaylayın; evinize kendi adresi verilir. Hub, trafiği ileten ve okuyamayan bir aktarıcıya giden tüneller açar. Yönlendiricide ayarlanacak bir şey yok. Bağlantılar, klasik anahtar değişiminin yanında kuantum sonrası anahtar değişimini de kullanır."
+    },
+    "wireguard": {
+      "title": "WireGuard",
+      "what": "HomeSM'i size ait bir WireGuard sunucusuna bağlayın ve evinizi ona bağlı her cihazdan açın.",
+      "how": "HomeSM sunucunuza kendisi bağlanır ve tüneli açık tutar; böylece yönlendiricinizde hiçbir şey açılmaz. Tünel, makinede zaten bulunan her VPN'in yanında, HomeSM'in içinde çalışır ve onun için varsayılan olarak önceden paylaşılan bir anahtar oluşturulur."
+    },
+    "ddns": {
+      "title": "Dinamik DNS",
+      "what": "Evinize, yönlendiricinizde açılmış bir bağlantı noktasıyla, size ait bir adla ulaşın.",
+      "how": "İnternet sağlayıcınızın verdiği adres değişse de eviniz tek bir adı korur: DuckDNS, Cloudflare, deSEC, No-IP, Dynu ya da başka bir hizmet. HomeSM bu yolda sayfasını şifrelemez; bu yüzden önüne sertifikalı bir ters proxy koyun ya da diğer yollardan birini kullanın."
+    },
+    "own-vpn": {
+      "title": "Kendi VPN'iniz",
+      "what": "Zaten bir VPN mi kullanıyorsunuz? HomeSM onun arkasında çalışır.",
+      "how": "HomeSM ev ağınızda yanıt verir; bu yüzden ağınıza ulaşan her VPN HomeSM'e de ulaşır."
+    }
+  },
+  "networks": {
+    "zigbee": {
+      "name": "Zigbee",
+      "gets": "Birçok üreticiden ışıklar, prizler, sensörler, düğmeler, perdeler, termostatlar ve radyatör vanaları, kilitler, vantilatörler ve sirenler.",
+      "needs": "Texas Instruments ya da Silicon Labs yongalı bir Zigbee radyosu: SMHUB'daki, bir USB çubuk ya da SLZB gibi bir ağ koordinatörü.",
+      "several": "Her radyo için bir tane olmak üzere yan yana {networks} Zigbee ağına kadar, toplamda {devices} cihaza kadar."
+    },
+    "zwave": {
+      "name": "Z-Wave",
+      "gets": "QR kodlarıyla eklenen prizler, anahtarlar, dimmerler, perdeler, termostatlar, kilitler, sensörler ve kumandalar.",
+      "needs": "USB'de bir Z-Wave denetleyicisi ya da bir SLZB'nin ağ üzerinden sunduğu bir denetleyici.",
+      "several": "Her denetleyici için bir Z-Wave ağı, birkaçı yan yana."
+    },
+    "matter": {
+      "name": "Matter",
+      "gets": "Wi-Fi, Ethernet ve Thread üzerinden Matter logolu cihazlar ve diğer Matter uygulamalarından kurulum koduyla paylaşılan cihazlar. Bir kod, sizinkileri de onlarla paylaşır.",
+      "needs": "Wi-Fi ve Ethernet cihazları için hiçbir şey. Yeni cihazları kurmak için Linux'ta bir Bluetooth adaptörü, Thread'deki cihazlar için de bir Thread radyosu.",
+      "several": "Her biri kendi anahtarlarına sahip birkaç Matter ağı."
+    },
+    "thread": {
+      "name": "Thread",
+      "gets": "HomeSM sizin Thread sınır yönlendiricinizdir; böylece Thread'deki Matter cihazları evinize katılır.",
+      "needs": "Bir Thread radyosu: SMHUB'daki, radyo sunan bir SLZB ya da bir USB çubuk. Thread, Linux gerektirir.",
+      "several": "Her radyo için bir tane olmak üzere {networks} Thread ağına kadar."
+    },
+    "bluetooth": {
+      "name": "Bluetooth",
+      "gets": "Xiaomi, Govee, Ruuvi ve SwitchBot'unkiler gibi yayın yapan sensörler ve etiketler: Termometreler, kapı, hareket ve su kaçağı sensörleri, düğmeler ve kimin yakında olduğunu söyleyen etiketler.",
+      "needs": "Linux'ta bir Bluetooth adaptörü ya da ağda Bluetooth proxy'leri. SMHUB'ın kendi adaptörü var."
+    },
+    "wifi": {
+      "name": "Wi-Fi cihazları",
+      "gets": "Wi-Fi ağınızdaki Shelly, WLED, ESPHome, Tasmota, TP-Link Kasa ve Tapo cihazları, televizyonlar, hoparlörler ve kameralar.",
+      "needs": "Hiçbir şey. Yalnızca aynı ağda olmaları gerekir."
+    },
+    "ethernet": {
+      "name": "Ethernet cihazları",
+      "gets": "Hue Bridge'ler, yönlendiriciler, UniFi konsolları, NAS ve UPS'ler, yazıcılar ve kabloyla bağlı diğer cihazlar.",
+      "needs": "Hiçbir şey. Yalnızca aynı ağda olmaları gerekir."
+    },
+    "mqtt": {
+      "name": "MQTT",
+      "gets": "HomeSM'in kendi MQTT aracısı ve Zigbee2MQTT köprüleri gibi diğer programların MQTT üzerinden duyurduğu cihazlar.",
+      "needs": "Ek bir şey gerekmez. HomeSM'in kendi aracısını ya da zaten çalıştırdığınız bir aracıyı kullanın."
+    },
+    "infrared": {
+      "name": "Kızılötesi",
+      "gets": "Uzaktan kumandalarınızın düğmelerini öğretin ve onları uygulamadan ve kurallardan gönderin. Broadlink ile 433 ve 315 MHz radyo kumandaları da.",
+      "needs": "Bir SMHUB Essentials ya da Premium'un kızılötesi vericisi ya da ağda bir Broadlink evrensel kumanda."
+    }
+  },
+  "integrations": {
+    "zigbee": {
+      "summary": "Birçok üreticiden Zigbee ışıklar, prizler, sensörler, düğmeler, perdeler, termostatlar, kilitler, vantilatörler ve sirenler."
+    },
+    "zwave": {
+      "summary": "SmartStart ile Z-Wave prizler, anahtarlar, dimmerler, perdeler, termostatlar, kilitler, sensörler ve kumandalar."
+    },
+    "matter": {
+      "summary": "Wi-Fi, Ethernet ve Thread üzerinden Matter cihazları."
+    },
+    "thread": {
+      "summary": "Thread'deki Matter cihazları için her radyoda bir Thread sınır yönlendiricisi."
+    },
+    "bluetooth": {
+      "summary": "Xiaomi, Govee, Ruuvi ve SwitchBot'unkiler gibi, hub'ın ya da Bluetooth proxy'lerinin duyduğu, yayın yapan Bluetooth sensörleri, işaretçileri ve etiketleri."
+    },
+    "mqttsm": {
+      "summary": "HomeSM'in kendi MQTT aracısı; cihazların, köprülerin ve diğer sistemlerin buluştuğu yer."
+    },
+    "mqtt": {
+      "summary": "Zigbee2MQTT, Z-Wave JS UI, OpenMQTTGateway, ebusd ve diğer programların MQTT üzerinden duyurduğu cihazlar."
+    },
+    "described": {
+      "summary": "Kod olmadan, bir dosyada tanımlanan basit HTTP, MQTT ve Modbus TCP cihazları."
+    },
+    "hub": {
+      "summary": "SMHUB'ın kendi ışık halkası, sesli uyarıcısı ve düğmeleri, Essentials ve Premium'da kızılötesi, modem takılı olanlarda da kısa mesajlar."
+    },
+    "smlight": {
+      "summary": "SLZB koordinatörleri ve SMHUB'lar: Durumları, radyoları ve donanım yazılımları."
+    },
+    "wled": {
+      "summary": "WLED çalıştıran ışıklar ve LED şeritler."
+    },
+    "shelly": {
+      "summary": "Her nesilden Shelly cihazları, yerel arayüzleri üzerinden."
+    },
+    "esphome": {
+      "summary": "ESPHome donanım yazılımlı cihazlar, şifresiz ya da şifreli."
+    },
+    "tasmota": {
+      "summary": "Tasmota donanım yazılımlı prizler, anahtarlar, ışıklar, enerji ölçerler ve sensörler."
+    },
+    "hue": {
+      "summary": "En fazla 8 Hue Bridge üzerinden Philips Hue ışıkları, sensörleri ve anahtarları."
+    },
+    "tplink": {
+      "summary": "Kendi ağınızda TP-Link Kasa ve Tapo prizler, anahtarlar, ampuller ve şeritler."
+    },
+    "broadlink": {
+      "summary": "Broadlink evrensel kumandalar: Kızılötesi ve radyo düğmelerini öğretin ve gönderin."
+    },
+    "camera": {
+      "summary": "Reolink ve ONVIF kameralar ve adresiyle herhangi bir kamera: Kurallarınız için hareket, kişiler ve kapı zili basışları, bildirimlerde de fotoğraf kareleri. Canlı görüntü ve kayıt yoktur."
+    },
+    "fritz": {
+      "summary": "Yönlendirici olarak FRITZ!Box ve FRITZ!SmartHome cihazları."
+    },
+    "unifi": {
+      "summary": "UniFi Network ve Protect: Erişim noktaları, PoE bağlantı noktaları, varlık algılama, kameralar ve sensörler."
+    },
+    "servers": {
+      "summary": "Bir Synology NAS, Network UPS Tools üzerinden bir UPS ve AdGuard Home."
+    },
+    "nettools": {
+      "summary": "Bir makinenin yanıt verip vermediği, Wake on LAN ve bir internet hız testi."
+    },
+    "printer": {
+      "summary": "Ağ yazıcıları: Ne yaptıkları, mürekkep ve toner, basılan sayfalar."
+    },
+    "phones": {
+      "summary": "Linux'ta ve bir SMHUB'da, Wi-Fi ağınızdaki telefonlardan evde kimin olduğu."
+    },
+    "upnp": {
+      "summary": "Sonos, UPnP ve DLNA oynatıcılar, Denon ve Marantz alıcılar, bir NAS'taki, Plex'teki ya da Jellyfin'deki müzik ve UPnP'li yönlendiriciler."
+    },
+    "cast": {
+      "summary": "Chromecast'ler, Google ve Nest hoparlörleri ve ekranları ve hoparlör grupları."
+    },
+    "tv": {
+      "summary": "LG webOS, Samsung Tizen ve Android TV ile Google TV cihazları."
+    },
+    "spotify": {
+      "summary": "Bir Spotify hesabının Spotify Connect cihazlarında çaldıkları."
+    },
+    "p1": {
+      "summary": "P1 bağlantı noktaları üzerinden bir USB kablosu, bir ağ köprüsü ya da bir HomeWizard P1 sayacıyla okunan akıllı sayaçlar ve arkalarındaki gaz ve su sayaçları."
+    },
+    "solar": {
+      "summary": "Ağınızdaki güneş invertörleri, hibrit invertörler ve ev bataryaları: SunSpec üzerinden SMA, SolarEdge, KOSTAL ve diğerleri, Fronius, Tesla Powerwall 2 ve Powerwall+, Huawei ve Sungrow."
+    },
+    "charging": {
+      "summary": "OCPP 1.6J konuşan şarj istasyonları ve şarj yöneticisi evcc."
+    },
+    "cars": {
+      "summary": "Üreticilerin hizmetleri üzerinden Tesla, Volvo, Škoda, BMW ve MINI araçları."
+    },
+    "influxdb": {
+      "summary": "Evinizin ölçümlerini ve istatistiklerini size ait bir InfluxDB'ye (sürüm 1, 2 ya da 3) kopyalar."
+    },
+    "online": {
+      "summary": "Hava durumu, yağmur radarı, güneş enerjisi tahmini, karbon yoğunluğu, elektrik fiyatları, radyo istasyonları, bir web adresinden bir değer, bir ses ve Claude ile Gemini yapay zekâ modelleri."
+    },
+    "calsync": {
+      "summary": "Nextcloud ya da iCloud gibi herhangi bir CalDAV sunucusuyla iki yönlü eşitlenen takvimler ve paylaşılan bağlantılarından okunan takvimler."
+    },
+    "messages": {
+      "summary": "Telegram, Slack, Teams, Element, e-posta, ntfy, Pushover ya da Discord'unki veya Gotify'ınki gibi bir web adresine mesajlar."
+    },
+    "alexa": {
+      "summary": "Echo hoparlörler ve ekranlar: Duyurular, rahatsız etmeyin modu, ne çaldıkları."
+    },
+    "tuya": {
+      "summary": "Smart Life ve Tuya Smart uygulamalarının cihazları."
+    },
+    "smartthings": {
+      "summary": "Bir SmartThings evinin cihazları."
+    },
+    "homeconnect": {
+      "summary": "Bosch, Siemens, Neff ve diğerlerinden, Home Connect uygulamasının ev aletleri."
+    },
+    "thinq": {
+      "summary": "LG ThinQ uygulamasının bağladığı LG ev aletleri."
+    },
+    "ring": {
+      "summary": "Ring kapı zilleri, kameralar ve Ring Alarm."
+    },
+    "roborock": {
+      "summary": "Roborock robot süpürgeler, odaları ve paspaslamaları."
+    },
+    "commands": {
+      "summary": "Makinedeki programlar; komutlar, sensörler ve anahtarlar olarak."
+    },
+    "homes": {
+      "summary": "Diğer evlerinizden seçilmiş cihazlar, bu evde canlı olarak."
+    },
+    "tailscale": {
+      "summary": "Hub'ı Tailscale ya da Headscale ile tailnet'inize ekler."
+    },
+    "wireguard": {
+      "summary": "HomeSM'i size ait bir WireGuard sunucusuna bağlar; böylece ona bağlı cihazlar evinizi her yerden açar."
+    },
+    "ddns": {
+      "summary": "Size ait bir adın her zaman evinize yönlenmesini sağlar: DuckDNS, Cloudflare, deSEC, No-IP, Dynu ve diğerleri."
+    }
+  },
+  "catalogue": {
+    "kinds": {
+      "module": "Uygulama",
+      "device_descriptions": "Cihaz tanımı",
+      "recipe": "Tarif"
+    },
+    "levels": {
+      "official": "Resmî · HomeSM tarafından yapılır ve bakımı yapılır",
+      "community": "Topluluk · {author}"
+    }
+  },
+  "footnotes": {
+    "memory": "{date} tarihinde bir {machine} ({board}) üzerinde, {devices} cihazlı bir test evinde ölçüldü: {product} {version} sürümünde çekirdeğin, telefonlar programının ve Zigbee, Z-Wave, Matter ile Thread programlarının yerleşik belleği {all}. Yalnızca Zigbee ile {zigbee}. Eve dışarıdan ulaşmayı sağlayan Tailscale programı buna {outside} ekler.",
+    "fresh": "Cihazsız yeni bir ev {fresh} bellek kullanır. Bir program ancak siz onu açınca yüklenir.",
+    "sizes": "İndirme boyutu sisteme göre değişir; yukarıda her dosyanın yanında yazar. Diskteki alan bir ölçüm değil, programın dosya boyutlarından yapılmış bir tahmindir.",
+    "context": "Tipik bir açık kaynaklı ev otomasyon sisteminin Raspberry Pi ya da sanal makine için yayımladığı en düşük gereksinim: {gb}. Okunma tarihi: {date}.",
+    "tailscale": "{date} tarihinde bir {machine} üzerinde ölçüldü: HomeSM'in Tailscale programının ve Tailscale'in kendi uygulamasının yerleşik belleği."
+  },
+  "appLanguages": {
+    "line": "Uygulamanın kendisi {count} dilden fazlasını konuşur."
+  }
+}

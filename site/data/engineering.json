@@ -1,0 +1,71 @@
+{
+  "about": "How HomeSM is built, in numbers: the figures of the first page's section \"It runs itself\" and the tools of its MCP server. Counted in the homesm repository; each figure names its source and the date it was counted.",
+  "asOf": "2026-12-28",
+  "figures": [
+    {
+      "id": "tests",
+      "value": 4600,
+      "about": true,
+      "counted": 4658,
+      "source": "Test functions (#[test] and #[tokio::test]) in the Rust crates of the homesm repository, counted in the source at main f9e86fa5",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "contracts",
+      "value": 15,
+      "about": false,
+      "source": "The rows of the table of contracts in docs/contracts/README.md of the homesm repository at main f9e86fa5 (15 contracts, the record of changes, the lock file of the subsystems and the app’s link among them), each checked by the full check on every change",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "apiPaths",
+      "value": 295,
+      "about": false,
+      "source": "Paths of the OpenAPI contract, contracts/api/openapi.yaml in the homesm repository at main f9e86fa5",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "crates",
+      "value": 63,
+      "about": false,
+      "source": "Rust crates of the homesm workspace (crates/) at main f9e86fa5",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "mcp": {
+    "endpoint": "/mcp/v1",
+    "transport": "Streamable HTTP",
+    "tools": [
+      "list_places",
+      "list_devices",
+      "describe_device",
+      "read_history",
+      "read_activity",
+      "read_presence",
+      "read_list",
+      "read_calendar",
+      "list_automations",
+      "read_automation",
+      "read_traces",
+      "send_command",
+      "add_event",
+      "run_automation",
+      "read_rule_format",
+      "draft_automation",
+      "list_drafts",
+      "change_draft",
+      "withdraw_draft"
+    ],
+    "source": "The tools of contracts/mcp/tools.json in the homesm repository, at main f9e86fa5",
+    "asOf": "2026-12-28",
+    "example": {
+      "first": [
+        "list_places",
+        "list_devices"
+      ],
+      "second": [
+        "send_command"
+      ]
+    }
+  }
+}

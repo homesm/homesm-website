@@ -1,0 +1,461 @@
+{
+  "style": ".banner-demo, .tour { display: none !important; }",
+  "styleNote": "banner hidden: the demo's banner (\"Demo: a simulated home...\") and its panel \"Look around\" are hidden by an added style rule",
+  "shots": [
+    {
+      "id": "device",
+      "kind": "desktop",
+      "route": "/device/{device:Living room climate}",
+      "wait": "text=History",
+      "steps": [
+        {
+          "waitMs": 1500
+        }
+      ],
+      "note": "A climate sensor: its values and 24 hours of temperature drawn from the demo's history"
+    },
+    {
+      "id": "devices",
+      "kind": "desktop",
+      "route": "/devices",
+      "steps": [
+        {
+          "click": "role=radio[name=\"Tiles\"]"
+        },
+        {
+          "waitMs": 800
+        }
+      ],
+      "wait": "text=TV LED strip",
+      "note": "Every device as tiles, with its room"
+    },
+    {
+      "id": "automations",
+      "kind": "desktop",
+      "route": "/automation",
+      "wait": "text=Kettle off at night",
+      "note": "The rules list: three rules, their state and last run"
+    },
+    {
+      "id": "rule",
+      "kind": "desktop",
+      "route": "/automation/rules/demo_hall_light_on",
+      "wait": "text=Try it now, sending nothing",
+      "note": "A rule in the editor's simple view: when, only if, then"
+    },
+    {
+      "id": "rule-flow",
+      "kind": "desktop",
+      "route": "/automation/rules/demo_hall_light_on",
+      "steps": [
+        {
+          "click": "role=radio[name=\"Flow\"]"
+        },
+        {
+          "waitMs": 1000
+        },
+        {
+          "click": "role=button[name=\"Zoom in\"]"
+        },
+        {
+          "waitMs": 1000
+        }
+      ],
+      "wait": "text=How to add steps",
+      "note": "The same rule in the Flow view, with the steps to add on the left"
+    },
+    {
+      "id": "runs",
+      "kind": "desktop",
+      "route": "/automation/rules/demo_hall_light_on/runs",
+      "wait": "text=Started at",
+      "note": "The runs of a rule: what started each run and how each device answered"
+    },
+    {
+      "id": "person",
+      "kind": "desktop",
+      "route": "/people/{person:Mark}",
+      "wait": "text=How HomeSM knows Mark is home",
+      "note": "A person: presence from a tag, who may see it, groups"
+    },
+    {
+      "id": "phone-device",
+      "kind": "phone",
+      "route": "/device/{device:Bedroom air quality}",
+      "wait": "text=Carbon dioxide",
+      "note": "An air-quality sensor on a phone: eight values with their ratings"
+    },
+    {
+      "id": "plan-day",
+      "kind": "desktop",
+      "route": "/plan",
+      "steps": [
+        {
+          "wait": "text=\"Living room\""
+        },
+        {
+          "click": "role=button[name=\"Fit to the screen\"]"
+        },
+        {
+          "waitMs": 1200
+        }
+      ],
+      "wait": "text=\"Garage\"",
+      "from": "a house staged by tools/shots/stage-plan.mjs --scene day, signed in (no demo)",
+      "note": "The plan of the ground floor by day, fitted to the screen: the garage on its own beside the house, with the car inside and its door part open over the driveway, sunlight through the house's windows on the garden side, the terrace door open, every lamp off, and the letterbox by the street open. Taken on 2026-11-20 at 16:47 UTC with the home's location set to Denver (39.74 N, 104.99 W), where the sun stood 24 degrees high in the south-south-east, and the plan's north at 238 degrees."
+    },
+    {
+      "id": "phone-plan-day",
+      "kind": "phone",
+      "route": "/plan",
+      "steps": [
+        {
+          "wait": "text=\"Living room\""
+        },
+        {
+          "click": "role=button[name=\"Fit to the screen\"]"
+        },
+        {
+          "waitMs": 800
+        },
+        {
+          "click": "role=button[name=\"Smaller device icons\"]"
+        },
+        {
+          "click": "role=button[name=\"Zoom in\"]"
+        },
+        {
+          "click": "role=button[name=\"Zoom in\"]"
+        },
+        {
+          "waitMs": 500
+        },
+        {
+          "drag": "svg.plan-svg",
+          "at": [
+            0.5,
+            0.12
+          ],
+          "by": [
+            -94,
+            -15
+          ]
+        },
+        {
+          "waitMs": 1200
+        }
+      ],
+      "wait": "text=\"Kitchen\"",
+      "from": "a house staged by tools/shots/stage-plan.mjs --scene day, signed in (no demo)",
+      "note": "The same plan by day on a phone, with the smaller device icons, zoomed in on the house: the kitchen, the living room, the hall, the office and the letterbox by the street. Taken on 2026-11-20 at 16:47 UTC with the home's location set to Denver (39.74 N, 104.99 W), where the sun stood 24 degrees high in the south-south-east, and the plan's north at 238 degrees."
+    },
+    {
+      "id": "plan-night",
+      "kind": "desktop",
+      "route": "/plan",
+      "steps": [
+        {
+          "wait": "text=\"Living room\""
+        },
+        {
+          "click": "role=button[name=\"Fit to the screen\"]"
+        },
+        {
+          "waitMs": 1200
+        }
+      ],
+      "wait": "text=\"Garage\"",
+      "from": "a house staged by tools/shots/stage-plan.mjs --scene night, signed in (no demo)",
+      "note": "The plan of the ground floor at night: the lamps on in warm white, orange, violet and turquoise, each lighting the floor around it, the garage's lamp too, the plan darkened, the living room's shutter down, the kitchen window open, the garage door shut and the letterbox closed. Taken on 2026-11-20 at 16:47 UTC with the home's location set to Singapore (1.35 N, 103.82 E), where it was night, the sun 72 degrees below the horizon."
+    },
+    {
+      "id": "phone-plan",
+      "kind": "phone",
+      "route": "/plan",
+      "steps": [
+        {
+          "wait": "text=\"Living room\""
+        },
+        {
+          "click": "role=button[name=\"Fit to the screen\"]"
+        },
+        {
+          "waitMs": 800
+        },
+        {
+          "click": "role=button[name=\"Smaller device icons\"]"
+        },
+        {
+          "click": "role=button[name=\"Zoom in\"]"
+        },
+        {
+          "click": "role=button[name=\"Zoom in\"]"
+        },
+        {
+          "waitMs": 500
+        },
+        {
+          "drag": "svg.plan-svg",
+          "at": [
+            0.5,
+            0.12
+          ],
+          "by": [
+            -94,
+            -15
+          ]
+        },
+        {
+          "waitMs": 1200
+        }
+      ],
+      "wait": "text=\"Kitchen\"",
+      "from": "a house staged by tools/shots/stage-plan.mjs --scene night, signed in (no demo)",
+      "note": "The same plan at night on a phone, with the smaller device icons, zoomed in on the house: the kitchen, the living room, the hall, the office and the letterbox by the street. Taken on 2026-11-20 at 16:47 UTC with the home's location set to Singapore (1.35 N, 103.82 E), where it was night, the sun 72 degrees below the horizon."
+    },
+    {
+      "id": "editor-rule",
+      "kind": "desktop",
+      "route": "/automation/rules/evening_at_home",
+      "steps": [
+        {
+          "click": "role=radio[name=\"Flow\"]"
+        },
+        {
+          "waitMs": 1500
+        },
+        {
+          "click": "button.fl-pal-head"
+        },
+        {
+          "click": "role=button[name=\"Fit to the screen\"]"
+        },
+        {
+          "waitMs": 300
+        },
+        {
+          "click": "role=button[name=\"Zoom out\"]"
+        },
+        {
+          "click": "role=button[name=\"Zoom out\"]"
+        },
+        {
+          "click": "role=button[name=\"Zoom out\"]"
+        },
+        {
+          "waitMs": 500
+        },
+        {
+          "drag": ".fl-canvas",
+          "at": [
+            0.5,
+            0.25
+          ],
+          "by": [
+            -60,
+            0
+          ]
+        },
+        {
+          "waitMs": 800
+        }
+      ],
+      "wait": ".fl-palette",
+      "from": "a house staged by tools/shots/stage-plan.mjs, signed in as its administrator, with More options on (no demo)",
+      "note": "The rule Evening at home in the Flow view, zoomed out to show it whole: at sunset, if someone is home, dim the living room lamps, wait 10 minutes, then close every shutter and tell everyone at home, both at once; the step palette on the left, its group In this rule closed"
+    },
+    {
+      "id": "editor-plan",
+      "kind": "desktop",
+      "route": "/plan",
+      "steps": [
+        {
+          "wait": "text=\"Living room\""
+        },
+        {
+          "click": "role=button[name=\"Edit the plan\"]"
+        },
+        {
+          "waitMs": 800
+        },
+        {
+          "click": "role=button[name=\"Furniture\"]"
+        },
+        {
+          "waitMs": 500
+        },
+        {
+          "click": "role=button[name=\"Fit to the screen\"]"
+        },
+        {
+          "waitMs": 800
+        },
+        {
+          "scrollTo": ".plan-tools"
+        },
+        {
+          "waitMs": 800
+        }
+      ],
+      "wait": ".plan-pieces",
+      "from": "a house staged by tools/shots/stage-plan.mjs, signed in as its administrator, with More options on (no demo)",
+      "note": "The plan editor (Edit the plan) with the furniture tool chosen: the drawing tools, every furniture piece, the ground floor fitted to its frame with the lamps on, and the devices not on the plan yet; scrolled down to the tools"
+    },
+    {
+      "id": "demo-home",
+      "kind": "desktop",
+      "route": "/",
+      "quality": 68,
+      "wait": "text=\"Front door\"",
+      "from": "the demo's family of four homes (homesm --demo with the story in the folder demo), its clock at 17:10 on 30 December 2026",
+      "note": "The home screen of Our house: the plan of the ground floor, the cameras at the front door and in the garden, the weather, who is home"
+    },
+    {
+      "id": "demo-room",
+      "kind": "desktop",
+      "route": "/room/{place:Living room}",
+      "steps": [
+        {
+          "click": "text=\"Sunset\""
+        },
+        {
+          "waitMs": 2000
+        }
+      ],
+      "wait": "text=\"Lights: 2 of 3 on\"",
+      "from": "the demo's family of four homes (homesm --demo with the story in the folder demo), its clock at 17:10 on 30 December 2026",
+      "note": "The living room after a visitor chose the mood Sunset: two lamps in its colours"
+    },
+    {
+      "id": "demo-plan",
+      "kind": "desktop",
+      "route": "/plan",
+      "steps": [
+        {
+          "click": "[aria-label=\"Smaller device icons\"]"
+        },
+        {
+          "waitMs": 800
+        }
+      ],
+      "wait": "text=\"Ground floor\"",
+      "from": "the demo's family of four homes (homesm --demo with the story in the folder demo), its clock at 17:10 on 30 December 2026",
+      "note": "The plan of the ground floor with the garage, its furniture and devices"
+    },
+    {
+      "id": "demo-energy",
+      "kind": "phone",
+      "route": "/energy",
+      "steps": [
+        {
+          "scrollTo": "text=\"Where the energy went\""
+        },
+        {
+          "scrollBy": -60
+        },
+        {
+          "waitMs": 1200
+        }
+      ],
+      "wait": "text=\"Where the energy went\"",
+      "from": "the demo's family of four homes (homesm --demo with the story in the folder demo), its clock at 17:10 on 30 December 2026",
+      "note": "Where the energy of the day came from and where it went; on a phone; the sums of money above and below it are scrolled away"
+    },
+    {
+      "id": "demo-kids",
+      "kind": "phone",
+      "route": "/calendar?view=kids",
+      "steps": [
+        {
+          "scrollTo": "text=\"Hi Eva!\""
+        },
+        {
+          "scrollBy": -40
+        },
+        {
+          "waitMs": 800
+        }
+      ],
+      "wait": "text=\"Read to me\"",
+      "from": "the demo's family of four homes (homesm --demo with the story in the folder demo), 30 December 2026, in the evening",
+      "note": "The calendar's view for children, on a phone"
+    },
+    {
+      "id": "demo-chat",
+      "kind": "phone",
+      "route": "/chat",
+      "steps": [
+        {
+          "click": "text=\"Family\""
+        },
+        {
+          "waitMs": 1500
+        }
+      ],
+      "wait": "text=\"the shark wants noodles\"",
+      "from": "the demo's family of four homes (homesm --demo with the story in the folder demo), its clock at 17:10 on 30 December 2026",
+      "note": "The family's conversation, on a phone"
+    },
+    {
+      "id": "demo-mia",
+      "kind": "desktop",
+      "route": "/",
+      "as": "Mia",
+      "wait": "text=\"Practise the piano\"",
+      "from": "the demo's family of four homes (homesm --demo with the story in the folder demo), its clock at 17:10 on 30 December 2026",
+      "note": "The home screen as Mia has it: the children's chores, what comes next, her room and her lamp"
+    },
+    {
+      "id": "demo-flow",
+      "kind": "desktop",
+      "route": "/automation/rules/good_morning#flow",
+      "steps": [
+        {
+          "waitMs": 1500
+        },
+        {
+          "click": ".flow [aria-label=\"Zoom out\"]"
+        },
+        {
+          "click": ".flow [aria-label=\"Zoom out\"]"
+        },
+        {
+          "click": ".flow [aria-label=\"Zoom out\"]"
+        },
+        {
+          "click": ".flow [aria-label=\"Zoom out\"]"
+        },
+        {
+          "drag": ".fl-canvas",
+          "at": [
+            0.5,
+            0.8
+          ],
+          "by": [
+            -80,
+            -90
+          ]
+        }
+      ],
+      "wait": "text=How to add steps",
+      "from": "the demo's family of four homes (homesm --demo with the story in the folder demo), its clock at 17:10 on 30 December 2026",
+      "note": "The rule Good morning in the Flow view, small enough to show its three paths and where they meet"
+    },
+    {
+      "id": "demo-why",
+      "kind": "desktop",
+      "route": "/automation/rules/hall_light_on/runs",
+      "wait": "text=Started at",
+      "from": "the demo's family of four homes (homesm --demo with the story in the folder demo), 30 December 2026, in the evening",
+      "note": "The runs of the rule Hall light when the door opens: what started one, what it checked, how the lamp answered"
+    },
+    {
+      "id": "demo-homes",
+      "kind": "desktop",
+      "route": "/homes",
+      "wait": "text=\"Cabin by the lake\"",
+      "from": "the demo's family of four homes (homesm --demo with the story in the folder demo), 30 December 2026, in the evening",
+      "note": "The four homes on one page, each with its networks and devices"
+    }
+  ]
+}

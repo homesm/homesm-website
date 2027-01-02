@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "title": "Demo live",
+    "description": "Demo-ul live al HomeSM: aplicația reală cu casele unei familii, pe care orice vizitator o poate explora. Fără cont, iar nimic din ce schimbi nu se păstrează.",
+    "descriptionSoon": "Demo-ul live al HomeSM se deschide odată cu prima versiune publică. Până atunci, un tur al ecranelor sale."
+  },
+  "hero": {
+    "eyebrow": "Demo live",
+    "title": "Fă un tur prin casele unei familii",
+    "lead": "Aplicația reală, cu {homes} case ale aceleiași familii, {rooms} de camere, {devices} de dispozitive și un an de istoric. Deschide orice pagină, privește prin camerele video, aprinde și stinge luminile, citește chatul familiei. După câteva minute, casa pune totul la loc.",
+    "leadSoon": "Când se va deschide, demo-ul live va rula aplicația reală cu {homes} case ale aceleiași familii: {rooms} de camere, {devices} de dispozitive și un an de istoric."
+  },
+  "launch": {
+    "soon": "Demo-ul live se deschide odată cu prima versiune publică. Până atunci, [turul de mai jos](try) îl arată ecran cu ecran.",
+    "open": "Deschide demo-ul live",
+    "why": "Se deschide cu parola săptămânii, pe care o primești aici.",
+    "script": "Demo-ul live are nevoie de JavaScript. Activează-l în acest browser, apoi reîncarcă pagina.",
+    "alt": "Ecranul principal al demo-ului: planul parterului, camerele video de la ușa de la intrare și din grădină, vremea și cine este acasă."
+  },
+  "password": {
+    "wait": "Un moment, te rog",
+    "title": "Parola săptămânii",
+    "use": "Demo-ul ți-o cere pe pagina următoare. Parola se schimbă în fiecare luni.",
+    "go": "Mergi la demo",
+    "silent": "Demo-ul nu răspunde acum. În fiecare noapte este refăcut de la zero, ceea ce durează cam un minut.",
+    "busy": "Mulți oameni cer parola chiar acum. Așteaptă puțin, apoi încearcă din nou.",
+    "again": "Încearcă din nou"
+  },
+  "try": {
+    "eyebrow": "Turul",
+    "title": "Lucruri de încercat",
+    "leadSoon": "Sarcini mici pentru când se deschide demo-ul, fiecare cu ecranul de pe care pornește și ce vei găsi acolo.",
+    "leadOpen": "Sarcini mici, fiecare cu ecranul de pe care pornește și ce vei găsi acolo. În demo, te ghidează și butonul {look}.",
+    "startsOn": "Pornește de pe {screen}",
+    "room": {
+      "title": "Aprinde o lumină",
+      "body": "Deschide {room} și atinge o lampă sau alege o atmosferă, de exemplu {mood}. Răspunsul vine imediat. După câteva minute, casa pune totul la loc.",
+      "alt": "Sufrageria în atmosfera Apus: două lămpi aprinse în culorile apusului, încălzirea, muzica și jaluzelele."
+    },
+    "plan": {
+      "title": "Vezi casa de sus",
+      "body": "Fiecare etaj și grădina sunt desenate așa cum sunt în realitate. Atinge o lampă de pe plan ca să o aprinzi sau să o stingi, ori ține apăsat pe orice dispozitiv ca să îl deschizi.",
+      "alt": "Planul parterului cu camerele, mobila și dispozitivele lui, și garajul de alături."
+    },
+    "energy": {
+      "title": "Urmărește energia",
+      "body": "Vezi cum a venit energia zilei de la soare, din baterie și din rețea și unde s-a dus. {year} arată lunile dinainte, iar {now} chiar clipa de față.",
+      "alt": "Energia zilei desenată ca niște fluxuri: din rețea, de la soare și din baterie spre casă, apoi spre mașină, pompa de căldură și celelalte dispozitive."
+    },
+    "kids": {
+      "title": "Vezi ziua ca un copil",
+      "body": "Sub cele trei puncte, alege {kids}: ce este acum și ce urmează, în imagini, pentru cei care nu știu încă să citească. {read} spune totul cu voce tare.",
+      "alt": "Calendarul în vizualizarea pentru copii, pe un telefon: un salut, vremea, cu sfatul de a lua o jachetă, și ce este acum."
+    },
+    "chat": {
+      "title": "Citește chatul familiei",
+      "body": "În {family} își scriu unii altora. În {ask} răspunde chiar casa, pornind de la ce spun dispozitivele ei.",
+      "alt": "Chatul familiei pe un telefon: Eva s-a întors de la bazin, Mia vrea paste, iar Leo a numărat culoarele de înot."
+    },
+    "mia": {
+      "title": "Privește cu ochii unui copil",
+      "body": "Apasă {look} și alege {mia} sub {as}. Are nouă ani: își vede treburile și stelele, camera și lampa, și nicio încuietoare sau alarmă nu ascultă de ea.",
+      "alt": "Ecranul principal așa cum îl vede Mia: treburile copiilor, ce urmează, temperatura din camera ei și lampa ei."
+    },
+    "flow": {
+      "title": "Citește o regulă ca pe o imagine",
+      "body": "Deschide {rule} și alege {flow}: când se termină noaptea, jaluzelele se deschid, bucătăria se luminează și în sufragerie se face cald.",
+      "alt": "O regulă în vizualizarea Flux: când casa se trezește dimineața, trei căi deschid jaluzelele, luminează bucătăria și reglează încălzirea."
+    },
+    "why": {
+      "title": "Întreabă de ce s-a aprins lumina",
+      "body": "Ceasul de lângă {rule} arată fiecare rulare a regulii: ce a pornit-o, ce a verificat și cum a răspuns lampa.",
+      "alt": "Rulările unei reguli: cineva a apăsat întrerupătorul din hol, afară era întuneric și lampa din hol s-a aprins."
+    },
+    "homes": {
+      "title": "Vizitează celelalte case",
+      "body": "Treci de la casa familiei la {flat}, la cabana de lângă lac și la atelierul Evei. Fiecare este o casă de sine stătătoare, toate într-o singură aplicație.",
+      "alt": "Casele pe o singură pagină, fiecare cu rețelele și dispozitivele ei și cu mesajul că nimic nu are nevoie de atenție."
+    }
+  },
+  "about": {
+    "eyebrow": "Despre demo",
+    "title": "Ce este demo-ul",
+    "lead": "Același program care rulează o casă, pornit în modul demo, cu casele unei familii.",
+    "build": {
+      "title": "Cea mai nouă versiune reală",
+      "body": "Demo-ul rulează cea mai nouă versiune a {product}. Ce vezi este ce face programul."
+    },
+    "alive": {
+      "title": "Case care funcționează continuu",
+      "body": "Dispozitivele continuă să raporteze, iar regulile continuă să ruleze în timp ce te uiți. În fiecare noapte demo-ul este refăcut de la zero, așa că ziua familiei este mereu cea de azi."
+    },
+    "eyes": {
+      "title": "Altă persoană, altă perspectivă",
+      "body": "Intri ca Eva, care are grijă de toate casele. Te poți uita și ca Mia, ca bunica Vera sau ca Tom, care face curățenie joia, și afli ce poate să vadă și să facă fiecare dintre ei."
+    },
+    "switch": {
+      "title": "Ce poți controla",
+      "body": "Luminile, jaluzelele, încălzirea, ventilatoarele, muzica, scenele și robotul aspirator ascultă de tine. Încuietorile, alarma, setările și mesajele îți spun că sunt dezactivate în demo."
+    },
+    "made": {
+      "title": "O familie inventată",
+      "body": "Am inventat oamenii, casele și zilele lor, iar imaginile cu ei au fost făcute cu inteligență artificială."
+    },
+    "out": {
+      "title": "Ce lasă deoparte",
+      "maps": "Hărțile și radarul de ploaie: demo-ul nu ajunge la nimic în afara propriului aparat.",
+      "market": "Instalările din marketplace.",
+      "radios": "Radiourile reale: dispozitivele fac parte din poveste.",
+      "homes": "Legăturile cu case de pe alte huburi.",
+      "home": "Pentru dispozitivele tale ai nevoie de {product} la tine acasă: pe un hub mic sau pe un calculator pe care îl ai deja.",
+      "download": "Rulează-l acasă"
+    }
+  }
+}

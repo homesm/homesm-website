@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "title": "Livedemo",
+    "description": "Livedemon av HomeSM: den riktiga appen med en familjs hem, som alla besökare kan klicka sig igenom. Inget konto, och inget du ändrar sparas.",
+    "descriptionSoon": "Livedemon av HomeSM öppnar med den första offentliga versionen. Till dess finns en rundtur bland skärmarna."
+  },
+  "hero": {
+    "eyebrow": "Livedemo",
+    "title": "Se dig omkring hemma hos en familj",
+    "lead": "Den riktiga appen med en familjs {homes} hem, {rooms} rum och {devices} enheter, och ett helt års historik. Öppna varje sida, titta genom kamerorna, tänd och släck lamporna, läs familjens chatt. Några minuter senare ställer hemmet tillbaka allt av sig självt.",
+    "leadSoon": "När den öppnar kör livedemon den riktiga appen med en familjs {homes} hem: {rooms} rum, {devices} enheter och ett helt års historik."
+  },
+  "launch": {
+    "soon": "Livedemon öppnar med den första offentliga versionen. Till dess visar [rundturen nedan](try) den skärm för skärm.",
+    "open": "Öppna livedemon",
+    "why": "Den öppnas med veckans lösenord, som du får här.",
+    "script": "Livedemon behöver JavaScript. Slå på det i den här webbläsaren och ladda sedan om sidan.",
+    "alt": "Demons startskärm: planen över bottenvåningen, kamerorna vid ytterdörren och i trädgården, vädret och vem som är hemma."
+  },
+  "password": {
+    "wait": "Ett ögonblick, tack",
+    "title": "Veckans lösenord",
+    "use": "Demon frågar efter det på nästa sida. Det byts varje måndag.",
+    "go": "Till demon",
+    "silent": "Demon svarar inte just nu. Den byggs upp på nytt varje natt, och det tar ungefär en minut.",
+    "busy": "Många frågar efter lösenordet just nu. Vänta en liten stund och försök sedan igen.",
+    "again": "Försök igen"
+  },
+  "try": {
+    "eyebrow": "Rundturen",
+    "title": "Saker att prova",
+    "leadSoon": "Små uppgifter för när demon öppnar, var och en med skärmen den börjar på och vad du hittar där.",
+    "leadOpen": "Små uppgifter, var och en med skärmen den börjar på och vad du hittar där. I demon visar även knappen {look} dig runt.",
+    "startsOn": "Börjar på {screen}",
+    "room": {
+      "title": "Tänd eller släck en lampa",
+      "body": "Öppna {room} och tryck på en lampa, eller välj en stämning som {mood}. Ljuset svarar direkt. Några minuter senare ställer hemmet tillbaka allt av sig självt.",
+      "alt": "Vardagsrummet i stämningen Solnedgång: två lampor som lyser i stämningens färger, värmen, musiken och persiennerna."
+    },
+    "plan": {
+      "title": "Se huset uppifrån",
+      "body": "Varje våning och trädgården är ritade så som de är byggda. Tryck på en lampa på planen för att tända eller släcka den, eller håll fingret på valfri enhet för att öppna den.",
+      "alt": "Planen över bottenvåningen med rum, möbler och enheter, och garaget bredvid."
+    },
+    "energy": {
+      "title": "Följ energin",
+      "body": "Se hur dagens energi kom från solen, batteriet och elnätet, och vart den tog vägen. {year} visar månaderna före, {now} just det här ögonblicket.",
+      "alt": "Dagens energi ritad som strömmar: från elnätet, solen och batteriet in i huset, och vidare till bilen, värmepumpen och de andra enheterna."
+    },
+    "kids": {
+      "title": "Se dagen som ett barn gör",
+      "body": "Välj {kids} bakom de tre prickarna: vad som händer nu och vad som kommer sedan, i bilder, för den som inte kan läsa än. {read} läser upp det.",
+      "alt": "Kalenderns vy för barn på en telefon: en hälsning, vädret med rådet att ta med en jacka, och vad som händer nu."
+    },
+    "chat": {
+      "title": "Läs familjens chatt",
+      "body": "I {family} skriver de till varandra. I {ask} svarar hemmet självt, utifrån vad dess enheter berättar.",
+      "alt": "Familjens chatt på en telefon: Eva är tillbaka från simhallen, Mia vill ha nudlar och Leo har räknat banorna."
+    },
+    "mia": {
+      "title": "Se med ett barns ögon",
+      "body": "Tryck på {look} och välj {mia} under {as}. Hon är nio år: hon ser sina sysslor och sina stjärnor, sitt rum och sin lampa, och inget lås eller larm lyder henne.",
+      "alt": "Startskärmen som Mia ser den: barnens sysslor, vad som kommer sedan, hur varmt det är i hennes rum, och hennes lampa."
+    },
+    "flow": {
+      "title": "Läs en regel som en bild",
+      "body": "Öppna {rule} och välj {flow}: när natten är över går persiennerna upp, ljuset tänds i köket och vardagsrummet blir varmt.",
+      "alt": "En regel i vyn Flöde. När hemmet vaknar på morgonen går det vidare längs tre vägar: persiennerna går upp, ljuset tänds i köket och värmen ställs in."
+    },
+    "why": {
+      "title": "Fråga varför lampan tändes",
+      "body": "Klockan bredvid {rule} visar varje gång regeln har körts: vad som startade den, vad den kontrollerade och hur lampan svarade.",
+      "alt": "En regels körningar: någon tryckte på strömbrytaren i hallen, det var mörkt ute och lampan i hallen tändes."
+    },
+    "homes": {
+      "title": "Besök de andra hemmen",
+      "body": "Gå från familjens hus till {flat}, till stugan vid sjön och till Evas studio. Vart och ett är ett eget hem, och alla finns i en och samma app.",
+      "alt": "Hemmen på en och samma sida, vart och ett med sina nätverk, sina enheter och beskedet att inget behöver åtgärdas."
+    }
+  },
+  "about": {
+    "eyebrow": "Om demon",
+    "title": "Vad demon är",
+    "lead": "Samma program som styr ett hem, startat i demoläge och fyllt med en familjs hem.",
+    "build": {
+      "title": "Den riktiga senaste versionen",
+      "body": "Demon kör den nyaste versionen av {product}. Det du ser är det som programmet gör."
+    },
+    "alive": {
+      "title": "Hem som fortsätter att gå",
+      "body": "Enheterna fortsätter att rapportera och reglerna fortsätter att köras medan du tittar. Varje natt byggs demon upp på nytt, så att familjens dag alltid är i dag."
+    },
+    "eyes": {
+      "title": "En annan person, en annan vy",
+      "body": "Du kommer in som Eva, som tar hand om alla hemmen. Du kan också se dig omkring som Mia, som mormor Vera eller som Tom, som städar på torsdagar, och se vad var och en av dem får se och göra."
+    },
+    "switch": {
+      "title": "Vad du får styra",
+      "body": "Lampor, persienner, värme, fläktar, musik, scener och robotdammsugaren lyder dig. Låsen, larmet, inställningarna och meddelandena säger att de är avstängda i demon."
+    },
+    "made": {
+      "title": "En påhittad familj",
+      "body": "Människorna, deras hem och deras dagar är påhittade, och bilderna av dem är gjorda med AI."
+    },
+    "out": {
+      "title": "Vad den utelämnar",
+      "maps": "Kartor och regnradarn: demon når ingenting utanför sin egen maskin.",
+      "market": "Att installera något från marknadsplatsen.",
+      "radios": "Riktiga radioenheter: enheterna i hemmen hör till berättelsen.",
+      "homes": "Länkar till hem på andra hubbar.",
+      "home": "Dina egna enheter kräver {product} i ditt hem: på en liten hubb eller en dator du redan äger.",
+      "download": "Kör det hemma"
+    }
+  }
+}

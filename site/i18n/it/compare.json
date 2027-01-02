@@ -1,0 +1,511 @@
+{
+  "meta": {
+    "title": "Sistemi domotici a confronto",
+    "description": "Cosa è incluso in HomeSM, accanto a due sistemi domotici tipici, uno proprietario e uno open source: configurazione, schermi, vita in famiglia, regole, energia, permessi, dispositivi e aggiornamenti, riga per riga."
+  },
+  "hero": {
+    "eyebrow": "Confronto",
+    "title": "Guarda {product} a confronto con gli altri.",
+    "lead": "Cosa è già incluso in {product}, dalla prima sera alla bolletta della luce, accanto a due sistemi tipici: uno proprietario e uno open source.",
+    "note": "Ognuna delle altre due colonne rappresenta un sistema tipico del suo genere. [Come abbiamo fatto il confronto](how)"
+  },
+  "short": {
+    "label": "In breve: cosa è incluso in ogni sistema",
+    "rules": "Provare le regole senza rischi, e scoprire quelle in conflitto",
+    "all_one": "{count} confronto",
+    "all_many": "Tutti e {count} i confronti",
+    "all_other": "Tutti e {count} i confronti"
+  },
+  "cols": {
+    "what": "Funzione",
+    "closed": "Sistemi proprietari",
+    "open": "Altri sistemi open source",
+    "closedShort": "Proprietari",
+    "openShort": "Altri open source"
+  },
+  "marks": {
+    "yes": "Incluso",
+    "part": "In parte, o con limiti",
+    "no": "Non incluso"
+  },
+  "nav": {
+    "label": "Gruppi di funzioni"
+  },
+  "fold_one": "{count} confronto",
+  "fold_many": "{count} confronti",
+  "fold_other": "{count} confronti",
+  "groups": {
+    "start": {
+      "name": "Per iniziare",
+      "title": "Su cosa gira, e cosa ti chiede."
+    },
+    "screens": {
+      "name": "Schermi",
+      "title": "Il telefono, il tablet, la parete."
+    },
+    "family": {
+      "name": "In famiglia",
+      "title": "Non solo interruttori."
+    },
+    "rules": {
+      "name": "Regole",
+      "title": "Crearle, controllarle, capirle."
+    },
+    "energy": {
+      "name": "Energia",
+      "title": "Non solo quanto consumi, ma anche quanto ti costa."
+    },
+    "people": {
+      "name": "Persone",
+      "title": "Chi può fare cosa, dove e quando."
+    },
+    "homes": {
+      "name": "Tante case",
+      "title": "La baita, i genitori, un condominio."
+    },
+    "devices": {
+      "name": "Dispositivi",
+      "title": "Fatti per durare anni, non una stagione."
+    },
+    "safe": {
+      "name": "Affidabilità",
+      "title": "Quando qualcosa va storto."
+    },
+    "remote": {
+      "name": "Da ovunque",
+      "title": "Da fuori e con l'IA, alle tue condizioni."
+    },
+    "build": {
+      "name": "Per sviluppatori",
+      "title": "Una base su cui costruire."
+    }
+  },
+  "rows": {
+    "runs": {
+      "what": "Funziona su un computer che hai già",
+      "ours": "Un piccolo programma per Linux, Windows o Docker",
+      "closed": "Licenza a pagamento; su Windows in una macchina virtuale",
+      "open": "Su Windows solo in una macchina virtuale"
+    },
+    "phone": {
+      "what": "Un vecchio telefono o tablet Android come hub",
+      "ours": "Un'app, da Android 8 in poi; le radio tramite la rete di casa"
+    },
+    "memory": {
+      "what": "Basta un piccolo computer con {board} di memoria",
+      "ours": "HomeSM ne usa meno di {memory}",
+      "closed": "Richiede {needs} di memoria libera",
+      "open": "Chiede almeno {asks}"
+    },
+    "processors": {
+      "what": "Processori supportati"
+    },
+    "notext": {
+      "what": "Dispositivi, stanze e regole si configurano nell'app",
+      "ours": "Nessun file di testo da modificare",
+      "open": "Per alcuni dispositivi e funzioni serve un file di testo"
+    },
+    "account": {
+      "what": "Funziona senza un account online",
+      "ours": "Un nome e una password, conservati in casa",
+      "closed": "Serve un account per configurarlo",
+      "open": "Con un account conservato in casa"
+    },
+    "offline": {
+      "what": "Continua a funzionare senza internet",
+      "ours": "I dispositivi in casa, le regole e l'app",
+      "closed": "In casa sì; la sua versione cloud si ferma"
+    },
+    "free": {
+      "what": "In casa è tutto gratis",
+      "ours": "Nessun limite da togliere pagando, backup compresi",
+      "closed": "Gratis per {devices} dispositivi nel suo cloud; altrimenti a pagamento"
+    },
+    "open": {
+      "what": "Open source",
+      "ours": "Anche i programmi per le radio"
+    },
+    "homescreen": {
+      "what": "Una schermata principale che si costruisce da sola con le tue stanze",
+      "ours": "Pronta dal primo giorno, e la cambi come vuoi",
+      "closed": "Le stanze si elencano da sole; la schermata principale la riempi tu"
+    },
+    "plan": {
+      "what": "Una planimetria in tempo reale",
+      "ours": "Disegnata nell'app: mobili, lampade che si illuminano, sole che entra dalle finestre",
+      "closed": "Solo con app della comunità",
+      "open": "Carichi un'immagine e disponi ogni icona a mano"
+    },
+    "radar": {
+      "what": "Persone in movimento sulla planimetria",
+      "ours": "In tempo reale da un sensore radar, senza registrare nulla"
+    },
+    "wall": {
+      "what": "Un vecchio tablet come pannello a parete",
+      "ours": "In qualsiasi browser: PIN, orologio, foto di famiglia; di notte si attenua",
+      "closed": "Una modalità a schermo intero per tablet, o il suo controller",
+      "open": "Modalità chiosco completa solo su iPad e iPhone"
+    },
+    "menu": {
+      "what": "Un menu apposta per ogni persona, gruppo e tipo di schermo",
+      "closed": "Ogni telefono ha la sua schermata principale",
+      "open": "Ognuno riordina la propria barra laterale"
+    },
+    "chat": {
+      "what": "Una chat di famiglia in cui c'è anche la casa",
+      "ours": "La casa avvisa, chiede e risponde, senza servizi esterni",
+      "closed": "Solo notifiche push a cui puoi rispondere"
+    },
+    "calendar": {
+      "what": "Un calendario di famiglia",
+      "ours": "Segnala gli eventi che si sovrappongono e mostra il meteo del luogo",
+      "closed": "Solo con app della comunità",
+      "open": "Aggiungi, modifichi e ripeti eventi; nessun avviso se si sovrappongono"
+    },
+    "caldav": {
+      "what": "I calendari di casa nell'app calendario del tuo telefono",
+      "ours": "Su Android con un'app gratuita; su iPhone ancora in fase di test"
+    },
+    "lists": {
+      "what": "Spesa e faccende",
+      "ours": "Una modalità per quando fai la spesa; turni, stelle e ricompense per le faccende",
+      "closed": "Solo con app della comunità",
+      "open": "Semplici liste di cose da fare"
+    },
+    "kids": {
+      "what": "Una vista Bambini",
+      "ours": "Immagini grandi, i compiti di oggi con le stelle e la giornata letta ad alta voce"
+    },
+    "holidays": {
+      "what": "Festività e vacanze scolastiche",
+      "ours": "Incluse, con le vacanze scolastiche di {countries} paesi",
+      "closed": "Solo con app della comunità",
+      "open": "Festività; vacanze scolastiche per pochi paesi"
+    },
+    "wake": {
+      "what": "Una sveglia che segue il calendario",
+      "ours": "Suona prima se hai un evento presto, tace nei giorni liberi",
+      "closed": "Sveglie per giorno della settimana; ignorano il calendario"
+    },
+    "flow": {
+      "what": "Disegnare una regola come diagramma di flusso, anche sul telefono",
+      "ours": "Mostra anche cosa ha fatto la regola in una prova o ieri sera",
+      "closed": "Nella sua app web, non in quella per telefono",
+      "open": "Il diagramma mostra solo le esecuzioni passate"
+    },
+    "views": {
+      "what": "La stessa regola in più viste",
+      "ours": "Semplice, avanzata, diagramma di flusso e testo; ciò che cambi in una si vede in tutte",
+      "closed": "Due editor separati",
+      "open": "Un editor visuale e il testo"
+    },
+    "checked": {
+      "what": "Regole controllate prima del salvataggio",
+      "ours": "Dispositivi mancanti, valori e unità sbagliati, ognuno segnalato dove si trova",
+      "closed": "Segnala schede e collegamenti non funzionanti",
+      "open": "Controlla i campi; un dispositivo mancante si scopre solo quando la regola parte"
+    },
+    "dry": {
+      "what": "Provare una regola senza azionare nulla",
+      "ours": "Mostra ogni azione, non invia nulla",
+      "closed": "Una prova aziona i dispositivi veri",
+      "open": "Condizioni visibili in tempo reale; una prova aziona i dispositivi veri"
+    },
+    "replay": {
+      "what": "Provare una regola sull'ultima settimana",
+      "ours": "Mostra quando sarebbe partita, in base a ciò che la casa ha registrato"
+    },
+    "versions": {
+      "what": "Versioni precedenti di una regola",
+      "ours": "Cosa è cambiato, detto a parole, e si può tornare indietro",
+      "closed": "Solo con un'app della comunità"
+    },
+    "waits": {
+      "what": "Una regola in attesa sopravvive a un riavvio",
+      "ours": "Riprende da dove era rimasta",
+      "closed": "L'attesa va persa",
+      "open": "L'attesa va persa"
+    },
+    "fight": {
+      "what": "Scopre quando due regole si contendono un dispositivo",
+      "ours": "Indica entrambe, il dispositivo e quante volte"
+    },
+    "skip": {
+      "what": "Dire «stasera no» a un avvio programmato, come la ricarica dell'auto",
+      "ours": "Un tocco nel piano energia di stasera, e si può annullare",
+      "closed": "Disattivi la regola, e devi ricordarti di riattivarla",
+      "open": "Disattivi la regola, e devi ricordarti di riattivarla"
+    },
+    "hunches": {
+      "what": "Suggerisce regole in base alle tue abitudini",
+      "ours": "Calcolate in casa, di notte, senza IA"
+    },
+    "mode": {
+      "what": "Una modalità per la casa: Casa, Fuori, Notte o Vacanza",
+      "ours": "Segue chi ci abita; un calendario può avviare la modalità Vacanza",
+      "closed": "Per ogni persona: in casa, fuori o addormentata",
+      "open": "Per ogni persona: in casa o fuori; modalità solo con un antifurto"
+    },
+    "emptying": {
+      "what": "Chi è in casa senza telefono non viene dato per uscito",
+      "ours": "La casa può aspettare finché i sensori non rilevano più nulla",
+      "closed": "Solo con app della comunità",
+      "open": "Devi costruirlo tu"
+    },
+    "quiet": {
+      "what": "Ore di quiete per tutta la casa",
+      "ours": "Le regole attenuano le luci, abbassano il volume e avvisano in silenzio"
+    },
+    "adaptive": {
+      "what": "Luci che seguono la luce del giorno",
+      "ours": "Scegli le luci, non serve una regola",
+      "closed": "Solo con app della comunità",
+      "open": "Una vecchia funzione, configurata in un file di testo"
+    },
+    "roomlight": {
+      "what": "Luci che seguono il movimento, senza scrivere una regola",
+      "ours": "Una schermata per ogni stanza",
+      "closed": "Un programma orario con condizione di movimento",
+      "open": "Un modello per una regola semplice"
+    },
+    "needsnet": {
+      "what": "Dice quali regole hanno bisogno di internet",
+      "open": "Lo segnala solo per le integrazioni"
+    },
+    "why": {
+      "what": "Risponde a «perché è successo?»",
+      "ours": "La regola, la persona o il pulsante che l'ha causato",
+      "closed": "Indica la regola, non le sue azioni"
+    },
+    "devcost": {
+      "what": "Quanto ti costa ogni dispositivo e ogni stanza",
+      "ours": "In denaro, al prezzo di ogni ora",
+      "closed": "Per i dispositivi, non per le stanze",
+      "open": "In denaro per la casa, in kWh per i dispositivi"
+    },
+    "alwayson": {
+      "what": "Ciò che la casa consuma 24 ore su 24",
+      "ours": "Il consumo sempre attivo, e quanto costa in un anno",
+      "closed": "Lo standby dei singoli dispositivi"
+    },
+    "bill": {
+      "what": "Verifica la bolletta della luce del fornitore",
+      "ours": "Inserisci i dati e vedi dove non coincide"
+    },
+    "budget": {
+      "what": "Un budget mensile",
+      "ours": "Dice per tempo come andrà a finire il mese",
+      "closed": "Solo con app della comunità",
+      "open": "Solo una previsione da alcuni fornitori"
+    },
+    "tariffs": {
+      "what": "La tua vera tariffa",
+      "ours": "Fissa, per fascia oraria, al quarto d'ora; quota fissa, quota di potenza, immissione in rete",
+      "closed": "Un prezzo fisso o orario, e l'immissione in rete",
+      "open": "Un prezzo o un sensore di prezzo, e i costi fissi"
+    },
+    "besttime": {
+      "what": "L'ora migliore stasera per lavatrice, lavastoviglie e asciugatrice",
+      "ours": "Dalla produzione solare prevista o dai prezzi orari",
+      "closed": "Condizioni sulle ore economiche, da usare nelle tue regole",
+      "open": "Solo sensori dell'ora più economica, da alcuni fornitori"
+    },
+    "estimates": {
+      "what": "Consumo dei dispositivi senza misuratore",
+      "ours": "Misurato: li spegne e li riaccende, e legge il contatore di casa",
+      "closed": "Modelli noti, o watt che inserisci tu"
+    },
+    "letter": {
+      "what": "Una riga a settimana, una lettera al mese",
+      "ours": "Cosa è cambiato, e i due dispositivi che l'hanno causato",
+      "closed": "Solo grafici; non viene inviato nulla"
+    },
+    "alerts": {
+      "what": "Avvisi sull'energia già pronti",
+      "ours": "Attivi quelli che vuoi: lasciato acceso, acqua che scorre, solare che rende poco",
+      "closed": "Fase sovraccarica, contatore muto",
+      "open": "Per porte e fumo, non per l'energia"
+    },
+    "import": {
+      "what": "I consumi passati dal file del tuo fornitore",
+      "ours": "Legge il file scaricato dal suo portale, fino a {years} anni indietro",
+      "open": "Dagli account online di alcuni fornitori, non da un file"
+    },
+    "correct": {
+      "what": "Correggere una lettura errata del contatore",
+      "ours": "La azzeri o la spalmi nel tempo, e puoi annullare",
+      "closed": "Cancelli l'intera giornata",
+      "open": "Inserisci il valore giusto"
+    },
+    "games": {
+      "what": "Risparmiare energia giocando in famiglia",
+      "ours": "Una caccia ai consumi per i bambini, un'ora a luci spente per tutti"
+    },
+    "rights": {
+      "what": "Permessi per stanza e per dispositivo",
+      "ours": "Vedere, usare, configurare, o tutto",
+      "closed": "Quattro ruoli per tutta la casa",
+      "open": "Amministratore o no"
+    },
+    "protected": {
+      "what": "Serrature, allarmi e porte del garage richiedono un permesso a parte",
+      "ours": "I bambini comandano le lampade, non la serratura",
+      "open": "Al massimo un codice, se la serratura lo prevede"
+    },
+    "hours": {
+      "what": "Permessi per certi giorni e orari",
+      "ours": "Chi fa le pulizie: solo il martedì mattina",
+      "closed": "Solo per gli ospiti, e per tutta la casa",
+      "open": "Solo i codici delle serrature Matter"
+    },
+    "groups": {
+      "what": "Gruppi di persone e sottogruppi che ne ereditano i permessi",
+      "ours": "Gli ospiti del weekend possono fare ciò che può ogni ospite, e di più",
+      "closed": "Quattro ruoli fissi"
+    },
+    "places": {
+      "what": "La mappa delle persone non lascia tracce",
+      "ours": "Tiene solo l'ultima posizione, senza mai salvarla",
+      "closed": "Nessuna mappa; il telefono dice solo se sei in casa o fuori",
+      "open": "Conservata in casa, ma resta {days} giorni nella cronologia"
+    },
+    "unlock": {
+      "what": "Sbloccare la porta quando qualcuno torna a casa",
+      "ours": "Chiede a chi arriva; senza il suo sì non si apre nulla",
+      "closed": "La domanda devi costruirla tu",
+      "open": "Un modello per la domanda; il resto lo costruisci tu"
+    },
+    "homes": {
+      "what": "Passare da una casa all'altra nell'app",
+      "ours": "Controlli l'ufficio, la casa delle vacanze o quella dei tuoi genitori; fino a {homes} case vicine possono condividere un hub",
+      "closed": "Sì, ma per ogni casa serve un hub o una licenza",
+      "open": "Sì, nell'app per telefono; per ogni casa serve un'installazione a sé"
+    },
+    "flats": {
+      "what": "Un condominio",
+      "ours": "Cambi di inquilino, e dispositivi condivisi da tutto il condominio"
+    },
+    "linked": {
+      "what": "Case che condividono i dispositivi che scegli",
+      "ours": "In tempo reale, con i permessi che dai all'altra casa",
+      "closed": "Tra i suoi hub, con meno funzioni",
+      "open": "Via MQTT, configurato in un file di testo"
+    },
+    "replace": {
+      "what": "Sostituire un dispositivo guasto con uno nuovo",
+      "ours": "Il nuovo eredita nome, stanza, regole, schermate e cronologia",
+      "closed": "Solo dispositivi Zigbee dello stesso modello",
+      "open": "Automatico per una famiglia di dispositivi, a mano per il resto"
+    },
+    "networks": {
+      "what": "Fino a {networks} reti Zigbee insieme",
+      "ours": "Ognuna con la sua radio, per esempio una per piano",
+      "closed": "Una",
+      "open": "Una inclusa; le altre richiedono server aggiuntivi"
+    },
+    "takeover": {
+      "what": "Trasferire una rete Zigbee da un altro sistema senza riassociare i dispositivi",
+      "ours": "Direttamente dalla chiavetta radio, o da un backup del vecchio sistema",
+      "closed": "Solo da un hub più vecchio della stessa marca",
+      "open": "Solo da un backup fatto con lo stesso sistema"
+    },
+    "netmap": {
+      "what": "Vedere com'è collegata la rete radio",
+      "ours": "Zigbee e Thread, sulla planimetria",
+      "closed": "Una tabella negli strumenti per sviluppatori",
+      "open": "Zigbee e Z-Wave, in uno schema"
+    },
+    "describe": {
+      "what": "Aggiungere un dispositivo sconosciuto senza programmare",
+      "ours": "HTTP, MQTT o Modbus, in un editor che fa la prova sul dispositivo",
+      "closed": "Solo Zigbee e Z-Wave generici",
+      "open": "MQTT nell'app; HTTP e Modbus in un file di testo"
+    },
+    "silent": {
+      "what": "Aiuto quando un dispositivo non risponde più",
+      "ours": "Passaggi guidati, o un elenco di cose da controllare",
+      "closed": "Avvisa; la riparazione la avvii tu",
+      "open": "Mostra il motivo e da quando"
+    },
+    "undo": {
+      "what": "Annullare le modifiche",
+      "ours": "Gran parte delle modifiche alla casa, fino a un anno indietro",
+      "closed": "Solo finché l'editor è aperto",
+      "open": "Solo finché l'editor è aperto"
+    },
+    "crash": {
+      "what": "Un'integrazione che si blocca non ferma il resto",
+      "ours": "Ognuna gira per conto suo e viene riavviata",
+      "closed": "Ogni app gira per conto suo",
+      "open": "Errori per lo più isolati, ma tutte condividono un solo processo"
+    },
+    "backup": {
+      "what": "Un backup gratuito con dentro le reti radio",
+      "ours": "Un tocco, un file",
+      "closed": "A mano via USB; quelli notturni si pagano a parte",
+      "open": "Anche Zigbee; la chiavetta Z-Wave si salva a parte"
+    },
+    "updates": {
+      "what": "Aggiornamenti solo quando lo dici tu",
+      "ours": "Niente si aggiorna da solo",
+      "closed": "Automatici finché non li disattivi",
+      "open": "Sì, tranne una parte del sistema che si aggiorna da sola"
+    },
+    "vpn": {
+      "what": "Raggiungere la casa da fuori, senza abbonamento",
+      "ours": "Tailscale, il tuo server WireGuard o il DNS dinamico, configurati nell'app",
+      "closed": "Attraverso il cloud del produttore",
+      "open": "DNS dinamico incluso; per una VPN serve un programma in più"
+    },
+    "aidraft": {
+      "what": "Le regole scritte da un'IA aspettano la tua approvazione",
+      "ours": "Una bozza non fa nulla finché non la approvi",
+      "closed": "Sono subito attive",
+      "open": "Sono subito attive"
+    },
+    "airights": {
+      "what": "Un assistente IA che ha solo i tuoi permessi",
+      "ours": "E serrature, allarmi e porte del garage chiedono la tua conferma",
+      "closed": "Accede a nome tuo",
+      "open": "Controlla il tuo account, ma conosce solo due livelli"
+    },
+    "anylang": {
+      "what": "Scrivere un'integrazione in qualsiasi linguaggio",
+      "ours": "Un programma a sé che parla un protocollo documentato",
+      "closed": "JavaScript, TypeScript o Python",
+      "open": "Python; altri linguaggi tramite MQTT o l'API"
+    },
+    "openapi": {
+      "what": "L'API come file OpenAPI",
+      "ours": "Verificato sul programma in funzione",
+      "closed": "Documentata, in un formato proprio"
+    },
+    "cards": {
+      "what": "Schede create da altri",
+      "ours": "Ognuna in un riquadro isolato da tutto il resto",
+      "closed": "Widget dal suo app store",
+      "open": "Hanno accesso completo alla pagina"
+    }
+  },
+  "how": {
+    "eyebrow": "Come abbiamo fatto il confronto",
+    "title": "Cosa abbiamo contato, e cosa no.",
+    "one": {
+      "title": "Un sistema tipico per ogni genere",
+      "text": "Ognuna delle altre due colonne descrive un sistema tipico del suo genere, com'era il {date}. Altri possono fare di più, o di meno."
+    },
+    "addons": {
+      "title": "Solo ciò che è incluso",
+      "text": "I componenti aggiuntivi della comunità possono colmare qualche lacuna, in tutti i sistemi. Qui non sono contati."
+    },
+    "doubt": {
+      "title": "Nel dubbio, a favore degli altri",
+      "text": "Dove una valutazione poteva andare in due modi, all'altro sistema abbiamo dato la migliore."
+    },
+    "off": {
+      "title": "Alcune cose aspettano te",
+      "text": "Alcune funzioni incluse in {product}, come la chat e la pagina Energia, restano spente finché non le attivi."
+    },
+    "wrong": "Qui c'è qualcosa di sbagliato o di non aggiornato? [Segnalacelo su GitHub](github)."
+  }
+}

@@ -1,0 +1,513 @@
+{
+  "meta": {
+    "title": "Srovnání systémů pro chytrou domácnost",
+    "description": "Co má HomeSM vestavěné ve srovnání s typickým uzavřeným systémem pro chytrou domácnost a typickým systémem s otevřeným kódem: zprovoznění, obrazovky, rodinný život, pravidla, energie, oprávnění, zařízení a aktualizace, řádek po řádku."
+  },
+  "hero": {
+    "eyebrow": "Srovnání",
+    "title": "Podívejte se, jak si {product} stojí vedle ostatních.",
+    "lead": "Co má {product} vestavěné, od prvního večera až po účet za elektřinu, ve srovnání s typickým uzavřeným systémem a typickým systémem s otevřeným kódem.",
+    "note": "Každý z dalších dvou sloupců zastupuje typický systém svého druhu. [Jak jsme srovnávali](how)"
+  },
+  "short": {
+    "label": "Ve zkratce: co má který systém vestavěné",
+    "rules": "Zkouška pravidel nanečisto a nalezení těch, která si odporují",
+    "all_one": "{count} srovnání",
+    "all_few": "Všechna {count} srovnání",
+    "all_many": "Všech {count} srovnání",
+    "all_other": "Všech {count} srovnání"
+  },
+  "cols": {
+    "what": "Funkce",
+    "closed": "Uzavřené systémy",
+    "open": "Jiné systémy s otevřeným kódem",
+    "closedShort": "Uzavřené",
+    "openShort": "Jiné otevřené"
+  },
+  "marks": {
+    "yes": "Vestavěno",
+    "part": "Částečně nebo s omezeními",
+    "no": "Není vestavěno"
+  },
+  "nav": {
+    "label": "Skupiny funkcí"
+  },
+  "fold_one": "{count} srovnání",
+  "fold_few": "{count} srovnání",
+  "fold_many": "{count} srovnání",
+  "fold_other": "{count} srovnání",
+  "groups": {
+    "start": {
+      "name": "Začínáme",
+      "title": "Na čem běží a co po vás chce."
+    },
+    "screens": {
+      "name": "Obrazovky",
+      "title": "Telefon, tablet i zeď."
+    },
+    "family": {
+      "name": "Rodinný život",
+      "title": "Víc než jen vypínače."
+    },
+    "rules": {
+      "name": "Pravidla",
+      "title": "Sestavit, zkontrolovat, pochopit."
+    },
+    "energy": {
+      "name": "Energie",
+      "title": "Nejen kolik spotřebujete, ale i kolik to stojí."
+    },
+    "people": {
+      "name": "Lidé",
+      "title": "Kdo smí co dělat, kde a kdy."
+    },
+    "homes": {
+      "name": "Více domovů",
+      "title": "Chata, rodiče, bytový dům."
+    },
+    "devices": {
+      "name": "Zařízení",
+      "title": "Na celé roky, ne na jednu sezónu."
+    },
+    "safe": {
+      "name": "Spolehlivost",
+      "title": "Když se něco pokazí."
+    },
+    "remote": {
+      "name": "Odkudkoli",
+      "title": "Zvenčí i s AI, za vašich podmínek."
+    },
+    "build": {
+      "name": "Pro vývojáře",
+      "title": "Stavte na něm."
+    }
+  },
+  "rows": {
+    "runs": {
+      "what": "Běží na počítači, který už máte",
+      "ours": "Jeden malý program pro Linux, Windows nebo Docker",
+      "closed": "Placená licence; na Windows ve virtuálním počítači",
+      "open": "Na Windows jen ve virtuálním počítači"
+    },
+    "phone": {
+      "what": "Starý telefon nebo tablet s Androidem jako hub",
+      "ours": "Jedna aplikace, od Androidu 8; rádia po síti"
+    },
+    "memory": {
+      "what": "Stačí malý jednodeskový počítač s {board} paměti",
+      "ours": "HomeSM z ní zabere méně než {memory}",
+      "closed": "Potřebuje {needs} volné paměti",
+      "open": "Požaduje alespoň {asks}"
+    },
+    "processors": {
+      "what": "Podporované procesory"
+    },
+    "notext": {
+      "what": "Zařízení, místnosti a pravidla se nastavují v aplikaci",
+      "ours": "Bez úprav textových souborů",
+      "open": "Některá zařízení a funkce vyžadují textový soubor"
+    },
+    "account": {
+      "what": "Funguje bez online účtu",
+      "ours": "Jméno a heslo uložené doma",
+      "closed": "Ke zprovoznění je účet nutný",
+      "open": "S účtem uloženým doma"
+    },
+    "offline": {
+      "what": "Funguje dál i bez internetu",
+      "ours": "Zařízení doma, pravidla i aplikace",
+      "closed": "Doma ano; jeho cloudová verze se zastaví"
+    },
+    "free": {
+      "what": "Vše v domově je zdarma",
+      "ours": "Nic není za příplatek, ani zálohy",
+      "closed": "V cloudu zdarma pro {devices} zařízení; jinak placené"
+    },
+    "open": {
+      "what": "Otevřený zdrojový kód",
+      "ours": "I programy pro rádia"
+    },
+    "homescreen": {
+      "what": "Domovská obrazovka, která se sama sestaví z vašich místností",
+      "ours": "Hotová první den, upravíte si ji podle sebe",
+      "closed": "Místnosti se vypíšou samy; domovskou obrazovku plníte vy"
+    },
+    "plan": {
+      "what": "Živý půdorys",
+      "ours": "Nakreslený v aplikaci: s nábytkem, svítícími lampami a sluncem v oknech",
+      "closed": "Jen přes komunitní aplikace",
+      "open": "Dodáte obrázek a každou ikonu umístíte ručně"
+    },
+    "radar": {
+      "what": "Pohyb lidí na půdorysu",
+      "ours": "Živě z radarového senzoru, nikdy se nezaznamenává"
+    },
+    "wall": {
+      "what": "Starý tablet jako nástěnný panel",
+      "ours": "V jakémkoli prohlížeči: PIN, hodiny, rodinné fotky, v noci ztlumený",
+      "closed": "Režim celé obrazovky pro tablety, nebo ovladač od výrobce",
+      "open": "Plný režim kiosku jen pro iPad a iPhone"
+    },
+    "menu": {
+      "what": "Vlastní nabídka pro každou osobu, skupinu a druh obrazovky",
+      "closed": "Každý telefon má vlastní domovskou obrazovku",
+      "open": "Každý si uspořádá vlastní postranní panel"
+    },
+    "chat": {
+      "what": "Rodinný chat, ve kterém je i domov",
+      "ours": "Domov dá vědět, zeptá se i odpoví, bez cizí služby",
+      "closed": "Jen oznámení, na která můžete odpovědět"
+    },
+    "calendar": {
+      "what": "Rodinný kalendář",
+      "ours": "Označí události, které se kryjí, a ukáže počasí v místě konání",
+      "closed": "Jen přes komunitní aplikace",
+      "open": "Přidání, úpravy a opakování událostí; neupozorní, když se kryjí"
+    },
+    "caldav": {
+      "what": "Kalendáře domova v kalendářové aplikaci vašeho telefonu",
+      "ours": "Na Androidu přes bezplatnou aplikaci; iPhone se zatím testuje"
+    },
+    "lists": {
+      "what": "Nákupy a domácí práce",
+      "ours": "Režim pro nákup v obchodě; u domácích prací střídání, hvězdy a odměny",
+      "closed": "Jen přes komunitní aplikace",
+      "open": "Jednoduché seznamy úkolů"
+    },
+    "kids": {
+      "what": "Pohled pro děti",
+      "ours": "Velké obrázky, dnešní úkoly s hvězdami a den přečtený nahlas"
+    },
+    "holidays": {
+      "what": "Státní svátky a školní prázdniny",
+      "ours": "Vestavěné, se školními prázdninami {countries} zemí",
+      "closed": "Jen přes komunitní aplikace",
+      "open": "Státní svátky; školní prázdniny jen v pár zemích"
+    },
+    "wake": {
+      "what": "Budík, který se řídí kalendářem",
+      "ours": "Před brzkou událostí zvoní dřív, ve volný den mlčí",
+      "closed": "Budíky podle dnů v týdnu; kalendářem se neřídí"
+    },
+    "flow": {
+      "what": "Pravidlo nakreslíte jako vývojový diagram, i na telefonu",
+      "ours": "Diagram ukáže i to, jak dopadla zkouška nebo běh z minulé noci",
+      "closed": "Ve webové aplikaci ano, v mobilní ne",
+      "open": "Diagram jen ukazuje minulé běhy"
+    },
+    "views": {
+      "what": "Totéž pravidlo v několika zobrazeních",
+      "ours": "Jednoduché, pokročilé, vývojový diagram a text; změna v jednom se projeví ve všech",
+      "closed": "Dva oddělené editory",
+      "open": "Vizuální editor a text"
+    },
+    "checked": {
+      "what": "Kontrola pravidel před uložením",
+      "ours": "Chybějící zařízení, špatné hodnoty i jednotky, vše označené přímo na místě",
+      "closed": "Označí nefunkční karty a propojení",
+      "open": "Pole se kontrolují; chybějící zařízení se ukáže až při běhu pravidla"
+    },
+    "dry": {
+      "what": "Zkouška pravidla nanečisto, nic se nesepne",
+      "ours": "Ukáže každý krok, nic neodešle",
+      "closed": "Zkušební běh spíná skutečná zařízení",
+      "open": "Podmínky jsou vidět živě; zkušební běh spíná skutečná zařízení"
+    },
+    "replay": {
+      "what": "Zkouška pravidla na uplynulém týdnu",
+      "ours": "Podle záznamů domova ukáže, kdy by se spustilo"
+    },
+    "versions": {
+      "what": "Starší verze pravidla",
+      "ours": "Změny popsané větami a cesta zpět",
+      "closed": "Jen přes komunitní aplikaci"
+    },
+    "waits": {
+      "what": "Čekající pravidlo přežije restart",
+      "ours": "Pokračuje tam, kde přestalo",
+      "closed": "Čekání se ztratí",
+      "open": "Čekání se ztratí"
+    },
+    "fight": {
+      "what": "Najde dvě pravidla, která se přetahují o jedno zařízení",
+      "ours": "Uvede obě, zařízení i jak často"
+    },
+    "skip": {
+      "what": "„Dnes večer ne“ pro jedno naplánované spuštění, třeba nabíjení auta",
+      "ours": "Jedno klepnutí v dnešním večerním plánu energie, lze vrátit",
+      "closed": "Vypnout pravidlo a nezapomenout ho zase zapnout",
+      "open": "Vypnout pravidlo a nezapomenout ho zase zapnout"
+    },
+    "hunches": {
+      "what": "Navrhuje pravidla podle vašich zvyků",
+      "ours": "Přijde na ně v noci, doma a bez AI"
+    },
+    "mode": {
+      "what": "Režim domova: doma, pryč, noc nebo dovolená",
+      "ours": "Řídí se lidmi, kteří tam bydlí; dovolenou může spustit kalendář",
+      "closed": "U každé osoby doma, pryč nebo spí",
+      "open": "U každé osoby doma nebo pryč; režimy jen s alarmem"
+    },
+    "emptying": {
+      "what": "Kdo je doma bez telefonu, nepočítá se jako pryč",
+      "ours": "Domov může počkat, až bude na senzorech klid",
+      "closed": "Jen přes komunitní aplikace",
+      "open": "Sestavíte si to sami"
+    },
+    "quiet": {
+      "what": "Noční klid pro celý domov",
+      "ours": "Pravidla ztlumí světla, uberou hlasitost a zprávy pošlou bez zvuku"
+    },
+    "adaptive": {
+      "what": "Světla, která se řídí denním světlem",
+      "ours": "Stačí vybrat světla, pravidlo není potřeba",
+      "closed": "Jen přes komunitní aplikace",
+      "open": "Starší funkce, nastavuje se v textovém souboru"
+    },
+    "roomlight": {
+      "what": "Světla, která reagují na pohyb, bez psaní pravidla",
+      "ours": "Jedna obrazovka pro každou místnost",
+      "closed": "Časový plán s podmínkou pohybu",
+      "open": "Šablona pro jednoduché pravidlo"
+    },
+    "needsnet": {
+      "what": "Řekne, která pravidla potřebují internet",
+      "open": "Označuje jen integrace"
+    },
+    "why": {
+      "what": "Odpoví na otázku „proč se to stalo?“",
+      "ours": "Pravidlo, osoba nebo tlačítko, které za tím stojí",
+      "closed": "Uvede pravidlo, ale ne jeho kroky"
+    },
+    "devcost": {
+      "what": "Náklady podle zařízení a místností",
+      "ours": "V penězích, podle ceny v dané hodině",
+      "closed": "U zařízení, ne u místností",
+      "open": "Domov v penězích, zařízení v kWh"
+    },
+    "alwayson": {
+      "what": "Co domov spotřebovává ve dne v noci",
+      "ours": "Jeho stálý odběr a kolik stojí za rok",
+      "closed": "Klidový odběr jednotlivých zařízení"
+    },
+    "bill": {
+      "what": "Zkontroluje vyúčtování od dodavatele elektřiny",
+      "ours": "Zadáte ho a uvidíte, kde se liší"
+    },
+    "budget": {
+      "what": "Měsíční rozpočet",
+      "ours": "Včas řekne, kam měsíc směřuje",
+      "closed": "Jen přes komunitní aplikace",
+      "open": "Jen předpověď od několika dodavatelů"
+    },
+    "tariffs": {
+      "what": "Váš skutečný tarif",
+      "ours": "Pevný, podle denní doby, po čtvrthodinách, stálý plat, platba za kapacitu, výkup přetoků",
+      "closed": "Pevná nebo hodinová cena a výkup přetoků",
+      "open": "Cena nebo cenový senzor a pevné náklady"
+    },
+    "besttime": {
+      "what": "Nejlepší čas dnes večer pro pračku, myčku a sušičku",
+      "ours": "Podle předpovědi vaší solární výroby nebo hodinových cen",
+      "closed": "Podmínky pro levné hodiny, pravidlo si sestavíte sami",
+      "open": "Jen senzory nejlevnějších hodin od několika dodavatelů"
+    },
+    "estimates": {
+      "what": "Spotřeba zařízení bez měřiče",
+      "ours": "Změří ji: zařízení vypne a zapne a sleduje elektroměr domova",
+      "closed": "Známé modely nebo watty, které sami zadáte"
+    },
+    "letter": {
+      "what": "Každý týden řádek, každý měsíc dopis",
+      "ours": "Co se změnilo a která dvě zařízení za tím stojí",
+      "closed": "Jen grafy; nic se neposílá"
+    },
+    "alerts": {
+      "what": "Hotová upozornění na energii",
+      "ours": "Zapněte, která chcete: něco zůstalo zapnuté, voda pořád teče, soláry dávají málo",
+      "closed": "Přetížená fáze, mlčící elektroměr",
+      "open": "Na dveře a kouř, ne na energii"
+    },
+    "import": {
+      "what": "Dřívější spotřeba energie ze souboru od dodavatele",
+      "ours": "Načte soubor z jeho portálu, s historií až {years} let",
+      "open": "Z online účtů několika dodavatelů, ne ze souboru"
+    },
+    "correct": {
+      "what": "Oprava chybného odečtu měřiče",
+      "ours": "Vynulovat nebo rozložit v čase, lze vrátit",
+      "closed": "Smazat celý den",
+      "open": "Zadat správnou hodnotu"
+    },
+    "games": {
+      "what": "Šetření energií jako rodinná hra",
+      "ours": "Lov na žrouty proudu pro děti, úsporná hodina pro všechny"
+    },
+    "rights": {
+      "what": "Oprávnění podle místností a zařízení",
+      "ours": "Vidět, používat, nastavovat, nebo vše",
+      "closed": "Čtyři role pro celý domov",
+      "open": "Správce, nebo ne"
+    },
+    "protected": {
+      "what": "Zámky, alarmy a garážová vrata potřebují vlastní oprávnění",
+      "ours": "Děti ovládají lampy, ne zámek dveří",
+      "open": "Nanejvýš kód, pokud ho zámek má"
+    },
+    "hours": {
+      "what": "Oprávnění na určité dny a hodiny",
+      "ours": "Úklid: jen v úterý dopoledne",
+      "closed": "Jen pro hosty, na celý domov",
+      "open": "Jen kódy ke dveřím u zámků Matter"
+    },
+    "groups": {
+      "what": "Skupiny a podskupiny lidí, oprávnění se dědí",
+      "ours": "Víkendoví hosté smějí totéž co všichni hosté a něco navíc",
+      "closed": "Čtyři pevné role"
+    },
+    "places": {
+      "what": "Mapa lidí nezanechává žádnou stopu",
+      "ours": "Pamatuje si jen poslední polohu, nikdy ji neukládá",
+      "closed": "Bez mapy; telefon hlásí jen doma nebo pryč",
+      "open": "Ukládá se doma, ale v historii zůstává {days} dní"
+    },
+    "unlock": {
+      "what": "Odemykání při příchodu domů",
+      "ours": "Zeptá se toho, kdo přichází; bez jeho souhlasu se nic neotevře",
+      "closed": "Otázku si sestavíte sami",
+      "open": "Šablona pro otázku; zbytek si sestavíte sami"
+    },
+    "homes": {
+      "what": "Přepínání mezi několika domovy v aplikaci",
+      "ours": "Ovládejte kancelář, chatu nebo byt rodičů; až {homes} domovů poblízku může sdílet jeden hub",
+      "closed": "Ano, ale každý domov potřebuje vlastní hub nebo licenci",
+      "open": "Ano, v mobilní aplikaci; každý domov potřebuje vlastní instalaci"
+    },
+    "flats": {
+      "what": "Bytový dům",
+      "ours": "Nastěhování, odstěhování a zařízení společná pro celý dům"
+    },
+    "linked": {
+      "what": "Domovy, které sdílejí vybraná zařízení",
+      "ours": "Živě, s oprávněními, která druhému domovu dáte",
+      "closed": "Mezi jeho vlastními huby, s méně funkcemi",
+      "open": "Přes MQTT, nastavuje se v textovém souboru"
+    },
+    "replace": {
+      "what": "Výměna rozbitého zařízení za nové",
+      "ours": "Nové převezme název, místnost, pravidla, obrazovky i historii",
+      "closed": "Jen zařízení Zigbee stejného modelu",
+      "open": "Automaticky u jedné řady zařízení, u ostatních ručně"
+    },
+    "networks": {
+      "what": "Až {networks} sítí Zigbee najednou",
+      "ours": "Každá s vlastním rádiem, třeba jedna pro každé podlaží",
+      "closed": "Jedna",
+      "open": "Jedna vestavěná; další potřebují servery navíc"
+    },
+    "takeover": {
+      "what": "Převzetí sítě Zigbee z jiného systému bez nového párování",
+      "ours": "Přímo z USB rádia nebo ze zálohy starého systému",
+      "closed": "Jen ze staršího hubu stejné značky",
+      "open": "Jen ze zálohy, kterou sám vytvořil"
+    },
+    "netmap": {
+      "what": "Ukáže, jak je rádiová síť propojená",
+      "ours": "Zigbee a Thread, na půdorysu",
+      "closed": "Tabulka v nástrojích pro vývojáře",
+      "open": "Zigbee a Z-Wave, jako graf"
+    },
+    "describe": {
+      "what": "Přidání neznámého zařízení bez programování",
+      "ours": "HTTP, MQTT nebo Modbus, v editoru, který to na zařízení vyzkouší",
+      "closed": "Jen obecná zařízení Zigbee a Z-Wave",
+      "open": "MQTT v aplikaci; HTTP a Modbus v textovém souboru"
+    },
+    "silent": {
+      "what": "Pomoc, když zařízení přestane odpovídat",
+      "ours": "Průvodce krok za krokem nebo seznam, co zkontrolovat",
+      "closed": "Upozorní; opravu spustíte sami",
+      "open": "Ukáže důvod a odkdy"
+    },
+    "undo": {
+      "what": "Vrácení změn",
+      "ours": "Většina změn v domově, až rok zpět",
+      "closed": "Jen dokud je editor otevřený",
+      "open": "Jen dokud je editor otevřený"
+    },
+    "crash": {
+      "what": "Když jedna integrace spadne, ostatní běží dál",
+      "ours": "Každá běží samostatně a znovu se spustí",
+      "closed": "Každá aplikace běží samostatně",
+      "open": "Většina chyb se nerozšíří, ale všechny integrace sdílejí jeden proces"
+    },
+    "backup": {
+      "what": "Bezplatná záloha včetně rádiových sítí",
+      "ours": "Jedno klepnutí, jeden soubor",
+      "closed": "Ručně přes USB; noční zálohy jsou za příplatek",
+      "open": "I se Zigbee; USB rádio Z-Wave se zálohuje zvlášť"
+    },
+    "updates": {
+      "what": "Aktualizace, jen když řeknete",
+      "ours": "Nic se neaktualizuje samo",
+      "closed": "Automaticky, dokud to nevypnete",
+      "open": "Ano, kromě jedné části systému, která se aktualizuje sama"
+    },
+    "vpn": {
+      "what": "Přístup k domovu zvenčí, bez předplatného",
+      "ours": "Pomocí Tailscale, vlastního serveru WireGuard nebo dynamické DNS, nastavuje se v aplikaci",
+      "closed": "Přes cloud výrobce",
+      "open": "Dynamické DNS je vestavěné, VPN je software navíc"
+    },
+    "aidraft": {
+      "what": "Pravidla napsaná AI čekají na vaše schválení",
+      "ours": "Návrh nic nedělá, dokud ho neschválíte",
+      "closed": "Začnou platit hned",
+      "open": "Začnou platit hned"
+    },
+    "airights": {
+      "what": "Asistent AI jen s vašimi oprávněními",
+      "ours": "Zámky, alarmy a garážová vrata navíc potřebují vaše potvrzení",
+      "closed": "Přihlášený jako vy",
+      "open": "Ověří váš účet, ale zná jen dvě úrovně"
+    },
+    "anylang": {
+      "what": "Integrace v libovolném programovacím jazyce",
+      "ours": "Samostatný program připojený přes zdokumentovaný protokol",
+      "closed": "JavaScript, TypeScript nebo Python",
+      "open": "Python; jiné jazyky přes MQTT nebo API"
+    },
+    "openapi": {
+      "what": "API jako soubor OpenAPI",
+      "ours": "Ověřený podle běžícího programu",
+      "closed": "Zdokumentované, ve vlastním formátu"
+    },
+    "cards": {
+      "what": "Karty od jiných autorů",
+      "ours": "Každá v rámu, odkud na nic jiného nedosáhne",
+      "closed": "Widgety z jeho obchodu s aplikacemi",
+      "open": "Běží s plným přístupem ke stránce"
+    }
+  },
+  "how": {
+    "eyebrow": "Jak jsme srovnávali",
+    "title": "Co se počítá a co ne.",
+    "one": {
+      "title": "Typický systém od každého druhu",
+      "text": "Každý z dalších dvou sloupců popisuje typický systém svého druhu tak, jak vypadal {date}. Jiné mohou umět víc, nebo méně."
+    },
+    "addons": {
+      "title": "Jen to, co je vestavěné",
+      "text": "Komunitní doplňky mohou některé mezery zaplnit, a to u všech systémů. Nepočítají se."
+    },
+    "doubt": {
+      "title": "V pochybnostech ve prospěch ostatních",
+      "text": "Kde připadaly v úvahu dvě značky, dostaly ostatní systémy tu lepší."
+    },
+    "off": {
+      "title": "Některé věci čekají na vás",
+      "text": "Něco z toho, co má {product} vestavěné, například chat a Energie, je vypnuté, dokud to nezapnete."
+    },
+    "wrong": "Je tu něco špatně nebo zastaralé? [Dejte nám vědět na GitHubu](github)."
+  }
+}

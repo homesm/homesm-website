@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "title": "Demo uživo",
+    "description": "Demo uživo sustava HomeSM: prava aplikacija s domovima jedne obitelji. Svaki posjetitelj može sve razgledati. Bez računa, a vaše se promjene ne spremaju.",
+    "descriptionSoon": "Demo uživo sustava HomeSM otvara se s prvim javnim izdanjem. Do tada, obilazak njegovih zaslona."
+  },
+  "hero": {
+    "eyebrow": "Demo uživo",
+    "title": "Razgledajte domove jedne obitelji",
+    "lead": "Prava aplikacija, a u njoj {homes} doma jedne obitelji, {rooms} soba, {devices} uređaja i cijela godina povijesti. Otvorite svaku stranicu, pogledajte kroz kamere, upalite svjetla, pročitajte obiteljski chat. Nakon nekoliko minuta dom sam sve vraća na staro.",
+    "leadSoon": "Kad se demo uživo otvori, u njemu ćete naći pravu aplikaciju i {homes} doma jedne obitelji: {rooms} soba, {devices} uređaja i cijelu godinu povijesti."
+  },
+  "launch": {
+    "soon": "Demo uživo otvara se s prvim javnim izdanjem. Do tada ga [obilazak u nastavku](try) prikazuje zaslon po zaslon.",
+    "open": "Otvorite demo uživo",
+    "why": "Otvara se lozinkom ovog tjedna, koju ćete dobiti ovdje.",
+    "script": "Za demo uživo potreban je JavaScript. Uključite ga u ovom pregledniku, a zatim ponovno učitajte stranicu.",
+    "alt": "Početni zaslon dema: tlocrt prizemlja, kamere kod ulaznih vrata i u vrtu, vremenska prognoza i tko je kod kuće."
+  },
+  "password": {
+    "wait": "Trenutak, molimo",
+    "title": "Lozinka ovog tjedna",
+    "use": "Demo će je zatražiti na sljedećoj stranici. Mijenja se svakog ponedjeljka.",
+    "go": "Prijeđite na demo",
+    "silent": "Demo trenutačno ne odgovara. Svake se noći postavlja iznova, što traje oko minutu.",
+    "busy": "Trenutačno mnogo ljudi traži lozinku. Pričekajte malo pa pokušajte ponovno.",
+    "again": "Pokušajte ponovno"
+  },
+  "try": {
+    "eyebrow": "Obilazak",
+    "title": "Što isprobati",
+    "leadSoon": "Mali zadaci za kad se demo otvori, svaki sa zaslonom na kojem počinje i onim što ćete ondje pronaći.",
+    "leadOpen": "Mali zadaci, svaki sa zaslonom na kojem počinje i onim što ćete ondje pronaći. U samom demu kroz sve vas vodi i gumb {look}.",
+    "startsOn": "Počinje na zaslonu {screen}",
+    "room": {
+      "title": "Upalite svjetlo",
+      "body": "Otvorite sobu {room} i dodirnite svjetiljku ili odaberite raspoloženje, na primjer {mood}. Svjetlo reagira odmah. Nakon nekoliko minuta dom sam sve vraća na staro.",
+      "alt": "Dnevni boravak u raspoloženju Zalazak sunca: dvije svjetiljke upaljene u njegovim bojama, grijanje, glazba i rolete."
+    },
+    "plan": {
+      "title": "Pogledajte kuću odozgo",
+      "body": "Svaki kat i vrt nacrtani su onako kako zaista izgledaju. Dodirnite svjetiljku na tlocrtu da je upalite ili ugasite, ili zadržite prst na bilo kojem uređaju da ga otvorite.",
+      "alt": "Tlocrt prizemlja sa sobama, namještajem i uređajima, a pokraj njega garaža."
+    },
+    "energy": {
+      "title": "Pratite put energije",
+      "body": "Pogledajte kako je energija tijekom dana stizala od sunca, iz baterije i iz mreže i kamo je otišla. {year} prikazuje prethodne mjesece, a {now} upravo ovaj trenutak.",
+      "alt": "Energija jednog dana nacrtana kao tokovi: iz mreže, sunca i baterije u kuću, a zatim u automobil, dizalicu topline i druge uređaje."
+    },
+    "kids": {
+      "title": "Pogledajte dan kako ga vidi dijete",
+      "body": "Dodirnite tri točkice i odaberite {kids}: što je sada i što slijedi, u slikama, za one koji još ne čitaju. Gumb {read} sve čita naglas.",
+      "alt": "Prikaz kalendara za djecu na telefonu: pozdrav, vrijeme uz savjet da se ponese jakna i što je sada."
+    },
+    "chat": {
+      "title": "Pročitajte obiteljski chat",
+      "body": "U razgovoru {family} članovi obitelji pišu jedni drugima. U razgovoru {ask} odgovara sam dom, prema onome što javljaju njegovi uređaji.",
+      "alt": "Obiteljski chat na telefonu: Eva se vratila s bazena, Mia želi rezance, a Leo je prebrojio staze."
+    },
+    "mia": {
+      "title": "Pogledajte očima djeteta",
+      "body": "Pritisnite {look} i pod natpisom {as} odaberite {mia}. Ima devet godina: vidi svoje zadatke i zvjezdice, svoju sobu i svoju svjetiljku, a brave i alarm je ne slušaju.",
+      "alt": "Početni zaslon kakav vidi Mia: dječji zadaci, što slijedi, temperatura u njezinoj sobi i njezina svjetiljka."
+    },
+    "flow": {
+      "title": "Pročitajte pravilo kao sliku",
+      "body": "Otvorite pravilo {rule} i odaberite {flow}: kad noć prođe, rolete se podižu, u kuhinji se pali svjetlo, a u dnevnom boravku postaje toplo.",
+      "alt": "Pravilo u prikazu Tijek: kad se dom ujutro probudi, tri grane podižu rolete, pale svjetlo u kuhinji i namještaju grijanje."
+    },
+    "why": {
+      "title": "Pitajte zašto se svjetlo upalilo",
+      "body": "Sat pokraj pravila {rule} prikazuje svako njegovo izvođenje: što ga je pokrenulo, što je pravilo provjerilo i kako je svjetiljka odgovorila.",
+      "alt": "Izvođenja pravila: pritisnut je prekidač u predsoblju, vani je bio mrak i svjetiljka u predsoblju se upalila."
+    },
+    "homes": {
+      "title": "Posjetite druge domove",
+      "body": "Iz obiteljske kuće prijeđite u {flat}, u vikendicu uz jezero i u Evin studio. Svako od tih mjesta dom je za sebe, a sva su u jednoj aplikaciji.",
+      "alt": "Domovi na jednoj stranici, svaki sa svojim mrežama i uređajima te s porukom da ništa ne traži pozornost."
+    }
+  },
+  "about": {
+    "eyebrow": "O demu",
+    "title": "Što je demo",
+    "lead": "Isti program koji pokreće dom, pokrenut u demo načinu rada, s domovima jedne obitelji.",
+    "build": {
+      "title": "Prava najnovija verzija",
+      "body": "Demo pokreće najnoviju verziju sustava {product}. Ono što vidite jest ono što program radi."
+    },
+    "alive": {
+      "title": "Domovi koji stalno rade",
+      "body": "Dok gledate, uređaji i dalje javljaju stanje, a pravila se i dalje izvode. Svake se noći demo postavlja iznova, pa je u obitelji uvijek današnji dan."
+    },
+    "eyes": {
+      "title": "Druga osoba, drukčiji prikaz",
+      "body": "Dolazite kao Eva, koja se brine za sve domove. Možete gledati i kao Mia, kao baka Vera ili kao Tom, koji čisti četvrtkom, i vidjeti što tko od njih smije vidjeti i raditi."
+    },
+    "switch": {
+      "title": "Čime možete upravljati",
+      "body": "Svjetla, rolete, grijanje, ventilatori, glazba, scene i robotski usisavač slušaju vas. Brave, alarm, postavke i poruke javljaju da su u demu isključeni."
+    },
+    "made": {
+      "title": "Izmišljena obitelj",
+      "body": "Ljudi, njihovi domovi i njihovi dani izmišljeni su, a njihove su slike izrađene uz pomoć AI-ja."
+    },
+    "out": {
+      "title": "Što izostavlja",
+      "maps": "Karte i radar oborina: demo ne dopire ni do čega izvan vlastitog računala.",
+      "market": "Instaliranje bilo čega s tržnice.",
+      "radios": "Pravi radijski moduli: uređaji su dio priče.",
+      "homes": "Veze s domovima na drugim hubovima.",
+      "home": "Za vaše vlastite uređaje potreban je {product} u vašem domu: na malom hubu ili na računalu koje već imate.",
+      "download": "Pokrenite ga kod kuće"
+    }
+  }
+}

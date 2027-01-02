@@ -1,0 +1,134 @@
+{
+  "site": {
+    "skip": "Liigu sisu juurde",
+    "title": "{page} · {product}",
+    "meaning": "{product} on lühend: {name}."
+  },
+  "nav": {
+    "label": "Peamenüü",
+    "menu": "Menüü",
+    "home": "Avaleht",
+    "features": "Võimalused",
+    "download": "Allalaadimine",
+    "marketplace": "Turuplats",
+    "demo": "Demo",
+    "docs": "Juhendid",
+    "github": "HomeSM GitHubis",
+    "close": "Sulge menüü"
+  },
+  "language": {
+    "menu": "Keel",
+    "offer": "See leht on olemas ka eesti keeles.",
+    "offerLink": "Loe eesti keeles",
+    "dismiss": "Ei, aitäh"
+  },
+  "theme": {
+    "dark": "Tume kujundus"
+  },
+  "depth": {
+    "simple": "Lihtne",
+    "technical": "Tehniline",
+    "show": "Näita:"
+  },
+  "status": {
+    "available": "Saadaval",
+    "ready": "Valmis",
+    "testing": "Avatud testimiseks",
+    "soon": "Varsti tulekul",
+    "planned": "Plaanis"
+  },
+  "stage": {
+    "production": "Kasutusvalmis",
+    "candidate": "Väljalaskekandidaat",
+    "dev": "Arendusversioon"
+  },
+  "release": {
+    "ready": "HomeSM avaneb kõigile esimese väljalaskega. „Valmis“ märgib seda, mis on selleks juba tehtud."
+  },
+  "cta": {
+    "tour": "Tee ringkäik",
+    "demo": "Proovi demo",
+    "download": "Laadi alla",
+    "docs": "Loe juhendeid",
+    "compare": "HomeSM-i võrdlus teistega"
+  },
+  "close": {
+    "eyebrow": "Alusta",
+    "title": "Vähem riistvara. Rohkem kodu.",
+    "lead": {
+      "soon": "Tee rakenduses ringkäik kohe. Demo ja allalaadimine avanevad esimese avaliku väljalaskega.",
+      "demo": "Vaata juba praegu demos ühes kodus ringi. Allalaadimine avaneb esimese avaliku väljalaskega.",
+      "release": "Tee rakenduses ringkäik või pane HomeSM arvutisse, mis sul juba on.",
+      "both": "Vaata demos ühes kodus ringi või pane HomeSM arvutisse, mis sul juba on."
+    },
+    "story": "HomeSM-i lugu"
+  },
+  "hood": {
+    "label": "Kapoti all"
+  },
+  "copy": {
+    "copy": "Kopeeri",
+    "copied": "Kopeeritud",
+    "failed": "Ei kopeeritud"
+  },
+  "figure": {
+    "note": "Märkus {mark}",
+    "about": "umbes {value}",
+    "under": "alla {value}",
+    "plus": "{value}+"
+  },
+  "footer": {
+    "tagline": "Kerge koduautomaatika, mille on teinud HomeSM.",
+    "product": "Toode",
+    "explore": "Avasta",
+    "project": "Projekt",
+    "features": "Võimalused",
+    "compare": "Võrdlus",
+    "download": "Allalaadimine",
+    "install": "Paigaldusjuhend",
+    "releases": "Mis on uut",
+    "demo": "Demo",
+    "marketplace": "Turuplats",
+    "docs": "Juhendid",
+    "remoteLink": "Remote Link",
+    "about": "Projektist",
+    "github": "GitHub",
+    "provided": "{product} on sõltumatu avatud lähtekoodiga projekt.",
+    "trademarks": "Tootenimed on nende omanike kaubamärgid. HomeSM ei ole nendega seotud ega nende heaks kiidetud."
+  },
+  "art": {
+    "memory": {
+      "label": "HomeSM-i programmide mälu kõrvuti: kokku umbes {total} MB.",
+      "added": "Laaditakse ainult siis, kui need sisse lülitad",
+      "running": "kui põhiprogrammid töötavad",
+      "mb": "{mb} MB"
+    },
+    "compare": {
+      "label": "Kui põhiprogrammid töötavad, kasutab HomeSM umbes {ours} MB. Tüüpiline avatud koduautomaatika süsteem nõuab arvutit, milles on vähemalt {gb} GB.",
+      "theirs": "Arvuti, mida nõuab tüüpiline avatud koduautomaatika süsteem",
+      "theirsValue": "vähemalt {gb} GB"
+    },
+    "homes": {
+      "label": "Üks rakendus ulatub kahte koju ja ühte kortermajja. Esimeses kodus töötavad kõrvuti kaks Zigbee-võrku ja üks Z-Wave-võrk.",
+      "app": "Üks rakendus",
+      "home": "Kodu",
+      "second": "Teine kodu",
+      "building": "Kortermaja"
+    },
+    "arch": {
+      "label": "Kuidas HomeSM on ehitatud: tuum hoiab mudelit, reegleid ja õigusi. Veebirakendus, API ja veebihaagid suhtlevad sellega. Iga seadmepere on omaette moodul, mis on tuumaga ühendatud JSON-RPC abil kohaliku sokli kaudu, ja kokku jooksnud moodul käivitub ise uuesti.",
+      "ui": "Veebirakendus",
+      "uiNote": "igal ekraanil",
+      "api": "API",
+      "webhooks": "iga teenus saab reegli käivitada",
+      "core": "Tuum",
+      "model": "Mudel",
+      "rules": "Reeglid",
+      "permissions": "Õigused",
+      "contract": "JSON-RPC kohaliku sokli kaudu",
+      "restarting": "käivitub uuesti",
+      "more": "Veel mooduleid",
+      "restart": "Kui midagi jookseb kokku, käivitub uuesti ainult see osa, mitte kunagi kogu kodu."
+    }
+  }
+}

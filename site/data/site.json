@@ -1,0 +1,44 @@
+{
+  "origin": "https://home-sm.com",
+  "index": "open",
+  "release": {
+    "published": true
+  },
+  "demo": {
+    "status": "available",
+    "url": "https://demo.home-sm.com",
+    "password": true
+  },
+  "source": {
+    "public": true,
+    "url": "https://github.com/homesm"
+  },
+  "social": [
+    { "name": "GitHub", "icon": "github", "url": "https://github.com/homesm" },
+    { "name": "YouTube", "icon": "youtube", "url": "https://www.youtube.com/@HomeSMofficial" },
+    { "name": "Facebook", "icon": "facebook", "url": "https://www.facebook.com/profile.php?id=61596825753576" },
+    { "name": "Instagram", "icon": "instagram", "url": "https://www.instagram.com/homesm.official/" },
+    { "name": "X", "icon": "x", "url": "https://x.com/HomeSMofficial" },
+    { "name": "Telegram", "icon": "telegram", "url": "https://t.me/homesmofficial" },
+    { "name": "WhatsApp", "icon": "whatsapp", "url": "https://whatsapp.com/channel/0029VbDqkP7Bvvsmtigrja17" }
+  ],
+  "marketplace": {
+    "liveRefresh": false,
+    "catalogueUrl": "https://raw.githubusercontent.com/homesm/homesm-marketplace/published/catalogue.json",
+    "repoUrl": "https://github.com/homesm/homesm-marketplace"
+  },
+  "release_index": "https://raw.githubusercontent.com/homesm/homesm/updates/stable.json",
+  "association": {
+    "name": "Open Sovereign Computing Association",
+    "address": "opensovereigncomputing.com"
+  },
+  "company": {
+    "name": "Shenzhen Baishi Video Technology Co., Ltd.",
+    "address": [
+      "Shenzhen Baishi Video Technology Co., Ltd.",
+      "Building 4, Cangqian Jinfuyuan, Nanxin Road",
+      "Nanshan District, Shenzhen"
+    ],
+    "country": "CN"
+  }
+}

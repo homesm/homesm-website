@@ -1,0 +1,771 @@
+{
+  "meta": {
+    "title": "{product} · Pametni dom kojim se svi u kući mogu služiti",
+    "description": "{product} okuplja vaša svjetla, senzore i uređaje u jednoj jednostavnoj aplikaciji. Radi na jednom malom hubu ili računalu koje već imate, nastavlja raditi kad nema interneta i od početka je građen za AI."
+  },
+  "hero": {
+    "eyebrow": "Pametni dom za svakoga",
+    "eyebrowTech": "Lagana automatizacija doma",
+    "title": "Pametni dom kojim se svi u kući mogu služiti",
+    "titleTech": "Cijeli pametni dom s manje od {memory}",
+    "lead": "{product} okuplja vaša svjetla, senzore i uređaje u jednoj jednostavnoj aplikaciji. Radi na računalu koje već imate ili na jednom malom hubu i nastavlja raditi kad nema interneta.",
+    "leadTech": "Zadržite svoje sadašnje računalo: poslužitelj vam ne treba. {product} radi bez zaslona i otvara se u svakom pregledniku, na tom računalu ili na Macu, Raspberry Piju, malom hubu, pa čak i na starom Android telefonu iz vaše ladice. Napisan je u Rustu i pokreće se za otprilike sekundu, bez oblaka i bez računa.",
+    "pause": "Pauziraj animaciju",
+    "tags": {
+      "hub": "Hub",
+      "car": "Auto stiže",
+      "garage": "Garažna vrata · otvaraju se",
+      "porch": "Svjetlo na trijemu · uključeno",
+      "post": "Stigla je pošta",
+      "you": "Vi",
+      "door": "Ulazna vrata · otvorena",
+      "hall": "Svjetlo u predsoblju · uključeno",
+      "evening": "Večernja scena",
+      "blinds": "Rolete · zatvaraju se",
+      "heating": "Grijanje · {warm}",
+      "vacuum": "Usisavač · natrag na punjač",
+      "livingRoom": "Dnevni boravak · {warm}",
+      "kitchen": "Kuhinja",
+      "hallRoom": "Predsoblje",
+      "bedroom": "Spavaća soba · {cool}",
+      "bathroom": "Kupaonica",
+      "garageRoom": "Garaža"
+    }
+  },
+  "film": {
+    "eyebrow": "Film",
+    "title": "Dan kod kuće uz {product}",
+    "titleTech": "{product} za one koji ga grade i održavaju",
+    "lead": "Kratki film bez zvuka: obitelj, njihov dom i jedna zajednička aplikacija.",
+    "leadTech": "Kratki film bez zvuka: prava aplikacija, njezini brojevi i kako je izgrađena.",
+    "alt": "Svijetla kuća bez prednjeg zida, obitelj u svojim sobama.",
+    "altTech": "Cijeli pametni dom s manje od {memory}, uz početni zaslon aplikacije.",
+    "controls": {
+      "play": "Reproduciraj film",
+      "pause": "Pauza",
+      "replay": "Ponovno",
+      "time": "Vrijeme u filmu"
+    },
+    "story": "Što film prikazuje",
+    "family": [
+      "Kuća se sama izgradi i pojavi se obitelj; redom se javljaju svjetla, popisi, kalendar, chat, djeca i energija.",
+      "Laptop ga instalira u tri koraka, a radi na onome što već imate.",
+      "Dodir na mobitelu pali svjetiljku; pravilo traži tri dodira.",
+      "Obiteljski kalendar, popis za kupnju i chat, isti na svakom zaslonu.",
+      "Mia ima svoj prikaz: svoj dan, zadatke i zvjezdice, svoju lampu sa zvijezdama. Brave ostaju odraslima.",
+      "Tablet na zidu pokazuje kamo je otišla energija dana: od sunca, mreže i baterije do štednjaka, hladnjaka i ostalog.",
+      "Uređaji raznih vrsta, zatim drugi domovi, sve u jednoj aplikaciji.",
+      "AI asistent provjeri svjetla i nakon pitanja zaključa vrata.",
+      "Dolazi večer, kuća ostaje osvijetljena, oblak nije potreban, a postkvantne sigurnosne mjere su ugrađene."
+    ],
+    "tech": [
+      "Cijeli pametni dom s manje od {memory}, otvorenog koda, kod kuće.",
+      "Računala, sustavi i procesori na kojima radi.",
+      "Njegova memorija, program po program.",
+      "Koliko se brzo pokreće i odgovara, i preuzimanje.",
+      "Aplikacija na svakom zaslonu: početni zaslon, tlocrt, zidni zaslon.",
+      "Kamo ide energija: tok, snaga sada, godina po mjesecima i brojila koja se jednom pita što su.",
+      "Kalendar i popisi koje pravila mogu koristiti.",
+      "Chat s obitelji i s domom.",
+      "Vlastiti kalendar djeteta.",
+      "Prava po grupama.",
+      "Mnogo domova u jednoj instalaciji.",
+      "Nekoliko mreža svake vrste.",
+      "Jedno pravilo u četiri prikaza.",
+      "Isprobavanje pravila prije nego što se pokrene.",
+      "Što je učinilo svako izvođenje.",
+      "Jedna jezgra s modulima oko nje.",
+      "Postkvantne sigurnosne mjere, ugrađene: hibridna razmjena ključeva na vlastitim vezama i jedan prekidač koji je traži za veze izvana.",
+      "Napisano u Rustu i izbrojano.",
+      "Manje hardvera. Više doma."
+    ]
+  },
+  "numbers": {
+    "title": "Koliko malo mu treba",
+    "simple": {
+      "title": "Jednostavan za sve u kući",
+      "oneApp": { "title": "Jedna aplikacija za sve", "text": "Svjetla, senzori i uređaji mnogih marki, zajedno na jednom mjestu." },
+      "noCode": { "title": "Pravila bez koda", "text": "Odredite što vaš dom radi pomoću kartica jednostavnim riječima." },
+      "anyScreen": { "title": "Na bilo kojem zaslonu", "text": "Vaš telefon, tablet na zidu ili računalo, izravno u pregledniku." },
+      "offline": { "title": "Radi bez interneta", "text": "Vaš dom radi dalje kad veza nestane." }
+    },
+    "memory": "Memorija cijelog doma, kad su uključeni svi radijski programi",
+    "download": "Preuzimanje, ovisno o sustavu",
+    "latency": "Od javljanja senzora do naredbe pravila",
+    "start": "Vrijeme potrebno za pokretanje",
+    "note": "Izmjereno {date} na računalu {machine} ({board}) u testnom domu s {devices} uređaja: rezidentna memorija jezgre, programa za telefone te programa za Zigbee, Z-Wave, Matter i Thread, {all}, u verziji {product} {version}. Kad je uključen samo Zigbee, iznosi {zigbee}. Program za Tailscale, koji služi za pristup izvana, dodaje {outside}. Veličina preuzimanja ovisi o sustavu. Vrijeme od javljanja do naredbe medijan je unutar sustava {product}. Pokretanje je pokretanje jezgre, od starta do prvog odgovora, kad se ponovno pokreće."
+  },
+  "hardware": {
+    "eyebrow": "Hardver",
+    "title": "Radi gotovo ni na čemu",
+    "lead": "Pločice na kojima radi te prijenosno računalo, PC, mini PC, telefon ili tablet koji možda već imate. Čip i memorija svakog od njih navedeni su na [stranici Preuzimanje](download).",
+    "examples": "{first}, {second} i druga",
+    "pause": "Pauziraj okretni niz pločica",
+    "simple": {
+      "title": "Dovoljna mu je mala kutijica",
+      "lead": "Stavite mali hub na policu ili koristite prijenosno računalo ili PC koje već imate.",
+      "hub": {
+        "title": "Mali hub",
+        "text": "SMHUB ima ugrađene radije za vaša svjetla i senzore. Stavite ga na policu i ostavite uključenim."
+      },
+      "pc": {
+        "title": "Računalo koje već imate",
+        "text": "Prijenosno ili stolno računalo koje kod kuće ostaje uključeno može pokretati i vaš dom, s Linuxom, Windowsima ili macOS-om."
+      }
+    },
+    "built": "{product} je napisan u Rustu. Ovo su njegove verzije, bez drugog softvera za instalaciju:",
+    "start": {
+      "title": "Najbrži način za početak",
+      "pause": "Pauziraj izmjenjivanje ova dva načina",
+      "pc": {
+        "tab": "Vaše sadašnje računalo",
+        "title": "Pokrenite ga na svom sadašnjem računalu",
+        "get": "Preuzmite {product} za Windows, Linux ili macOS i raspakirajte ga.",
+        "run": "Dvaput ga kliknite i vaš se dom otvara u pregledniku.",
+        "radios": "Uređajima na Wi-Fi mreži i Ethernetu ne treba ništa dodatno. Za Zigbee, Z-Wave i Thread uređaje dodajte USB radio stick.",
+        "note": "USB stickovi rade na Windowsima i Linuxu, na Macu još ne. Za Thread je potreban Linux."
+      },
+      "smhub": {
+        "title": "Nabavite SMHUB i pokrenite ga",
+        "radios": "Sve za cijeli pametni dom u jednoj maloj kutiji: Zigbee, Thread, infracrveno, Z-Wave, pa čak i 4G.",
+        "note": "Infracrveno te mjesto za Z-Wave radio i 4G modem imaju Essentials i Premium. Nano ima jedan radio, za Zigbee ili Thread.",
+        "models": "Pogledajte modele SMHUB-a"
+      },
+      "on": "Uključite svoj SMHUB.",
+      "install": "Otvorite {apps} i instalirajte {product}.",
+      "word": {
+        "apps": "Aplikacije",
+        "install": "Instaliraj",
+        "start": "Pokreni"
+      },
+      "kind": "Pametni dom"
+    }
+  },
+  "footprint": {
+    "eyebrow": "Zauzeće",
+    "title": "Memorija je poskupjela. {product} je gotovo i ne koristi.",
+    "lead": "Cijene memorije naglo su porasle {year}.{n1}, a tipičan otvoreni sustav za automatizaciju doma traži računalo s {gb} ili više{n2}. {product} pokreće cijeli dom s manje od {memory}{n3}, pa je dovoljan malen ili star uređaj.",
+    "prices": "{source}, priopćenje za medije o ugovornim cijenama PC DRAM-a, {date}.",
+    "timing": "Pokretanje: jezgra od starta do prvog odgovora, kad se ponovno pokreće i podaci su joj već tu; prvo pokretanje traje {first}. Procesor: sama jezgra tijekom {minutes} minuta u testnom domu s {devices} uređaja. Oboje s verzijom za izdanje {product} {version}, {date}.",
+    "caption": "Izmjereno na računalu {machine}{n4}",
+    "start": "Pokretanje, od starta do prvog odgovora",
+    "startValue": "{seconds} s",
+    "cpu": "Korištenje procesora od strane jezgre u tipičnom domu",
+    "cpuValue": "{percent} % jedne jezgre",
+    "installed": "Instalirano, uključujući sve radijske programe",
+    "installedValue": "~{mb} MB",
+    "download": "Preuzimanje, ovisno o sustavu",
+    "downloadValue": "~{mb} MB",
+    "simple": {
+      "eyebrow": "Vaše, kod kuće",
+      "title": "Vaš dom ostaje vaš",
+      "lead": "Sve radi u vašem domu, na vašem vlastitom hubu ili računalu.",
+      "offline": {
+        "title": "Radi kad nema interneta",
+        "text": "Svjetla, grijanje i vaša pravila nastavljaju raditi bez interneta."
+      },
+      "private": {
+        "title": "Vaši podaci ostaju kod kuće",
+        "text": "Ono što se događa kod kuće čuva se na vašem vlastitom hubu ili računalu."
+      },
+      "account": {
+        "title": "Račun nije potreban",
+        "text": "Ništa ga izvana ne može ugasiti: nema provjere licence ni računa."
+      },
+      "quick": {
+        "title": "Odgovara odmah",
+        "text": "Svjetla i pravila odgovaraju odmah jer ništa ne čeka na daleki poslužitelj."
+      }
+    }
+  },
+  "platforms": {
+    "eyebrow": "Platforme",
+    "title": "Radi na onome što već imate",
+    "lead": "Svaka je verzija jedna arhiva bez ičega drugog za instalaciju. Svaka platforma u nastavku sa svojim procesorom i svojom verzijom; jedna datoteka sigurnosne kopije prenosi vaše sobe, pravila, osobe i povijest s jedne na drugu.",
+    "arch": "{arch}, verzija {build}",
+    "noBuild": "{arch}, još bez verzije",
+    "simple": {
+      "title": "Koristite ga na svakom zaslonu koji imate",
+      "lead": "Pokrenite ga jednom kod kuće, a zatim otvarajte svoj dom na telefonu, tabletu na zidu ili bilo kojem računalu.",
+      "phone": {
+        "title": "Vaš telefon",
+        "text": "Otvorite svoj dom u pregledniku telefona. Ništa ne treba instalirati."
+      },
+      "wall": {
+        "title": "Tablet na zidu",
+        "text": "Svaki tablet postaje zaslon na zidu za cijelu obitelj. Ništa za instalaciju."
+      },
+      "browser": {
+        "title": "Bilo koje računalo kod kuće",
+        "text": "Otvorite svoj dom u pregledniku, na bilo kojem računalu u kući."
+      },
+      "move": {
+        "title": "Preselite se kad god želite",
+        "text": "Počnite na prijenosnom ili stolnom računalu i kasnije prijeđite na mali hub. Jedna datoteka sigurnosne kopije prenosi vaše sobe, pravila, osobe i povijest."
+      }
+    },
+    "yours": "Vaš sustav",
+    "more": "Odaberite svoju platformu",
+    "releases": "Sva izdanja na GitHubu"
+  },
+  "screens": {
+    "eyebrow": "Svaki dan",
+    "title": "Ugodan za sve u kući",
+    "lead": "Jednostavan po zadanom. Svaka opcija jedan prekidač dalje.",
+    "label": "Zasloni sustava HomeSM",
+    "tabs": {
+      "home": {
+        "tab": "Početna",
+        "title": "Cijeli vaš dom na jednom zaslonu.",
+        "text": "Tlocrt, kamere, toplina i gdje je tko, preko slike koju odaberete.",
+        "alt": "Početni zaslon preko fotografije jezera: tlocrt prizemlja, karta s obitelji, kamere u vrtu i na ulaznim vratima, termostat i svjetiljka."
+      },
+      "garden": {
+        "tab": "Na fotografiji",
+        "title": "Upravljajte stvarima točno ondje gdje jesu.",
+        "text": "Fotografirajte sobu ili vrt i na fotografiju stavite njihove svjetiljke, rolete i vrijednosti.",
+        "alt": "Fotografija kuće i vrta s okruglim gumbima: svjetiljke, tenda, zvučnik, zalijevanje i vanjska temperatura."
+      },
+      "look": {
+        "tab": "Vaš vlastiti izgled",
+        "title": "Svatko ga uredi po svome.",
+        "text": "Svaka osoba bira boje, sliku iza zaslona i kartice na njemu.",
+        "alt": "Početni zaslon djeteta u ljubičastoj boji preko crteža dinosaura voštanim bojicama: kućanski poslovi, što slijedi, spavaća soba i njezine svjetiljke."
+      },
+      "rule": {
+        "tab": "Pravilo",
+        "title": "Pravila iz kartica jednostavnim riječima.",
+        "text": "Kad se ovo dogodi, samo ako je ono točno, onda učini ovo. Bez pisanja koda.",
+        "alt": "Pravilo u jednostavnom prikazu: kad, samo ako, onda."
+      },
+      "flow": {
+        "tab": "Kao tok",
+        "title": "Isto pravilo kao dijagram toka.",
+        "text": "Svaki korak i kamo vodi, s koracima koje možete dodati pokraj njega.",
+        "alt": "Isto pravilo kao dijagram toka, s koracima za dodavanje pokraj njega."
+      },
+      "history": {
+        "tab": "Povijest",
+        "title": "Svaki uređaj pamti.",
+        "text": "Njegove trenutačne vrijednosti i kako su se mijenjale tijekom posljednjeg dana.",
+        "alt": "Senzor klime sa svojim vrijednostima i 24 sata temperature."
+      },
+      "phone": {
+        "tab": "Na telefonu",
+        "title": "Najprije napravljen za telefon.",
+        "text": "Isti dom u vašem džepu, u bilo kojem pregledniku.",
+        "alt": "Dnevni boravak na telefonu: njegova raspoloženja, svjetlo i uređaji."
+      }
+    },
+    "points": {
+      "builds": {
+        "title": "Početni zaslon slaže se sam",
+        "text": "Vaš se dom pojavljuje sobu po sobu. Ništa ne morate prethodno slagati."
+      },
+      "rules": {
+        "title": "Pravila iz kartica jednostavnim riječima, bez koda",
+        "text": "Odaberite kad, samo ako i onda. HomeSM provjerava pravilo dok ga spremate."
+      },
+      "people": {
+        "title": "Svatko dobiva vlastita prava",
+        "text": "Gost dobiva jednu sobu. Dijete ne može otvoriti vrata."
+      }
+    },
+    "pointsTech": {
+      "builds": {
+        "title": "Složeno prema sobama i uređajima",
+        "text": "Početni zaslon slaže svaku sobu prema uređajima u njoj. Svaka osoba čuva vlastiti raspored za telefon, široki zaslon i zidni zaslon."
+      },
+      "rules": {
+        "title": "Pravila provjerena pri spremanju",
+        "text": "Pravilo koje ne može raditi odbija se prije nego što se pokrene, uz navođenje svakog problema. Isto se pravilo otvara u četiri prikaza: jednostavnom, naprednom, tekstnom i kao dijagram toka."
+      },
+      "people": {
+        "title": "Prava za svaku osobu, sobu po sobu",
+        "text": "Gosti, djeca i administratori dobivaju svatko svoja prava, a svaka promjena bilježi pravilo, osobu ili tipku koja stoji iza nje."
+      }
+    },
+    "plan": {
+      "title": "Vaš dom odozgo",
+      "lead": "Nacrtajte svaki kat jednom. Od tada tlocrt prikazuje vaš dom onakvim kakav je upravo sada.",
+      "label": "Doba dana na tlocrtu",
+      "day": {
+        "tab": "Dan",
+        "text": "Danju sunce ulazi kroz prozore okrenute prema njemu.",
+        "alt": "Tlocrt kuće danju: samostojeća garaža pokraj kuće s autom unutra, kuhinja, dnevni boravak i predsoblje, sunčeva svjetlost kroz prozore, otvorena vrata terase, sve svjetiljke ugašene i otvoren poštanski sandučić uz ulicu."
+      },
+      "night": {
+        "tab": "Noć",
+        "text": "Noću svaka upaljena svjetiljka osvjetljava pod oko sebe vlastitom bojom.",
+        "alt": "Isti kat noću: svjetiljke upaljene u toploj bijeloj, narančastoj, ljubičastoj i tirkiznoj boji, spuštena roleta dnevnog boravka, otvoren kuhinjski prozor, zatvorena garažna vrata i zatvoren poštanski sandučić."
+      },
+      "points": {
+        "tap": {
+          "title": "Dodirnite svjetiljku da je uključite",
+          "text": "Dodirnite svjetiljku na tlocrtu da je uključite ili isključite. Zadržite prst na bilo kojem uređaju da vidite što javlja."
+        },
+        "state": {
+          "title": "Vrata i prozori kakvi zaista jesu",
+          "text": "Vrata, prozori, rolete i garažna vrata pokazuju svoje stvarno stanje: otvoreno ili zatvoreno, koliko je spušteno, zaključano ili ne. Senzor u poštanskom sandučiću pokazuje kad je stigla pošta."
+        },
+        "sun": {
+          "title": "Sunce ondje gdje zaista jest",
+          "text": "Postavite gdje je sjever i sunce će ulaziti kroz prave prozore, prema položaju vašeg doma i dobu dana. Od sumraka tlocrt postaje tamniji, pa se upaljene svjetiljke ističu."
+        }
+      },
+      "hood": {
+        "rooms": "Sve prostorije jednog kata nalaze se na jednom tlocrtu: vidite ih sve odjednom i odande upravljate bilo kojom od njih.",
+        "drawn": "Svaki zaslon i svaka sigurnosna kopija imaju isti tlocrt.",
+        "place": "Da biste postavili uređaj, povucite ga s popisa uređaja koji još nisu na tlocrtu. Sobe, zidovi, vrata, prozori, namještaj i tekstovi crtaju se na mreži.",
+        "network": "Kartica uređaja može prikazati njegovu mrežu na tlocrtu: crtu od mjesta gdje mreža počinje do svakog njezina uređaja, u boji njegova signala. To radi za {zigbee}, {zwave}, {thread}, {bluetooth} i {wifi}.",
+        "floors": "Nacrtajte onoliko katova koliko ih vaš dom ima, svaki s vlastitim tlocrtom."
+      }
+    },
+    "wall": {
+      "title": "Svaki tablet postaje zidni zaslon",
+      "lead": "Stavite tablet na zid i on prikazuje jednu stranicu vašeg početnog zaslona i ništa drugo. Posjetitelj može paliti svjetla, ali ne može doći do postavki.",
+      "label": "Gdje se prikazuje početni zaslon",
+      "app": {
+        "tab": "U aplikaciji",
+        "text": "U aplikaciji početni zaslon ima izbornik pokraj sebe, a svaki dio vašeg doma udaljen je jedan dodir.",
+        "alt": "Početni zaslon u pregledniku: izbornik pokraj njega te tlocrt, karta, kamere i svjetiljka preko fotografije jezera."
+      },
+      "wall": {
+        "tab": "Na zidu",
+        "text": "Na zidu početni zaslon ispunjava tablet, s vlastitim rasporedom, većim gumbima i bez izbornika. Lokot u kutu je izlaz.",
+        "alt": "Zidni zaslon na tabletu: vrijeme, vremenska prognoza, tlocrt, što slijedi danas i dvije svjetiljke, bez izbornika i lokot u donjem kutu."
+      },
+      "idle": {
+        "caption": "Dok ga nitko ne dira",
+        "alt": "Zidni zaslon dok ga nitko ne dira: fotografija kolibe uz jezero, s vremenom i datumom u kutu."
+      },
+      "how": "Kako ga koristiti",
+      "steps": {
+        "start": "Na tabletu se prijavite i otvorite {settings} › {browser} › {panel}. Odaberite što prikazuje, {home} ili vlastitu stranicu, i dodirnite {make}. Ili otvorite adresu svojeg doma s {code} na kraju.",
+        "startSimple": "Na tabletu se prijavite i otvorite {settings} › {browser} › {panel}. Odaberite što prikazuje, {home} ili vlastitu stranicu, i dodirnite {make}.",
+        "use": "Pri prvom dodiru ispunjava zaslon i drži ga uključenim. Kartice i gumbi su veći, a izbornika nema. Nakon dvije minute bez dodira prikazuje vrijeme i datum, veliko, ili danju fotografije vašeg doma jednu za drugom. Između zalaska i izlaska sunca zatamnjen je, a dodir ga posvijetli na jednu minutu.",
+        "leave": "Da biste izašli, držite lokot u donjem kutu dvije sekunde i prijavite se. Ili unesite PIN koji je administrator dao panelu."
+      },
+      "hood": {
+        "address": "Otvorite {home} za panel početnog zaslona ili {page} za vlastitu stranicu. Postavke prikazuju točnu adresu.",
+        "home": "http://<računalo>:{port}/?panel",
+        "page": "http://<računalo>:{port}/?panel=<stranica>",
+        "known": "Administrator ga može pretvoriti u panel koji hub poznaje, s nazivom, vlastitim rasporedom i PIN-om od 4 do 8 znamenki. Može se pokretati na početnom zaslonu, nekoj stranici ili tlocrtu, a njegov se sat može isključiti.",
+        "layouts": "U uređivaču početnog zaslona svaka vrsta zaslona može imati vlastiti raspored: {phone}, {wide} i {panel}.",
+        "app": "Panel je ista web-aplikacija, u bilo kojem modernom pregledniku. Nema zasebne aplikacije za instalaciju."
+      }
+    }
+  },
+  "family": {
+    "eyebrow": "Obiteljski život",
+    "title": "Dan vaše obitelji, u jednoj aplikaciji",
+    "lead": "Kalendar, popis za kupnju i obiteljski chat žive pokraj svjetala i grijanja. Svatko vidi ono što je njegovo.",
+    "leadTech": "Kalendari, popisi i chat čuvaju se u samom domu, na vašem vlastitom hubu, a pravila ih mogu koristiti.",
+    "label": "Zasloni obiteljskog dana",
+    "tabs": {
+      "calendar": {
+        "tab": "Kalendar",
+        "text": "Obiteljski tjedan: svaki kalendar u svojoj boji, uz svaki događaj osoba na koju se odnosi.",
+        "alt": "Tjedan u kalendaru: škola, zubar, sastanak tima, klavir, plivanje i nogomet, svaki kalendar u svojoj boji, a uz svaki događaj osoba na koju se odnosi."
+      },
+      "kids": {
+        "tab": "Djeca",
+        "text": "Djetetov vlastiti prikaz: dan kao cesta, zadaci i zvjezdice.",
+        "alt": "Mijin prikaz njezina dana: što je sada i što slijedi, njezin dan kao cesta i njezini zadaci sa zvjezdicama."
+      },
+      "chat": {
+        "tab": "Chat",
+        "text": "Obitelj razgovara, a i dom može odgovoriti.",
+        "alt": "Obiteljski razgovor u chatu aplikacije, s reakcijama na poruke."
+      },
+      "lists": {
+        "tab": "Popisi",
+        "text": "Jedan popis za kupnju za sve, razvrstan po odjeljcima.",
+        "alt": "Popis za kupnju razvrstan po odjeljcima, poput voća i povrća, s količinom uz svaku stavku."
+      }
+    },
+    "points": {
+      "calendar": {
+        "title": "Jedan kalendar za cijelu obitelj",
+        "text": "Svačiji događaji na jednom mjestu. Povežite kalendare koje već koristite i vidite kad se dva događaja preklapaju prije nego što se to dogodi."
+      },
+      "kids": {
+        "title": "Prikaz za djecu",
+        "text": "Velike slike i malo riječi: što je sada i što slijedi, zadaci sa zvjezdicama i broj spavanja do rođendana."
+      },
+      "chat": {
+        "title": "Chat s obitelji i s domom",
+        "text": "Razgovarajte sa svima kod kuće. Poželite domu laku noć, a on učini ono što ste odabrali i odgovori."
+      },
+      "alarm": {
+        "title": "Budilica koja poznaje vaš dan",
+        "text": "Budi vas ranije kad je vaš prvi događaj rano: telefon prikazuje alarm, a svjetla se polako pale."
+      }
+    },
+    "pointsTech": {
+      "calendar": {
+        "title": "Kalendari kod kuće, usklađeni",
+        "text": "Dan, Tjedan, Mjesec i Uskoro. Bilo koji CalDAV poslužitelj u oba smjera, kalendarska aplikacija vašeg telefona, kalendari s dijeljene poveznice, državni i školski praznici, označena preklapanja i vrijeme na mjestu događaja."
+      },
+      "kids": {
+        "title": "Prikaz za djecu",
+        "text": "Otvara se djetetu, a i zidni zaslon može se otvarati na njemu: sada i sljedeće u prstenu koji se puni, kućni poslovi s popisa sa zvjezdicama i „Pročitaj mi“ na zvučniku u domu."
+      },
+      "chat": {
+        "title": "Chat na koji pravila mogu odgovarati",
+        "text": "Razgovori obitelji, grupa i dvoje ljudi, spremljeni na vašem hubu. Pravilo čuje poruku upućenu domu i odgovara na nju, s gumbima i čekanjem na odgovor."
+      },
+      "alarm": {
+        "title": "Budilica s gotovim pravilom",
+        "text": "Upozorenje s gumbima Odgodi i Zaustavi, ranije za rane događaje, preskače slobodne dane, tihi sati ga nikad ne zadržavaju. „Buđenje s domom“ polako pali svjetla, otvara rolete i unaprijed grije."
+      }
+    }
+  },
+  "energy": {
+    "eyebrow": "Energija",
+    "title": "Pogledajte kamo odlazi vaša energija",
+    "lead": "Struja, plin i voda, dan po dan, uz sunce i bateriju ako ih imate.",
+    "leadTech": "Svako se brojilo jednom pita što mjeri, a sažetak svakog dana čuva se u domu zauvijek: po uređaju, po sobi i po izvoru, po vašoj vlastitoj tarifi.",
+    "alt": "Stranica Energija: energija jednog dana, ulaz iz mreže, sunca i baterije, izlaz u uređaje.",
+    "points": {
+      "where": {
+        "title": "Kamo je otišla",
+        "text": "Slika dana: ulaz iz mreže, sunca i baterije, izlaz u sobe i uređaje."
+      },
+      "most": {
+        "title": "Što je najviše trošilo",
+        "text": "Uređaji i sobe koji su najviše potrošili, ono što je stalno uključeno i obavijest kad nešto ostane uključeno."
+      },
+      "sun": {
+        "title": "Sunce i baterija",
+        "text": "Koliko je vaše energije došlo s vašeg krova i što je baterija sačuvala za večer."
+      },
+      "hours": {
+        "title": "Bolji sati",
+        "text": "Večerašnji plan navodi najbolje sate za perilicu rublja, perilicu posuđa i sušilicu."
+      }
+    },
+    "pointsTech": {
+      "where": {
+        "title": "Tok i zbrojevi",
+        "text": "Pregled, Struja, Sobe, Plin, Voda i Sada, po danu, tjednu, mjesecu, godini ili obračunskom razdoblju, u usporedbi s prošlom godinom, s niskougljičnim udjelom mreže."
+      },
+      "most": {
+        "title": "Upozorenja i stalna potrošnja",
+        "text": "Gotova upozorenja, svako uključeno tek kad ga odaberete: ostalo uključeno, brojilo šuti, daleko iznad uobičajenog, voda teče, proračun, snaga i faze. Stalna potrošnja pronalazi se sama."
+      },
+      "sun": {
+        "title": "Solarni sustavi, baterije i brojila",
+        "text": "SMA, SolarEdge, KOSTAL i drugi preko SunSpeca, Fronius, Tesla Powerwall 2 i Powerwall+, Huawei i Sungrow, OpenDTU, P1 pametna brojila te brojila na Shelly, ESPHome, MQTT, Z-Wave i Matter."
+      },
+      "hours": {
+        "title": "Tarife i planovi",
+        "text": "Fiksne, prema dobu dana ili po četvrt sata, s naknadama za snagu; najbolji sati za kućanske aparate, ciljevi i proračuni te lov na potrošnju za djecu."
+      }
+    }
+  },
+  "editors": {
+    "eyebrow": "Uređivači",
+    "title": "Prilagodite ga sebi",
+    "lead": "Svaki uređivač prikazuje sve što možete dodati, jedan dodir dalje.",
+    "label": "Uređivači sustava HomeSM",
+    "home": {
+      "tab": "Početni zaslon",
+      "text": "Početni zaslon u načinu uređivanja, s otvorenim {add}.",
+      "alt": "Početni zaslon u načinu uređivanja s otvorenom galerijom kartica: kućanski poslovi, radar kiše, karta kućanstva, što slijedi, slika kamere, kat tlocrta, slika s kontrolama, web-stranica i kartice koje su izradili drugi.",
+      "figure": "Vrste kartica za dodavanje",
+      "note": "Prebrojano u izvornom kodu sustava {product} {date}: vrste kartica u galeriji, kartica chata, koja se prikazuje dok je chat uključen, i kartica filtra, koju dodaje {more}.",
+      "points": {
+        "cards": {
+          "title": "Kartica za sve",
+          "text": "Uređaji, sobe, kamere, zemljovid, tlocrt, fotografija s kontrolama, prognoza, energija, popisi i drugo."
+        },
+        "pages": {
+          "title": "Vlastite stranice i favoriti",
+          "text": "Dodajte stranicu za svaki dio svojeg dana i označite zvjezdicom kartice koje želite na vrhu."
+        },
+        "own": {
+          "title": "Svatko slaže svoje",
+          "text": "Svaka osoba čuva vlastiti zaslon, s rasporedom za telefon, široki zaslon i zidni zaslon."
+        }
+      }
+    },
+    "rules": {
+      "tab": "Pravila",
+      "text": "Pravilo u prikazu {flow}, sa svim vrstama koraka za dodavanje pokraj njega.",
+      "textSimple": "Pravilo nacrtano kao slika svojih koraka, sa svim vrstama koraka koje možete dodati pokraj njega.",
+      "alt": "Pravilo u prikazu Tijek: pri zalasku sunca, ako je netko kod kuće, priguši svjetiljke u dnevnom boravku, pričekaj 10 minuta, zatim zatvori rolete i obavijesti sve u kući. Koraci za dodavanje navedeni su lijevo.",
+      "figure": "Vrste okidača, uvjeta i koraka",
+      "note": "Prebrojano u izvornom kodu sustava {product} {date}: što uređivač pravila nudi za dodavanje, uključujući napredne vrste.",
+      "points": {
+        "views": {
+          "title": "Četiri prikaza jednog pravila",
+          "text": "Prebacujte jedno pravilo između četiri prikaza: {simple}, {advanced}, {text} i {flow}."
+        },
+        "viewsSimple": {
+          "title": "Najprije jednostavno, više kad želite",
+          "text": "Počnite s jednostavnim prikazom pravila. Prijeđite na više pojedinosti ili na sliku njegovih koraka kad želite."
+        },
+        "blocks": {
+          "title": "Gotovi blokovi",
+          "text": "Počnite od gotovog pravila, kao što je svjetlo koje prati pokret, i popunite praznine."
+        },
+        "checked": {
+          "title": "Provjereno dok gradite",
+          "text": "HomeSM provjerava pravilo dok ga gradite i navodi svaki problem prije nego što se pokrene."
+        }
+      }
+    },
+    "plan": {
+      "tab": "Tlocrt",
+      "text": "Tlocrt nakon {edit}: alati za crtanje i namještaj za postavljanje.",
+      "alt": "Uređivač tlocrta: alati za crtanje soba, zidova, vrata, prozora, namještaja, tekstova i šrafiranih površina, namještaj za postavljanje, kao što su krevet, kauč, auto i poštanski sandučić, prizemlje kuće i uređaji koji još nisu na tlocrtu.",
+      "figure": "Komada namještaja",
+      "note": "Prebrojano u izvornom kodu sustava {product} {date}: namještaj koji nudi uređivač tlocrta.",
+      "points": {
+        "draw": {
+          "title": "Crtajte na centimetar točno",
+          "text": "Crtajte sobe i zidove na mreži u centimetrima. Svaka soba prikazuje svoju površinu dok crtate."
+        },
+        "drawSimple": {
+          "title": "Nacrtajte svoj dom",
+          "text": "Nacrtajte sobe, zidove, vrata i prozore svakog kata. Svaka soba prikazuje svoju veličinu dok crtate."
+        },
+        "follow": {
+          "title": "Vrata i prozori koji prate stvarnost",
+          "text": "Povežite vrata ili prozor s njihovim senzorom, a roletu, škuru ili garažna vrata s njihovim motorom."
+        },
+        "followSimple": {
+          "title": "Vrata i prozori kakvi zaista jesu",
+          "text": "Uparite vrata ili prozor s njihovim senzorom, a roletu ili garažna vrata s njihovim motorom, i tlocrt će ih prikazivati otvorenima ili zatvorenima."
+        },
+        "drag": {
+          "title": "Povucite uređaje na njega",
+          "text": "Uređaji koji još nisu na tlocrtu čekaju na popisu pokraj njega. Povucite svaki ondje gdje se nalazi."
+        }
+      }
+    }
+  },
+  "unique": {
+    "eyebrow": "Više od uobičajenog",
+    "title": "Radi ono što drugi zaobilaze",
+    "networks": {
+      "title": "Više mreža svake vrste odjednom",
+      "text": "Do {networks} Zigbee mreža, po jedna na svakom radiju, s ukupno do {devices} uređaja; do {thread} Thread mreža; jedna Z-Wave mreža po kontroleru, više njih jedna uz drugu; više Matter mreža, svaka s vlastitim ključevima."
+    },
+    "homes": {
+      "title": "Mnogo domova u jednoj aplikaciji",
+      "text": "Do {homes} domova u jednoj instalaciji, svaki privatan, kao što su stanovi u zgradi. Dom se povezuje s domovima koji rade na drugim računalima, do {links} veza."
+    },
+    "diagram": "Jedna aplikacija dopire do dva doma i jedne stambene zgrade. U prvom domu nekoliko mreža uređaja radi jedna uz drugu.",
+    "pause": "Pauziraj animaciju s mnogo domova",
+    "drawing": {
+      "hub": "Hub",
+      "title": "Domovi",
+      "home": "Dom",
+      "cabin": "Vikendica",
+      "parents": "Stan roditelja",
+      "office": "Ured",
+      "building": "Zgrada",
+      "buildingTag_one": "Zgrada s {count} stanom",
+      "buildingTag_few": "Zgrada s {count} stana",
+      "buildingTag_other": "Zgrada s {count} stanova",
+      "evening": "Večernja scena",
+      "heating": "Grijanje na {temp}",
+      "lightsOn": "Svjetla uključena",
+      "lightsOff": "Svjetla isključena",
+      "flats_one": "{count} stan",
+      "flats_few": "{count} stana",
+      "flats_other": "{count} stanova"
+    },
+    "simple": {
+      "title": "Raste s vašim domom i vašom obitelji",
+      "homes": {
+        "title": "Svi vaši domovi u jednoj aplikaciji",
+        "text": "Vaša kuća, stan vaših roditelja i vikendica, svaki sa svojim hubom, jedno uz drugo u jednoj aplikaciji."
+      },
+      "devices": {
+        "title": "Mjesta za svaki uređaj",
+        "text": "Dodajte svjetiljke, senzore i prekidače kako vaš dom raste. Stane i stambena zgrada, sa svakim stanom privatnim."
+      },
+      "replay": {
+        "title": "Isprobajte pravilo na jučerašnjem danu",
+        "text": "Pogledajte što bi novo pravilo učinilo jučer, prije nego što ga pustite da radi."
+      },
+      "explain": {
+        "title": "Pitajte zašto",
+        "text": "Pitajte bilo koje svjetlo zašto se upalilo i pogledajte pravilo, osobu ili tipku koja stoji iza toga."
+      }
+    },
+    "replay": {
+      "title": "Ispitajte pravilo na jučerašnjem danu",
+      "text": "Ponovno odigrajte novo pravilo na onome što se zaista dogodilo i pogledajte što bi učinilo prije nego što mu povjerujete."
+    },
+    "explain": {
+      "title": "Svaka radnja objašnjena",
+      "text": "Pitajte bilo koji uređaj zašto se promijenio. HomeSM pokazuje pravilo, osobu ili tipku koja stoji iza toga."
+    },
+    "linked": "Povežite dom koji radi na drugom računalu, kao što je stan vaših roditelja. Vidite i upravljate onim što on dijeli, a njegovi uređaji mogu sudjelovati u vašim pravilima.",
+    "lan": "Preko vaše kućne mreže ili vašeg vlastitog VPN-a",
+    "relay": "Putem usluge HomeSM Remote Link"
+  },
+  "ai": {
+    "eyebrow": "Najprije AI",
+    "title": "Od početka građen za AI",
+    "lead": "{product} ima ugrađen lokalni MCP poslužitelj: AI asistent na vašoj kućnoj mreži radi s vašim domom pomoću {count} alata, s vašim pravima i ničim više. Trenutačno se testira.",
+    "simple": {
+      "title": "Pitajte svoj dom vlastitim riječima",
+      "lead": "Razgovarajte s AI asistentom o svojem domu, kao što biste razgovarali s osobom. Radi samo ono što vi smijete i pita vas prije nego što otključa vrata ili otvori garažu. Ta se mogućnost trenutačno testira.",
+      "words": {
+        "title": "Samo ono što vi smijete",
+        "text": "Asistent vidi i radi samo ono što vi smijete, a pristup mu možete oduzeti u bilo kojem trenutku."
+      },
+      "ask": {
+        "title": "Pita prije nego što otvori",
+        "text": "Najprije vas pita prije nego što otključa vrata, isključi alarm ili otvori garažu."
+      },
+      "drafts": {
+        "title": "Ideje čekaju vaš pristanak",
+        "text": "Može vam predložiti novo pravilo. Ništa se ne događa dok ga ne odobrite."
+      },
+      "step": {
+        "title": "Pravila koja mogu pitati AI",
+        "text": "Pravilo može kao jedan od svojih koraka postaviti pitanje AI-ju, s vašim vlastitim AI računom."
+      }
+    },
+    "chat": {
+      "label": "Primjer razgovora s AI asistentom o domu",
+      "head": "Primjer s vašim AI asistentom",
+      "you": "Vi",
+      "assistant": "Asistent",
+      "tools": "Korišteni alati",
+      "q1": "Je li dolje još nešto uključeno?",
+      "a1": "Dolje su još uključene dvije stvari: svjetlo u kuhinji i televizor. Da ih isključim?",
+      "q2": "Otvori garažu.",
+      "a2": "Za otvaranje garaže potrebna je vaša potvrda. HomeSM vas upravo pita.",
+      "confirm": "Otvoriti garažna vrata?",
+      "yes": "Potvrdi",
+      "no": "Odustani"
+    },
+    "words": {
+      "title": "Vaša prava, zabilježena kao asistentova",
+      "text": "Asistent djeluje s pravima osobe koja ga je povezala, tokenom izrađenim u postavkama. Sve što učini bilježi se kao asistentovo, za tu osobu, a pristup mu se može oduzeti u bilo kojem trenutku."
+    },
+    "ask": {
+      "title": "Brave i alarmi čekaju na vas",
+      "text": "Naredbe bravama, alarmima, garažnim vratima i kapijama čekaju potvrdu osobe. Asistent koji ne može pitati biva odbijen."
+    },
+    "drafts": {
+      "title": "Nacrti čekaju odobrenje",
+      "text": "Asistent sastavlja nacrt pravila, rutine ili scene. Nacrt ne radi ništa dok ga osoba ne odobri."
+    },
+    "step": {
+      "title": "AI korak u pravilu",
+      "text": "Jedan korak pravila postavlja pitanje AI modelu, s vašim vlastitim ključem."
+    },
+    "protocol": "MCP poslužitelj je lokalan: dio je sustava {product} na vašem vlastitom uređaju i odgovara AI asistentima na vašoj kućnoj mreži, svakom s tokenom izrađenim u postavkama. Nije otvoren prema internetu. MCP je otvoreni protokol koji koriste AI asistenti kao što je {claude}; ovdje radi putem {transport} na {endpoint}.",
+    "tools_one": "{count} alat:",
+    "tools_few": "{count} alata:",
+    "tools_other": "{count} alata:",
+    "typed": "Svaki je uređaj tipiziran prema svojim mogućnostima i vrsti, pa model čita vaš dom prema tipovima, a ne samo prema nazivima.",
+    "contracts": "Drugi programi koriste isti dom putem API-ja, zapisanog kao [ugovor OpenAPI](api). [MCP ugovor](mcp) sadrži pojedinosti."
+  },
+  "runs": {
+    "eyebrow": "Arhitektura 2027.",
+    "title": "Brine se sam o sebi",
+    "lead": "Svaki se dio sustava HomeSM sam ponovno pokreće, a svaka se promjena provjerava prije nego što se spoji.",
+    "simple": {
+      "eyebrow": "Bez brige",
+      "title": "Brine se sam o sebi",
+      "lead": "Ponovno pokreće ono što stane, čuva vaš dom u jednoj datoteci sigurnosne kopije i hvata pogreške prije nego što izazovu probleme.",
+      "restart": {
+        "title": "Ako nešto stane, ponovno se pokreće",
+        "text": "Svaki dio brine sam o sebi. Ako jedan stane, sam se ponovno pokreće, a ostatak vašeg doma radi dalje."
+      },
+      "checked": {
+        "title": "Pogreške uhvaćene na vrijeme",
+        "text": "Pravilo koje ne može raditi odbija se prije nego što se pokrene, uz navođenje svakog problema."
+      },
+      "backup": {
+        "title": "Jedna datoteka čuva sve",
+        "text": "Vaše sobe, pravila, osobe i povijest u jednoj datoteci sigurnosne kopije, spremnoj za vraćanje."
+      },
+      "updates": {
+        "title": "O ažuriranjima odlučujete vi",
+        "text": "HomeSM vam kaže kad izađe nova verzija. Kad pritisnete „Ažuriraj“, najprije izrađuje sigurnosnu kopiju vašeg doma, a zatim instalira novu verziju."
+      }
+    },
+    "restart": {
+      "title": "Pad ponovno pokreće jedan dio",
+      "text": "Svaka obitelj uređaja zaseban je program. Ako jedan zakaže, ponovno se pokreće taj dio, nikad cijeli dom."
+    },
+    "offline": {
+      "title": "Radi kad je internet isključen",
+      "text": "Sve radi u vašem domu. Ništa ga ne može ugasiti: nema provjere licence ni računa."
+    },
+    "backup": {
+      "title": "Jedna datoteka sprema vaš dom",
+      "text": "Uključujući radijske mreže. Vratite je na računalo iste vrste, sa Zigbee radijem istog tipa, i vaši uređaji ostaju upareni. Remote Link, telefone i VPN potom treba ponovno povezati."
+    },
+    "updates": {
+      "title": "Ništa se ne ažurira bez vas",
+      "text": "HomeSM kaže što je novo, koliko se preuzima i koliko to otprilike traje. Kad pritisnete „Ažuriraj“, provjerava preuzetu datoteku, izrađuje sigurnosnu kopiju doma i ponovno se pokreće s novom verzijom."
+    },
+    "pq": {
+      "title": "Postkvantne sigurnosne mjere",
+      "text": "Vlastite veze HomeSM-a koriste klasičnu i postkvantnu razmjenu ključeva zajedno. Postavke za svaki prijavljeni uređaj pokazuju jesu li njegove veze izvana bile postkvantno zaštićene, a jedan prekidač to može zahtijevati."
+    },
+    "aidev": {
+      "title": "Otvoren za razvoj uz AI",
+      "text": "Ugovori, dokumenti i provjere napisani su i za ljude i za AI alate za programiranje, pa na HomeSM-u mogu graditi i jedni i drugi."
+    },
+    "figures": {
+      "tests": "Automatski testovi",
+      "contracts": "Strojno provjereni ugovori",
+      "apiPaths": "Putanje API-ja",
+      "crates": "Rust crateovi"
+    },
+    "band": "Napisan u Rustu. Svaka promjena prolazi testove i ugovore prije nego što se spoji.",
+    "open": "Jezgra, web-aplikacija i komplet za module bit će objavljeni kao otvoreni kod pod licencom {licence} s prvim javnim izdanjem.",
+    "openPublic": "Jezgra, web-aplikacija i komplet za module otvorenog su koda pod licencom {licence}.",
+    "doc": "Pročitajte [kako je HomeSM izgrađen](architecture).",
+    "note": "Prebrojano u izvornom kodu sustava {product} {date}: {tests} testnih funkcija u njegovim Rust crateovima, redci njegove tablice ugovora, koje dokazuje njegova potpuna provjera, putanje njegova ugovora OpenAPI i crateovi njegova radnog prostora."
+  },
+  "networks": {
+    "eyebrow": "Mreže",
+    "title": "Govori svaki jezik kojim govore vaši uređaji",
+    "count": "Mnoge ugrađene integracije",
+    "several": "Više mreža jedna uz drugu",
+    "simple": {
+      "count": "Mnoge ugrađene obitelji uređaja i usluge",
+      "title": "Radi s uređajima koje imate",
+      "lead": "Svjetla, senzori i prekidači mnogih proizvođača rade zajedno u jednoj aplikaciji.",
+      "kinds": {
+        "lights": "Svjetla i utičnice",
+        "heating": "Grijanje i radijatorski ventili",
+        "blinds": "Rolete i škure",
+        "locks": "Brave na vratima",
+        "sensors": "Senzori vrata, pokreta i curenja",
+        "buttons": "Tipke i prekidači",
+        "remotes": "Vaši daljinski upravljači",
+        "media": "Televizori i zvučnici"
+      }
+    }
+  },
+  "remote": {
+    "eyebrow": "S bilo kojeg mjesta",
+    "title": "Pristupite domu s bilo kojeg mjesta. Usmjerivač ne dirajte.",
+    "simple": {
+      "title": "Pristupite svojem domu kad niste kod kuće",
+      "lead": "Sigurno i bez ikakvih promjena na usmjerivaču.",
+      "own": {
+        "title": "Preko privatne veze",
+        "text": "Povežite telefon sa svojim domom preko privatne mreže koju jednom postavite, iz postavki aplikacije."
+      },
+      "link": {
+        "title": "Remote Link",
+        "text": "Ništa ne morate sami postavljati: jedan klik i svoj dom možete otvoriti s bilo kojeg mjesta na svijetu, preko veze s postkvantnom sigurnošću. Još radimo na njoj, a već je dostupna za testiranje."
+      }
+    }
+  }
+}

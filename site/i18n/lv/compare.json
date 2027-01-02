@@ -1,0 +1,511 @@
+{
+  "meta": {
+    "title": "Viedo māju sistēmu salīdzinājums",
+    "description": "Kas iebūvēts sistēmā HomeSM salīdzinājumā ar tipisku slēgtā koda un tipisku atvērtā koda viedo māju sistēmu: iestatīšana, ekrāni, ģimenes dzīve, noteikumi, enerģija, tiesības, ierīces un atjauninājumi, rindu pa rindai."
+  },
+  "hero": {
+    "eyebrow": "Salīdzinājums",
+    "title": "Salīdzini {product} ar citiem.",
+    "lead": "Kas iebūvēts sistēmā {product}, no pirmā vakara līdz elektrības rēķinam, salīdzinājumā ar tipisku slēgtā koda un tipisku atvērtā koda sistēmu.",
+    "note": "Katra no abām pārējām kolonnām pārstāv tipisku sava veida sistēmu. [Kā mēs salīdzinājām](how)"
+  },
+  "short": {
+    "label": "Īsumā: kas iebūvēts katrā sistēmā",
+    "rules": "Izmēģini noteikumus bez riska un atrodi tos, kas cīnās savā starpā",
+    "all_zero": "Visi {count} salīdzinājumi",
+    "all_one": "Visi salīdzinājumi ({count})",
+    "all_other": "Visi {count} salīdzinājumi"
+  },
+  "cols": {
+    "what": "Iespēja",
+    "closed": "Slēgtā koda sistēmas",
+    "open": "Citas atvērtā koda sistēmas",
+    "closedShort": "Slēgtā koda",
+    "openShort": "Citas atvērtā koda"
+  },
+  "marks": {
+    "yes": "Iebūvēts",
+    "part": "Daļēji vai ar ierobežojumiem",
+    "no": "Nav iebūvēts"
+  },
+  "nav": {
+    "label": "Iespēju grupas"
+  },
+  "fold_zero": "{count} salīdzinājumu",
+  "fold_one": "{count} salīdzinājums",
+  "fold_other": "{count} salīdzinājumi",
+  "groups": {
+    "start": {
+      "name": "Pirmie soļi",
+      "title": "Uz kā tas darbojas un ko prasa no tevis."
+    },
+    "screens": {
+      "name": "Ekrāni",
+      "title": "Tālrunis, planšete, siena."
+    },
+    "family": {
+      "name": "Ģimenes dzīve",
+      "title": "Vairāk nekā slēdži."
+    },
+    "rules": {
+      "name": "Noteikumi",
+      "title": "Izveido, pārbaudi un saproti tos."
+    },
+    "energy": {
+      "name": "Enerģija",
+      "title": "Ne tikai patēriņš, bet arī izmaksas."
+    },
+    "people": {
+      "name": "Cilvēki",
+      "title": "Kas ko drīkst darīt, kur un kad."
+    },
+    "homes": {
+      "name": "Daudz mājokļu",
+      "title": "Brīvdienu namiņš, vecāki, daudzdzīvokļu ēka."
+    },
+    "devices": {
+      "name": "Ierīces",
+      "title": "Veidots gadiem, nevis vienai sezonai."
+    },
+    "safe": {
+      "name": "Uzticamība",
+      "title": "Ja kaut kas noiet greizi."
+    },
+    "remote": {
+      "name": "No jebkurienes",
+      "title": "No ārpuses un ar MI, pēc taviem noteikumiem."
+    },
+    "build": {
+      "name": "Izstrādātājiem",
+      "title": "Veido savu uz tā pamata."
+    }
+  },
+  "rows": {
+    "runs": {
+      "what": "Darbojas datorā, kas tev jau ir",
+      "ours": "Viena maza programma Linux, Windows vai Docker videi",
+      "closed": "Maksas licence; Windows datorā darbojas virtuālajā mašīnā",
+      "open": "Windows datorā tikai virtuālajā mašīnā"
+    },
+    "phone": {
+      "what": "Vecs Android tālrunis vai planšete kā centrāle",
+      "ours": "Viena lietotne, sākot ar Android 8; radiomoduļi mājas tīklā"
+    },
+    "memory": {
+      "what": "Pietiek ar mazu vienplates datoru un {board} atmiņas",
+      "ours": "HomeSM no tās aizņem mazāk nekā {memory}",
+      "closed": "Vajag {needs} brīvas atmiņas",
+      "open": "Prasa vismaz {asks}"
+    },
+    "processors": {
+      "what": "Procesori, kuriem sistēma paredzēta"
+    },
+    "notext": {
+      "what": "Ierīces, telpas un noteikumus iestata lietotnē",
+      "ours": "Nav jārediģē teksta faili",
+      "open": "Dažām ierīcēm un funkcijām vajag teksta failu"
+    },
+    "account": {
+      "what": "Darbojas bez tiešsaistes konta",
+      "ours": "Vārds un parole, kas glabājas mājās",
+      "closed": "Konts vajadzīgs iestatīšanai",
+      "open": "Ar kontu, kas glabājas mājās"
+    },
+    "offline": {
+      "what": "Turpina darboties bez interneta",
+      "ours": "Ierīces mājās, noteikumi un lietotne",
+      "closed": "Mājās jā; mākoņa versija apstājas"
+    },
+    "free": {
+      "what": "Mājās viss ir bez maksas",
+      "ours": "Nav limitu, par ko piemaksāt, arī rezerves kopijām",
+      "closed": "Bez maksas {devices} ierīcēm ražotāja mākonī; citādi par maksu"
+    },
+    "open": {
+      "what": "Atvērtais kods",
+      "ours": "Arī radiomoduļu programmas"
+    },
+    "homescreen": {
+      "what": "Sākuma ekrāns, kas pats izveidojas no tavām telpām",
+      "ours": "Gatavs jau pirmajā dienā, un vari to mainīt",
+      "closed": "Telpu saraksts veidojas pats; sākuma ekrānu aizpildi tu"
+    },
+    "plan": {
+      "what": "Stāva plāns reāllaikā",
+      "ours": "Zīmē lietotnē: mēbeles, lampas, kas spīd, un saule pa logiem",
+      "closed": "Tikai ar kopienas lietotnēm",
+      "open": "Jāsagādā attēls, un katra ikona jānovieto ar roku"
+    },
+    "radar": {
+      "what": "Cilvēku kustība stāva plānā",
+      "ours": "Reāllaikā no radara sensora, nekas netiek ierakstīts"
+    },
+    "wall": {
+      "what": "Veca planšete kā sienas panelis",
+      "ours": "Jebkurā pārlūkā: PIN, pulkstenis, ģimenes foto, naktī satumst",
+      "closed": "Pilnekrāna režīms planšetēm vai sava vadības ierīce",
+      "open": "Pilns kioska režīms tikai iPad un iPhone ierīcēs"
+    },
+    "menu": {
+      "what": "Sava izvēlne katram cilvēkam, grupai un ekrāna veidam",
+      "closed": "Katram tālrunim ir savs sākuma ekrāns",
+      "open": "Katrs pats sakārto savu sānjoslu"
+    },
+    "chat": {
+      "what": "Ģimenes čats, kurā piedalās arī mājas",
+      "ours": "Mājas pastāsta, pajautā un atbild, bez ārējiem pakalpojumiem",
+      "closed": "Tikai paziņojumi, uz kuriem var atbildēt"
+    },
+    "calendar": {
+      "what": "Ģimenes kalendārs",
+      "ours": "Atzīmē notikumus, kas pārklājas, un rāda laikapstākļus norises vietā",
+      "closed": "Tikai ar kopienas lietotnēm",
+      "open": "Notikumus var pievienot, rediģēt un atkārtot; nebrīdina, ja tie pārklājas"
+    },
+    "caldav": {
+      "what": "Mājas kalendāri tava tālruņa paša kalendāra lietotnē",
+      "ours": "Android tālrunī ar bezmaksas lietotni; iPhone vēl tiek testēts"
+    },
+    "lists": {
+      "what": "Iepirkumi un pienākumi",
+      "ours": "Iepirkšanās režīms; pienākumi pēc kārtas, ar zvaigznēm un balvām",
+      "closed": "Tikai ar kopienas lietotnēm",
+      "open": "Vienkārši darāmo lietu saraksti"
+    },
+    "kids": {
+      "what": "Bērnu skats",
+      "ours": "Lieli attēli, šodienas pienākumi ar zvaigznēm un diena, ko nolasa priekšā"
+    },
+    "holidays": {
+      "what": "Svētku dienas un skolēnu brīvlaiki",
+      "ours": "Iebūvēts kalendārs ar {countries} valstu skolēnu brīvlaikiem",
+      "closed": "Tikai ar kopienas lietotnēm",
+      "open": "Svētku dienas; skolēnu brīvlaiki tikai dažās valstīs"
+    },
+    "wake": {
+      "what": "Modinātājs, kas seko kalendāram",
+      "ours": "Zvana agrāk, ja notikums ir agri, un brīvdienā klusē",
+      "closed": "Modinātāji pēc nedēļas dienām; kalendāru neņem vērā"
+    },
+    "flow": {
+      "what": "Uzzīmē noteikumu kā shēmu, arī tālrunī",
+      "ours": "Shēma rāda arī, kā tas nostrādāja izmēģinājumā vai vakarnakt",
+      "closed": "Tīmekļa lietotnē, bet ne tālruņa lietotnē",
+      "open": "Shēma tikai rāda, kā tas nostrādājis iepriekš"
+    },
+    "views": {
+      "what": "Tas pats noteikums vairākos skatos",
+      "ours": "Vienkārši, paplašināti, shēma un teksts; ko maini vienā, redzi visos",
+      "closed": "Divi atsevišķi redaktori",
+      "open": "Vizuāls redaktors un teksts"
+    },
+    "checked": {
+      "what": "Noteikumus pārbauda pirms saglabāšanas",
+      "ours": "Trūkstošas ierīces, nepareizas vērtības un mērvienības, katra atzīmēta savā vietā",
+      "closed": "Atzīmē bojātas kartītes un savienojumus",
+      "open": "Laukus pārbauda; trūkstoša ierīce atklājas tikai tad, kad noteikums darbojas"
+    },
+    "dry": {
+      "what": "Izmēģini noteikumu, neko nepārslēdzot",
+      "ours": "Rāda katru soli, neko nesūta",
+      "closed": "Izmēģinājums pārslēdz īstās ierīces",
+      "open": "Nosacījumi redzami reāllaikā; izmēģinājums pārslēdz īstās ierīces"
+    },
+    "replay": {
+      "what": "Izmēģini noteikumu ar pagājušo nedēļu",
+      "ours": "Pēc ierakstītās vēstures rāda, kad tas būtu nostrādājis"
+    },
+    "versions": {
+      "what": "Vecākas noteikuma versijas",
+      "ours": "Kas mainījies, aprakstīts teikumos, un ceļš atpakaļ",
+      "closed": "Tikai ar kopienas lietotni"
+    },
+    "waits": {
+      "what": "Gaidošs noteikums pārdzīvo restartēšanu",
+      "ours": "Turpina no tās pašas vietas",
+      "closed": "Gaidīšana pārtrūkst",
+      "open": "Gaidīšana pārtrūkst"
+    },
+    "fight": {
+      "what": "Atrod divus noteikumus, kas cīnās par vienu ierīci",
+      "ours": "Nosauc abus, ierīci un to, cik bieži tas notiek"
+    },
+    "skip": {
+      "what": "„Šovakar ne” vienai plānotai reizei, piemēram, auto uzlādei",
+      "ours": "Viens pieskāriens šā vakara enerģijas plānā; var atsaukt",
+      "closed": "Jāizslēdz noteikums un jāatceras to atkal ieslēgt",
+      "open": "Jāizslēdz noteikums un jāatceras to atkal ieslēgt"
+    },
+    "hunches": {
+      "what": "Iesaka noteikumus pēc taviem ieradumiem",
+      "ours": "Aprēķināti mājās naktī, bez MI"
+    },
+    "mode": {
+      "what": "Mājas režīms: mājās, prom, nakts vai atvaļinājums",
+      "ours": "Mainās līdzi tiem, kas tur dzīvo; atvaļinājumu var ieslēgt kalendārs",
+      "closed": "Katram cilvēkam: mājās, prom vai guļ",
+      "open": "Katram cilvēkam: mājās vai prom; režīmi tikai ar signalizāciju"
+    },
+    "emptying": {
+      "what": "Cilvēks mājās bez tālruņa netiek noturēts par aizgājušu",
+      "ours": "Mājas var pagaidīt, līdz sensori vairs neko nemana",
+      "closed": "Tikai ar kopienas lietotnēm",
+      "open": "Jāizveido pašu spēkiem"
+    },
+    "quiet": {
+      "what": "Klusās stundas visām mājām",
+      "ours": "Noteikumi pietumšo gaismu, pieklusina skaņu un paziņo klusi"
+    },
+    "adaptive": {
+      "what": "Gaismas, kas seko dienasgaismai",
+      "ours": "Izvēlies gaismas, noteikums nav vajadzīgs",
+      "closed": "Tikai ar kopienas lietotnēm",
+      "open": "Veca funkcija, ko iestata teksta failā"
+    },
+    "roomlight": {
+      "what": "Gaismas, kas reaģē uz kustību, bez noteikuma rakstīšanas",
+      "ours": "Viens ekrāns katrai telpai",
+      "closed": "Grafiks ar kustības nosacījumu",
+      "open": "Veidne vienkāršam noteikumam"
+    },
+    "needsnet": {
+      "what": "Pasaka, kuriem noteikumiem vajag internetu",
+      "open": "Atzīmē tikai integrācijas"
+    },
+    "why": {
+      "what": "Atbild uz jautājumu „Kāpēc tas notika?”",
+      "ours": "Noteikums, cilvēks vai poga, kas to izraisīja",
+      "closed": "Nosauc noteikumu, bet ne tā soļus"
+    },
+    "devcost": {
+      "what": "Cik izmaksā katra ierīce un katra telpa",
+      "ours": "Naudā, pēc katras stundas cenas",
+      "closed": "Ierīcēm, bet ne telpām",
+      "open": "Visām mājām naudā, ierīcēm kWh"
+    },
+    "alwayson": {
+      "what": "Cik mājas patērē nemitīgi, dienu un nakti",
+      "ours": "Pastāvīgais patēriņš un tā izmaksas gadā",
+      "closed": "Atsevišķu ierīču patēriņš gaidstāvē"
+    },
+    "bill": {
+      "what": "Pārbauda piegādātāja elektrības rēķinu",
+      "ours": "Ievadi to un redzi, kur tas atšķiras"
+    },
+    "budget": {
+      "what": "Mēneša budžets",
+      "ours": "Jau laikus pasaka, cik mēnesī iznāks",
+      "closed": "Tikai ar kopienas lietotnēm",
+      "open": "Tikai prognoze no dažiem piegādātājiem"
+    },
+    "tariffs": {
+      "what": "Tavs īstais tarifs",
+      "ours": "Fiksēts, pēc diennakts laika, pa ceturtdaļstundām, abonēšanas maksa, jaudas maksa, tīklā nodotā elektrība",
+      "closed": "Fiksēta vai stundas cena un tīklā nodotā elektrība",
+      "open": "Cena vai cenas sensors un fiksētās izmaksas"
+    },
+    "besttime": {
+      "what": "Labākais laiks šovakar veļas mašīnai, trauku mašīnai un žāvētājam",
+      "ours": "Pēc tavas saules enerģijas prognozes vai stundu cenām",
+      "closed": "Lēto stundu nosacījumi, ko izmantot savos noteikumos",
+      "open": "Tikai lētāko stundu sensori no dažiem piegādātājiem"
+    },
+    "estimates": {
+      "what": "Patēriņš ierīcēm bez skaitītāja",
+      "ours": "Izmērīts: ierīces izslēdz un ieslēdz, nolasot mājas skaitītāju",
+      "closed": "Zināmi modeļi vai vati, ko ievadi tu"
+    },
+    "letter": {
+      "what": "Rindiņa katru nedēļu, vēstule katru mēnesi",
+      "ours": "Kas mainījies un kuras divas ierīces to izraisīja",
+      "closed": "Tikai diagrammas; nekas netiek sūtīts"
+    },
+    "alerts": {
+      "what": "Gatavi enerģijas brīdinājumi",
+      "ours": "Ieslēdz vajadzīgos: palicis ieslēgts, tek ūdens, saules paneļi dod par maz",
+      "closed": "Pārslogota fāze, skaitītājs klusē",
+      "open": "Par durvīm un dūmiem, ne par enerģiju"
+    },
+    "import": {
+      "what": "Iepriekšējais patēriņš no elektrības piegādātāja faila",
+      "ours": "Nolasa failu no piegādātāja portāla, līdz {years} gadiem atpakaļ",
+      "open": "No dažu piegādātāju tiešsaistes kontiem, nevis no faila"
+    },
+    "correct": {
+      "what": "Izlabo nepareizu skaitītāja rādījumu",
+      "ours": "Nullē to vai sadali pa stundām; var atsaukt",
+      "closed": "Jādzēš visa diena",
+      "open": "Jāieraksta pareizā vērtība"
+    },
+    "games": {
+      "what": "Enerģijas taupīšana kā ģimenes spēle",
+      "ours": "Elektrības medības bērniem, taupības stunda visiem"
+    },
+    "rights": {
+      "what": "Tiesības katrai telpai un ierīcei atsevišķi",
+      "ours": "Redzēt, lietot, iestatīt vai darīt visu",
+      "closed": "Četras lomas visām mājām",
+      "open": "Administrators vai nē"
+    },
+    "protected": {
+      "what": "Slēdzenēm, signalizācijai un garāžas vārtiem vajag atsevišķas tiesības",
+      "ours": "Bērni var ieslēgt lampas, bet ne atslēgt durvis",
+      "open": "Tikai kods, ja slēdzenei tāds ir"
+    },
+    "hours": {
+      "what": "Tiesības noteiktās dienās un stundās",
+      "ours": "Apkopējs: tikai otrdienu rītos",
+      "closed": "Tikai viesiem, visām mājām kopā",
+      "open": "Tikai durvju kodi Matter slēdzenēm"
+    },
+    "groups": {
+      "what": "Cilvēku grupas un apakšgrupas, kas manto tiesības",
+      "ours": "Nedēļas nogales viesi drīkst to pašu, ko visi viesi, un vēl vairāk",
+      "closed": "Četras nemaināmas lomas"
+    },
+    "places": {
+      "what": "Karte, kas rāda cilvēkus, neatstāj pēdas",
+      "ours": "Zina tikai pēdējo vietu un nekad to nesaglabā",
+      "closed": "Kartes nav; tālrunis ziņo tikai „mājās” vai „prom”",
+      "open": "Glabājas mājās, bet vēsturē paliek {days} dienas"
+    },
+    "unlock": {
+      "what": "Durvju atslēgšana, kad kāds pārnāk mājās",
+      "ours": "Pajautā tam, kas pārnāk; bez „jā” nekas neatveras",
+      "closed": "Jautājums jāizveido pašu spēkiem",
+      "open": "Jautājumam ir veidne; pārējais jāizveido pašu spēkiem"
+    },
+    "homes": {
+      "what": "Pārslēdzies starp vairākiem mājokļiem lietotnē",
+      "ours": "Vadi savu vasarnīcu, biroju vai vecāku dzīvokli; līdz {homes} tuvējiem mājokļiem var būt viena kopīga centrāle",
+      "closed": "Jā, bet katram mājoklim vajag savu centrāli vai licenci",
+      "open": "Jā, tālruņa lietotnē; katram mājoklim vajag savu instalāciju"
+    },
+    "flats": {
+      "what": "Daudzdzīvokļu ēka",
+      "ours": "Ievākšanās, izvākšanās un visai ēkai kopīgas ierīces"
+    },
+    "linked": {
+      "what": "Mājokļi, kas kopīgo izvēlētas ierīces",
+      "ours": "Reāllaikā, ar tiesībām, ko tu piešķir otram mājoklim",
+      "closed": "Starp savām centrālēm, ar mazāk funkcijām",
+      "open": "Ar MQTT, ko iestata teksta failā"
+    },
+    "replace": {
+      "what": "Nomaini sabojājušos ierīci pret jaunu",
+      "ours": "Jaunā pārņem nosaukumu, telpu, noteikumus, ekrānus un vēsturi",
+      "closed": "Tikai tāda paša modeļa Zigbee ierīces",
+      "open": "Vienai ierīču saimei automātiski, pārējām manuāli"
+    },
+    "networks": {
+      "what": "Līdz {networks} Zigbee tīkliem vienlaikus",
+      "ours": "Katrs ar savu radiomoduli, piemēram, viens katram stāvam",
+      "closed": "Viens",
+      "open": "Viens iebūvēts; nākamajiem vajag papildu serverus"
+    },
+    "takeover": {
+      "what": "Pārnes Zigbee tīklu no citas sistēmas, nesavienojot ierīces no jauna",
+      "ours": "No paša radioadaptera vai vecās sistēmas rezerves kopijas",
+      "closed": "Tikai no vecākas tā paša ražotāja centrāles",
+      "open": "Tikai no pašas sistēmas rezerves kopijas"
+    },
+    "netmap": {
+      "what": "Redzi, kā savienotas ierīces radiotīklā",
+      "ours": "Zigbee un Thread, stāva plānā",
+      "closed": "Tabula izstrādātāju rīkos",
+      "open": "Zigbee un Z-Wave, kā shēma"
+    },
+    "describe": {
+      "what": "Pievieno nezināmu ierīci bez programmēšanas",
+      "ours": "HTTP, MQTT vai Modbus, redaktorā, kas to izmēģina ar pašu ierīci",
+      "closed": "Tikai standarta Zigbee un Z-Wave ierīces",
+      "open": "MQTT lietotnē; HTTP un Modbus teksta failā"
+    },
+    "silent": {
+      "what": "Palīdzība, kad ierīce vairs neatbild",
+      "ours": "Palīdz soli pa solim vai dod sarakstu, ko pārbaudīt",
+      "closed": "Brīdina; labošana jāsāk tev",
+      "open": "Rāda, kāpēc un kopš kura brīža"
+    },
+    "undo": {
+      "what": "Izmaiņu atsaukšana",
+      "ours": "Lielākā daļa izmaiņu mājās, līdz gadam atpakaļ",
+      "closed": "Tikai kamēr redaktors ir atvērts",
+      "open": "Tikai kamēr redaktors ir atvērts"
+    },
+    "crash": {
+      "what": "Ja viena integrācija avarē, pārējais turpina darboties",
+      "ours": "Katra darbojas atsevišķi un tiek palaista no jauna",
+      "closed": "Katra lietotne darbojas atsevišķi",
+      "open": "Lielāko daļu kļūdu norobežo, bet viss darbojas vienā procesā"
+    },
+    "backup": {
+      "what": "Bezmaksas rezerves kopija kopā ar radiotīkliem",
+      "ours": "Viens pieskāriens, viens fails",
+      "closed": "Manuāli pa USB; par kopijām katru nakti jāpiemaksā",
+      "open": "Arī Zigbee; Z-Wave radioadapteris tiek saglabāts atsevišķi"
+    },
+    "updates": {
+      "what": "Atjauninājumi tikai tad, kad tu to saki",
+      "ours": "Nekas neatjauninās pats no sevis",
+      "closed": "Automātiski, kamēr to neizslēdz",
+      "open": "Jā, izņemot vienu sistēmas daļu, kas atjauninās pati"
+    },
+    "vpn": {
+      "what": "Piekļūsti mājām no ārpuses, bez abonementa",
+      "ours": "Tailscale, savs WireGuard serveris vai dinamiskais DNS, ko iestata lietotnē",
+      "closed": "Caur ražotāja mākoni",
+      "open": "Dinamiskais DNS ir iebūvēts, VPN ir papildu programma"
+    },
+    "aidraft": {
+      "what": "MI rakstīti noteikumi gaida tavu apstiprinājumu",
+      "ours": "Melnraksts neko nedara, kamēr tu to neapstiprini",
+      "closed": "Tie sāk darboties uzreiz",
+      "open": "Tie sāk darboties uzreiz"
+    },
+    "airights": {
+      "what": "MI asistents tikai ar tavām tiesībām",
+      "ours": "Un slēdzenēm, signalizācijai un garāžas vārtiem vajag tavu apstiprinājumu",
+      "closed": "Pierakstās ar tavu kontu",
+      "open": "Pārbauda tavu kontu, bet pazīst tikai divus līmeņus"
+    },
+    "anylang": {
+      "what": "Raksti integrāciju jebkurā programmēšanas valodā",
+      "ours": "Atsevišķa programma ar dokumentētu protokolu",
+      "closed": "JavaScript, TypeScript vai Python",
+      "open": "Python; citas valodas caur MQTT vai API"
+    },
+    "openapi": {
+      "what": "API kā OpenAPI fails",
+      "ours": "Pārbaudīts, ka atbilst strādājošajai programmai",
+      "closed": "Dokumentēts, savā formātā"
+    },
+    "cards": {
+      "what": "Citu veidotas kartītes",
+      "ours": "Katra savā rāmī un nekam citam netiek klāt",
+      "closed": "Logrīki no sava lietotņu veikala",
+      "open": "Darbojas ar pilnu piekļuvi lapai"
+    }
+  },
+  "how": {
+    "eyebrow": "Kā mēs salīdzinājām",
+    "title": "Ko ieskaitām un ko ne.",
+    "one": {
+      "title": "Pa vienai tipiskai sistēmai no katra veida",
+      "text": "Katra no abām pārējām kolonnām apraksta tipisku sava veida sistēmu (skatīts: {date}). Citas sistēmas var prast vairāk vai mazāk."
+    },
+    "addons": {
+      "title": "Tikai tas, kas iebūvēts",
+      "text": "Dažus robus visās sistēmās var aizpildīt kopienas papildinājumi. Tie nav ieskaitīti."
+    },
+    "doubt": {
+      "title": "Šaubu gadījumā par labu citiem",
+      "text": "Kur derētu divas dažādas atzīmes, otra sistēma ir saņēmusi labāko."
+    },
+    "off": {
+      "title": "Dažas lietas gaida tevi",
+      "text": "Dažas no {product} iebūvētajām iespējām, piemēram, čats un Enerģija, ir izslēgtas, kamēr tu tās neieslēdz."
+    },
+    "wrong": "Kaut kas te ir nepareizs vai novecojis? [Paziņo mums vietnē GitHub](github)."
+  }
+}

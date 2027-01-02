@@ -1,0 +1,157 @@
+[
+  {
+    "id": "smhub",
+    "os": "smhub",
+    "arch": "riscv64",
+    "status": "available",
+    "releasePlatform": null,
+    "detect": null,
+    "file": "homesm_{version}-2_riscv64.ipk",
+    "installAnchor": "/install/#smhub",
+    "port": 8090,
+    "address": "http://<hub>:8090/",
+    "builds": [
+      "riscv64-linux-musl"
+    ]
+  },
+  {
+    "id": "linux-x86-64",
+    "os": "linux",
+    "arch": "x86_64",
+    "status": "available",
+    "releasePlatform": "x86_64-linux-musl",
+    "detect": "linux",
+    "file": "homesm-{version}-linux-x86_64.tar.gz",
+    "installAnchor": "/install/#linux",
+    "port": 8080,
+    "address": "http://<machine>:8080/",
+    "builds": [
+      "x86_64-linux-musl"
+    ]
+  },
+  {
+    "id": "windows-x64",
+    "os": "windows",
+    "arch": "x86_64",
+    "status": "available",
+    "releasePlatform": "x86_64-windows",
+    "detect": "windows",
+    "file": "homesm-{version}-windows-x86_64.zip",
+    "installAnchor": "/install/#windows",
+    "port": 8080,
+    "address": "http://localhost:8080/",
+    "builds": [
+      "x86_64-windows"
+    ]
+  },
+  {
+    "id": "docker-x86-64",
+    "os": "docker",
+    "arch": null,
+    "status": "available",
+    "releasePlatform": null,
+    "detect": null,
+    "file": null,
+    "installAnchor": "/docs/running/#in-docker",
+    "port": 8080,
+    "address": "http://<machine>:8080/",
+    "builds": [
+      "linux/amd64",
+      "linux/arm64"
+    ],
+    "image": "ghcr.io/homesm/homesm:stable"
+  },
+  {
+    "id": "linux-arm64",
+    "os": "linux",
+    "arch": "aarch64",
+    "status": "available",
+    "releasePlatform": "aarch64-linux-musl",
+    "detect": null,
+    "file": "homesm-{version}-linux-aarch64.tar.gz",
+    "installAnchor": null,
+    "port": null,
+    "address": null,
+    "builds": [
+      "aarch64-linux-musl"
+    ]
+  },
+  {
+    "id": "linux-armv7",
+    "os": "linux",
+    "arch": "armv7",
+    "status": "available",
+    "releasePlatform": "armv7-linux-musl",
+    "detect": null,
+    "file": "homesm-{version}-linux-armv7.tar.gz",
+    "installAnchor": null,
+    "port": null,
+    "address": null,
+    "builds": [
+      "armv7-linux-musl"
+    ]
+  },
+  {
+    "id": "riscv-generic",
+    "os": "linux",
+    "arch": "riscv64",
+    "status": "available",
+    "releasePlatform": "riscv64-linux-musl",
+    "detect": null,
+    "file": "homesm-{version}-linux-riscv64.tar.gz",
+    "installAnchor": null,
+    "port": null,
+    "address": null,
+    "builds": [
+      "riscv64-linux-musl"
+    ]
+  },
+  {
+    "id": "macos",
+    "os": "macos",
+    "arch": null,
+    "status": "available",
+    "files": [
+      { "name": "Apple silicon", "releasePlatform": "aarch64-macos", "file": "homesm-{version}-macos-aarch64.tar.gz" },
+      { "name": "Intel", "releasePlatform": "x86_64-macos", "file": "homesm-{version}-macos-x86_64.tar.gz" }
+    ],
+    "releasePlatform": null,
+    "detect": "macos",
+    "file": null,
+    "installAnchor": "/docs/running/",
+    "port": 8080,
+    "address": "http://localhost:8080/",
+    "builds": [
+      "aarch64-macos",
+      "x86_64-macos"
+    ]
+  },
+  {
+    "id": "android-hub",
+    "os": "android",
+    "arch": null,
+    "status": "available",
+    "releasePlatform": "android-app",
+    "detect": "android",
+    "file": "homesm-server-{version}-android.apk",
+    "installAnchor": null,
+    "port": null,
+    "address": null,
+    "builds": [
+      "aarch64-android",
+      "armv7-android"
+    ]
+  },
+  {
+    "id": "wall-panel",
+    "os": "browser",
+    "arch": null,
+    "status": "available",
+    "releasePlatform": null,
+    "detect": null,
+    "file": null,
+    "installAnchor": "/docs/running/#a-tablet-on-the-wall",
+    "port": 8080,
+    "address": null
+  }
+]

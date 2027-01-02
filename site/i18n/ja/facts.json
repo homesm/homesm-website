@@ -1,0 +1,283 @@
+{
+  "platforms": {
+    "smhub": {
+      "name": "SMHUB",
+      "note": "基準となるハブです。HomeSMはアプリとしてインストールされます。",
+      "steps": [
+        "SMHUBの電源を入れます。",
+        "SMHUBのページで「アプリ」を開き、HomeSMをインストールします。",
+        "{address}を開いて、家を設定します。"
+      ],
+      "different": "HomeSMはハブ自体のページとは別のポート{port}で応答し、ハブとともに起動します。ハブでzeesmやZigbee2MQTTが動いている場合は、先に「アプリ」でオフにしてください。HomeSMは同じZigbee無線機を使います。"
+    },
+    "linux-x86-64": {
+      "name": "Linux、x86-64",
+      "note": "アーカイブ1つで、依存関係はありません。",
+      "steps": [
+        "アーカイブを/optに展開します。",
+        "システムユーザーhomesmを追加します。",
+        "2つのsystemdユニットをコピーして起動します。",
+        "{address}を開きます。"
+      ],
+      "different": "無線プログラムはアーカイブに含まれています。systemdがなくても、どのサービスマネージャーでもHomeSMを起動できます。試すだけなら、アーカイブを展開してhomesmをダブルクリックします。"
+    },
+    "windows-x64": {
+      "name": "Windows、x64",
+      "note": "展開して実行するだけ。プログラムは1つで、インストーラーは不要です。",
+      "steps": [
+        "zipを展開します。",
+        "homesm.exeをダブルクリックします。",
+        "ブラウザーで{address}が開きます。"
+      ],
+      "different": "最初、HomeSMはこのPCでだけ応答します。{command}で起動すると、家のスマートフォンやタブレットからも開けます。専用のウィンドウはありません。時計の横にアイコンが表示され、そのメニューからHomeSMを開いたり終了したりできます。最初の起動時に、PCの再起動後も家をまた使えるよう、Windowsと一緒に起動するかどうかをたずねます。動くのは、Windowsにサインインしている間だけです。インストーラーもサービスもありません。家のデータはプログラムの隣のdataフォルダーに保存され、モジュールはメモリ制限なしで動きます。Thread、およびBluetooth経由でのMatterデバイスの設定には、Linuxが必要です。"
+    },
+    "docker-x86-64": {
+      "name": "Docker",
+      "note": "x86-64と64ビットARM向けの最小構成のイメージで、リリースのたびにGitHubで公開されます。",
+      "steps": [
+        "GitHubのレジストリからイメージを取得します。",
+        "家のデータ用のボリュームを付けて実行します。",
+        "{address}を開きます。"
+      ],
+      "different": "イメージにはHomeSM以外何も入っておらず、シェルすらありません。一般ユーザーとして動きます。ここでもHomeSMはアプリからアップデートします。新しいバージョンは、家のデータと一緒にボリュームに保存されます。ポートを公開する方式では、HomeSMは自分から存在を知らせるデバイスを検出できません。Linuxでは、ホストネットワークを使うと解決します。"
+    },
+    "linux-arm64": {
+      "name": "Linux、ARM 64ビット",
+      "note": "Raspberry Pi 3、4、5などの64ビットARM用のアーカイブ1つ。無線プログラムも含まれています。"
+    },
+    "linux-armv7": {
+      "name": "Linux、ARM 32ビット",
+      "note": "古いRaspberry Piなどの32ビットARM用のアーカイブ1つ。無線プログラムも含まれています。"
+    },
+    "riscv-generic": {
+      "name": "Linux、RISC-V",
+      "note": "Milk-V Duo Sなどの64ビットRISC-Vボード用のアーカイブ1つ。無線プログラムも含まれています。"
+    },
+    "macos": {
+      "name": "macOS",
+      "note": "Appleシリコン搭載MacとIntelプロセッサー搭載Mac向けのビルド。無線プログラムはまだなく、今後追加されます。",
+      "steps": [
+        "アーカイブを展開します。",
+        "READMEの説明どおりに、ターミナルでプログラムを一度許可してから、homesmを起動します。",
+        "ブラウザーで{address}が開きます。"
+      ],
+      "different": "Mac向けのビルドには、Zigbee、Z-Wave、Matter、Thread、Tailscale、WireGuardがまだありません。ネットワーク上のデバイスは使えます。初回は、プログラムを許可するようmacOSに求められます。家のデータはプログラムの隣のdataフォルダーに保存され、バックアップファイル1つでほかのどのマシンにも移せます。"
+    },
+    "android-hub": {
+      "name": "Androidスマートフォンまたはタブレット",
+      "note": "アプリHomeSM Serverが、Androidのスマートフォンやタブレットを家のハブにします。古い機種でも、Android 8以降なら使えます。無線機はSLZBなど、ネットワーク上のものを使います。USBスティックとBluetoothは使えません。"
+    },
+    "wall-panel": {
+      "name": "Androidタブレットをウォールパネルに",
+      "note": "タブレットのブラウザーで、?panelを付けて開きます。インストールは不要です。",
+      "steps": [
+        "タブレットでサインインします。",
+        "「設定 › このブラウザー › ウォールパネル」を開き、「ウォールパネルにする」をタップします。",
+        "または、家のアドレスの末尾に?panelを付けて開きます。"
+      ],
+      "different": "パネルにはホーム画面の1ページが、大きなボタンでメニューなしに表示されます。画面はつけたままになり、夜は暗くなります。終了するには、隅の鍵アイコンを2秒間長押しします。"
+    }
+  },
+  "boards": {
+    "smhub-nano": { "note": "無線を1つ内蔵。SMHUB Essentialsと同じチップとシステム。" },
+    "smhub-essentials": { "note": "ZigbeeとThreadの無線を内蔵し、Z-Wave用のスロット付き。" },
+    "milk-v-duo-s": {
+      "note": "SMHUBと同じチップ。"
+    },
+    "luckfox-pico-ultra": {
+      "note": "32ビットARMプロセッサーを搭載した小さなボード。"
+    },
+    "laptop": {
+      "name": "ノートPC",
+      "note": "LinuxまたはWindows、64ビット。家で電源を入れたままにできるもの。"
+    },
+    "pc": {
+      "name": "デスクトップPC",
+      "note": "LinuxまたはWindows、64ビット。家で電源を入れたままにできるデスクトップPC。"
+    },
+    "mini-pc": {
+      "name": "ミニPC",
+      "note": "LinuxまたはWindows、64ビット。小さく静かで、つけっぱなしに向いています。"
+    },
+    "single-board": {
+      "name": "シングルボードコンピューター"
+    },
+    "android-tablet": {
+      "name": "Androidスマートフォンまたはタブレット",
+      "note": "AndroidスマートフォンやタブレットでHomeSM本体を動かします。古いものでもかまいません。"
+    },
+    "macbook": {
+      "note": "Appleシリコン上のmacOS。"
+    }
+  },
+  "footprint": {
+    "core": { "label": "コア" },
+    "zigbee": { "label": "Zigbee" },
+    "matter": { "label": "Matter" },
+    "zwave": { "label": "Z-Wave" },
+    "thread": { "label": "Thread" },
+    "tailscale": { "label": "Tailscale" },
+    "phones": { "label": "スマートフォン" },
+    "all": { "label": "上記すべて" },
+    "values": {
+      "memory": "約{mb} MB"
+    }
+  },
+  "remote-access": {
+    "tailscale": {
+      "title": "Tailscale",
+      "what": "「設定」でオンにしてから、tailnetでハブを承認します。",
+      "how": "HomeSMは独自のTailscaleクライアントを持っているので、ハブ上でTailscaleのアプリは動きません。SMHUBでは、このクライアントが使うメモリは約{own}で、Tailscale純正のアプリは約{app}{note}を使います。Tailscaleのコントロールサーバー用とHeadscale用につくられており、Headscaleでテスト済みです。Tailscale 1.106以降のデバイスとは、Tailscale独自のポスト量子方式のハンドシェイクを使います。"
+    },
+    "remote-link": {
+      "title": "Remote Link",
+      "what": "自分で設定するツールに代わる方法です。私たちが開発を進めている、ワンクリックの接続です。世界中のどこからでも、ポスト量子のセキュリティで家にアクセスできます。テスト用にはすでに利用できます。",
+      "how": "「この家を接続」を押してメールアドレスを確認すると、家に専用のアドレスが付きます。ハブはリレーへ外向きのトンネルを開きます。リレーは通信を中継するだけで、中身を読めません。ルーターの設定は不要です。接続には、従来方式の鍵交換とポスト量子方式の鍵交換を併用します。"
+    },
+    "wireguard": {
+      "title": "WireGuard",
+      "what": "HomeSMをご自分のWireGuardサーバーにつなぎ、そこにつながるすべてのデバイスから家を開けます。",
+      "how": "HomeSMのほうからサーバーに接続してトンネルを開いたままにするので、ルーターで何かを開ける必要はありません。トンネルはHomeSMの中で動き、マシンにすでにあるVPNとも並んで使えます。このトンネル用の事前共有鍵も既定でつくられます。"
+    },
+    "ddns": {
+      "title": "ダイナミックDNS",
+      "what": "ルーターのポートを開け、自分で決めた名前で家にアクセスします。",
+      "how": "インターネットプロバイダーから割り当てられるアドレスが変わっても、家は同じ名前のままです。使えるのはDuckDNS、Cloudflare、deSEC、No-IP、Dynu、またはそのほかのサービスです。この方法では、HomeSMは自分のページを暗号化しません。証明書を持つリバースプロキシを手前に置くか、ほかの方法を使ってください。"
+    },
+    "own-vpn": {
+      "title": "ご自分のVPN",
+      "what": "すでにVPNをお使いですか？HomeSMはその内側で動きます。",
+      "how": "HomeSMは家のネットワーク上で応答するので、そのネットワークに届くVPNなら、どれでもHomeSMに届きます。"
+    }
+  },
+  "networks": {
+    "zigbee": {
+      "name": "Zigbee",
+      "gets": "照明、プラグ、センサー、ボタン、ブラインド、サーモスタットとラジエーターバルブ、鍵、ファン、サイレンなど、多くのメーカーの製品。",
+      "needs": "Texas InstrumentsまたはSilicon Labsのチップを使ったZigbee無線機：SMHUB内蔵のもの、USBスティック、またはSLZBなどのネットワークコーディネーター。",
+      "several": "無線機1つにつき1ネットワーク、最大{networks}のZigbeeネットワークを並べて使え、デバイスは合計で最大{devices}台です。"
+    },
+    "zwave": {
+      "name": "Z-Wave",
+      "gets": "プラグ、スイッチ、調光器、ブラインド、サーモスタット、鍵、センサー、リモコン。QRコードで追加します。",
+      "needs": "USB接続のZ-Waveコントローラー、またはSLZBがネットワーク経由で提供するもの。",
+      "several": "コントローラー1つにつき1つのZ-Waveネットワーク。複数を並べて使えます。"
+    },
+    "matter": {
+      "name": "Matter",
+      "gets": "Wi-Fi、Ethernet、Thread経由のMatterロゴ付きデバイス、そしてほかのMatterアプリからセットアップコードで共有されたデバイス。こちらのデバイスも、コードでそれらのアプリと共有できます。",
+      "needs": "Wi-FiとEthernetのデバイスには何も不要です。新しいデバイスの設定にはLinux上のBluetoothアダプター、Thread上のデバイスにはThread無線機が必要です。",
+      "several": "複数のMatterネットワーク。それぞれが独自の鍵を持ちます。"
+    },
+    "thread": {
+      "name": "Thread",
+      "gets": "HomeSMがThreadボーダールーターになるので、Thread上のMatterデバイスが家に参加できます。",
+      "needs": "Thread無線機：SMHUB内蔵のもの、Thread無線を提供するSLZB、またはUSBスティック。ThreadにはLinuxが必要です。",
+      "several": "無線機1つにつき1ネットワーク、最大{networks}のThreadネットワーク。"
+    },
+    "bluetooth": {
+      "name": "Bluetooth",
+      "gets": "Xiaomi、Govee、Ruuvi、SwitchBotなどの、電波を発信するセンサーやタグ：温度計、ドア・人感・漏水センサー、ボタン、そしてだれが近くにいるかを知らせるタグ。",
+      "needs": "Linux上のBluetoothアダプター、またはネットワーク上のBluetoothプロキシ。SMHUBは内蔵しています。"
+    },
+    "wifi": {
+      "name": "Wi-Fiデバイス",
+      "gets": "Shelly、WLED、ESPHome、Tasmota、TP-Link KasaとTapo、そしてWi-Fi上のテレビ、スピーカー、カメラ。",
+      "needs": "何も不要です。同じネットワークにあればつながります。"
+    },
+    "ethernet": {
+      "name": "Ethernetデバイス",
+      "gets": "Hue Bridge、ルーター、UniFiコンソール、NASやUPS、プリンターなど、ケーブルでつながるデバイス。",
+      "needs": "何も不要です。同じネットワークにあればつながります。"
+    },
+    "mqtt": {
+      "name": "MQTT",
+      "gets": "HomeSM独自のMQTTブローカーと、Zigbee2MQTTブリッジなど、ほかのプログラムがMQTTで知らせるデバイス。",
+      "needs": "追加は不要です。HomeSM独自のブローカーか、すでにお使いのものを使えます。"
+    },
+    "infrared": {
+      "name": "赤外線",
+      "gets": "リモコンのボタンを覚えさせ、アプリやルールから送信できます。Broadlinkがあれば、433 MHzと315 MHzの無線リモコンも使えます。",
+      "needs": "SMHUB EssentialsまたはPremiumの赤外線、またはネットワーク上のBroadlink学習リモコン。"
+    }
+  },
+  "integrations": {
+    "zigbee": { "summary": "多くのメーカーのZigbee照明、プラグ、センサー、ボタン、ブラインド、サーモスタット、鍵、ファン、サイレン。" },
+    "zwave": { "summary": "Z-Waveのプラグ、スイッチ、調光器、ブラインド、サーモスタット、鍵、センサー、リモコン。SmartStartに対応。" },
+    "matter": { "summary": "Wi-Fi、Ethernet、Thread経由のMatterデバイス。" },
+    "thread": { "summary": "無線機ごとのThreadボーダールーター。Thread上のMatterデバイス用。" },
+    "bluetooth": { "summary": "Xiaomi、Govee、Ruuvi、SwitchBotなどの、電波を発信するBluetoothセンサー、ビーコン、タグ。ハブかBluetoothプロキシが受信します。" },
+    "mqttsm": { "summary": "デバイス、ブリッジ、ほかのシステムが集まる、HomeSM独自のMQTTブローカー。" },
+    "mqtt": { "summary": "Zigbee2MQTT、Z-Wave JS UI、OpenMQTTGateway、ebusdなどのプログラムがMQTTで知らせるデバイス。" },
+    "described": { "summary": "ファイルで定義した、シンプルなHTTP、MQTT、Modbus TCPデバイス。コードは不要です。" },
+    "hub": { "summary": "SMHUB自体のライトリング、ブザー、ボタン。EssentialsとPremiumでは赤外線、モデムを搭載していればSMSも。" },
+    "smlight": { "summary": "SLZBコーディネーターとSMHUB：その状態、無線、ファームウェア。" },
+    "wled": { "summary": "WLEDで動く照明とLEDテープ。" },
+    "shelly": { "summary": "全世代のShellyデバイス。ローカルインターフェース経由で。" },
+    "esphome": { "summary": "ESPHomeファームウェアのデバイス。暗号化の有無を問いません。" },
+    "tasmota": { "summary": "Tasmotaファームウェアのプラグ、スイッチ、照明、電力量計、センサー。" },
+    "hue": { "summary": "最大8台のHue Bridgeを通じた、Philips Hueの照明、センサー、スイッチ。" },
+    "tplink": { "summary": "ご自宅のネットワーク上のTP-Link KasaとTapoのプラグ、スイッチ、電球、テープライト。" },
+    "broadlink": { "summary": "Broadlink学習リモコン：赤外線と無線のボタンを覚えて送信。" },
+    "camera": { "summary": "ReolinkとONVIFのカメラ、そしてアドレスがわかるあらゆるカメラ。動き、人、ドアベルの呼び出しをルールに使え、通知には静止画が付きます。ライブ映像と録画はありません。" },
+    "fritz": { "summary": "ルーターとしてのFRITZ!Boxと、そのFRITZ!SmartHomeデバイス。" },
+    "unifi": { "summary": "UniFi NetworkとProtect：アクセスポイント、PoEポート、在宅検知、カメラ、センサー。" },
+    "servers": { "summary": "Synology NAS、Network UPS Tools経由のUPS、AdGuard Home。" },
+    "nettools": { "summary": "マシンが応答するかどうか、Wake on LAN、インターネットの速度テスト。" },
+    "printer": { "summary": "ネットワークプリンター：動作状況、インクとトナー、印刷枚数。" },
+    "phones": { "summary": "LinuxとSMHUBで、Wi-Fi上のスマートフォンから、だれが家にいるかを把握。" },
+    "upnp": { "summary": "Sonos、UPnPとDLNAのプレーヤー、DenonとMarantzのレシーバー、NAS、Plex、Jellyfinにある音楽、UPnP対応ルーター。" },
+    "cast": { "summary": "Chromecast、GoogleとNestのスピーカーとディスプレイ、スピーカーグループ。" },
+    "tv": { "summary": "LG webOS、Samsung Tizen、Android TVとGoogle TVのデバイス。" },
+    "spotify": { "summary": "SpotifyアカウントがSpotify Connectデバイスで再生しているもの。" },
+    "p1": {
+      "summary": "P1ポートから読み取るスマートメーター。USBケーブル、ネットワークブリッジ、またはHomeWizard P1メーター経由で、その先につながるガスメーターと水道メーターも。"
+    },
+    "solar": {
+      "summary": "ご自宅のネットワーク上の太陽光インバーター、ハイブリッドインバーター、家庭用蓄電池：SunSpec経由のSMA、SolarEdge、KOSTALなど、Fronius、Tesla Powerwall 2とPowerwall+、Huawei、Sungrow。"
+    },
+    "charging": { "summary": "OCPP 1.6J対応のウォールボックスと、充電マネージャーevcc。" },
+    "cars": { "summary": "メーカーのサービスを通じた、Tesla、Volvo、Škoda、BMW、MINIの車。" },
+    "influxdb": { "summary": "家の測定値と統計を、ご自分のInfluxDB（バージョン1、2、3）にコピーします。" },
+    "online": { "summary": "天気、雨雲レーダー、太陽光発電の予測、電力のCO2排出係数、電気料金、ラジオ局、Webアドレスから取得する値、音声、そしてAIモデルのClaudeとGemini。" },
+    "calsync": {
+      "summary": "NextcloudやiCloudなど、あらゆるCalDAVサーバーと双方向に同期するカレンダーと、共有リンクから読み込むカレンダー。"
+    },
+    "messages": { "summary": "Telegram、Slack、Teams、Element、メール、ntfy、Pushover、またはDiscordやGotifyなどのWebアドレスへのメッセージ。" },
+    "alexa": { "summary": "Echoのスピーカーとディスプレイ：お知らせ、おやすみモード、再生中のもの。" },
+    "tuya": { "summary": "Smart LifeアプリとTuya Smartアプリのデバイス。" },
+    "smartthings": { "summary": "SmartThingsホームのデバイス。" },
+    "homeconnect": { "summary": "Bosch、Siemens、NeffなどのHome Connectアプリの家電。" },
+    "thinq": { "summary": "LG ThinQアプリがつなぐLGの家電。" },
+    "ring": { "summary": "Ringのドアベル、カメラ、Ring Alarm。" },
+    "roborock": { "summary": "Roborockのロボット掃除機、その部屋と水拭き。" },
+    "commands": { "summary": "マシン上のプログラムを、コマンド、センサー、スイッチとして。" },
+    "homes": { "summary": "ほかの家の選んだデバイスを、この家でリアルタイムに。" },
+    "tailscale": { "summary": "TailscaleまたはHeadscaleで、ハブをtailnetに参加させます。" },
+    "wireguard": {
+      "summary": "HomeSMをご自分のWireGuardサーバーにつなぎ、そこにつながるデバイスから、どこからでも家を開けるようにします。"
+    },
+    "ddns": {
+      "summary": "自分で決めた名前が、いつも家を指すようにします：DuckDNS、Cloudflare、deSEC、No-IP、Dynuなど。"
+    }
+  },
+  "catalogue": {
+    "kinds": {
+      "module": "アプリ",
+      "device_descriptions": "デバイス定義",
+      "recipe": "レシピ"
+    },
+    "levels": {
+      "official": "公式 · HomeSMが作成・保守",
+      "community": "コミュニティ · {author}作"
+    }
+  },
+  "footnotes": {
+    "memory": "{date}に、{devices}台のデバイスがあるテスト用の家の{machine}（{board}）で測定。{product} {version}における常駐メモリは、コア、スマートフォンプログラム、Zigbee、Z-Wave、Matter、Threadの各プログラムの合計で{all}です。Zigbeeだけの場合は{zigbee}です。外出先から家にアクセスするためのTailscaleプログラムは、さらに{outside}を使います。",
+    "fresh": "デバイスのない新しい家では{fresh}です。プログラムは、オンにしたときに初めて読み込まれます。",
+    "sizes": "ダウンロードサイズはシステムによって異なり、上の各ファイルのところに書いてあります。ディスク容量は、プログラムのファイルサイズからの推定値で、実測ではありません。",
+    "context": "一般的なオープンソースのホームオートメーションシステムが、Raspberry Piまたは仮想マシン向けに公表している最小要件：{gb}。{date}に確認。",
+    "tailscale": "{date}に{machine}で測定：HomeSMのTailscaleプログラムと、Tailscale純正アプリの常駐メモリ。"
+  },
+  "appLanguages": { "line": "アプリ自体は{count}を超える言語に対応しています。" }
+}
